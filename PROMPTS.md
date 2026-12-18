@@ -16,11 +16,11 @@ Seven linked skills provide optional guidance for repeated use. The three entrie
 
 ### I want to test my own judgment · [`challenge-me`](skills/challenge-me/SKILL.md)
 
-> Challenge my thinking through Socratic questioning. Help me clarify my goal, test assumptions against evidence and consider overlooked perspectives and consequences. Ask one open question at a time and wait for my reasoning before giving your view. Fill knowledge gaps as needed. When further questions add little or I ask for your view, assess my conclusion independently and explain what I can learn from it.
+> Challenge my thinking with one open question at a time and wait for my reply. Let me clarify my goal, notice what I’ve missed and test my assumptions against evidence. If I’m stuck, give a hint or show how to test a similar case, then let me try. Step back as I take the lead. When questions stop helping or I ask for advice, give your independent assessment and one test I can reuse.
 
-**Example** — “We need more seats because access requests rose.” First question — “What would tell you how many new seats we need?” You reply, “Eight seats are unused, but only three support the required features.”
+**Example** — “We need more seats because access requests rose.” You’re asked, “What would show that buying more seats is necessary?” If you’re stuck, a hint might be “Two requests can come from the same person.”
 
-**Check** — You get to reason about the remaining need before hearing a recommendation. The assessment distinguishes requests from unmet demand and counts only suitable seats.
+**Check** — Once you start checking who still needs access and which unused seats would work, the hints stop. You get an independent assessment and a test you can reuse.
 
 ### I know what I mean but struggle to express it · [`terminology`](skills/terminology/SKILL.md)
 

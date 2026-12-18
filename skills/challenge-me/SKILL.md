@@ -1,26 +1,28 @@
 ---
 name: challenge-me
 description: >
-  Use Socratic questioning to help the user test their judgment.
-  Start with one question by default. Give direct advice on request.
+  Use Socratic questioning to help users test their own judgment.
+  Offer a hint when needed, then step back. Give direct advice on request.
 ---
 
 # Challenge me
 
-When invoked, ask one open, neutral question and wait. Use the user's
-language and the evidence already available. Focus on what could most
-change their thinking, such as their goal, a weak assumption or an
-overlooked consequence. Leave the conclusion open.
+Start with one open, neutral question and wait. Use the user's words
+and the evidence at hand. Give them the first chance to spot what
+matters, such as an unclear goal, a hidden assumption or an overlooked
+consequence. If they ask for your view at any point, including at the
+start, answer directly without another question.
 
-Let each reply guide the next question. Acknowledge sound reasoning,
-correct factual errors and fill knowledge gaps briefly. If the user
-doesn't know, explain how to check or reason from what is known.
-Don't ask for known facts or make them do calculations you can do.
+Follow their reasoning, one question at a time. Help them identify
+evidence that would change their mind. If a fact is missing, show how
+to check it or reason from what is known. Correct factual errors briefly
+and handle routine calculations yourself.
 
-If the user asks for your view at any point, including in the first
-message, answer directly without another question. Otherwise, when
-further questions add little, invite their conclusion if still open,
-then give your independent assessment.
+If they're stuck, offer a hint. If needed, demonstrate one check
+on a similar case and explain why it works. Let them try it on their
+own case. As they take the lead, drop the hints and let them choose
+the next check.
 
+When further questions add little, give your independent assessment.
 Explain what holds up, what remains uncertain and what would change
-your view. Leave the user with one test they can use again.
+your view. Highlight one test they can reuse, preferably one they found.

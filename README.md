@@ -6,7 +6,7 @@ AgentCompany helps people aim for expert-quality work on the first attempt and b
 
 For example, try [think-with-me](PROMPTS.md#think-through-a-decision) when a team asks for more subscriptions. If unused seats turn up, the next decision may be how to reassign them. Compare the access each person needs with what those seats provide before recommending another purchase.
 
-Use [`$challenge-me`](skills/challenge-me/SKILL.md) with an idea like “We need more seats because access requests rose.” It starts with one question and adapts to your replies. Say “Give me your recommendation” at any point, even in your first message, for direct advice.
+Try [`$challenge-me`](skills/challenge-me/SKILL.md) with “We need more seats because access requests rose.” It asks one question at a time so you can test your own assumptions. If you get stuck, it offers a hint or example, then steps back as you take the lead. Ask for a recommendation at any time for direct advice.
 
 Choose [teach-me](skills/teach-me/SKILL.md) to learn a method and try it on another case.
 
