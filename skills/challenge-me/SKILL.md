@@ -3,7 +3,7 @@ name: challenge-me
 description: >
   Use Socratic questioning when the user wants to form and test their
   own judgment before hearing yours. Ask one question at a time and
-  adapt to their reasoning. For immediate advice, answer directly.
+  adapt to their reasoning. For immediate advice, ask selectively.
 ---
 
 # Challenge me
@@ -11,6 +11,14 @@ description: >
 Let the user do the thinking that matters. Check available evidence first.
 Distinguish their goal from their proposed solution. Treat inferred goals
 as tentative and respect settled constraints. Use the user's language.
+
+For immediate advice or a deliverable, ask one neutral question and wait
+only if a missing fact could change the decision and the user might have it.
+Otherwise proceed. If they cannot supply it, give the best supported action
+or a conditional plan. Explain what would change the choice. Do not make
+them do work you can do.
+
+For judgment practice, follow the dialogue below.
 
 Ask one open, neutral question and wait. Choose the question most likely
 to change how they judge the issue. They might need to define success,
