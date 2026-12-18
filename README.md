@@ -2,15 +2,17 @@
 
 AgentCompany helps people aim for expert-quality work on the first attempt and build judgment they can use again.
 
-**[Choose a prompt](PROMPTS.md)** to clarify a decision, plan, learn, resume work or edit a draft. Copy one prompt and add your situation. No installation is required.
+**[Choose a prompt](PROMPTS.md)** by the situation you recognize. All ten prompts can be pasted directly into chat. Seven also have an optional Codex skill for repeated use.
 
-For example, try [think-with-me](PROMPTS.md#clarify-a-decision) when a team asks for more subscriptions. If unused seats turn up, the next decision may be how to reassign them. Compare the access each person needs with what those seats provide before recommending another purchase.
+For example, try [think-with-me](PROMPTS.md#think-through-a-decision) when a team asks for more subscriptions. If unused seats turn up, the next decision may be how to reassign them. Compare the access each person needs with what those seats provide before recommending another purchase.
 
 ## Optional Codex setup
 
-1. For repeated use, copy one complete folder from [skills](skills/) into your home directory under `.agents/skills/`. On Windows use `%USERPROFILE%\.agents\skills` and in WSL use `~/.agents/skills`. Check both that directory and `.codex/skills` first. Keep any customized copy and avoid duplicates.
-2. Start a fresh session and select the skill by name, for example `$challenge-me`. For an upgrade, save the previous folder outside the skill directories first. To roll back, remove only your added copy and restore any previous version.
+1. Check both `.agents/skills` and `.codex/skills` under your home directory first. Keep customized versions and avoid duplicates. Copy a complete folder from [skills](skills/) into `%USERPROFILE%\.agents\skills` on Windows or `~/.agents/skills` in WSL.
+2. Start a fresh session and select the skill by name, for example `$challenge-me`. Use the [catalog](PROMPTS.md) for `step-back`, `handoff` and `unslop`. These three are now prompts only.
 3. For continuing projects, merge [the portable instructions](native/AGENTS.md) into your project rules without weakening local restrictions. They request outcome checks and preserve decisions and review boundaries. Instructions guide behavior and cannot guarantee compliance.
+
+**Upgrading from ten skills** — Before copying, move the previous unmodified folders you intend to replace or retire to a backup outside both skill directories. Record their original locations. Keep personal variants in place. Check that a fresh session lists each selected skill once. To roll back, set the new copies aside, return the originals to their recorded locations and check again in a fresh session.
 
 Use ordinary chat for routine tasks. No agent team, launcher or history database is required. The [catalog](PROMPTS.md#evidence-and-limits) explains the limits of the evidence.
 
@@ -24,6 +26,6 @@ Provide a small fictional example, the expected result and a case where the chan
 
 ## Licensing
 
-The following seven folders use the [MIT license](skills/LICENSE) from [Skillsmith](https://github.com/xiongxianfei/skillsmith/tree/ae71fc8cbb0680db3289d2341b7b8ebf05803971). Compared with that revision, `challenge-me` is unchanged. `editor`, `handoff`, `step-back`, `task-writer`, `teach-me` and `wrap-up` contain local revisions. Keep the copyright and permission notice with each folder you redistribute. The portable export puts a copy inside each one.
+Five skills are modified versions of [Skillsmith](https://github.com/xiongxianfei/skillsmith/tree/ae71fc8cbb0680db3289d2341b7b8ebf05803971) under the [MIT license](skills/LICENSE). Keep the copyright and permission notice with `challenge-me`, `editor`, `task-writer`, `teach-me` and `wrap-up` when redistributing them. The portable export includes a copy in each folder.
 
-The rest of AgentCompany, including `terminology`, `think-with-me`, the independently written `unslop`, and the prompt catalog, uses [Apache-2.0](LICENSE). Include the applicable license with any redistribution and mark modified Apache-licensed files.
+The rest of AgentCompany, including `terminology`, `think-with-me` and the prompt catalog, uses [Apache-2.0](LICENSE). Include the applicable license with any redistribution and mark modified Apache-licensed files.

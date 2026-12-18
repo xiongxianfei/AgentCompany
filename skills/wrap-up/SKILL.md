@@ -1,63 +1,37 @@
 ---
 name: wrap-up
 description: >
-  Review a project's work across available sessions and prepare a verified
-  handoff. Use when the user wants to wrap up the day or reconcile finished
-  work, open commitments and temporary files across tasks.
+  Reconcile project commitments against evidence across available sessions
+  and files. Use for a read-only review of what is done, uncertain or still
+  needed and where to resume.
 ---
 
-# Wrap Up
+# Wrap up
 
-Help the user leave knowing what is finished, what remains uncertain and
-where to resume. Respect a read-only request throughout.
+Keep the review read-only. Leave files, drafts, temporary outputs and project
+state unchanged. Flag possible corrections or cleanup for separate authorization.
 
-## Reconcile the work
+Use the requested project and period. For a daily review, use today in the
+user's time zone. Include earlier promises affected by today's work. State
+important gaps in access or coverage.
 
-Use the requested project and time window. For a daily review, default to
-the current project and today in the user's time zone. Include earlier
-commitments affected by today's work. State any material gaps in coverage.
+Compare commitments with available conversations, briefs, reviews and check
+results. For Git work, consider relevant branches, worktrees and uncommitted
+changes. Group by outcome. Follow corrections and later decisions. Keep
+unresolved conflicts visible. A clean worktree cannot establish delivery.
 
-Compare what was promised with what exists. Use available project discussions,
-task briefs, handoffs, reviews and check results. For Git projects, include
-relevant branches and worktrees, including uncommitted work. Group by outcome
-across sessions. Resolve duplicates, corrections and superseded decisions.
-Leave conflicting evidence visible when unresolved.
-Never infer a complete history from the current chat or a clean Git status.
+Check what the evidence covers, including revision, inputs and acceptance
+criteria. Distinguish local edits, passing checks, publication and deployment.
+Use existing evidence and read-only inspection. If a check would write
+anything, describe it as pending.
 
-## Verify outcomes
+Lead with the most important result or blocker. Keep the report in chat.
 
-For each commitment, compare the latest result with the agreed acceptance
-criteria. Reuse checks that cover the relevant revision and inputs. Run
-the smallest safe check that could settle an important gap. Distinguish
-verified, unfinished and unverified work. If delivery matters, distinguish
-local changes, publication, merge and deployment.
+- **Verified** — what was delivered and the decisive evidence.
+- **Open** — unfinished or unverified work, missing evidence and decisions
+  still awaiting approval.
+- **Resume here** — the first useful action within existing permissions.
+  Give the next person the input and check they can actually use. If they
+  lack access, name what must be provided and by whom, if known.
 
-Check whether affected instructions and documentation still match reality.
-Correct confirmed discrepancies within scope or flag them for follow-up.
-Keep open work visible even if the task was marked done.
-
-## Clean up carefully
-
-Identify scratch files from the work reviewed. Confirm their origin,
-purpose and whether anyone still needs them. Age, names and ignore rules
-alone cannot establish that a file is disposable.
-
-Within the user's cleanup authorization, remove only confirmed disposable
-artifacts inside the project. Check exact paths, preserve unique content,
-user edits and active work, then verify the result. For uncertain items,
-give the path and reason for keeping them. A summary request alone grants
-no permission to delete files, change Git history, merge or publish.
-
-## Hand off
-
-Lead with the most important unfinished item or the verified outcome.
-Keep the handoff short. Include only useful sections.
-
-- **Verified** — completed outcomes and the evidence for each.
-- **Open or unverified** — what remains, blockers and missing evidence.
-- **Cleanup** — what was removed or retained and why.
-- **Start here next time** — the first concrete action and where to check it.
-
-Use an existing handoff or task record when the user wants a saved summary.
-Otherwise report in chat. Omit secrets, private conversation excerpts and
-routine activity logs.
+Skip empty sections, private excerpts, secrets and activity logs.

@@ -5,35 +5,43 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
-NAMES = set("challenge-me terminology think-with-me step-back task-writer teach-me "
-            "handoff wrap-up editor unslop".split())
+NAMES = {"challenge-me", "terminology", "think-with-me", "task-writer",
+         "teach-me", "wrap-up", "editor"}
+PROMPT_ONLY = {"step-back", "handoff", "unslop"}
 
 
 class Catalog(unittest.TestCase):
-    def test_pairs(self):
+    def test_catalog(self):
         self.assertEqual({p.name for p in SKILLS.iterdir() if p.is_dir()}, NAMES)
         catalog = (ROOT / "PROMPTS.md").read_text(encoding="utf8")
         sections = re.split(r"^### ", catalog, flags=re.M)[1:]
         names, prompts = [], []
         for section in sections:
-            link = re.search(r"\[`([a-z-]+)`\]\(([^)]+)\)", section.splitlines()[0])
-            self.assertIsNotNone(link, section)
-            name, path = link.groups()
+            heading = section.splitlines()[0]
+            entry = re.search(r"`([a-z-]+)`", heading)
+            self.assertIsNotNone(entry, heading)
+            name = entry.group(1)
             names.append(name)
-            self.assertEqual(path, f"skills/{name}/SKILL.md")
-            body = (ROOT / path).read_text(encoding="utf8")
+            if name in PROMPT_ONLY:
+                self.assertTrue(heading.endswith(f"`{name}` (prompt only)"), heading)
+            else:
+                self.assertTrue(heading.endswith(f"[`{name}`](skills/{name}/SKILL.md)"), heading)
+            prompt, = re.findall(r"^> (.+)$", section, re.M)
+            self.assertTrue(prompt.strip())
+            prompts.append(prompt)
+            for label in ("Example", "Check"):
+                self.assertRegex(section, rf"(?m)^\*\*{label}\*\* .+")
+        self.assertCountEqual(names, NAMES | PROMPT_ONLY)
+        self.assertEqual(len(set(prompts)), len(names))
+
+    def test_skills(self):
+        for name in NAMES:
+            body = (SKILLS / name / "SKILL.md").read_text(encoding="utf8")
             meta, instructions = body.removeprefix("---\n").split("\n---\n", 1)
             self.assertTrue(body.startswith("---\n"))
             self.assertIn(f"name: {name}", meta.splitlines())
             self.assertRegex(meta, r"(?m)^description: (?:>\n +)?[A-Za-z]")
             self.assertTrue(instructions.strip())
-            prompt, = re.findall(r"^> (.+)$", section, re.M)
-            self.assertTrue(prompt.strip())
-            prompts.append(prompt)
-            for label in ("Example", "Check"):
-                self.assertIn(f"**{label}**", section)
-        self.assertCountEqual(names, NAMES)
-        self.assertEqual(len(set(prompts)), len(names))
 
     def test_local_references(self):
         for path in [ROOT / "README.md", ROOT / "PROMPTS.md", *SKILLS.rglob("*.md")]:
@@ -51,7 +59,7 @@ class Catalog(unittest.TestCase):
             self.skipTest("Standalone notices are emitted by the portable export")
         notice = (SKILLS / "LICENSE").read_bytes()
         self.assertIn(b"Permission is hereby granted", notice)
-        reused = NAMES - {"unslop", "think-with-me", "terminology"}
+        reused = NAMES - {"think-with-me", "terminology"}
         self.assertEqual({p.parent.name for p in SKILLS.glob("*/LICENSE")}, reused)
         for name in reused:
             self.assertEqual((SKILLS / name / "LICENSE").read_bytes(), notice)

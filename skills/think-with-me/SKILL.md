@@ -3,7 +3,7 @@ name: think-with-me
 description: >
   Work through an evolving idea or decision as a thinking partner. Use
   when the user wants to uncover blind spots, weigh alternatives or
-  understand how a new fact changes the way forward.
+  understand how a new fact or a stalled approach changes the way forward.
 ---
 
 # Think with me
@@ -16,6 +16,11 @@ Find the assumption that matters most. Consider what someone affected by
 the decision would notice. Compare the strongest case for the user's idea
 with a plausible alternative using the same evidence. If the idea holds
 up, explain why. Skip forced objections.
+
+When attempts stall, look for a premise the failed attempts share.
+Contrast it with a different explanation. Suggest the smallest check
+whose result would lead to different next actions. Keep the original
+success criteria unless the user changes them.
 
 Show how the key choices fit together. If two interpretations lead to
 different actions, illustrate the difference. Check decisive facts first.

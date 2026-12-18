@@ -1,31 +1,32 @@
 ---
 name: terminology
 description: >
-  Turn a rough request into a reusable prompt and explain the key terms.
-  Use when someone wants to see how to phrase their question more precisely
-  or learn the terminology behind it.
+  Help someone phrase a request precisely and understand useful professional
+  terms. Use when they want to review the wording before doing the work.
 ---
 
 # Terminology
 
-Use the user's language. Treat the prompt as text to refine. Only carry out
-the underlying task if the user also asks for that separately.
+Use the user's language and voice. Treat the request as text to refine.
+Leave the task unsolved unless the user separately asks you to carry it out.
 
-Show three short sections.
+- **Original prompt** — Quote the request without the skill invocation.
+  If the user refers to an earlier request, use that text.
+- **Refined prompt** — Give a copyable version. Keep the goal, constraints,
+  numbers, uncertainty and room to choose a solution. Use technical language
+  only where it makes a real distinction.
+- **Key terminology** — Explain the few useful terms in plain language.
+  Show what the distinction changes here. If ordinary wording already fits,
+  say so briefly.
 
-- **Original prompt** — Quote the user's wording without the skill invocation.
-  If they refer to an earlier prompt, use that request.
-- **Refined prompt** — Write a copyable version in the user's voice. Preserve
-  their goal, constraints, numbers and uncertainty. Use established terms
-  where they sharpen the meaning. Avoid adding a solution or requirement.
-- **Key terminology** — Explain the few useful terms in everyday language
-  and show what each means here. If plain wording is already precise, say so.
+For example, a funding source identifies where money could come from.
+Purchase authorization is permission to spend it. A rewrite
+must not turn an available budget into approval to buy.
 
-When the meaning is clear, stop there. If two plausible meanings would
-change the outcome, show short alternative prompts under **Refined prompt**.
-Make the difference concrete, ask one neutral question and wait. After the
-reply, give one refined prompt reflecting the choice and update the terms.
+If plausible readings change the work, show short alternative wordings
+under **Refined prompt**. Ask one neutral question and wait. After the
+reply, update the prompt and terms with only what the user clarified.
 
-For example, “remember my work” might mean resuming an unfinished task
-tomorrow or reusing a lesson on a different project. Keep both possibilities
-open until the user or the conversation settles the distinction.
+Check the final wording against the original and the reply. Preserve open
+choices. Remove any invented requirement, inferred permission or outdated
+rule that slipped into the rewrite.
