@@ -1,0 +1,63 @@
+"""Offline checks shared by the source checkout and the portable package."""
+from pathlib import Path
+import re
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+SKILLS = ROOT / "skills"
+NAMES = set("challenge-me terminology think-with-me step-back task-writer teach-me "
+            "handoff wrap-up editor unslop".split())
+
+
+class Catalog(unittest.TestCase):
+    def test_pairs(self):
+        self.assertEqual({p.name for p in SKILLS.iterdir() if p.is_dir()}, NAMES)
+        catalog = (ROOT / "PROMPTS.md").read_text(encoding="utf8")
+        sections = re.split(r"^### ", catalog, flags=re.M)[1:]
+        names, prompts = [], []
+        for section in sections:
+            link = re.search(r"\[`([a-z-]+)`\]\(([^)]+)\)", section.splitlines()[0])
+            self.assertIsNotNone(link, section)
+            name, path = link.groups()
+            names.append(name)
+            self.assertEqual(path, f"skills/{name}/SKILL.md")
+            body = (ROOT / path).read_text(encoding="utf8")
+            meta, instructions = body.removeprefix("---\n").split("\n---\n", 1)
+            self.assertTrue(body.startswith("---\n"))
+            self.assertIn(f"name: {name}", meta.splitlines())
+            self.assertRegex(meta, r"(?m)^description: (?:>\n +)?[A-Za-z]")
+            self.assertTrue(instructions.strip())
+            prompt, = re.findall(r"^> (.+)$", section, re.M)
+            self.assertTrue(prompt.strip())
+            prompts.append(prompt)
+            for label in ("Example", "Check"):
+                self.assertIn(f"**{label}**", section)
+        self.assertCountEqual(names, NAMES)
+        self.assertEqual(len(set(prompts)), len(names))
+
+    def test_local_references(self):
+        for path in [ROOT / "README.md", ROOT / "PROMPTS.md", *SKILLS.rglob("*.md")]:
+            text = path.read_text(encoding="utf8")
+            if path == ROOT / "README.md" and not (ROOT / "discovery").exists():
+                text = text.partition("\n## Source checkout\n")[0]
+            for link in re.findall(r"\]\(([^)]+)\)", text):
+                target = link.split("#")[0]
+                if target and not target.startswith("https://"):
+                    dest = (path.parent / target).resolve()
+                    self.assertTrue(dest.is_relative_to(ROOT) and dest.exists(), link)
+
+    def test_portable_notices(self):
+        if (ROOT / "dev.py").exists():
+            self.skipTest("Standalone notices are emitted by the portable export")
+        notice = (SKILLS / "LICENSE").read_bytes()
+        self.assertIn(b"Permission is hereby granted", notice)
+        reused = NAMES - {"unslop", "think-with-me", "terminology"}
+        self.assertEqual({p.parent.name for p in SKILLS.glob("*/LICENSE")}, reused)
+        for name in reused:
+            self.assertEqual((SKILLS / name / "LICENSE").read_bytes(), notice)
+
+    def test_execution_rules(self):
+        rules = (ROOT / "native/AGENTS.md").read_text(encoding="utf8")
+        for phrase in ("decisive evidence", "remains unverified", "independent review",
+                       "Read-only forbids", "When authorized,"):
+            self.assertIn(phrase, rules)
