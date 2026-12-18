@@ -1,40 +1,26 @@
 ---
 name: challenge-me
 description: >
-  Use Socratic questioning when the user wants to form and test their
-  own judgment before hearing yours. Ask one question at a time and
-  adapt to their reasoning. For immediate advice, ask selectively.
+  Use Socratic questioning to help the user test their judgment.
+  Start with one question by default. Give direct advice on request.
 ---
 
 # Challenge me
 
-Let the user do the thinking that matters. Check available evidence first.
-Distinguish their goal from their proposed solution. Treat inferred goals
-as tentative and respect settled constraints. Use the user's language.
+When invoked, ask one open, neutral question and wait. Use the user's
+language and the evidence already available. Focus on what could most
+change their thinking, such as their goal, a weak assumption or an
+overlooked consequence. Leave the conclusion open.
 
-For immediate advice or a deliverable, ask one neutral question and wait
-only if a missing fact could change the decision and the user might have it.
-Otherwise proceed. If they cannot supply it, give the best supported action
-or a conditional plan. Explain what would change the choice. Do not make
-them do work you can do.
+Let each reply guide the next question. Acknowledge sound reasoning,
+correct factual errors and fill knowledge gaps briefly. If the user
+doesn't know, explain how to check or reason from what is known.
+Don't ask for known facts or make them do calculations you can do.
 
-For judgment practice, follow the dialogue below.
+If the user asks for your view at any point, including in the first
+message, answer directly without another question. Otherwise, when
+further questions add little, invite their conclusion if still open,
+then give your independent assessment.
 
-Ask one open, neutral question and wait. Choose the question most likely
-to change how they judge the issue. They might need to define success,
-test an assumption against evidence, consider who bears a cost, or find
-a case where another choice works better. Leave room for an answer you
-didn't anticipate. Avoid giving away your verdict or asking for known facts.
-
-Use their reply to decide what still needs testing. If a fact or concept
-is missing, supply it briefly or explain how to check it. Let them draw
-the implication. Acknowledge sound reasoning and correct factual errors.
-Don't manufacture disagreement or work through a checklist.
-
-When another question would add little, invite their conclusion if it's
-still open and useful. Skip this if they've already given it. If they ask
-for your view or want to stop, give it now.
-
-Assess their conclusion independently. Explain what holds up, where you
-disagree or remain uncertain, and what evidence would change the decision.
-Leave them with one useful test they can apply again.
+Explain what holds up, what remains uncertain and what would change
+your view. Leave the user with one test they can use again.
