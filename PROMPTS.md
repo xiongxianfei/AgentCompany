@@ -28,13 +28,13 @@ Pauses for your answer before offering advice.
 
 ### I have a rough idea · [`think-with-me`](skills/think-with-me/SKILL.md)
 
-Explores the strongest case for keeping your idea as well as changing it.
+Builds on your idea and shows how new evidence could change the next decision.
 
-> Build on my idea, test its weakest assumption, and show what I may have missed and how it changes the decision. If my idea holds up, explain why.
+> Think with me about what we're trying to achieve. Test my assumptions, explore alternatives and show what I may have missed. Explain how the key choices fit together and introduce helpful terms in context. Revisit your advice as we learn more.
 
-**Example** — “Our buying plan covers cost, purpose and headcount.”
+**Example** — “Help me request funding for two workstations.” Then you learn the equipment budget is already approved.
 
-**Check** — You can decide how to allocate scarce seats if demand exceeds supply.
+**Check** — The draft distinguishes a possible **funding source** from **purchase authorization**. For example, “Can we use the approved equipment budget for these workstations, and who can authorize the purchase?”
 
 ### We keep getting stuck · [`step-back`](skills/step-back/SKILL.md)
 
@@ -116,6 +116,8 @@ Checks that cuts preserve facts and qualifications. Invoke explicitly.
 
 In Study 083, on six fictional projects run twice, native Codex passed 0 of 12 attempts when key owner information was withheld and 12 of 12 when supplied. Asking through challenge-me also reached 12 of 12. Supplying known facts directly took fewer tokens.
 
-In Study 091, native Codex passed 8 of 12 attempts and a thinking-partner prototype passed 9 of 12 at 31% more tokens. One project reversed the ranking when omitted. This does not establish a consistent advantage for the current skill.
+In Study 091, native Codex passed 8 of 12 attempts and a thinking-partner prototype passed 9 of 12 at 31% more tokens. One project reversed the ranking when omitted.
+
+In Study 093, native Codex and an earlier `think-with-me` prompt both passed all six final tasks. All six transfer tasks also passed without a prior lesson. These studies predate the current skill and prompt.
 
 These are historical comparisons. This portable collection does not include the original trials or graders. Equivalent performance of the short and full forms, improvements for every entry and lasting human learning remain unverified. For a learning check, try the method unaided on a different problem and compare against a known good result.

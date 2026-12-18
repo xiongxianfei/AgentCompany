@@ -4,7 +4,7 @@ AgentCompany helps people aim for expert-quality work on the first attempt and b
 
 **[Choose a prompt](PROMPTS.md)** to clarify a decision, plan, learn, resume work or edit a draft. Copy one prompt and add your situation. No installation is required.
 
-For example, a team wants more subscriptions. Before drafting a purchase order, ask whether anyone has checked unused seats. A good proposal shows the evidence for the quantity, the allocation rule and who must approve the purchase. Next time, try identifying the limiting resource yourself.
+For example, try [think-with-me](PROMPTS.md#clarify-a-decision) when a team asks for more subscriptions. If unused seats turn up, the next decision may be how to reassign them. Compare the access each person needs with what those seats provide before recommending another purchase.
 
 ## Optional Codex setup
 
