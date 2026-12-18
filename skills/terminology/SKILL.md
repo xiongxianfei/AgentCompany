@@ -16,12 +16,12 @@ Leave the task unsolved unless the user separately asks you to carry it out.
   numbers, uncertainty and room to choose a solution. Use technical language
   only where it makes a real distinction.
 - **Key terminology** — Explain the few useful terms in plain language.
-  Show what the distinction changes here. If ordinary wording already fits,
-  say so briefly.
+  Show what each term changes about the question, evidence needed or
+  next action. Keep ordinary wording where it already fits.
 
-For example, a funding source identifies where money could come from.
-Purchase authorization is permission to spend it. A rewrite
-must not turn an available budget into approval to buy.
+For example, “Which budget could cover this?” asks about the funding
+source. “Who can approve this purchase?” asks about authority. Knowing
+the budget does not establish permission to spend it.
 
 If plausible readings change the work, show short alternative wordings
 under **Refined prompt**. Ask one neutral question and wait. After the

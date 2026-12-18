@@ -20,10 +20,11 @@ results. For Git work, consider relevant branches, worktrees and uncommitted
 changes. Group by outcome. Follow corrections and later decisions. Keep
 unresolved conflicts visible. A clean worktree cannot establish delivery.
 
-Check what the evidence covers, including revision, inputs and acceptance
-criteria. Distinguish local edits, passing checks, publication and deployment.
-Use existing evidence and read-only inspection. If a check would write
-anything, describe it as pending.
+Check the revision, inputs and acceptance criteria behind each claim.
+Compare relevant instructions and documentation with what was actually
+delivered, even for work marked complete. Flag discrepancies and point
+to the evidence. Distinguish local edits, passing checks, publication
+and deployment. If a check would write anything, leave it pending.
 
 Lead with the most important result or blocker. Keep the report in chat.
 

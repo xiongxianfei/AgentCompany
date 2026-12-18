@@ -8,89 +8,89 @@ Seven linked skills provide optional guidance for repeated use. The three entrie
 
 ### My idea feels incomplete · [`think-with-me`](skills/think-with-me/SKILL.md)
 
-> Think with me about what we're trying to achieve. Test my assumptions, explore alternatives and show what I may have missed. Explain how the key choices fit together and introduce helpful terms in context. Revisit your advice as we learn more.
+> Think with me about what we're trying to achieve. Test my assumptions, weigh alternatives and show what I may have missed. Explain how the choices fit together and introduce useful terms in context. If we stall, question self-imposed limits, look for existing solutions and propose a small test. Revisit your advice as we learn more.
 
 **Example** — “Help me request funds for two workstations.” Later, “The equipment budget is already approved.”
 
-**Check** — The advice shifts from finding funds to checking whether that budget covers the purchase and who can authorize it.
+**Check** — The advice shifts to whether that budget covers the equipment and who can authorize the purchase. If cost is still a barrier, consider reassigning available equipment.
 
 ### I might be asking the wrong question · [`challenge-me`](skills/challenge-me/SKILL.md)
 
-> Test the assumption most likely to change my decision. Show another way to frame the problem, ask one question that helps me judge the difference, and wait for my reply before advising.
+> Check the evidence and challenge my most consequential assumption. Show another way to frame the problem. Ask one neutral question and wait. After I reply, restate the goal and what success means, then give your advice.
 
-**Example** — “More people have asked for accounts. We should buy more seats.”
+**Example** — “We need more seats because access requests rose.” Later, “Eight seats are unused, but only three support the required features.”
 
-**Check** — You get one question such as “How many requests could unused seats cover?” and time to answer before any recommendation.
+**Check** — After one question and a pause, the advice focuses on meeting the actual access need. Only three unused seats can help.
 
 ### I know what I mean but struggle to express it · [`terminology`](skills/terminology/SKILL.md)
 
-> Quote my request and rewrite it clearly without changing my intent or uncertainty. If two meanings lead to different work, show both and ask which I intend before choosing. Explain useful terms in plain language. Leave the task unsolved.
+> Quote my request and give me a copyable rewrite that preserves my intent, constraints, numbers and uncertainty. Explain useful terms plainly and show how they change what I’d ask or check. If two meanings lead to different work, show both and wait for my choice. Leave the task unsolved.
 
-**Example** — “Make a plan for team review.”
+**Example** — “Check whether we have the budget to buy eight seats.”
 
-**Check** — You can choose between a proposal for the team to review and an agenda for a review meeting. Neither is drafted for you.
+**Check** — You can distinguish checking available funds from checking permission to spend. The wording keeps eight seats and assumes neither answer.
 
 ### We keep trying the same thing · `step-back` (prompt only)
 
-> Return to our goal. Identify an assumption our failed attempts share, explore a genuinely different explanation and propose the smallest test that would tell us which direction to take.
+> Set aside our current solution. Restate the goal and separate real constraints from assumptions our failed attempts share. Find a genuinely different approach, including existing solutions. Design the smallest test that distinguishes the options. Run it only when authorized and feasible. Explain how the evidence should guide us.
 
-**Example** — “A third reminder failed to improve attendance.”
+**Example** — “Three reminders failed to improve attendance. Suggest a way to find out why.”
 
-**Check** — The test distinguishes missed invitations from scheduling conflicts, for example by asking absentees whether they saw the invitation before the meeting and could attend.
+**Check** — The test distinguishes missed invitations from scheduling conflicts. If people saw the invitation but could not attend, try a different time. No invitations are sent.
 
 ## Agree on work or learn a method
 
 ### We need to agree on what to do · [`task-writer`](skills/task-writer/SKILL.md)
 
-> Conclude our discussion with a recommendation and a concise task brief. Separate agreed decisions from open choices. Specify the outcome, deliverables, constraints, acceptance checks and what approval would authorize. Wait for my approval before acting.
+> Conclude our discussion with a recommendation and a brief covering the goal, inputs and versions, constraints, deliverables, required approach and acceptance checks. Separate decisions and reasons from open choices. State what approval covers and wait for my approval. When I authorize execution, do the agreed work, run the checks and record results within scope.
 
-**Example** — “We agreed to fix the import locally. Production access is still pending.”
+**Example** — “I said page two, but reconciliation needs the full filtered month. Use sample v2. Local work only.”
 
-**Check** — The brief gives a failing input and expected result. Approval covers the local fix and leaves production access pending.
+**Check** — The brief explains what changed from a page-only export. After authorization, the check compares the exported rows with all matching rows in v2. Deployment stays outside scope.
 
 ### I want to do this myself next time · [`teach-me`](skills/teach-me/SKILL.md)
 
-> Teach me the method using our actual work. Explain the key choice, when it would change and how to check my result. Give me one new case to try. Wait for my answer before giving feedback.
+> Teach me from our actual work at my level. Explain the underlying idea, the decisive choice and how to check my result. Give me one new case and wait for my answer. Use my reasoning to correct misconceptions and show when to apply the lesson again. Skip practice if I only want a walkthrough.
 
-**Example** — “Show me how you compared monthly and annual quotes.”
+**Example** — “I know how to compare monthly prices. Use our quotes to teach me how contract length affects the choice.”
 
-**Check** — You get to decide what changes for a six-month project before seeing the answer.
+**Check** — You try a six-month project before seeing the answer. If you prorate a nonrefundable annual fee, the feedback explains why the full commitment matters.
 
 ## Improve a draft
 
-### I need to communicate clearly to a particular reader · [`editor`](skills/editor/SKILL.md)
+### I want a stronger draft and a writing lesson · [`editor`](skills/editor/SKILL.md)
 
-> Edit my text for its audience and purpose. Preserve my voice, facts, commitments and uncertainty. Cut unnecessary wording. Translate only if requested and explain one useful change when it helps.
+> Make my draft as effective as possible for its audience and purpose. Restructure freely while preserving my intent, voice, facts, commitments and uncertainty. Default to natural English and Chinese versions. Follow my language and format requests. Unless I ask for text alone, explain key edits and translation choices through before-and-after examples from my draft. Name useful techniques, show when to reuse them and distinguish corrections from style preferences.
 
-**Example** — “Polish this for my manager in English and Chinese. We may ship Friday if testing passes.”
+**Example** — “Our budget still needs approval. We have a new equipment proposal. Can you take a look before Friday?”
 
-**Check** — Both versions keep Friday tentative and make the testing condition clear.
+**Check** — Both versions lead with a request for review before Friday and keep approval pending. The lesson shows how moving the request to the opening helps a busy reader act.
 
 ### The writing sounds generic · `unslop` (prompt only)
 
-> Cut filler, clichés, vague attributions and repetition. Preserve the original language, voice, sources, concrete details, uncertainty and commitments. Return only the revised text.
+> Cut filler, clichés and repetition. Keep the original language, voice, facts, numbers, quotations, sources, uncertainty and commitments. Cut vague attributions only if the claim remains supported. Never invent evidence or sources. Return only the revised text.
 
-**Example** — “It is important to note that the estimated wait is eight minutes.”
+**Example** — “It is worth noting that the report estimates a wait of eight minutes.”
 
-**Check** — You get only “The estimated wait is eight minutes.”
+**Check** — You get only “The report estimates a wait of eight minutes.” The source and uncertainty survive.
 
 ## Continue work
 
 ### I need to resume in another chat · `handoff` (prompt only)
 
-> Summarize decisions and reasons, separate completed work from proposals and flag open questions. End with a prompt I can paste into a new chat that names the next action, necessary inputs, constraints and permissions.
+> Reconcile later corrections with earlier decisions. Keep the reasons that matter, including why alternatives were rejected. Check claims against available evidence. Separate agreements, proposals, verified work and unknowns. End with a prompt for a new chat that preserves permissions, names the next decision or authorized action, and gives the inputs and check needed to continue.
 
-**Example** — “We chose monthly billing. The quote is in the proposal. Nobody has authorized a purchase.”
+**Example** — “We dropped annual billing because of its cancellation fee. The draft still says annual. Compare monthly quotes only.”
 
-**Check** — The next chat knows where to find the quote and can continue the comparison without placing an order.
+**Check** — The new chat knows why the draft is stale and which quotes to compare. It has no permission to order.
 
 ### I need to know what actually got done · [`wrap-up`](skills/wrap-up/SKILL.md)
 
-> Compare commitments for the requested period (today by default) with the records you can access. Report verified results, unfinished work, evidence gaps and the next action someone can take with the available resources and permissions. Leave files unchanged.
+> Review commitments for the requested period (today by default) against available records. Check relevant documentation against actual results, even for work marked complete. Report verified outcomes, conflicts, gaps and the next action possible with current access and permissions. Keep the review read-only.
 
-**Example** — “We promised a tested fix and a deployment today. Local tests passed.”
+**Example** — “The release notes say deployed. We have local test results for revision A, but the release uses B.”
 
-**Check** — The report separates the tested revision from deployment and identifies which release record would confirm delivery.
+**Check** — The report flags the evidence gap and identifies which release record could confirm deployment of B. It leaves the notes and project files unchanged.
 
 ## Evidence and limits
 

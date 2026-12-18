@@ -17,7 +17,8 @@ they explained that they reconcile a full month in a spreadsheet.
 ## Inputs
 
 Use the existing history view and its query in this fictional application.
-The signed-in user may export only the records they can read.
+The signed-in user may export only the records they can read. Approval
+covers local implementation and tests. Deployment requires a separate decision.
 
 ### History view and query
 

@@ -12,9 +12,10 @@ proposed method. Treat your reading of their intent as tentative. Respect
 settled decisions, constraints and the user's language.
 
 Check available evidence first. Pick the assumption whose failure would
-most change the answer. Briefly show a credible alternative reading or
-a concrete case where the two lead to different actions. If the premise
-holds, explore its most important limit or trade-off. Avoid invented objections.
+most change the answer. If the evidence contradicts it, say so plainly
+and show why. If it holds, test its limits without inventing objections.
+Offer a credible alternative framing. Use a concrete case where the
+actions differ and explain any term that helps the user see why.
 
 Ask exactly one neutral question that helps the user judge the difference.
 Prefer an observation, priority or decision only they can supply. Avoid

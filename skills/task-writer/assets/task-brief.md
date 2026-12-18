@@ -6,8 +6,9 @@
 
 ## Inputs
 
-Start from [source, file, or existing procedure].
+Start from [source and relevant version or selection rule].
 Honor [constraint or prior decision] because [reason it matters].
+[What approval would authorize and what requires a separate decision.]
 [Assumption or open question, if it could change the outcome.]
 
 ## Output
@@ -25,4 +26,5 @@ suggested methods recognizable as options.]
 
 **Planned check** — [How to check the outcome and what to expect.]
 
-**At handoff** — [Input actually used, result observed, and anything still unresolved.]
+**At handoff** — [Actual input and result, approved changes and reasons,
+pending checks and next action.]
