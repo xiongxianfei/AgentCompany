@@ -6,6 +6,8 @@ AgentCompany helps people aim for expert-quality work on the first attempt and b
 
 For example, try [think-with-me](PROMPTS.md#think-through-a-decision) when a team asks for more subscriptions. If unused seats turn up, the next decision may be how to reassign them. Compare the access each person needs with what those seats provide before recommending another purchase.
 
+Choose [challenge-me](skills/challenge-me/SKILL.md) to test your own judgment one question at a time before hearing advice. Choose [teach-me](skills/teach-me/SKILL.md) to learn a method and try it on another case.
+
 ## Optional Codex setup
 
 1. Check both `.agents/skills` and `.codex/skills` under your home directory first. Keep customized versions and avoid duplicates. Copy a complete folder from [skills](skills/) into `%USERPROFILE%\.agents\skills` on Windows or `~/.agents/skills` in WSL.

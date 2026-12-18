@@ -2,7 +2,7 @@
 
 If you know what to ask and how to check the result, ask directly. Otherwise find the situation that fits, copy the quoted prompt and add your material. All ten work without installation. A prompt grants no access to files or other chats.
 
-Seven linked skills provide optional guidance for repeated use. The three entries marked **prompt only** need no skill. Choose one situation at a time. For example, use **think-with-me** for advice now or **challenge-me** to pause and reconsider first.
+Seven linked skills provide optional guidance for repeated use. The three entries marked **prompt only** need no skill. Choose one situation at a time. For example, use **think-with-me** to explore options together, **challenge-me** to reason first or **teach-me** to practice a method.
 
 ## Think through a decision
 
@@ -14,13 +14,13 @@ Seven linked skills provide optional guidance for repeated use. The three entrie
 
 **Check** — The advice shifts to whether that budget covers the equipment and who can authorize the purchase. If cost is still a barrier, consider reassigning available equipment.
 
-### I might be asking the wrong question · [`challenge-me`](skills/challenge-me/SKILL.md)
+### I want to test my own judgment · [`challenge-me`](skills/challenge-me/SKILL.md)
 
-> Check the evidence and challenge my most consequential assumption. Show another way to frame the problem. Ask one neutral question and wait. After I reply, restate the goal and what success means, then give your advice.
+> Challenge my thinking through Socratic questioning. Help me clarify my goal, test assumptions against evidence and consider overlooked perspectives and consequences. Ask one open question at a time and wait for my reasoning before giving your view. Fill knowledge gaps as needed. When further questions add little or I ask for your view, assess my conclusion independently and explain what I can learn from it.
 
-**Example** — “We need more seats because access requests rose.” Later, “Eight seats are unused, but only three support the required features.”
+**Example** — “We need more seats because access requests rose.” First question — “What would tell you how many new seats we need?” You reply, “Eight seats are unused, but only three support the required features.”
 
-**Check** — After one question and a pause, the advice focuses on meeting the actual access need. Only three unused seats can help.
+**Check** — You get to reason about the remaining need before hearing a recommendation. The assessment distinguishes requests from unmet demand and counts only suitable seats.
 
 ### I know what I mean but struggle to express it · [`terminology`](skills/terminology/SKILL.md)
 
@@ -94,7 +94,7 @@ Seven linked skills provide optional guidance for repeated use. The three entrie
 
 ## Evidence and limits
 
-In Study 083, on six fictional projects run twice, native Codex passed 0 of 12 attempts when key owner information was withheld and 12 of 12 when supplied. Asking through challenge-me also reached 12 of 12. Supplying known facts directly took fewer tokens.
+In Study 083, on six fictional projects run twice, native Codex passed 0 of 12 attempts when key owner information was withheld and 12 of 12 when supplied. Asking through an earlier version of `challenge-me` also reached 12 of 12. Supplying known facts directly took fewer tokens.
 
 In Study 091, native Codex passed 8 of 12 attempts and a thinking-partner prototype passed 9 of 12 at 31% more tokens. One project reversed the ranking when omitted.
 
