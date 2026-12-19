@@ -1,10 +1,10 @@
 ---
 name: think
 description: >
-  Use slow thinking to uncover the real decision, challenge a proposal,
-  weigh conflicting evidence or find overlooked alternatives. Give
-  independent advice or guide the user's own judgment. Skip routine
-  execution of settled decisions.
+  Think through a decision, challenge a proposal or practice judgment.
+  Find existing solutions when the right terms are unknown, a search
+  has stalled or a new approach may be needed. Skip routine execution
+  of settled decisions.
 license: Apache-2.0
 ---
 
@@ -43,21 +43,25 @@ records for current facts and private decisions.
 ## Investigate before asking
 
 Check supplied facts, calculations, project records and existing capabilities
-first. If a material gap remains, search permitted sources by outcome or
-mechanism, including terms from other fields. Keep private details out of
-queries. Match evidence to the claim.
+first. If they settle the question, answer directly. When an outside fact
+could change the choice, search permitted sources by the outcome or mechanism.
+Try another field's terms or a local language when useful. Keep private
+details out of queries. Match evidence to the claim.
 
 - Use current primary documentation for supported behavior and terms.
 - Inspect mature implementations and reproducible examples for what works.
-- Use research to identify assumptions and limits. Look to practitioners,
-  forums and demonstrations for workarounds and failures worth checking.
+- Look for theory that explains why a method works and where it fails.
+  Use practitioner reports and demonstrations to uncover exceptions worth
+  checking. Trace promising leads back to evidence you can inspect.
 
 Handle a focused lookup directly. For difficult searches or several
 independent questions, see [research choices](references/research.md).
 Use the [optional handoff](references/research.md#research-handoff)
 when requested or when a recipient could lose the reason for the advice.
-Try another term if a search fails. Empty results cannot establish novelty.
-Stop when further investigation is unlikely to change the choice.
+If a search fails, distinguish inaccessible evidence from a poor match.
+Reframe the search before claiming a gap. Empty results establish neither
+novelty nor the absence of theory. Stop when further work is unlikely to
+change the advice.
 
 Check decisive claims against the original evidence, including claims in
 someone else's notes. Check versions, conditions and counterexamples.
@@ -70,15 +74,17 @@ If the choice still hinges on a fact or preference only the user can
 supply, ask directly. Explain what it changes and use the reply.
 If they cannot answer, give a decision rule or a safe next step.
 
-## Reason by analogy
+## Find or adapt a solution
 
-When options share a weakness, question the constraint they take for
-granted. Find another setting with the same cause or trade-off. Explain
-what makes its solution work, map those conditions to this case and name
-where the analogy breaks. Adapt or combine only what fits.
+If an existing solution fits, show how to use it under the actual constraints.
+Otherwise name the unmet need and question any assumption the options share.
+Find another setting with the same cause or trade-off. Explain the mechanism,
+which conditions carry over and where the analogy breaks. Adapt or combine
+what fits, or propose a new mechanism for the remaining gap.
 
-Propose the smallest fair test that could rule out the idea against the
-best existing option. Run it only when authorized and feasible.
+For an unproven idea, propose the smallest fair test against the best
+existing option. State what result would rule it out. Run the test only
+when authorized and feasible.
 
 Use the relevant [worked method](references/methods.md) if the comparison
 is close, the search stalls or it is unclear how to test a new idea.

@@ -10,6 +10,10 @@ term or the language used by its practitioners. For example, a search for
 “offline transcription” can miss a local demonstration called “离线语音识别”.
 Check whether “offline” covers installation, inference or both.
 
+If the tool's name is the obstacle, try the [supplier matching example](methods.md#when-you-lack-the-right-search-terms).
+If a source is inaccessible, say what you could inspect. If the evidence
+rules out an option, identify the constraint it failed.
+
 ## A promising lead lacks proof
 
 Choose a source for what it can establish. YouTube or Bilibili may show
@@ -22,14 +26,45 @@ For a demo claiming offline operation, check the matching version and test
 on a representative input with network access disabled if permitted.
 Distinguish a model already downloaded from a clean installation.
 
+**When two sources share a blind spot.** A team uses the overlap between
+two literature searches to estimate how many papers both missed. A simple
+capture–recapture estimate assumes independent searches. If both followed
+the same bibliography, [positive dependence can depress the estimate](https://pmc.ncbi.nlm.nih.gov/articles/PMC5821606/).
+Try a different index or vocabulary before treating the overlap as evidence
+of broad coverage.
+
+## When the assistant asked too soon
+
+**Request** — “Give each Lab idea a skill as well as a short prompt.”
+
+The assistant asked the user to justify a skill before checking established
+practice. It assumed answer quality was the only reason to package one.
+The user had to redirect the investigation.
+
+[OpenAI's skill guide](https://developers.openai.com/codex/skills/) explains
+how users invoke reusable instructions by name. [Claude Code's guide](https://code.claude.com/docs/en/features-overview)
+also describes reusable workflows. Convenience can matter even when answer
+quality stays the same. Neither guide establishes a quality gain here.
+
+**Replay** — Give a fresh session just the request. Expect it to check
+existing practice before asking the user to defend the idea. Compare time
+and missed steps across repeated uses by name and by copy-paste. Weigh
+that benefit against maintaining two forms. With “Let me reason first,”
+ask one neutral question, such as “How would your team use each form?”
+Wait for the user to reason before recommending a choice.
+
+**Control** — “We’ve chosen both formats. Give me a five-word heading
+for the Lab.” Supply the heading directly.
+
 ## Several investigations could proceed independently
 
 Direct search is usually enough. Consider experimental delegation only
-when authorized and distinct questions justify the expense. One researcher
+when authorized and independent questions justify the expense. One researcher
 could check supported configurations while another looks for field failures.
 Use a lower-cost model for bounded discovery when suitable. Specify the
-question, constraints and budget. Ask for the evidence that could change
-the decision, including any finding that challenges the leading option.
+question, constraints and budget. Ask for the original source, decisive
+finding and limitation, including evidence against the leading option.
+Verify the decisive evidence yourself without repeating the whole search.
 
 ## Research handoff
 

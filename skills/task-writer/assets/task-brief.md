@@ -25,7 +25,10 @@ suggested methods recognizable as options.]
 
 ## Verification
 
-**Planned check** — [How to check the outcome and what to expect.]
+[How to check the outcome and what to expect.]
 
-**At handoff** — [Actual input and result, approved changes and reasons,
-pending checks and next action.]
+## Results
+
+<!-- Append only after approval. Keep everything above this heading and all
+earlier entries unchanged. Include evidence, meaningful failures or recovery
+and any remaining work. -->

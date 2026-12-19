@@ -7,3 +7,8 @@ dinners for two, each under 30 minutes, with one shopping list.”
 > and estimated elapsed time from starting prep to serving, including cooking.
 > Each dinner must take **under 30 minutes**. Provide one shopping list with the
 > ingredient quantities for all three dinners combined.
+
+Keep this draft in chat. “Approved. Wait before planning the meals” saves
+the task now when writing is permitted. Wait to execute until authorized.
+If the requester later needs dinners for six, propose a new task that
+references this one. Leave the original quantities unchanged.

@@ -2,8 +2,8 @@
 name: task-writer
 description: >
   Turn a discussion or request into a reviewable task with an outcome,
-  constraints and checks. Use to agree on next steps before execution or
-  update a task with its verified result.
+  constraints and checks. Use to agree on work, save an approved task
+  or append results and verification evidence.
 license: Apache-2.0
 ---
 
@@ -45,35 +45,53 @@ Could someone follow this exactly and deliver the wrong thing? Could it
 exclude a valid solution? Fix the ambiguity. Never invent approvals, owners,
 deadlines or completed checks.
 
-## Review before acting
+## Save on approval
 
-State what approval would authorize and what remains separate. Show the full
-revised brief after changes. Save a draft only on request and mark execution
-pending. For a discussion turned into a proposal, wait for approval of the
-proposal shown, even if an earlier message said to proceed. For an ordinary
-brief, proceed immediately after showing it only when explicitly requested.
+State what approval would authorize. Show the full proposal after revisions.
+For a proposal drawn from discussion, wait for approval of the version shown,
+even if an earlier message said to proceed. Keep drafts in chat unless the
+user explicitly requests a saved draft. Mark such a draft pending.
 
-Approval of wording alone does not authorize execution. Once authorized
-to execute, save the reviewed brief and confirm it exists before starting. Respect read-only and other limits. Use the requested
-path or project convention. Otherwise use the next available number after
-the highest in the project's tasks directory, starting at 001, the creation
-date and a short name, e.g. `tasks/001-20261114-export-history.md`. Recheck
-before creating. Update an existing brief in place. Link inputs relative to
-the saved file.
+Save the task automatically upon approval, within existing permissions.
+Preserve the approved task description unchanged. Append execution results
+and verification evidence to the same file. If the agreed scope or acceptance
+criteria change, create a new task referencing the original.
 
-Implement the approved scope consistently and preserve unrelated work.
-Keep publication, deployment and required reviews within their own authority.
-If evidence invalidates the approved approach or changes acceptance, pause
-affected work, explain why and submit the revised brief for approval. Continue
-routine fixes within scope.
+Approval of wording alone leaves the task pending. Task approval triggers
+saving even if execution is deferred. Respect read-only limits. If saving
+is prohibited, keep the brief in chat and say it was not saved.
 
-## Record the result
+Use the requested path or project convention. Otherwise use the next
+number after the highest in `tasks/`, starting at 001, the creation date
+and a short name, e.g. `tasks/001-20261114-export-history.md`. Link inputs
+relative to the file. Reuse an existing copy of the same approved task.
+Avoid overwriting other tasks. Confirm the saved description matches
+the approved brief before reporting success.
 
-For completed work start here. Run the agreed checks within authorization.
-Record the actual inputs, results, deviations, pending checks and next
-action in the same brief when permitted. If criteria changed, preserve
-the original expectation, the approved change and why it mattered.
-Give enough evidence to repeat the decisive check.
+## Execute within authority
+
+Start only when authorized. One message can approve the task and authorize
+execution. For an ordinary brief, proceed immediately after showing it only
+if explicitly requested. Preserve unrelated work and required reviews.
+Check deployment and publication authority separately.
+
+Continue routine fixes within scope. If a change would alter an approved
+commitment, pause the affected work. Explain what changed and why in the
+linked proposal. Apply the same review and save rules to the new task.
+
+## Append results
+
+For completed work, start here. Check the approved description and prior
+results. Run the agreed checks within authorization. When permitted, append
+to the final `## Results` section or add it at the end of the file.
+Ignore headings inside quoted examples. Keep the description and every
+earlier entry intact. Correct an error with a new entry identifying what
+it corrects.
+
+Record the outcome, actual inputs, decisive evidence and any meaningful
+failure or recovery. Include unresolved checks, pending approvals and the
+next action when relevant. Skip routine logs. Give enough evidence to
+repeat the decisive check.
 
 For calculations, reproduce the result on the cited input. Check which
 input qualified under the rule at the time. If it differed, calculate
