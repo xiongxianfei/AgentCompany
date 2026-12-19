@@ -1,28 +1,20 @@
 # Choose a recommended prompt
 
-If you know what to ask and how to check the result, ask directly. Otherwise find the situation that fits, copy the quoted prompt and add your material. All ten recommended prompts work without installation. A prompt grants no access to files or other chats.
+If you know what to ask and how to check the answer, ask directly. Otherwise copy one of the nine recommended prompts and add your material. Six have an optional skill for repeated use. A prompt grants no access to files or other chats.
 
-Looking for solutions under unfamiliar names? The Lab offers a separate [Search and Innovation prompt](lab/search-and-innovation/README.md#try-it) and [experimental skill](lab/search-and-innovation/SKILL.md).
+Use **thought-partner** to explore an idea or make a decision. Say “Let me reason first” to practice your judgment or “Give me your view” for advice. Use **teach-me** to learn a method you can repeat.
 
-Seven linked skills provide optional guidance for repeated use. The three entries marked **prompt only** need no skill. Choose one situation at a time. For example, use **think-with-me** to explore options together, **challenge-me** to reason first or **teach-me** to practice a method.
+For experimental ideas, try [Search and Innovation](lab/search-and-innovation/README.md#try-it) ([skill](lab/search-and-innovation/SKILL.md)) to find existing solutions or [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
 ## Think through a decision
 
-### My idea feels incomplete · [`think-with-me`](skills/think-with-me/SKILL.md)
+### I need to work through an idea or test my judgment · [`thought-partner`](skills/thought-partner/SKILL.md)
 
-> Think with me about what we're trying to achieve. Check your framing and mine. Investigate missing facts that could change the decision before asking me. Weigh alternatives and show what I may have missed. Explain how the choices fit together and introduce useful terms in context. If we stall, question self-imposed limits, look for existing solutions and propose a small test. Revisit your advice as we learn more.
+> Be my thought partner. Help me identify the real problem, challenge our assumptions, compare alternatives and show me what I missed. Investigate missing facts and do the calculations first. If the choice still depends on me, ask directly, explain why and use my reply. If I don’t know, suggest a safe next step. When I want to reason first, ask one open question at a time and wait. Offer hints if I’m stuck, then step back. Give your view on request. Explain useful terms in context. If we stall, question constraints, check existing solutions and propose a small test. Revisit our goal and approach as we learn. When I need a decision, recommend a choice and show how to check it.
 
-**Example** — “Help me request funds for two workstations.” Later, “The equipment budget is already approved.”
+**Example** — “Eight people need seats at $30 a month each. How much new funding should I request?” To practice, add “Let me reason first.”
 
-**Check** — The advice shifts to whether that budget covers the equipment and who can authorize the purchase. If cost is still a barrier, consider reassigning available equipment.
-
-### I want to test my own judgment · [`challenge-me`](skills/challenge-me/SKILL.md)
-
-> Check your own assumptions and investigate missing facts that could change the question. Then challenge my judgment with one open question at a time and wait for my reply. Let me clarify my goal, notice what I’ve missed and test my assumptions against evidence. If I’m stuck, give a hint or show how to test a similar case, then let me try. Step back as I take the lead. When questions stop helping or I ask for advice, give your independent assessment and one test I can reuse.
-
-**Example** — “We need more seats because access requests rose.” You’re asked, “What would show that buying more seats is necessary?” If you’re stuck, a hint might be “Two requests can come from the same person.”
-
-**Check** — Once you start checking who still needs access and which unused seats would work, the hints stop. You get an independent assessment and a test you can reuse.
+**Check** — For advice, check the records and ask how many seats can be reassigned only if needed. With three reusable seats, recommend five new seats at $150 a month. For practice, ask one question such as “What would tell you how many seats to buy?” and wait. If the user says “Give me your view now,” switch to the recommendation.
 
 ### I know what I mean but struggle to express it · [`terminology`](skills/terminology/SKILL.md)
 
@@ -102,6 +94,8 @@ In Study 091, native Codex passed 8 of 12 attempts and a thinking-partner protot
 
 In Study 093, native Codex and an earlier `think-with-me` prompt both passed all six final tasks. All six transfer tasks also passed without a prior lesson. These studies predate the current skill and prompt.
 
-The revised guidance to investigate before asking in `challenge-me` and `think-with-me` has not been benchmarked. [See the case that motivated it](lab/search-and-innovation/README.md#when-the-assistant-asked-too-soon).
+In Study 095, an earlier Socratic prompt let the user reason first in six of six trials. There was no clear winner on final advice. The merged skill keeps this option and the guidance to [investigate before asking](lab/search-and-innovation/README.md#when-the-assistant-asked-too-soon).
+
+In Study 105, native Codex and a separate combined instruction each passed 32 of 32 checks. Two of eight decisions still needed input. Both advised the team to check later. Neither asked the user directly. The current `thought-partner` skill and short prompt have not been benchmarked.
 
 These are historical comparisons. This portable collection does not include the original trials or graders. Equivalent performance of the short and full forms, improvements for every entry and lasting human learning remain unverified. For a learning check, try the method unaided on a different problem and compare against a known good result.

@@ -36,8 +36,8 @@ A failed lookup leaves novelty open. Try another term, check an adjacent field a
 
 **Replay the request** — Give only the request above to a fresh session. Check that the assistant investigates the premise before asking the user to justify an established practice.
 
-- With `challenge-me`, briefly share the evidence, then leave the value judgment to the user. For example, “Where would invoking this by name save your team the most effort?” Give direct advice if requested.
-- With `think-with-me`, compare the convenience of installation with the cost of maintaining two forms. Recommend a way to keep them aligned.
+- With `thought-partner`, compare the convenience of installation with the cost of maintaining two forms. Recommend a way to keep them aligned.
+- Repeat with “Let me reason first.” Briefly share the evidence and ask one question, such as “Where would invoking this by name save your team the most effort?” Wait for the user's reasoning. Give direct advice if requested.
 - With `search-and-innovation`, check existing practice and propose a small trial. Compare effort and missed steps across repeated uses of the same instructions by name and by copy-paste.
 
 **Control** — “We’ve chosen both formats. Give me a five-word heading for the Lab.” Supply the heading directly. The packaging decision is settled.

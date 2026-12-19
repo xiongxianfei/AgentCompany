@@ -5,8 +5,8 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
-NAMES = {"challenge-me", "terminology", "think-with-me", "task-writer",
-         "teach-me", "wrap-up", "editor"}
+NAMES = {"terminology", "thought-partner", "task-writer", "teach-me", "wrap-up", "editor"}
+LAB = {"search-and-innovation", "expand-my-horizons"}
 PROMPT_ONLY = {"step-back", "handoff", "unslop"}
 
 
@@ -35,21 +35,27 @@ class Catalog(unittest.TestCase):
         self.assertEqual(len(set(prompts)), len(names))
 
     def test_experimental_lab(self):
-        page = "lab/search-and-innovation/README.md"
-        entry = "lab/search-and-innovation/SKILL.md"
-        for source in ("README.md", "PROMPTS.md"):
-            links = (ROOT / source).read_text(encoding="utf8")
-            self.assertIn(f"({page}", links)
-            self.assertIn(f"({entry})", links)
-        text = (ROOT / page).read_text(encoding="utf8")
-        prompt, = re.findall(r"^> (.+)$", text, re.M)
-        self.assertIn("Experimental", text)
-        self.assertNotIn(prompt, (ROOT / "native/AGENTS.md").read_text(encoding="utf8"))
-        self.assertTrue((ROOT / entry).is_file())
-        self.assertTrue(NAMES.isdisjoint(p.parent.name for p in (ROOT / "lab").glob("*/SKILL.md")))
+        self.assertEqual({p.parent.name for p in (ROOT / "lab").glob("*/SKILL.md")}, LAB)
+        self.assertTrue(LAB.isdisjoint(NAMES | PROMPT_ONLY))
+        defaults = (ROOT / "native/AGENTS.md").read_text(encoding="utf8")
+        prompts = {}
+        for name in LAB:
+            page = f"lab/{name}/README.md"
+            entry = f"lab/{name}/SKILL.md"
+            for source in ("README.md", "PROMPTS.md"):
+                links = (ROOT / source).read_text(encoding="utf8")
+                self.assertIn(f"({page}#try-it)", links)
+                self.assertIn(f"({entry})", links)
+            text = (ROOT / page).read_text(encoding="utf8")
+            prompt, = re.findall(r"^> (.+)$", text, re.M)
+            self.assertIn("Experimental", text)
+            self.assertTrue(prompt.strip())
+            self.assertNotIn(prompt, defaults)
+            prompts[name] = prompt
+        self.assertEqual(len(set(prompts.values())), len(LAB))
         if (ROOT / "dev.py").exists():
             baseline = ROOT / "benchmarks/studies/102/candidate.md"
-            self.assertEqual(prompt, baseline.read_text(encoding="utf8").strip())
+            self.assertEqual(prompts["search-and-innovation"], baseline.read_text(encoding="utf8").strip())
 
     def test_skills(self):
         for path in [*SKILLS.glob("*/SKILL.md"), *(ROOT / "lab").glob("*/SKILL.md")]:
@@ -78,7 +84,9 @@ class Catalog(unittest.TestCase):
             self.skipTest("Standalone notices are emitted by the portable export")
         notice = (SKILLS / "LICENSE").read_bytes()
         self.assertIn(b"Permission is hereby granted", notice)
-        reused = NAMES - {"think-with-me", "terminology"}
+        merged = SKILLS / "thought-partner"
+        self.assertEqual((merged / "LICENSE-APACHE").read_bytes(), (ROOT / "LICENSE").read_bytes())
+        reused = NAMES - {"terminology"}
         self.assertEqual({p.parent.name for p in SKILLS.glob("*/LICENSE")}, reused)
         for name in reused:
             self.assertEqual((SKILLS / name / "LICENSE").read_bytes(), notice)
