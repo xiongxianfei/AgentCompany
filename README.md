@@ -8,7 +8,7 @@ Start with ordinary chat for routine work. For a recurring need, [choose a recom
 
 | What you want to do | Optional Codex skill |
 |---|---|
-| Explore an idea, reach a decision or test your own judgment | [thought-partner](skills/thought-partner/SKILL.md) |
+| Challenge a proposal, find alternatives or practice your judgment | [thought-partner](skills/thought-partner/SKILL.md) |
 | Express a request precisely and understand key terms | [terminology](skills/terminology/SKILL.md) |
 | Agree on scope and how to check delivery | [task-writer](skills/task-writer/SKILL.md) |
 | Learn a method you can use independently | [teach-me](skills/teach-me/SKILL.md) |
@@ -17,7 +17,9 @@ Start with ordinary chat for routine work. For a recurring need, [choose a recom
 
 All nine [recommended prompts](PROMPTS.md) work without installation. Three are prompt only — `step-back`, `handoff` and `unslop`. Recommendations describe when each tool is useful. See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
 
-Try `$thought-partner Do we need eight more subscriptions?` It checks the available evidence and helps you decide. To test your own reasoning, add “Let me reason first.” It asks one question at a time, offers hints if needed and steps back as you take the lead. Say “Give me your view” at any point for a recommendation.
+Try `$thought-partner I’m sure we need eight new subscriptions. What should we request?` It checks what the team needs and which seats you can reuse. It investigates facts that could change the decision before asking you. For a closer look, see the [worked methods](skills/thought-partner/references/methods.md) for testing claims, researching alternatives and trying a new approach.
+
+Add “Let me reason first” or “Challenge me” to practice. It asks one question at a time, offers hints if needed and steps back as you take the lead. Say “Give me your view” at any point for a recommendation.
 
 ## Experimental Lab
 

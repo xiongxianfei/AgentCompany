@@ -1,0 +1,60 @@
+# Worked methods for difficult decisions
+
+Choose the part that helps. The examples are fictional. Their numbers
+illustrate how to test a proposal.
+
+## When someone strongly favors an answer
+
+**Separate the goal from the prediction.** A team wants a faster scanner
+because it expects to finish twice as many folders. The goal is faster
+completion at the same error rate. The prediction is testable.
+
+1. Measure the whole job. A folder takes 2 minutes to scan and 18 to
+   correct labels.
+2. Change only the step the proposal affects. Halving scan time saves
+   1 minute out of 20. Compare any alternative against that saving at
+   the same cost and accuracy.
+3. Reverse the speaker's preference. If they now dislike the scanner,
+   the one-minute saving stays the same. New measurements can change
+   the decision. A label template saving 4 minutes beats the scanner.
+   If a required review leaves only half a minute of savings, switch
+   to the scanner.
+
+For judgment practice, ask “Where does the time go between receiving a
+folder and finishing it?” Let the user draw the implication.
+
+## When you lack the right search terms
+
+**Search by the job to be done.** A team asks for a custom tool to catch
+duplicate supplier names. Records must stay offline. Every merge needs
+human approval.
+
+1. Inspect a few permitted examples. If punctuation differs, try
+   “normalize organization names.” If spellings differ, try “record
+   linkage” or “entity resolution.” Use generic examples in public searches.
+2. Look for an existing feature or reusable tool. Check its documentation
+   or source for local operation and a way to preview candidate pairs.
+   A demo that shows automatic merging leaves the approval requirement open.
+3. Test the most promising option on a known duplicate and two distinct
+   suppliers with similar names. Reject silent merges. If the test is
+   unavailable or unauthorized, say what remains unverified.
+
+A missed match may call for different search terms. An inaccessible
+manual leaves a knowledge gap. Neither finding establishes novelty.
+
+## When every option has the same weakness
+
+**Borrow a mechanism.** Two proposed ways to shorten review queues both
+require faster reviewers. The actual delay comes from incomplete submissions
+waiting days for their first check.
+
+1. Drop the assumption that every check has to wait for a reviewer.
+   Borrow the compiler's distinction between syntax and meaning.
+2. Check required fields at intake and return missing items immediately.
+   Keep substantive review and approval with the reviewer.
+3. Compare against the existing process on similar submissions. Track
+   time to approval, mistaken returns and missed defects. Abandon the
+   change if it merely moves the delay to submitters or weakens review.
+
+If records instead show that complete submissions wait just as long,
+revisit the bottleneck before building the intake check.

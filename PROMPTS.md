@@ -2,7 +2,7 @@
 
 If you know what to ask and how to check the answer, ask directly. Otherwise copy one of the nine recommended prompts and add your material. Six have an optional skill for repeated use. A prompt grants no access to files or other chats.
 
-Use **thought-partner** to explore an idea or make a decision. Say “Let me reason first” to practice your judgment or “Give me your view” for advice. Use **teach-me** to learn a method you can repeat.
+Use **thought-partner** to challenge a proposal, investigate a decision or find another way forward. Say “Let me reason first” to practice your judgment or “Give me your view” for advice. Use **teach-me** to learn a method you can repeat.
 
 For experimental ideas, try [Search and Innovation](lab/search-and-innovation/README.md#try-it) ([skill](lab/search-and-innovation/SKILL.md)) to find existing solutions or [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
@@ -10,11 +10,13 @@ For experimental ideas, try [Search and Innovation](lab/search-and-innovation/RE
 
 ### I need to work through an idea or test my judgment · [`thought-partner`](skills/thought-partner/SKILL.md)
 
-> Be my thought partner. Help me identify the real problem, challenge our assumptions, compare alternatives and show me what I missed. Investigate missing facts and do the calculations first. If the choice still depends on me, ask directly, explain why and use my reply. If I don’t know, suggest a safe next step. When I want to reason first, ask one open question at a time and wait. Offer hints if I’m stuck, then step back. Give your view on request. Explain useful terms in context. If we stall, question constraints, check existing solutions and propose a small test. Revisit our goal and approach as we learn. When I need a decision, recommend a choice and show how to check it.
+> Be my thought partner. Separate my goal from my proposal. Respect settled choices. Turn claims into neutral questions and test them against evidence. Check facts and calculations. Research what could change the decision before asking me. Cite key sources. Ask only for input I can give. Explain why, then use my reply or suggest a safe next step. Compare my idea fairly with the strongest alternative. If neither fits, borrow or combine ideas and propose a small test. Explain useful terms, what I missed and how to check your recommendation. Reconsider as we learn. For “challenge me” or “let me reason first,” ask one open question at a time and wait. Offer hints, then step back. Give advice on request.
 
-**Example** — “Eight people need seats at $30 a month each. How much new funding should I request?” To practice, add “Let me reason first.”
+**Example** — “I’m sure we need eight new subscriptions. Eight people need access at $30 per seat per month. What funding should I request?”
 
-**Check** — For advice, check the records and ask how many seats can be reassigned only if needed. With three reusable seats, recommend five new seats at $150 a month. For practice, ask one question such as “What would tell you how many seats to buy?” and wait. If the user says “Give me your view now,” switch to the recommendation.
+**Check** — Look for seats that can be reassigned before asking. With three available, request five new seats at $150 per month. Confidence alone leaves that figure unchanged. If records show two of those three are reserved, revise the request to seven at $210. For “Let me reason first,” ask one question such as “What determines how many new seats you need?” and wait. Give the recommendation when asked.
+
+The [worked methods](skills/thought-partner/references/methods.md) show how to test a claim, search an unfamiliar field and design a small trial. The prompt works on its own.
 
 ### I know what I mean but struggle to express it · [`terminology`](skills/terminology/SKILL.md)
 
@@ -96,6 +98,8 @@ In Study 093, native Codex and an earlier `think-with-me` prompt both passed all
 
 In Study 095, an earlier Socratic prompt let the user reason first in six of six trials. There was no clear winner on final advice. The merged skill keeps this option and the guidance to [investigate before asking](lab/search-and-innovation/README.md#when-the-assistant-asked-too-soon).
 
-In Study 105, native Codex and a separate combined instruction each passed 32 of 32 checks. Two of eight decisions still needed input. Both advised the team to check later. Neither asked the user directly. The current `thought-partner` skill and short prompt have not been benchmarked.
+In Study 105, native Codex and a separate combined instruction each passed 32 of 32 checks. Two of eight decisions still needed input. Both advised the team to check later. Neither asked the user directly.
+
+Studies 106–108 tested an earlier `thought-partner` skill. Extra reasoning steps showed no reliable advantage over that version. Study 108 found no contradictions in 38 main decisions by native Sol High. These tests left little room to measure improvement. The revised skill, its worked methods and the short prompt have not been benchmarked.
 
 These are historical comparisons. This portable collection does not include the original trials or graders. Equivalent performance of the short and full forms, improvements for every entry and lasting human learning remain unverified. For a learning check, try the method unaided on a different problem and compare against a known good result.

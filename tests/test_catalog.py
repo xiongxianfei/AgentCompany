@@ -77,7 +77,11 @@ class Catalog(unittest.TestCase):
                 target = link.split("#")[0]
                 if target and not target.startswith("https://"):
                     dest = (path.parent / target).resolve()
-                    self.assertTrue(dest.is_relative_to(ROOT) and dest.exists(), link)
+                    # A skill can be copied without the rest of the catalog.
+                    boundary = ROOT
+                    if path.is_relative_to(SKILLS):
+                        boundary = SKILLS / path.relative_to(SKILLS).parts[0]
+                    self.assertTrue(dest.is_relative_to(boundary) and dest.exists(), link)
 
     def test_portable_notices(self):
         if (ROOT / "dev.py").exists():
