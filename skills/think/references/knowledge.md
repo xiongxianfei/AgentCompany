@@ -43,3 +43,17 @@ sooner. Compare time to accepted work, errors and effort on comparable jobs.
 
 **Boundary.** A faster first response has value in its own right when
 the goal is to acknowledge a request promptly. Check which promise was made.
+
+## Can the metric reverse the ranking?
+
+**Principle.** Ask what could make the measured quantity rise while the
+real cost falls. Identify the rate or constraint that connects the two.
+
+**Example.** At illustrative rates, 100,000 uncached input tokens at $8
+per million cost $0.80. With 150,000 input tokens, of which 120,000 are
+cached at $0.40 per million, the bill for input is $0.288. Include outputs,
+tools and retries before comparing delivered work.
+
+**Boundary.** If the user set a hard token cap, cheaper tokens still count
+toward it. Similarly, a shorter meeting may consume more staff hours when
+it requires twice as many participants.

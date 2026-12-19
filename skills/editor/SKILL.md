@@ -27,6 +27,13 @@ reader act. Connect reasons to the conclusion, replace vague wording with
 specifics from the source and cut repetition. Keep effective passages.
 A formal tone is only one option.
 
+Use the reader's likely first question to choose the opening. A busy
+decision maker may need the request first (bottom line up front). A reader
+who disputes the premise may need one shared fact before the request.
+“Approve the rollout” assumes authority. “Check the rollout dates before
+we seek approval” gives a reviewer a specific job when those facts hold.
+Check what someone reading only the opening might mistakenly conclude.
+
 Preserve intent, voice, facts, names, quotations, technical terms, numbers,
 units, conditions, uncertainty and commitments. Respect deliberate dialect
 and code-switching. Flag missing evidence or a misleading claim instead of

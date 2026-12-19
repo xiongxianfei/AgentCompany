@@ -53,9 +53,8 @@ class Catalog(unittest.TestCase):
             self.assertNotIn(prompt, defaults)
             prompts[name] = prompt
         self.assertEqual(len(set(prompts.values())), len(LAB))
-        if (ROOT / "dev.py").exists():
-            baseline = ROOT / "benchmarks/studies/102/candidate.md"
-            self.assertEqual(prompts["search-and-innovation"], baseline.read_text(encoding="utf8").strip())
+        self.assertTrue(set(prompts.values()).isdisjoint(
+            re.findall(r"^> (.+)$", (ROOT / "PROMPTS.md").read_text(encoding="utf8"), re.M)))
 
     def test_skills(self):
         self.assertIn("Apache License", (ROOT / "LICENSE").read_text(encoding="utf8"))

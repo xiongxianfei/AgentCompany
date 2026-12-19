@@ -21,6 +21,12 @@ open questions. Preserve the reasons behind decisions someone might reopen.
 Ask first only if a missing decision prevents a useful draft.
 If an ambiguity matters, illustrate it with one case where the results differ.
 
+Distinguish a required outcome from an assumed implementation. Check
+available evidence for technical claims that would change feasibility.
+If unresolved, name the smallest check and which choice depends on it.
+For example, “works offline” may be required while “the model is already
+installed” needs verification. Keep implementation options open.
+
 Present the complete brief in chat. Follow the requested or project format.
 A [short paragraph](references/everyday-example.md) can cover a simple task.
 For larger tasks use the [brief](assets/task-brief.md).

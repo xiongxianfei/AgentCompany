@@ -8,7 +8,7 @@ Use this when you want a useful idea you might never have searched for. If you a
 
 Give a little context and paste the prompt, or install the [skill](SKILL.md) and ask for one article.
 
-> Use my recent work or interests to choose one unfamiliar idea I may be ready to learn. Write a short article that connects it to something familiar, works through an example and shows what I could do differently. Draw from another field when useful. Leave me one optional question that applies the idea elsewhere. Adjust future difficulty using my feedback or what I demonstrate. Keep invented examples separate from what you know about me.
+> Use my recent work or interests to choose one unfamiliar idea I may be ready to learn. Write a short article that connects it to something familiar, works through an example and shows what I could do differently. When drawing from another field, show where the analogy breaks. Verify and cite unfamiliar or disputed claims. Distinguish findings from your interpretation. Leave me one optional question that applies the idea elsewhere. Adjust future difficulty using my feedback or what I demonstrate. Keep invented examples separate from what you know about me.
 
 ```text
 $expand-my-horizons Our repair shop surveys customers after pickup. Almost everyone rates us highly, but bookings are down. Teach me a useful idea from another field.

@@ -1,6 +1,6 @@
 # Search and Innovation
 
-**Experimental · Mixed evidence for the prompt**
+**Experimental · Earlier prompt had mixed results**
 
 Use this when a team is about to build something from scratch or a search has stalled. Skip it when the information you already have settles the decision.
 
@@ -12,9 +12,9 @@ For repeated use, copy the `search-and-innovation` folder into `~/.agents/skills
 $search-and-innovation We need to match supplier records offline. What could we reuse?
 ```
 
-For a single request, describe your goal and paste this short prompt. Study 102 tested this wording in chat and project instructions. The new installable skill has not been benchmarked.
+For a single request, describe your goal and paste this short prompt. Study 102 tested an earlier prompt in chat and project instructions. The current skill and prompt await evaluation.
 
-> When missing knowledge could change your approach, identify the gap and search by the underlying problem, including terms from other fields. Look for existing solutions, relevant theory and firsthand experience. Prefer sources you can check against the actual constraints. If results are poor, reconsider the wording before assuming novelty. Reuse or adapt what fits, explain decisive limitations and propose a practical check. Skip unnecessary research.
+> If a knowledge gap could change the decision, search by outcome, mechanism and terms from other fields or languages. Look for reusable solutions, theory and practitioner experience. Trace promising leads to original evidence and check versions, constraints and failures. Reframe weak searches before assuming novelty. Use direct lookup by default. Consider authorized, budgeted parallel research only for independent questions. Verify the findings yourself. Explain what transfers, where it breaks and the smallest useful test.
 
 **Example** — “We have 500,000 supplier records, no stable IDs and no labelled examples. Several companies share an address. How can we flag duplicates offline without merging distinct legal entities?”
 
@@ -47,11 +47,11 @@ A failed lookup leaves novelty open. Try another term, check an adjacent field a
 | Study | Observation | Implication |
 |---|---|---|
 | 100A · Human judgment | Existing human datasets made an analysis possible without recruiting volunteers. Assisted error correction predicted related math performance but failed to generalize to independent news judgments. | Look for reusable records and check whether they measure the intended outcome. This was the motivation for the idea. |
-| 101 · Research timing | All four approaches passed 24/24 checks. A separate researcher added 71% more tokens than native Codex. Eight answers reported unsuccessful lookups. | Requiring research or delegating it has a cost even when retrieval fails. |
-| 102 · Prompt placement | On six fresh problems, native Codex passed 23/24 checks. This prompt and the same text in a temporary `AGENTS.md` each passed 24/24, using 65% and 20% more tokens respectively. | Both found a reusable supplier matching tool. Native proposed a reasonable process. Accepting that process erases the quality difference. |
+| 101 · Research timing | All four approaches passed 24/24 checks. Sequential delegation used 71% more tokens and cost an estimated $0.808 versus $0.752 for native (+7.4% including searches). Direct early research used 25% more tokens yet cost an estimated $0.688. | Cache use affected the ranking. The study did not test parallel research. |
+| 102 · Prompt placement | On six fresh problems, native Codex passed 23/24 checks. The earlier prompt and the same text in a temporary `AGENTS.md` each passed 24/24, using 65% and 20% more tokens respectively. | Both found a reusable supplier matching tool. Native proposed a reasonable process. Accepting that process erases the quality difference. |
 
 In four matched repeats, both placements passed 16/16 checks and native passed 15/16. The difference came from explicitly comparing an offline exhibit with the live version. We did not repeat the supplier case. Neither improvement was confirmed twice. The tests measured advice quality, not originality or deployed results.
 
 ## What to try next
 
-Find a fresh problem where the team knows the symptoms but lacks the field’s vocabulary. Compare ordinary chat, this prompt and the installed skill. Record which source changed the plan, whether the proposed solution works under the actual constraints and what the search cost. Keep ties, failed lookups and worse results alongside improvements. Include a case where research should be skipped.
+Find a fresh problem where the team knows the symptoms but lacks the field’s vocabulary. Compare native, direct, low-cost delegated and parallel research on matched cases. Count searches, synthesis, failed attempts and recovery. Report quality, human effort, elapsed time, tokens and monetary cost separately. Record which source changed the plan, whether the proposed solution works under the actual constraints and what the search cost. Keep ties, failed lookups and worse results alongside improvements. Include a case where research should be skipped.

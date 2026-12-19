@@ -9,7 +9,8 @@
 Start from [source and relevant version or selection rule].
 Honor [constraint or prior decision] because [reason it matters].
 [What approval would authorize and what requires a separate decision.]
-[Assumption or open question, if it could change the outcome.]
+[What is verified? Which assumption could change feasibility, and how
+can it be checked?]
 
 ## Output
 

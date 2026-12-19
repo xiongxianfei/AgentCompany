@@ -23,7 +23,11 @@ introduce the new concept in plain language. Work through a concrete
 example. Label invented details as illustrations and keep them separate
 from the reader’s facts. Show where the idea applies, where it breaks
 down and what the reader might do differently. When borrowing an analogy
-from another field, explain which part carries over.
+from another field, explain which relationship carries over and where
+it fails. If the lesson relies on an unfamiliar or disputed factual claim,
+check a primary source and cite it beside the claim. Separate the source's
+finding from your proposed application. If unresolved, narrow the claim
+or choose a better supported example.
 
 Offer one optional question that asks the reader to apply the idea
 in a different situation. Give them room to try before revealing the

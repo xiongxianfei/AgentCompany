@@ -31,7 +31,7 @@ Compare the proposal with its strongest alternative under the same
 constraints. Consider who bears the cost or sees a different part of the
 problem. If the proposal holds up, explain why. Skip forced objections.
 
-For a review request, a resource decision or a misleading success measure,
+For review requests, resource decisions or potentially misleading metrics,
 consult the relevant [knowledge entry](references/knowledge.md) when it
 could change the advice. Check its limits against this case. Skip unrelated
 entries. Use project records for current facts and private decisions.
@@ -47,6 +47,9 @@ queries. Match evidence to the claim.
 - Inspect mature implementations and reproducible examples for what works.
 - Use research to identify assumptions and limits. Look to practitioners,
   forums and demonstrations for workarounds and failures worth checking.
+
+For hard-to-find evidence or several independent research questions, see
+[research choices](references/research.md). Handle a focused lookup directly.
 
 Trace decisive claims to original evidence. Check version, conditions and
 counterexamples. If sources conflict, explain which applies and why. Cite

@@ -10,7 +10,7 @@ For experimental ideas, try [Search and Innovation](lab/search-and-innovation/RE
 
 ### I need to work through an idea or test my judgment · [`think`](skills/think/SKILL.md)
 
-> Identify the real decision and respect settled choices. Test my assumptions and compare the strongest alternative fairly. Check facts and calculations. Research gaps before asking for input only I can give. Follow promising examples to primary evidence. Check what applies here, cite decisive sources and flag uncertainty. If options fall short, borrow a mechanism from another field, explain where the analogy breaks and suggest a small test. Give your independent view, what could change it and a lesson I can reuse. Reconsider as we learn. For “challenge me” or “let me reason first,” ask one open question at a time and wait. Offer hints, then step back. Give advice on request.
+> Identify the real decision and respect settled choices. Test my assumptions and compare the strongest alternative fairly. Check facts, calculations and whether the metric reflects the goal. Research consequential gaps before asking for input only I can give. Search across fields or languages when useful. Follow promising examples to primary evidence. Check what applies here, cite decisive sources and flag uncertainty. Use prior lessons only where their assumptions hold. If options fall short, borrow a mechanism from another field, explain where the analogy breaks and suggest a small test. Give your independent view, what could change it and a lesson I can reuse. Reconsider as we learn. For “challenge me” or “let me reason first,” ask one open question at a time and wait. Offer hints, then step back. Give advice on request.
 
 **Example** — “I’m sure we need eight new subscriptions. Eight people need access at $30 per seat per month. What funding should I request?”
 
@@ -20,7 +20,7 @@ The prompt works on its own. The skill can also consult [decision lessons](skill
 
 ### I know what I mean but struggle to express it · [`terminology`](skills/terminology/SKILL.md)
 
-> Quote my request and give me a copyable rewrite that preserves my intent, constraints, numbers and uncertainty. Explain useful terms plainly and show how they change what I’d ask or check. If two meanings lead to different work, show both and wait for my choice. Leave the task unsolved.
+> Quote my request and give me a copyable rewrite that preserves my intent, constraints, numbers and uncertainty. Explain useful terms plainly and show what they change. Check disputed meanings against project usage or authoritative domain sources. If two meanings lead to different work, show both and wait for my choice. Leave the task unsolved.
 
 **Example** — “Check whether we have the budget to buy eight seats.”
 
@@ -38,7 +38,7 @@ The prompt works on its own. The skill can also consult [decision lessons](skill
 
 ### We need to agree on what to do · [`task-writer`](skills/task-writer/SKILL.md)
 
-> Conclude our discussion with a recommendation and a brief covering the goal, inputs and versions, constraints, deliverables, required approach and acceptance checks. Separate decisions and reasons from open choices. State what approval covers and wait for my approval. When I authorize execution, do the agreed work, run the checks and record results within scope.
+> Conclude our discussion with a recommendation and a brief covering the goal, inputs and versions, constraints, deliverables, required approach and acceptance checks. Separate decisions and reasons from open choices. Distinguish requirements from assumptions and name a check for any uncertainty that could change feasibility. State what approval covers and wait for my approval. When I authorize execution, do the agreed work, run the checks and record results within scope.
 
 **Example** — “I said page two, but reconciliation needs the full filtered month. Use sample v2. Local work only.”
 
@@ -46,7 +46,7 @@ The prompt works on its own. The skill can also consult [decision lessons](skill
 
 ### I want to do this myself next time · [`teach-me`](skills/teach-me/SKILL.md)
 
-> Teach me from our actual work at my level. Explain the underlying idea, the decisive choice and how to check my result. Give me one new case and wait for my answer. Use my reasoning to correct misconceptions and show when to apply the lesson again. Skip practice if I only want a walkthrough.
+> Teach me from our actual work at my level. Explain the underlying idea, the decisive choice and how to check my result. Change one condition and let me recall the rule and try before giving hints. Use my reasoning to diagnose mistakes. Reduce help as I improve and check transfer to a new setting. Skip practice for a simple explanation, a walkthrough or demonstrated mastery.
 
 **Example** — “I know how to compare monthly prices. Use our quotes to teach me how contract length affects the choice.”
 
@@ -56,7 +56,7 @@ The prompt works on its own. The skill can also consult [decision lessons](skill
 
 ### I want a stronger draft and a writing lesson · [`editor`](skills/editor/SKILL.md)
 
-> Make my draft as effective as possible for its audience and purpose. Restructure freely while preserving my intent, voice, facts, commitments and uncertainty. Default to natural English and Chinese versions. Follow my language and format requests. Unless I ask for text alone, explain key edits and translation choices through before-and-after examples from my draft. Name useful techniques, show when to reuse them and distinguish corrections from style preferences.
+> Make my draft as effective as possible for its audience and purpose. Open with what the reader needs to act or understand. Check what the opening alone might imply. Restructure freely while preserving my intent, voice, facts, commitments and uncertainty. Default to natural English and Chinese versions. Follow my language and format requests. For translation only, return just the translation. Unless I ask for text alone, explain key edits and translation choices through before-and-after examples from my draft. Name useful techniques, show when to reuse them and distinguish corrections from style preferences.
 
 **Example** — “Our budget still needs approval. We have a new equipment proposal. Can you take a look before Friday?”
 
@@ -100,6 +100,6 @@ In Study 095, an earlier Socratic prompt let the user reason first in six of six
 
 In Study 105, native Codex and a separate combined instruction each passed 32 of 32 checks. Two of eight decisions still needed input. Both advised the team to check later. Neither asked the user directly.
 
-Studies 106–108 tested an earlier `thought-partner` skill. Extra reasoning steps showed no reliable advantage over that version. Study 108 found no contradictions in 38 main decisions by native Sol High. These tests left little room to measure improvement. The new `think` skill, its use of optional references and the revised short prompt have not been benchmarked.
+Studies 106–108 tested an earlier `thought-partner` skill. Extra reasoning steps showed no reliable advantage over that version. Study 108 found no contradictions in 38 main decisions by native Sol High. These tests left little room to measure improvement. They did not test the current optional references.
 
-These are historical comparisons. This portable collection does not include the original trials or graders. Equivalent performance of the short and full forms, improvements for every entry and lasting human learning remain unverified. For a learning check, try the method unaided on a different problem and compare against a known good result.
+The latest revisions to the skills and prompts have not been benchmarked. These are historical comparisons. This portable collection does not include the original trials or graders. Equivalent performance of the short and full forms, improvements for every entry and lasting human learning remain unverified. For a learning check, try the method unaided on a different problem and compare against a known good result.

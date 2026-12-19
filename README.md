@@ -19,7 +19,7 @@ All nine [recommended prompts](PROMPTS.md) work without installation. Three are 
 
 Try `$think Eight people need access. Should we buy eight subscriptions?` It checks whether existing seats can be reassigned, what evidence supports the count and what would change the recommendation. A single decisive check may be enough.
 
-When relevant, `think` draws on [decision lessons](skills/think/references/knowledge.md) about approval, capacity and success measures. The [worked methods](skills/think/references/methods.md) show how to challenge a claim, evaluate sources and borrow a solution from another field. Neither reference is required reading for every request.
+When relevant, `think` draws on [decision lessons](skills/think/references/knowledge.md) about approval, capacity and success measures. For difficult lookups, see [research choices](skills/think/references/research.md) for source selection, multilingual discovery and experimental delegation. The [worked methods](skills/think/references/methods.md) show how to challenge a claim, evaluate sources and borrow a solution from another field. Load only the references that help.
 
 Add “Let me reason first” or “Challenge me” to practice. It asks one question at a time, offers hints if needed and steps back as you take the lead. Say “Give me your view” at any point for a recommendation.
 
@@ -29,7 +29,7 @@ The Lab preserves ideas you can try, the reasoning behind them and what happened
 
 **[Search and Innovation](lab/search-and-innovation/README.md)** · [Short prompt](lab/search-and-innovation/README.md#try-it) · [Installable skill](lab/search-and-innovation/SKILL.md)
 
-Try it when you suspect someone has solved your problem under a different name. The prompt surfaced an existing tool in one case and added research costs in others. The new skill awaits evaluation.
+Try it when you suspect someone has solved your problem under a different name. An earlier prompt surfaced an existing tool in one case. The revised prompt and skill explore multilingual search and optional delegation. Both await evaluation.
 
 **[Expand My Horizons](lab/expand-my-horizons/README.md)** · [Short prompt](lab/expand-my-horizons/README.md#try-it) · [Installable skill](lab/expand-my-horizons/SKILL.md)
 
