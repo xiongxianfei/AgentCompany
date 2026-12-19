@@ -51,6 +51,6 @@ For a Lab idea, include a short prompt and an installable skill. Explain the pro
 
 ## Licensing
 
-The [MIT notice](skills/LICENSE) from [Skillsmith](https://github.com/xiongxianfei/skillsmith/tree/ae71fc8cbb0680db3289d2341b7b8ebf05803971) applies to the adapted material in `editor`, `task-writer`, `teach-me`, `wrap-up` and the Socratic guidance incorporated into `thought-partner` from `challenge-me`. Keep the notice with those skills.
+All recommended skills, Lab skills and short prompts are licensed under [Apache-2.0](LICENSE). When redistributing a single skill, include the root license and mark any files you modified.
 
-Original AgentCompany material, including the rest of `thought-partner`, the prompts and the Lab, uses [Apache-2.0](LICENSE). Include the license when redistributing that material and mark modified Apache-licensed files. The portable export includes both notices in the merged skill folder. For a standalone copy from source, include `skills/LICENSE` as `LICENSE` and the root `LICENSE` as `LICENSE-APACHE` in `thought-partner`.
+This edition includes work by xiongxianfei originally published in [Skillsmith](https://github.com/xiongxianfei/skillsmith/tree/ae71fc8cbb0680db3289d2341b7b8ebf05803971).

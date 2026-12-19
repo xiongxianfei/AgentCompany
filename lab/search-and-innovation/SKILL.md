@@ -4,6 +4,7 @@ description: >
   Find and evaluate existing approaches before building something new.
   Use when an idea seems novel, searches have stalled, or a method from
   another field might solve the problem. Experimental.
+license: Apache-2.0
 ---
 
 # Search and Innovation

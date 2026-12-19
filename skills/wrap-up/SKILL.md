@@ -4,6 +4,7 @@ description: >
   Reconcile project commitments against evidence across available sessions
   and files. Use for a read-only review of what is done, uncertain or still
   needed and where to resume.
+license: Apache-2.0
 ---
 
 # Wrap up

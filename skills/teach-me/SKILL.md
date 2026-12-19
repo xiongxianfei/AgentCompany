@@ -3,6 +3,7 @@ name: teach-me
 description: >
   Teach someone to repeat and adapt a method from real work. Use for a
   requested walkthrough, independent practice or feedback on an attempt.
+license: Apache-2.0
 ---
 
 # Teach me

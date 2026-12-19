@@ -58,12 +58,14 @@ class Catalog(unittest.TestCase):
             self.assertEqual(prompts["search-and-innovation"], baseline.read_text(encoding="utf8").strip())
 
     def test_skills(self):
+        self.assertIn("Apache License", (ROOT / "LICENSE").read_text(encoding="utf8"))
         for path in [*SKILLS.glob("*/SKILL.md"), *(ROOT / "lab").glob("*/SKILL.md")]:
             name = path.parent.name
             body = path.read_text(encoding="utf8")
             meta, instructions = body.removeprefix("---\n").split("\n---\n", 1)
             self.assertTrue(body.startswith("---\n"))
             self.assertIn(f"name: {name}", meta.splitlines())
+            self.assertIn("license: Apache-2.0", meta.splitlines())
             self.assertRegex(meta, r"(?m)^description: (?:>\n +)?[A-Za-z]")
             self.assertTrue(instructions.strip())
 
@@ -82,18 +84,6 @@ class Catalog(unittest.TestCase):
                     if path.is_relative_to(SKILLS):
                         boundary = SKILLS / path.relative_to(SKILLS).parts[0]
                     self.assertTrue(dest.is_relative_to(boundary) and dest.exists(), link)
-
-    def test_portable_notices(self):
-        if (ROOT / "dev.py").exists():
-            self.skipTest("Standalone notices are emitted by the portable export")
-        notice = (SKILLS / "LICENSE").read_bytes()
-        self.assertIn(b"Permission is hereby granted", notice)
-        merged = SKILLS / "thought-partner"
-        self.assertEqual((merged / "LICENSE-APACHE").read_bytes(), (ROOT / "LICENSE").read_bytes())
-        reused = NAMES - {"terminology"}
-        self.assertEqual({p.parent.name for p in SKILLS.glob("*/LICENSE")}, reused)
-        for name in reused:
-            self.assertEqual((SKILLS / name / "LICENSE").read_bytes(), notice)
 
     def test_execution_rules(self):
         rules = (ROOT / "native/AGENTS.md").read_text(encoding="utf8")

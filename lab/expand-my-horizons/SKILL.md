@@ -4,6 +4,7 @@ description: >
   Choose an unfamiliar concept connected to the user's interests or recent
   work and write a short, personalized learning article. Use when the user
   wants to discover what to learn next or requests a daily learning article.
+license: Apache-2.0
 ---
 
 # Expand my horizons

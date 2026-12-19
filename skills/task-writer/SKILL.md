@@ -4,6 +4,7 @@ description: >
   Turn a discussion or request into a reviewable task with an outcome,
   constraints and checks. Use to agree on next steps before execution or
   update a task with its verified result.
+license: Apache-2.0
 ---
 
 # Task writer

@@ -4,7 +4,7 @@ description: >
   Work through an uncertain decision, challenge a proposal or discover
   alternatives. Investigate gaps, give independent advice or use Socratic
   questions when the user wants to practice their own judgment.
-license: Apache-2.0 with MIT-licensed material adapted from Skillsmith's challenge-me
+license: Apache-2.0
 ---
 
 # Thought Partner

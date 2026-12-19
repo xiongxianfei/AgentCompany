@@ -4,6 +4,7 @@ description: >
   Turn a draft into a strong example the writer can learn from. Use for
   editing, translation and personalized writing feedback. By default give
   polished English and Chinese versions and teach from the writer's words.
+license: Apache-2.0
 ---
 
 # Editor

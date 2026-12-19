@@ -3,6 +3,7 @@ name: terminology
 description: >
   Help someone phrase a request precisely and understand useful professional
   terms. Use when they want to review the wording before doing the work.
+license: Apache-2.0
 ---
 
 # Terminology
