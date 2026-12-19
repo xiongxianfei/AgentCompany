@@ -25,20 +25,25 @@ folder and finishing it?” Let the user draw the implication.
 
 ## When you lack the right search terms
 
-**Search by the job to be done.** A team asks for a custom tool to catch
-duplicate supplier names. Records must stay offline. Every merge needs
+**Search by the job to be done.** A team has 500,000 supplier records,
+no stable IDs and no labelled examples. Some companies share an address.
+The team needs to flag possible duplicates offline. Every merge needs
 human approval.
 
 1. Inspect a few permitted examples. If punctuation differs, try
    “normalize organization names.” If spellings differ, try “record
    linkage” or “entity resolution.” Use generic examples in public searches.
-2. A forum post or video might demonstrate an offline tool. Trace the
-   demonstration to the release it uses. Check that version's documentation
-   or source for local operation and a way to preview candidate pairs.
-   A demo that shows automatic merging leaves the approval requirement open.
-3. Test the most promising option on a known duplicate and two distinct
-   suppliers with similar names. Reject silent merges. If the test is
-   unavailable or unauthorized, say what remains unverified.
+2. [Splink](https://github.com/moj-analytical-services/splink) is a candidate.
+   Its probabilistic linkage model can train without labels and it supports
+   DuckDB. Check the selected release for offline setup, local execution
+   and a way to review pairs before any merge. A demo of automatic merging
+   leaves the approval requirement open.
+3. Check whether the available fields can distinguish legal entities.
+   Ask a knowledgeable reviewer to label a small sample of proposed matches,
+   rejected pairs and pairs excluded before scoring. Include similar names
+   at a shared address. Allow “unknown” where evidence is insufficient.
+   This can reveal missed matches but cannot establish overall recall.
+   Reject silent merges. Report any checks you could not run.
 
 A missed match may call for different search terms. An inaccessible
 manual leaves a knowledge gap. Neither finding establishes novelty.

@@ -1,6 +1,6 @@
 ## Continuing work
 
-When authorized, keep the project's task brief current with decisions, deferred rules, pending approvals and the next action so a fresh session can resume.
+When authorized, append evidence, decisions, deferred rules, pending approvals and the next action under Results in the task brief so a fresh session can resume. Preserve the approved description and earlier entries. For changed scope or acceptance criteria, propose a new task referencing the original.
 
 ## Permissions and review
 

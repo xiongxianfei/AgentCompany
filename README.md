@@ -8,9 +8,9 @@ Start with ordinary chat for routine work. For a recurring need, [choose a recom
 
 | What you want to do | Optional Codex skill |
 |---|---|
-| Examine an uncertain decision, find alternatives or practice your judgment | [think](skills/think/SKILL.md) · Slow Thinking |
+| Examine a decision, find existing solutions, develop alternatives or practice judgment | [think](skills/think/SKILL.md) · Slow Thinking |
 | Express a request precisely and understand key terms | [terminology](skills/terminology/SKILL.md) |
-| Agree on scope and how to check delivery | [task-writer](skills/task-writer/SKILL.md) |
+| Agree on work, save the approved task and record results | [task-writer](skills/task-writer/SKILL.md) |
 | Learn a method you can use independently | [teach-me](skills/teach-me/SKILL.md) |
 | Improve a draft and learn from the edits | [editor](skills/editor/SKILL.md) |
 | Capture decisions, open issues and the next action | [wrap-up](skills/wrap-up/SKILL.md) |
@@ -19,11 +19,13 @@ All nine [recommended prompts](PROMPTS.md) work without installation. Three are 
 
 Try `$think Eight people need access. Should we buy eight subscriptions?` It checks whether existing seats can be reassigned, what evidence supports the count and what would change the recommendation. A single decisive check may be enough.
 
-When someone else needs to act on your findings, try `$think Give me a short research handoff for the budget owner using these notes.` The [optional questions](skills/think/references/research.md#research-handoff) help connect evidence to the decision. A short answer can cover several questions. You can use existing notes without starting another agent.
+Try `$think We need to match supplier records offline. What can we reuse?` If the project already settles the question, it answers directly. Otherwise it looks for suitable methods, checks their limits and suggests a small test for any new idea.
 
-Use [decision lessons](skills/think/references/knowledge.md) for approvals, capacity, metrics and process changes, [research choices](skills/think/references/research.md) for difficult lookups and [worked methods](skills/think/references/methods.md) to test claims and analogies. Load only what helps.
+Use [decision lessons](skills/think/references/knowledge.md), [research choices](skills/think/references/research.md) and [worked methods](skills/think/references/methods.md) only when helpful. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support a recommendation and what could change it. Existing notes can be enough.
 
 Add “Let me reason first” or “Challenge me” to practice. It asks one question at a time, offers hints if needed and steps back as you take the lead. Say “Give me your view” at any point for a recommendation.
+
+Try `$task-writer Turn our discussion into a task for review.` Approval saves the task by default when writing is permitted. Execution needs authorization, which you can give in the same message. The [task file](skills/task-writer/assets/task-brief.md) keeps the approved description intact. Append evidence and corrections under Results. For changed scope or acceptance criteria, approve a new task referencing the original.
 
 ## Experimental Lab
 
@@ -32,10 +34,6 @@ The Lab preserves ideas you can try, the reasoning behind them and what happened
 **[Capture](lab/capture/README.md)** · [Short prompt](lab/capture/README.md#try-it) · [Installable skill](lab/capture/SKILL.md)
 
 Turn an example from another project or a change in results into a lesson to try again. Start with `$capture What changed between these two attempts?` Review the lesson in chat, ask to save it locally or request a sanitized issue draft. Neither version has been benchmarked.
-
-**[Search and Innovation](lab/search-and-innovation/README.md)** · [Short prompt](lab/search-and-innovation/README.md#try-it) · [Installable skill](lab/search-and-innovation/SKILL.md)
-
-Try it when you suspect someone has solved your problem under a different name. An earlier prompt surfaced an existing tool in one case. The revised prompt and skill explore multilingual search and optional delegation. Both await evaluation.
 
 **[Expand My Horizons](lab/expand-my-horizons/README.md)** · [Short prompt](lab/expand-my-horizons/README.md#try-it) · [Installable skill](lab/expand-my-horizons/SKILL.md)
 
@@ -47,7 +45,7 @@ Discover a concept connected to your work in a short article. The skill adapts t
 2. Start a fresh session and select the skill by name, for example `$think` or `$expand-my-horizons`. Installed skills can also be selected automatically.
 3. For continuing projects, merge [the portable instructions](native/AGENTS.md) into your project rules without weakening local restrictions. They request outcome checks and preserve decisions and review boundaries. Instructions guide behavior and cannot guarantee compliance.
 
-**Upgrading** — `think` replaces `thought-partner` and the earlier `think-with-me` and `challenge-me` skills. Update saved requests to use `$think`. Before copying, move the previous unmodified folders you intend to replace or retire to a backup outside both skill directories. Record their original locations. Keep personal variants in place. Check that a fresh session lists each selected skill once. To roll back, set the new copies aside, return the originals to their recorded locations and check again in a fresh session.
+**Upgrading** — `think` now includes Search and Innovation. Replace saved calls to `search-and-innovation`, `thought-partner`, `think-with-me` and `challenge-me` with `$think`. Move unmodified copies you intend to replace or retire to a backup outside both skill directories. Record their original locations. Keep personal variants in place. Check that a fresh session lists each selected skill once. To roll back, set the new copies aside, restore the originals and check again.
 
 ## Maintenance and reporting
 

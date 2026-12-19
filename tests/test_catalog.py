@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 NAMES = {"terminology", "think", "task-writer", "teach-me", "wrap-up", "editor"}
-LAB = {"capture", "search-and-innovation", "expand-my-horizons"}
+LAB = {"capture", "expand-my-horizons"}
 PROMPT_ONLY = {"step-back", "handoff", "unslop"}
 
 
@@ -93,6 +93,14 @@ class Catalog(unittest.TestCase):
                         anchors = {re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-")
                                    for h in headings}
                         self.assertIn(fragment, anchors, f"{path.name}: {link}")
+
+    def test_task_record_boundary(self):
+        writer = SKILLS / "task-writer"
+        for path in (writer / "assets/task-brief.md", writer / "references/feature-example.md"):
+            with self.subTest(path=path.name):
+                headings = re.findall(r"^## (.+)$", path.read_text(encoding="utf8"), re.M)
+                self.assertEqual(headings[-2:], ["Verification", "Results"])
+                self.assertEqual(headings.count("Results"), 1)
 
     def test_execution_rules(self):
         rules = (ROOT / "native/AGENTS.md").read_text(encoding="utf8")

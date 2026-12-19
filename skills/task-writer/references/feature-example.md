@@ -1,3 +1,10 @@
+**How to use this example.** In chat, show the proposal through Verification
+and ask for approval. On task approval, save the brief in the example
+project as `tasks/001-20260630-export-history.md`. Execution also needs
+authorization. The two fictional Results entries illustrate separate
+appends as evidence arrives. A later request for XLSX would need a new
+task referencing this CSV task.
+
 **Conclusion shown in chat before the brief**
 
 > You clarified that reconciliation covers the whole filtered month. That
@@ -17,8 +24,8 @@ they explained that they reconcile a full month in a spreadsheet.
 ## Inputs
 
 Use the existing history view and its query in this fictional application.
-The signed-in user may export only the records they can read. Approval
-covers local implementation and tests. Deployment requires a separate decision.
+The signed-in user may export only the records they can read. Authorization
+to proceed covers local work and tests. Deployment needs a separate decision.
 
 ### History view and query
 
@@ -55,17 +62,13 @@ different account.
   are absent.
 - Filter to April and export. Expect the same header and zero data rows.
 
-**Review in chat.** Do you approve this recommendation and task for execution?
+## Results
 
-### Illustrative handoff after verification
+**First check** — Exporting June from page two returned only the last
+three entries. The export used the paginated query.
 
-After reviewing the brief in chat, the requester approved execution. The executor
-saved the approved brief as `tasks/001-20260630-export-history.md` in the example
-project before editing the application. After running the checks, they added
-their findings to the same file.
-
-> The first June export returned only the last three entries. I moved the export
-> to the query before pagination and repeated the check from page two. The CSV
-> reader returned all 23 rows in display order. The June 22 note occupied one
-> field, and both extra entries were absent. The April download contained just
-> the header.
+**Recovery and verification** — I moved the export before pagination
+and repeated the check from page two. The CSV reader returned all 23
+rows in display order. The June 22 note occupied one field and both
+extra entries were absent. The April download contained just the header.
+Deployment remains outside scope.

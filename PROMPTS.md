@@ -4,23 +4,22 @@ If you know what to ask and how to check the answer, ask directly. Otherwise cop
 
 Use **think** for slow thinking when the obvious answer deserves a closer look. Say “Let me reason first” to practice your judgment or “Give me your view” for advice. Use **teach-me** to learn a method you can repeat.
 
-The experimental Lab offers three more options.
+The experimental Lab offers two more options.
 
 - [Capture](lab/capture/README.md#try-it) ([skill](lab/capture/SKILL.md)) to learn from an example or compare attempts for future reuse.
-- [Search and Innovation](lab/search-and-innovation/README.md#try-it) ([skill](lab/search-and-innovation/SKILL.md)) to find existing solutions.
 - [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
 ## Think through a decision
 
-### I need to work through an idea or test my judgment · [`think`](skills/think/SKILL.md)
+### I need to test an idea, discover alternatives or practice judgment · [`think`](skills/think/SKILL.md)
 
-> Identify the real decision and respect settled choices. Match checks to the stakes. Challenge assumptions, compare the strongest alternative and check whether the metric reflects the goal. Start with available records. Investigate gaps before asking for input only I can give. Search across fields or languages when useful. Verify decisive claims at the source, independently check key calculations and examples, and flag uncertainty. Cite findings where you use them. When handing off research, explain why the finding applies, its limits and what changes. Use past lessons only where they fit. If options fall short, adapt an idea from another field, explain its limits and suggest a small test. Give your independent view, what could change it and a reusable lesson. Reconsider as we learn. For “challenge me” or “let me reason first,” ask one open question at a time and wait. Offer hints, then step back. Give advice on request.
+> Give your independent view. For “challenge me” or “let me reason first,” ask one neutral question at a time, wait and offer hints as needed. Switch to advice on request. Identify the real decision, respect settled choices and compare the strongest alternative. Check available evidence first. If a gap matters, search across fields or languages for existing solutions and theory. Keep private details out. Reframe failed searches before assuming novelty. Verify decisive claims at the source, recheck calculations and cite findings where used. Ask only for input I can give that changes the choice. If nothing fits, adapt or invent a solution, explain its limits and propose a small test. Share a reusable insight and reconsider as we learn.
 
 **Example** — “I’m sure we need eight new subscriptions. Eight people need access at $30 per seat per month. What funding should I request?”
 
 **Check** — Look for seats that can be reassigned before asking. With three available, request five new seats at $150 per month. Confidence alone leaves that figure unchanged. If records show two of those three are reserved, revise the request to seven at $210. For “Let me reason first,” ask one question such as “What determines how many new seats you need?” and wait. Give the recommendation when asked.
 
-The prompt works on its own. For a [research handoff](skills/think/references/research.md#research-handoff), try “Give the budget owner a short explanation of which records support the seat count and what would change it.” The skill also has optional [decision lessons](skills/think/references/knowledge.md) and [worked methods](skills/think/references/methods.md).
+For a stalled search, try “We need to flag duplicate suppliers offline. What could we reuse?” The [worked example](skills/think/references/methods.md#when-you-lack-the-right-search-terms) checks both false matches and missed pairs. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support the seat count and what would change it. Use [decision lessons](skills/think/references/knowledge.md) when they fit.
 
 ### I know what I mean but struggle to express it · [`terminology`](skills/terminology/SKILL.md)
 
@@ -42,11 +41,11 @@ The prompt works on its own. For a [research handoff](skills/think/references/re
 
 ### We need to agree on what to do · [`task-writer`](skills/task-writer/SKILL.md)
 
-> Conclude our discussion with a recommendation and a brief covering the goal, inputs and versions, constraints, deliverables, required approach and acceptance checks. Separate decisions and reasons from open choices. Distinguish requirements from assumptions and name a check for any uncertainty that could change feasibility. State what approval covers and wait for my approval. When I authorize execution, do the agreed work, run the checks and record results within scope.
+> Recommend a concise task covering the goal, inputs and versions, constraints, deliverables, any required methods and acceptance checks. Separate decisions and reasons from assumptions and open choices. Name any decisive feasibility check. State what approval covers and wait. Save the task automatically upon approval, within existing permissions. Preserve the approved task description unchanged. Append execution results and verification evidence to the same file. If the agreed scope or acceptance criteria change, create a new task referencing the original. Execute only when authorized. Correct earlier results by appending a new entry.
 
-**Example** — “I said page two, but reconciliation needs the full filtered month. Use sample v2. Local work only.”
+**Example** — “I said page two, but the CSV needs the full filtered month for reconciliation. Use sample v2. Local work only.”
 
-**Check** — The brief explains what changed from a page-only export. After authorization, the check compares the exported rows with all matching rows in v2. Deployment stays outside scope.
+**Check** — Task approval saves the full-month brief when permitted. Once authorized, compare the export with all matching rows in v2. Append the outcome, including any failed attempt and recovery. Adding XLSX needs a linked task. Deployment stays outside scope.
 
 ### I want to do this myself next time · [`teach-me`](skills/teach-me/SKILL.md)
 
@@ -100,12 +99,20 @@ In Study 091, native Codex passed 8 of 12 attempts and a thinking-partner protot
 
 In Study 093, native Codex and an earlier `think-with-me` prompt both passed all six final tasks. All six transfer tasks also passed without a prior lesson. These studies predate the current skill and prompt.
 
-In Study 095, an earlier Socratic prompt let the user reason first in six of six trials. There was no clear winner on final advice. The merged skill keeps this option and the guidance to [investigate before asking](lab/search-and-innovation/README.md#when-the-assistant-asked-too-soon).
+In Study 095, an earlier Socratic prompt let the user reason first in six of six trials. There was no clear winner on final advice. The merged skill keeps this option and the lesson on [investigating before asking](skills/think/references/research.md#when-the-assistant-asked-too-soon).
+
+Study 100A reused human datasets when recruiting volunteers was impractical. Correcting mistakes with help predicted some related math performance but did not generalize to independent news judgments. Check what existing evidence actually measures.
+
+Study 101 gave four research approaches 24/24 checks each. Direct early research used 25% more tokens yet cost an estimated $0.688 versus $0.752 for native. Sequential delegation used 71% more tokens and cost $0.808 (+7.4%, estimated with searches). Cache use affected the ranking. Parallel research was outside this comparison.
+
+Study 102 tested an earlier search prompt in chat and in temporary project instructions. Both passed 24/24 checks across six cases against 23/24 for native, using 65% and 20% more tokens respectively. Both found a reusable supplier matching tool. Accepting the native process suggestion erases the difference. On four matched repeats both passed 16/16 against 15/16 for native. The difference came from comparing offline and live exhibits. The supplier case was not repeated. Neither improvement was confirmed twice.
+
+In Study 103, early research and self-checking each gained four points on six historical decisions. All methods tied on the three repeated cases. In Study 104, the combined instruction and native found and used every target fact on six projects and four repeats.
 
 In Study 105, native Codex and a separate combined instruction each passed 32 of 32 checks. Two of eight decisions still needed input. Both advised the team to check later. Neither asked the user directly.
 
 Studies 106–108 tested an earlier `thought-partner` skill. Extra reasoning steps showed no reliable advantage over that version. Study 108 found no contradictions in 38 main decisions by native Sol High. These tests left little room to measure improvement. They did not test the current optional references.
 
-Studies 109–110 compared ways to organize research. One final answer repeated a researcher's counting error. Others kept useful advice but lost the link between specific findings and their sources. These observations motivated the optional research handoff. Neither study tested this revision.
+In Studies 109–110, native research was fastest. Delegation cost less in estimated dollars. One final answer repeated a researcher's counting error. In Study 110 all methods passed 24/24 practical checks, but native linked 10/12 findings to sources compared with 6/12 for a single delegate and 7/12 for parallel research. These results motivated the optional handoff. They establish neither a benefit from this revision nor the originality or field performance of proposed solutions.
 
 The latest revisions to the skills and prompts have not been benchmarked. These are historical comparisons. This portable collection does not include the original trials or graders. Equivalent performance of the short and full forms, improvements for every entry and lasting human learning remain unverified. For a learning check, try the method unaided on a different problem and compare against a known good result.
