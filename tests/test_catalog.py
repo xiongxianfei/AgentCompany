@@ -12,7 +12,7 @@ PROMPT_ONLY = {"step-back", "handoff", "unslop"}
 
 class Catalog(unittest.TestCase):
     def test_catalog(self):
-        self.assertEqual({p.name for p in SKILLS.iterdir() if p.is_dir()}, NAMES)
+        self.assertEqual({p.parent.name for p in SKILLS.glob("*/SKILL.md")}, NAMES)
         catalog = (ROOT / "PROMPTS.md").read_text(encoding="utf8")
         sections = re.split(r"^### ", catalog, flags=re.M)[1:]
         names, prompts = [], []
@@ -35,21 +35,28 @@ class Catalog(unittest.TestCase):
         self.assertEqual(len(set(prompts)), len(names))
 
     def test_experimental_lab(self):
-        page = "lab/search-and-innovation.md"
+        page = "lab/search-and-innovation/README.md"
+        entry = "lab/search-and-innovation/SKILL.md"
         for source in ("README.md", "PROMPTS.md"):
-            self.assertIn(f"({page})", (ROOT / source).read_text(encoding="utf8"))
+            links = (ROOT / source).read_text(encoding="utf8")
+            self.assertIn(f"({page}", links)
+            self.assertIn(f"({entry})", links)
         text = (ROOT / page).read_text(encoding="utf8")
         prompt, = re.findall(r"^> (.+)$", text, re.M)
         self.assertIn("Experimental", text)
         self.assertNotIn(prompt, (ROOT / "native/AGENTS.md").read_text(encoding="utf8"))
-        self.assertFalse(list((ROOT / "lab").rglob("SKILL.md")))
+        self.assertTrue((ROOT / entry).is_file())
+        self.assertTrue(NAMES.isdisjoint(p.parent.name for p in (ROOT / "lab").glob("*/SKILL.md")))
+        self.assertIn("(search-and-innovation/README.md)",
+                      (ROOT / "lab/search-and-innovation.md").read_text(encoding="utf8"))
         if (ROOT / "dev.py").exists():
             baseline = ROOT / "benchmarks/studies/102/candidate.md"
             self.assertEqual(prompt, baseline.read_text(encoding="utf8").strip())
 
     def test_skills(self):
-        for name in NAMES:
-            body = (SKILLS / name / "SKILL.md").read_text(encoding="utf8")
+        for path in [*SKILLS.glob("*/SKILL.md"), *(ROOT / "lab").glob("*/SKILL.md")]:
+            name = path.parent.name
+            body = path.read_text(encoding="utf8")
             meta, instructions = body.removeprefix("---\n").split("\n---\n", 1)
             self.assertTrue(body.startswith("---\n"))
             self.assertIn(f"name: {name}", meta.splitlines())

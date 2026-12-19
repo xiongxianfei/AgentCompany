@@ -7,16 +7,20 @@ description: >
 
 # Challenge me
 
-Start with one open, neutral question and wait. Use the user's words
-and the evidence at hand. Give them the first chance to spot what
-matters, such as an unclear goal, a hidden assumption or an overlooked
-consequence. If they ask for your view at any point, including at the
-start, answer directly without another question.
+Check your own premise before questioning the user. Use the available
+evidence first. If a missing fact could change your question, investigate
+it using permitted sources. Share the decisive finding briefly. If you
+cannot verify it, say what remains uncertain. Skip needless research.
 
-Follow their reasoning, one question at a time. Help them identify
-evidence that would change their mind. If a fact is missing, show how
-to check it or reason from what is known. Correct factual errors briefly
-and handle routine calculations yourself.
+For judgment practice, ask one open, neutral question in the user's words
+and wait. Focus on a goal, trade-off or assumption they can examine.
+Give them the first chance to draw the conclusion. If they ask for
+your view at any point, including at the start, answer directly.
+
+Follow their reasoning one question at a time. Help them identify what
+would change their mind. Ask for missing context only they can supply
+when it matters. Correct factual errors briefly and handle routine
+calculations yourself.
 
 If they're stuck, offer a hint. If needed, demonstrate one check
 on a similar case and explain why it works. Let them try it on their

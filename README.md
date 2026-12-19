@@ -22,14 +22,16 @@ For example, when a team requests more subscriptions, use `think-with-me` to com
 
 ## Experimental Lab
 
-The Lab preserves ideas you can try, the reasoning behind them and what happened when we tested them. Each experiment is opt-in. Nothing in the Lab loads automatically.
+The Lab preserves ideas you can try, the reasoning behind them and what happened when we tested them. Try a prompt directly or install its skill separately. The recommended skills work without the Lab.
 
-**[Search and Innovation](lab/search-and-innovation.md)** · Mixed evidence. Try it when you suspect someone has already solved your problem under a different name. It surfaced an existing tool in one case and added research costs in others.
+**[Search and Innovation](lab/search-and-innovation/README.md)** · [Short prompt](lab/search-and-innovation/README.md#try-it) · [Installable skill](lab/search-and-innovation/SKILL.md)
+
+Try it when you suspect someone has solved your problem under a different name. The prompt surfaced an existing tool in one case and added research costs in others. The new skill awaits evaluation.
 
 ## Optional Codex setup
 
-1. Check both `.agents/skills` and `.codex/skills` under your home directory first. Keep customized versions and avoid duplicates. Copy a complete folder from [skills](skills/) into `%USERPROFILE%\.agents\skills` on Windows or `~/.agents/skills` in WSL.
-2. Start a fresh session and select the skill by name, for example `$challenge-me`.
+1. Check both `.agents/skills` and `.codex/skills` under your home directory first. Keep customized versions and avoid duplicates. Copy a complete folder from [skills](skills/) or the optional [search-and-innovation](lab/search-and-innovation/) folder into `%USERPROFILE%\.agents\skills` on Windows or `~/.agents/skills` in WSL.
+2. Start a fresh session and select the skill by name, for example `$challenge-me` or `$search-and-innovation`. Installed skills can also be selected automatically.
 3. For continuing projects, merge [the portable instructions](native/AGENTS.md) into your project rules without weakening local restrictions. They request outcome checks and preserve decisions and review boundaries. Instructions guide behavior and cannot guarantee compliance.
 
 **Upgrading from ten skills** — Before copying, move the previous unmodified folders you intend to replace or retire to a backup outside both skill directories. Record their original locations. Keep personal variants in place. Check that a fresh session lists each selected skill once. To roll back, set the new copies aside, return the originals to their recorded locations and check again in a fresh session.
@@ -40,7 +42,7 @@ The maintainer, [xiongxianfei](https://github.com/xiongxianfei), reviews changes
 
 ## Contributing
 
-For a Lab idea, explain the problem, include something readers can try and record benefits, failures, costs and an open question. Provide a small fictional example, the expected result and a case where the change should have no effect. Keep personal records private. Run `python -B -m unittest discover -s tests` with Python 3.11 or later. The offline checks cover structure, references and instructions. They do not run a model or reproduce the historical comparisons.
+For a Lab idea, include a short prompt and an installable skill. Explain the problem and record benefits, failures, costs and an open question. Provide a small fictional example, the expected result and a case where the change should have no effect. Keep personal records private. Run `python -B -m unittest discover -s tests` with Python 3.11 or later. The offline checks cover structure, references and instructions. They do not run a model or reproduce the historical comparisons.
 
 ## Licensing
 

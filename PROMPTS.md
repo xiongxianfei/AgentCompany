@@ -2,7 +2,7 @@
 
 If you know what to ask and how to check the result, ask directly. Otherwise find the situation that fits, copy the quoted prompt and add your material. All ten recommended prompts work without installation. A prompt grants no access to files or other chats.
 
-Looking for existing solutions under unfamiliar names? Try [Search and Innovation](lab/search-and-innovation.md) in the experimental Lab. It is separate from these ten prompts.
+Looking for solutions under unfamiliar names? The Lab offers a separate [Search and Innovation prompt](lab/search-and-innovation/README.md#try-it) and [experimental skill](lab/search-and-innovation/SKILL.md).
 
 Seven linked skills provide optional guidance for repeated use. The three entries marked **prompt only** need no skill. Choose one situation at a time. For example, use **think-with-me** to explore options together, **challenge-me** to reason first or **teach-me** to practice a method.
 
@@ -10,7 +10,7 @@ Seven linked skills provide optional guidance for repeated use. The three entrie
 
 ### My idea feels incomplete · [`think-with-me`](skills/think-with-me/SKILL.md)
 
-> Think with me about what we're trying to achieve. Test my assumptions, weigh alternatives and show what I may have missed. Explain how the choices fit together and introduce useful terms in context. If we stall, question self-imposed limits, look for existing solutions and propose a small test. Revisit your advice as we learn more.
+> Think with me about what we're trying to achieve. Check your framing and mine. Investigate missing facts that could change the decision before asking me. Weigh alternatives and show what I may have missed. Explain how the choices fit together and introduce useful terms in context. If we stall, question self-imposed limits, look for existing solutions and propose a small test. Revisit your advice as we learn more.
 
 **Example** — “Help me request funds for two workstations.” Later, “The equipment budget is already approved.”
 
@@ -18,7 +18,7 @@ Seven linked skills provide optional guidance for repeated use. The three entrie
 
 ### I want to test my own judgment · [`challenge-me`](skills/challenge-me/SKILL.md)
 
-> Challenge my thinking with one open question at a time and wait for my reply. Let me clarify my goal, notice what I’ve missed and test my assumptions against evidence. If I’m stuck, give a hint or show how to test a similar case, then let me try. Step back as I take the lead. When questions stop helping or I ask for advice, give your independent assessment and one test I can reuse.
+> Check your own assumptions and investigate missing facts that could change the question. Then challenge my judgment with one open question at a time and wait for my reply. Let me clarify my goal, notice what I’ve missed and test my assumptions against evidence. If I’m stuck, give a hint or show how to test a similar case, then let me try. Step back as I take the lead. When questions stop helping or I ask for advice, give your independent assessment and one test I can reuse.
 
 **Example** — “We need more seats because access requests rose.” You’re asked, “What would show that buying more seats is necessary?” If you’re stuck, a hint might be “Two requests can come from the same person.”
 
@@ -101,5 +101,7 @@ In Study 083, on six fictional projects run twice, native Codex passed 0 of 12 a
 In Study 091, native Codex passed 8 of 12 attempts and a thinking-partner prototype passed 9 of 12 at 31% more tokens. One project reversed the ranking when omitted.
 
 In Study 093, native Codex and an earlier `think-with-me` prompt both passed all six final tasks. All six transfer tasks also passed without a prior lesson. These studies predate the current skill and prompt.
+
+The revised guidance to investigate before asking in `challenge-me` and `think-with-me` has not been benchmarked. [See the case that motivated it](lab/search-and-innovation/README.md#when-the-assistant-asked-too-soon).
 
 These are historical comparisons. This portable collection does not include the original trials or graders. Equivalent performance of the short and full forms, improvements for every entry and lasting human learning remain unverified. For a learning check, try the method unaided on a different problem and compare against a known good result.
