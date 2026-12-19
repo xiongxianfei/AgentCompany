@@ -19,7 +19,9 @@ All nine [recommended prompts](PROMPTS.md) work without installation. Three are 
 
 Try `$think Eight people need access. Should we buy eight subscriptions?` It checks whether existing seats can be reassigned, what evidence supports the count and what would change the recommendation. A single decisive check may be enough.
 
-When relevant, `think` draws on [decision lessons](skills/think/references/knowledge.md) about approval, capacity and success measures. For difficult lookups, see [research choices](skills/think/references/research.md) for source selection, multilingual discovery and experimental delegation. The [worked methods](skills/think/references/methods.md) show how to challenge a claim, evaluate sources and borrow a solution from another field. Load only the references that help.
+When someone else needs to act on your findings, try `$think Give me a short research handoff for the budget owner using these notes.` The [optional questions](skills/think/references/research.md#research-handoff) help connect evidence to the decision. A short answer can cover several questions. You can use existing notes without starting another agent.
+
+Use [decision lessons](skills/think/references/knowledge.md) for approvals, capacity, metrics and process changes, [research choices](skills/think/references/research.md) for difficult lookups and [worked methods](skills/think/references/methods.md) to test claims and analogies. Load only what helps.
 
 Add “Let me reason first” or “Challenge me” to practice. It asks one question at a time, offers hints if needed and steps back as you take the lead. Say “Give me your view” at any point for a recommendation.
 

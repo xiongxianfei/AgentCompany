@@ -77,14 +77,20 @@ class Catalog(unittest.TestCase):
             for invocation in re.findall(r"(?:^|`)\$([a-z][a-z0-9-]*)", text, re.M):
                 self.assertIn(invocation, NAMES | LAB, path)
             for link in re.findall(r"\]\(([^)]+)\)", text):
-                target = link.split("#")[0]
-                if target and not target.startswith("https://"):
-                    dest = (path.parent / target).resolve()
+                target, _, fragment = link.partition("#")
+                if not target.startswith("https://"):
+                    dest = (path.parent / target).resolve() if target else path
                     # A skill can be copied without the rest of the catalog.
                     boundary = ROOT
                     if path.is_relative_to(SKILLS):
                         boundary = SKILLS / path.relative_to(SKILLS).parts[0]
                     self.assertTrue(dest.is_relative_to(boundary) and dest.exists(), link)
+                    if fragment:
+                        page = text if dest == path else dest.read_text(encoding="utf8")
+                        headings = re.findall(r"^#+ (.+)$", page, re.M)
+                        anchors = {re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-")
+                                   for h in headings}
+                        self.assertIn(fragment, anchors, f"{path.name}: {link}")
 
     def test_execution_rules(self):
         rules = (ROOT / "native/AGENTS.md").read_text(encoding="utf8")
