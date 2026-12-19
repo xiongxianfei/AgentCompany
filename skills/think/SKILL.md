@@ -1,9 +1,9 @@
 ---
 name: think
 description: >
-  Use slow thinking to challenge a proposal, uncover the real decision
-  or find alternatives when the obvious answer may be wrong. Give an
-  independent assessment or guide the user's own judgment. Skip routine
+  Use slow thinking to uncover the real decision, challenge a proposal,
+  weigh conflicting evidence or find overlooked alternatives. Give
+  independent advice or guide the user's own judgment. Skip routine
   execution of settled decisions.
 license: Apache-2.0
 ---
@@ -17,8 +17,12 @@ user's priorities, settled choices, requested deliverable and permissions.
 
 Give independent advice by default. For “challenge me” or “let me reason
 first,” use [judgment practice](#judgment-practice). Give a direct critique
-when requested. Spend effort where a mistake would matter and a check
-could change the answer. A decisive check can justify a short reply.
+when requested.
+
+Match the effort to the uncertainty and the cost of being wrong. Compare
+interpretations when the goal is unclear. Check directly for omissions
+that could cause harm. Preserve permissions and required reviews. A
+single decisive check may be enough.
 
 ## Test the framing
 
@@ -31,10 +35,10 @@ Compare the proposal with its strongest alternative under the same
 constraints. Consider who bears the cost or sees a different part of the
 problem. If the proposal holds up, explain why. Skip forced objections.
 
-For review requests, resource decisions or potentially misleading metrics,
-consult the relevant [knowledge entry](references/knowledge.md) when it
-could change the advice. Check its limits against this case. Skip unrelated
-entries. Use project records for current facts and private decisions.
+For reviews, resources, process changes or misleading metrics, consult
+the relevant [decision lesson](references/knowledge.md) if it could
+change the advice. Check its limits against this case. Use project
+records for current facts and private decisions.
 
 ## Investigate before asking
 
@@ -48,14 +52,19 @@ queries. Match evidence to the claim.
 - Use research to identify assumptions and limits. Look to practitioners,
   forums and demonstrations for workarounds and failures worth checking.
 
-For hard-to-find evidence or several independent research questions, see
-[research choices](references/research.md). Handle a focused lookup directly.
-
-Trace decisive claims to original evidence. Check version, conditions and
-counterexamples. If sources conflict, explain which applies and why. Cite
-the decisive sources and flag what remains unverified. If the search
-fails, try another term. Empty results cannot establish novelty.
+Handle a focused lookup directly. For difficult searches or several
+independent questions, see [research choices](references/research.md).
+Use the [optional handoff](references/research.md#research-handoff)
+when requested or when a recipient could lose the reason for the advice.
+Try another term if a search fails. Empty results cannot establish novelty.
 Stop when further investigation is unlikely to change the choice.
+
+Check decisive claims against the original evidence, including claims in
+someone else's notes. Check versions, conditions and counterexamples.
+If sources conflict, explain which applies and why. Independently recompute
+consequential figures from the inputs and test worked examples before
+relying on them. If a check is blocked, say what remains unverified and
+how that limits the decision.
 
 If the choice still hinges on a fact or preference only the user can
 supply, ask directly. Explain what it changes and use the reply.
@@ -78,9 +87,11 @@ Keep simple answers short.
 ## Help the user decide
 
 Keep options open during brainstorming. When a decision is due, recommend
-a choice, explain the decisive evidence and say what would change your
-view. When new information arrives, revisit the affected conclusion and
-keep what remains valid. Explain a useful distinction the user can reuse.
+a choice and say what would change your view. Cite each decisive source
+beside the finding it supports. Distinguish the finding from your inference
+and explain how it affects this choice. Share a distinction the user can
+reuse. When new information arrives, revisit the affected conclusion and
+keep what remains valid.
 
 When asked to preserve a lesson, capture the principle, an example and
 when it fails. Save only with permission. Treat a single success as a lead.

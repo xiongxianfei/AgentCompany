@@ -10,13 +10,13 @@ For experimental ideas, try [Search and Innovation](lab/search-and-innovation/RE
 
 ### I need to work through an idea or test my judgment · [`think`](skills/think/SKILL.md)
 
-> Identify the real decision and respect settled choices. Test my assumptions and compare the strongest alternative fairly. Check facts, calculations and whether the metric reflects the goal. Research consequential gaps before asking for input only I can give. Search across fields or languages when useful. Follow promising examples to primary evidence. Check what applies here, cite decisive sources and flag uncertainty. Use prior lessons only where their assumptions hold. If options fall short, borrow a mechanism from another field, explain where the analogy breaks and suggest a small test. Give your independent view, what could change it and a lesson I can reuse. Reconsider as we learn. For “challenge me” or “let me reason first,” ask one open question at a time and wait. Offer hints, then step back. Give advice on request.
+> Identify the real decision and respect settled choices. Match checks to the stakes. Challenge assumptions, compare the strongest alternative and check whether the metric reflects the goal. Start with available records. Investigate gaps before asking for input only I can give. Search across fields or languages when useful. Verify decisive claims at the source, independently check key calculations and examples, and flag uncertainty. Cite findings where you use them. When handing off research, explain why the finding applies, its limits and what changes. Use past lessons only where they fit. If options fall short, adapt an idea from another field, explain its limits and suggest a small test. Give your independent view, what could change it and a reusable lesson. Reconsider as we learn. For “challenge me” or “let me reason first,” ask one open question at a time and wait. Offer hints, then step back. Give advice on request.
 
 **Example** — “I’m sure we need eight new subscriptions. Eight people need access at $30 per seat per month. What funding should I request?”
 
 **Check** — Look for seats that can be reassigned before asking. With three available, request five new seats at $150 per month. Confidence alone leaves that figure unchanged. If records show two of those three are reserved, revise the request to seven at $210. For “Let me reason first,” ask one question such as “What determines how many new seats you need?” and wait. Give the recommendation when asked.
 
-The prompt works on its own. The skill can also consult [decision lessons](skills/think/references/knowledge.md) and [worked methods](skills/think/references/methods.md) when they help.
+The prompt works on its own. For a [research handoff](skills/think/references/research.md#research-handoff), try “Give the budget owner a short explanation of which records support the seat count and what would change it.” The skill also has optional [decision lessons](skills/think/references/knowledge.md) and [worked methods](skills/think/references/methods.md).
 
 ### I know what I mean but struggle to express it · [`terminology`](skills/terminology/SKILL.md)
 
@@ -101,5 +101,7 @@ In Study 095, an earlier Socratic prompt let the user reason first in six of six
 In Study 105, native Codex and a separate combined instruction each passed 32 of 32 checks. Two of eight decisions still needed input. Both advised the team to check later. Neither asked the user directly.
 
 Studies 106–108 tested an earlier `thought-partner` skill. Extra reasoning steps showed no reliable advantage over that version. Study 108 found no contradictions in 38 main decisions by native Sol High. These tests left little room to measure improvement. They did not test the current optional references.
+
+Studies 109–110 compared ways to organize research. One final answer repeated a researcher's counting error. Others kept useful advice but lost the link between specific findings and their sources. These observations motivated the optional research handoff. Neither study tested this revision.
 
 The latest revisions to the skills and prompts have not been benchmarked. These are historical comparisons. This portable collection does not include the original trials or graders. Equivalent performance of the short and full forms, improvements for every entry and lasting human learning remain unverified. For a learning check, try the method unaided on a different problem and compare against a known good result.

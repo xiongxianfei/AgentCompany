@@ -57,3 +57,19 @@ tools and retries before comparing delivered work.
 **Boundary.** If the user set a hard token cap, cheaper tokens still count
 toward it. Similarly, a shorter meeting may consume more staff hours when
 it requires twice as many participants.
+
+## Would another rule help?
+
+**Principle.** Identify the failure and who bears its cost. Compare adding
+a step with changing, combining or removing existing steps. Preserve room
+to explore when the team still disagrees about the problem.
+
+**Example.** A team adds a second review after a wrong total reaches a
+customer. If the inputs were correct, an automatic recalculation could
+catch the error earlier. If the team used the wrong pricing agreement,
+check which agreement applies. Compare missed errors, rework and waiting
+time across the whole job.
+
+**Boundary.** A rare, costly failure may justify a check even when ordinary
+cases show no benefit. A proposed improvement does not waive a required
+review.
