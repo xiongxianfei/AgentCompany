@@ -29,6 +29,10 @@ Add “Let me reason first” or “Challenge me” to practice. It asks one que
 
 The Lab preserves ideas you can try, the reasoning behind them and what happened when we tested them. Try a prompt directly or install its skill separately. The recommended skills work without the Lab.
 
+**[Capture](lab/capture/README.md)** · [Short prompt](lab/capture/README.md#try-it) · [Installable skill](lab/capture/SKILL.md)
+
+Turn an example from another project or a change in results into a lesson to try again. Start with `$capture What changed between these two attempts?` Review the lesson in chat, ask to save it locally or request a sanitized issue draft. Neither version has been benchmarked.
+
 **[Search and Innovation](lab/search-and-innovation/README.md)** · [Short prompt](lab/search-and-innovation/README.md#try-it) · [Installable skill](lab/search-and-innovation/SKILL.md)
 
 Try it when you suspect someone has solved your problem under a different name. An earlier prompt surfaced an existing tool in one case. The revised prompt and skill explore multilingual search and optional delegation. Both await evaluation.

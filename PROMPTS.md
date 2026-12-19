@@ -4,7 +4,11 @@ If you know what to ask and how to check the answer, ask directly. Otherwise cop
 
 Use **think** for slow thinking when the obvious answer deserves a closer look. Say “Let me reason first” to practice your judgment or “Give me your view” for advice. Use **teach-me** to learn a method you can repeat.
 
-For experimental ideas, try [Search and Innovation](lab/search-and-innovation/README.md#try-it) ([skill](lab/search-and-innovation/SKILL.md)) to find existing solutions or [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
+The experimental Lab offers three more options.
+
+- [Capture](lab/capture/README.md#try-it) ([skill](lab/capture/SKILL.md)) to learn from an example or compare attempts for future reuse.
+- [Search and Innovation](lab/search-and-innovation/README.md#try-it) ([skill](lab/search-and-innovation/SKILL.md)) to find existing solutions.
+- [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
 ## Think through a decision
 
