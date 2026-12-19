@@ -5,7 +5,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
-NAMES = {"terminology", "thought-partner", "task-writer", "teach-me", "wrap-up", "editor"}
+NAMES = {"terminology", "think", "task-writer", "teach-me", "wrap-up", "editor"}
 LAB = {"search-and-innovation", "expand-my-horizons"}
 PROMPT_ONLY = {"step-back", "handoff", "unslop"}
 
@@ -75,6 +75,8 @@ class Catalog(unittest.TestCase):
             text = path.read_text(encoding="utf8")
             if path == ROOT / "README.md" and not (ROOT / "discovery").exists():
                 text = text.partition("\n## Source checkout\n")[0]
+            for invocation in re.findall(r"(?:^|`)\$([a-z][a-z0-9-]*)", text, re.M):
+                self.assertIn(invocation, NAMES | LAB, path)
             for link in re.findall(r"\]\(([^)]+)\)", text):
                 target = link.split("#")[0]
                 if target and not target.startswith("https://"):

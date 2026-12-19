@@ -32,7 +32,8 @@ human approval.
 1. Inspect a few permitted examples. If punctuation differs, try
    “normalize organization names.” If spellings differ, try “record
    linkage” or “entity resolution.” Use generic examples in public searches.
-2. Look for an existing feature or reusable tool. Check its documentation
+2. A forum post or video might demonstrate an offline tool. Trace the
+   demonstration to the release it uses. Check that version's documentation
    or source for local operation and a way to preview candidate pairs.
    A demo that shows automatic merging leaves the approval requirement open.
 3. Test the most promising option on a known duplicate and two distinct
@@ -48,13 +49,18 @@ manual leaves a knowledge gap. Neither finding establishes novelty.
 require faster reviewers. The actual delay comes from incomplete submissions
 waiting days for their first check.
 
-1. Drop the assumption that every check has to wait for a reviewer.
-   Borrow the compiler's distinction between syntax and meaning.
-2. Check required fields at intake and return missing items immediately.
-   Keep substantive review and approval with the reviewer.
-3. Compare against the existing process on similar submissions. Track
-   time to approval, mistaken returns and missed defects. Abandon the
-   change if it merely moves the delay to submitters or weakens review.
+1. **Find the shared cause.** In software builds and document reviews,
+   cheap, predictable errors can waste a scarce expert's time.
+2. **Extract the principle.** Compilers catch syntax errors before a
+   program runs. A check can move earlier if its inputs and rules are
+   already available and reliable.
+3. **Map the limit.** A form can flag a missing amount at intake. It
+   cannot establish whether the expense is justified. Route exceptions
+   and substantive decisions to a reviewer.
+4. **Test the transfer.** Compare similar submissions with and without the
+   intake check. Track time to approval, mistaken returns and missed
+   defects. Abandon the change if it merely moves the delay to submitters
+   or weakens review.
 
 If records instead show that complete submissions wait just as long,
 revisit the bottleneck before building the intake check.

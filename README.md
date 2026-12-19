@@ -8,7 +8,7 @@ Start with ordinary chat for routine work. For a recurring need, [choose a recom
 
 | What you want to do | Optional Codex skill |
 |---|---|
-| Challenge a proposal, find alternatives or practice your judgment | [thought-partner](skills/thought-partner/SKILL.md) |
+| Examine an uncertain decision, find alternatives or practice your judgment | [think](skills/think/SKILL.md) · Slow Thinking |
 | Express a request precisely and understand key terms | [terminology](skills/terminology/SKILL.md) |
 | Agree on scope and how to check delivery | [task-writer](skills/task-writer/SKILL.md) |
 | Learn a method you can use independently | [teach-me](skills/teach-me/SKILL.md) |
@@ -17,7 +17,9 @@ Start with ordinary chat for routine work. For a recurring need, [choose a recom
 
 All nine [recommended prompts](PROMPTS.md) work without installation. Three are prompt only — `step-back`, `handoff` and `unslop`. Recommendations describe when each tool is useful. See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
 
-Try `$thought-partner I’m sure we need eight new subscriptions. What should we request?` It checks what the team needs and which seats you can reuse. It investigates facts that could change the decision before asking you. For a closer look, see the [worked methods](skills/thought-partner/references/methods.md) for testing claims, researching alternatives and trying a new approach.
+Try `$think Eight people need access. Should we buy eight subscriptions?` It checks whether existing seats can be reassigned, what evidence supports the count and what would change the recommendation. A single decisive check may be enough.
+
+When relevant, `think` draws on [decision lessons](skills/think/references/knowledge.md) about approval, capacity and success measures. The [worked methods](skills/think/references/methods.md) show how to challenge a claim, evaluate sources and borrow a solution from another field. Neither reference is required reading for every request.
 
 Add “Let me reason first” or “Challenge me” to practice. It asks one question at a time, offers hints if needed and steps back as you take the lead. Say “Give me your view” at any point for a recommendation.
 
@@ -36,10 +38,10 @@ Discover a concept connected to your work in a short article. The skill adapts t
 ## Optional Codex setup
 
 1. Check both `.agents/skills` and `.codex/skills` under your home directory first. Keep customized versions and avoid duplicates. Copy a complete folder from [skills](skills/) or a single experimental folder from [lab](lab/) into `%USERPROFILE%\.agents\skills` on Windows or `~/.agents/skills` in WSL.
-2. Start a fresh session and select the skill by name, for example `$thought-partner` or `$expand-my-horizons`. Installed skills can also be selected automatically.
+2. Start a fresh session and select the skill by name, for example `$think` or `$expand-my-horizons`. Installed skills can also be selected automatically.
 3. For continuing projects, merge [the portable instructions](native/AGENTS.md) into your project rules without weakening local restrictions. They request outcome checks and preserve decisions and review boundaries. Instructions guide behavior and cannot guarantee compliance.
 
-**Upgrading** — `thought-partner` replaces `think-with-me` and includes the Socratic questioning from `challenge-me`. Use `$thought-partner` in saved requests. Before copying, move the previous unmodified folders you intend to replace or retire to a backup outside both skill directories. Record their original locations. Keep personal variants in place. Check that a fresh session lists each selected skill once. To roll back, set the new copies aside, return the originals to their recorded locations and check again in a fresh session.
+**Upgrading** — `think` replaces `thought-partner` and the earlier `think-with-me` and `challenge-me` skills. Update saved requests to use `$think`. Before copying, move the previous unmodified folders you intend to replace or retire to a backup outside both skill directories. Record their original locations. Keep personal variants in place. Check that a fresh session lists each selected skill once. To roll back, set the new copies aside, return the originals to their recorded locations and check again in a fresh session.
 
 ## Maintenance and reporting
 
