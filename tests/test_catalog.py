@@ -34,6 +34,19 @@ class Catalog(unittest.TestCase):
         self.assertCountEqual(names, NAMES | PROMPT_ONLY)
         self.assertEqual(len(set(prompts)), len(names))
 
+    def test_experimental_lab(self):
+        page = "lab/search-and-innovation.md"
+        for source in ("README.md", "PROMPTS.md"):
+            self.assertIn(f"({page})", (ROOT / source).read_text(encoding="utf8"))
+        text = (ROOT / page).read_text(encoding="utf8")
+        prompt, = re.findall(r"^> (.+)$", text, re.M)
+        self.assertIn("Experimental", text)
+        self.assertNotIn(prompt, (ROOT / "native/AGENTS.md").read_text(encoding="utf8"))
+        self.assertFalse(list((ROOT / "lab").rglob("SKILL.md")))
+        if (ROOT / "dev.py").exists():
+            baseline = ROOT / "benchmarks/studies/102/candidate.md"
+            self.assertEqual(prompt, baseline.read_text(encoding="utf8").strip())
+
     def test_skills(self):
         for name in NAMES:
             body = (SKILLS / name / "SKILL.md").read_text(encoding="utf8")
@@ -44,7 +57,8 @@ class Catalog(unittest.TestCase):
             self.assertTrue(instructions.strip())
 
     def test_local_references(self):
-        for path in [ROOT / "README.md", ROOT / "PROMPTS.md", *SKILLS.rglob("*.md")]:
+        for path in [ROOT / "README.md", ROOT / "PROMPTS.md", *SKILLS.rglob("*.md"),
+                     *(ROOT / "lab").rglob("*.md")]:
             text = path.read_text(encoding="utf8")
             if path == ROOT / "README.md" and not (ROOT / "discovery").exists():
                 text = text.partition("\n## Source checkout\n")[0]

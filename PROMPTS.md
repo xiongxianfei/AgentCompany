@@ -1,6 +1,8 @@
-# Choose a prompt
+# Choose a recommended prompt
 
-If you know what to ask and how to check the result, ask directly. Otherwise find the situation that fits, copy the quoted prompt and add your material. All ten work without installation. A prompt grants no access to files or other chats.
+If you know what to ask and how to check the result, ask directly. Otherwise find the situation that fits, copy the quoted prompt and add your material. All ten recommended prompts work without installation. A prompt grants no access to files or other chats.
+
+Looking for existing solutions under unfamiliar names? Try [Search and Innovation](lab/search-and-innovation.md) in the experimental Lab. It is separate from these ten prompts.
 
 Seven linked skills provide optional guidance for repeated use. The three entries marked **prompt only** need no skill. Choose one situation at a time. For example, use **think-with-me** to explore options together, **challenge-me** to reason first or **teach-me** to practice a method.
 
