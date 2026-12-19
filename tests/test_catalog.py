@@ -6,7 +6,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 NAMES = {"terminology", "think", "task-writer", "teach-me", "wrap-up", "editor"}
-LAB = {"search-and-innovation", "expand-my-horizons"}
+LAB = {"capture", "search-and-innovation", "expand-my-horizons"}
 PROMPT_ONLY = {"step-back", "handoff", "unslop"}
 
 
@@ -84,6 +84,8 @@ class Catalog(unittest.TestCase):
                     boundary = ROOT
                     if path.is_relative_to(SKILLS):
                         boundary = SKILLS / path.relative_to(SKILLS).parts[0]
+                    elif path.name == "SKILL.md":
+                        boundary = path.parent
                     self.assertTrue(dest.is_relative_to(boundary) and dest.exists(), link)
                     if fragment:
                         page = text if dest == path else dest.read_text(encoding="utf8")
