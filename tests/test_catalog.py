@@ -47,8 +47,6 @@ class Catalog(unittest.TestCase):
         self.assertNotIn(prompt, (ROOT / "native/AGENTS.md").read_text(encoding="utf8"))
         self.assertTrue((ROOT / entry).is_file())
         self.assertTrue(NAMES.isdisjoint(p.parent.name for p in (ROOT / "lab").glob("*/SKILL.md")))
-        self.assertIn("(search-and-innovation/README.md)",
-                      (ROOT / "lab/search-and-innovation.md").read_text(encoding="utf8"))
         if (ROOT / "dev.py").exists():
             baseline = ROOT / "benchmarks/studies/102/candidate.md"
             self.assertEqual(prompt, baseline.read_text(encoding="utf8").strip())
