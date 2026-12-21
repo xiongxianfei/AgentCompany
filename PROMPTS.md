@@ -1,8 +1,12 @@
 # Choose a recommended prompt
 
-If you know what to ask and how to check the answer, ask directly. Otherwise copy one of the nine recommended prompts and add your material. Six have an optional skill for repeated use. A prompt grants no access to files or other chats.
+For routine work, ask directly. Otherwise copy one of the nine recommended prompts and add your material. Six have an optional skill for repeated use. A prompt grants no access to files or other chats.
 
-Use **think** for slow thinking when the obvious answer deserves a closer look. Say “Let me reason first” to practice your judgment or “Give me your view” for advice. Use **teach-me** to learn a method you can repeat.
+Choose how much help you want. The [skill guide](README.md#recommended-skills) pairs each result with something you can practice.
+
+- **Finish the work.** Ask for “just the revised text” or “just the result” when you want to skip coaching.
+- **Understand a choice.** Use **think** to test an idea or **editor** to see how a change affects your reader.
+- **Try it yourself.** Add “Let me reason first” to **think** for one question at a time. Say “Give me your view” to switch back. Use **teach-me** to practice a method on a different case.
 
 The experimental Lab offers two more options.
 
@@ -13,17 +17,19 @@ The experimental Lab offers two more options.
 
 ### I need to test an idea, discover alternatives or practice judgment · [`think`](skills/think/SKILL.md)
 
-> Give your independent view. For “challenge me” or “let me reason first,” ask one neutral question at a time, wait and offer hints as needed. Switch to advice on request. Identify the real decision, respect settled choices and compare the strongest alternative. Check available evidence first. If a gap matters, search across fields or languages for existing solutions and theory. Keep private details out. Reframe failed searches before assuming novelty. Verify decisive claims at the source, recheck calculations and cite findings where used. Ask only for input I can give that changes the choice. If nothing fits, adapt or invent a solution, explain its limits and propose a small test. Share a reusable insight and reconsider as we learn.
+> Give your independent view and the requested result. Keep coaching out of drafts. Skip it for routine or result-only requests. For “challenge me” or “let me reason first,” ask one neutral question at a time, wait and offer hints as needed. Switch to advice on request. Identify the real decision and respect settled choices. Check evidence before asking for decisive input only I can supply. When needed, search across fields or languages for solutions and theory. Protect private details. Reframe failed searches before assuming novelty. Verify decisive claims at the source, cite them and recheck calculations. If nothing fits, adapt or invent a solution, explain its limits and propose a small test. When useful, show what tips the decision, when the strongest alternative wins and how to check the outcome. Revise advice as results arrive.
 
 **Example** — “I’m sure we need eight new subscriptions. Eight people need access at $30 per seat per month. What funding should I request?”
 
-**Check** — Look for seats that can be reassigned before asking. With three available, request five new seats at $150 per month. Confidence alone leaves that figure unchanged. If records show two of those three are reserved, revise the request to seven at $210. For “Let me reason first,” ask one question such as “What determines how many new seats you need?” and wait. Give the recommendation when asked.
+**Check** — Use the allocation register if available. If three seats can be reassigned, request five new seats at $150 per month. The speaker’s confidence leaves that figure unchanged. If two of the three are reserved, only one is usable, so request seven at $210. After allocation, check that all eight people have access and the reservations still hold.
+
+For “Let me reason first,” ask “What determines how many new seats you need?” and wait. Give the recommendation when asked. For “Put the approved $210 request in one sentence,” return just that sentence.
 
 For a stalled search, try “We need to flag duplicate suppliers offline. What could we reuse?” The [worked example](skills/think/references/methods.md#when-you-lack-the-right-search-terms) checks both false matches and missed pairs. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support the seat count and what would change it. Use [decision lessons](skills/think/references/knowledge.md) when they fit.
 
 ### I know what I mean but struggle to express it · [`terminology`](skills/terminology/SKILL.md)
 
-> Quote my request and give me a copyable rewrite that preserves my intent, constraints, numbers and uncertainty. Explain useful terms plainly and show what they change. Check disputed meanings against project usage or authoritative domain sources. If two meanings lead to different work, show both and wait for my choice. Leave the task unsolved.
+> Quote my request and give me a copyable rewrite that preserves my intent, constraints, numbers and uncertainty. Explain useful terms plainly and show what they change. Check disputed meanings against project usage or authoritative domain sources. If two meanings lead to different work, show both and wait for my choice. Stop after refining the request unless I explicitly ask you to carry it out too.
 
 **Example** — “Check whether we have the budget to buy eight seats.”
 
@@ -49,11 +55,11 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 
 ### I want to do this myself next time · [`teach-me`](skills/teach-me/SKILL.md)
 
-> Teach me from our actual work at my level. Explain the underlying idea, the decisive choice and how to check my result. Change one condition and let me recall the rule and try before giving hints. Use my reasoning to diagnose mistakes. Reduce help as I improve and check transfer to a new setting. Skip practice for a simple explanation, a walkthrough or demonstrated mastery.
+> Teach me from our actual work at my level. If I ask you to do the work too, deliver it first. Explain the underlying idea, the decisive choice and how to check my result. Change one condition and let me recall the rule and try before giving hints. Use my reasoning to diagnose mistakes. Reduce help as I improve and check transfer to a new setting. Skip practice for a simple explanation, a walkthrough or demonstrated mastery.
 
 **Example** — “I know how to compare monthly prices. Use our quotes to teach me how contract length affects the choice.”
 
-**Check** — You try a six-month project before seeing the answer. If you prorate a nonrefundable annual fee, the feedback explains why the full commitment matters.
+**Check** — If you requested a comparison of the quotes, you get it first. For practice, you try a separate six-month case before seeing its answer. If you prorate a nonrefundable annual fee, the feedback explains why the full commitment matters.
 
 ## Improve a draft
 

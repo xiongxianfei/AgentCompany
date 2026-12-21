@@ -44,6 +44,12 @@ sooner. Compare time to accepted work, errors and effort on comparable jobs.
 **Boundary.** A faster first response has value in its own right when
 the goal is to acknowledge a request promptly. Check which promise was made.
 
+**When would an upgrade help?** Suppose it moves submission from 14:00
+to 10:00. With one review each day at noon, the work reaches review a
+day earlier. With one review at 16:00, both submissions make the same
+review. Compare actual review times for similar jobs to see whether
+the earlier submission made a difference.
+
 ## Can the metric reverse the ranking?
 
 **Principle.** Ask what could make the measured quantity rise while the

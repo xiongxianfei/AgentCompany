@@ -69,10 +69,11 @@ class Catalog(unittest.TestCase):
             self.assertTrue(instructions.strip())
 
     def test_local_references(self):
-        for path in [ROOT / "README.md", ROOT / "PROMPTS.md", *SKILLS.rglob("*.md"),
+        guides = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "benchmarks/EVALUATION.md"]
+        for path in [*guides, ROOT / "PROMPTS.md", *SKILLS.rglob("*.md"),
                      *(ROOT / "lab").rglob("*.md")]:
             text = path.read_text(encoding="utf8")
-            if path == ROOT / "README.md" and not (ROOT / "discovery").exists():
+            if path in guides and (ROOT / "dev.py").is_file() and not (ROOT / "discovery").exists():
                 text = text.partition("\n## Source checkout\n")[0]
             for invocation in re.findall(r"(?:^|`)\$([a-z][a-z0-9-]*)", text, re.M):
                 self.assertIn(invocation, NAMES | LAB, path)

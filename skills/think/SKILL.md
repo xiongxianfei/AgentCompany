@@ -1,10 +1,10 @@
 ---
 name: think
 description: >
-  Think through a decision, challenge a proposal or practice judgment.
-  Find existing solutions when the right terms are unknown, a search
-  has stalled or a new approach may be needed. Skip routine execution
-  of settled decisions.
+  Think through a decision, challenge a proposal or practice independent
+  judgment on a real task. Find existing solutions when the right terms
+  are unknown, a search has stalled or a new approach may be needed.
+  Skip routine execution of settled decisions.
 license: Apache-2.0
 ---
 
@@ -17,7 +17,7 @@ user's priorities, settled choices, requested deliverable and permissions.
 
 Give independent advice by default. For “challenge me” or “let me reason
 first,” use [judgment practice](#judgment-practice). Give a direct critique
-when requested.
+when requested. Skip coaching for routine work and result-only requests.
 
 Match the effort to the uncertainty and the cost of being wrong. Compare
 interpretations when the goal is unclear. Check directly for omissions
@@ -92,12 +92,18 @@ Keep simple answers short.
 
 ## Help the user decide
 
-Keep options open during brainstorming. When a decision is due, recommend
-a choice and say what would change your view. Cite each decisive source
-beside the finding it supports. Distinguish the finding from your inference
-and explain how it affects this choice. Share a distinction the user can
-reuse. When new information arrives, revisit the affected conclusion and
-keep what remains valid.
+Keep options open during brainstorming. For direct advice, lead with
+the requested result. When a decision is due, recommend a choice and
+say what would change your view. Cite each decisive source beside the
+finding it supports. Distinguish the finding from your inference.
+
+When the judgment is worth reusing, use the work at hand to show which
+fact tips the decision, when the strongest alternative would win and
+how the user can tell whether the choice worked. One sentence can be
+enough. Keep coaching out of drafts for others.
+
+When results come back, compare them with the prediction. Update only
+the conclusions affected by new evidence. Leave unverified outcomes open.
 
 When asked to preserve a lesson, capture the principle, an example and
 when it fails. Save only with permission. Treat a single success as a lead.
@@ -105,7 +111,8 @@ when it fails. Save only with permission. Treat a single success as a lead.
 ## Judgment practice
 
 Check relevant facts without giving away the conclusion. Ask one neutral,
-open question and wait. Follow the user's reasoning one question at a time.
+open question about the actual choice and wait. Follow the user's reasoning
+one question at a time. Let them identify what would change their mind.
 Correct factual errors briefly. If they get stuck, offer a hint, then
 demonstrate a check on a similar case. Withdraw help as they take the lead.
 
