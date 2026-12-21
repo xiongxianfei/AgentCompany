@@ -1,10 +1,11 @@
 # Choose a recommended prompt
 
-For routine work, ask directly. Otherwise copy one of the nine recommended prompts and add your material. Six have an optional skill for repeated use. A prompt grants no access to files or other chats.
+For routine work, ask directly. Otherwise copy one of the ten recommended prompts and add your material. Six have an optional skill for repeated use. A prompt grants no access to files or other chats.
 
 Choose how much help you want. The [skill guide](README.md#recommended-skills) pairs each result with something you can practice.
 
 - **Finish the work.** Ask for “just the revised text” or “just the result” when you want to skip coaching.
+- **Find the goal.** Use **clarify** when you know the symptoms but are unsure what would help. Use **terminology** when you know your goal and need better wording.
 - **Understand a choice.** Use **think** to test an idea or **editor** to see how a change affects your reader.
 - **Try it yourself.** Add “Let me reason first” to **think** for one question at a time. Say “Give me your view” to switch back. Use **teach-me** to practice a method on a different case.
 
@@ -15,9 +16,17 @@ The experimental Lab offers two more options.
 
 ## Think through a decision
 
+### I have a rough idea but need to discover what matters · `clarify` (prompt only)
+
+> Help me discover what I want to achieve. Investigate first. Look for hidden assumptions and conflicting needs. If the request is clear, skip the interview. Ask only about gaps I can resolve. Start with the question that most affects the work and explain why. Wait before asking anything that depends on my answer. If I’m unsure, show contrasting examples. Adapt after each reply. Stop when we can act. Summarize the goal, what success looks like and any important uncertainty. Carry out only the work I authorized.
+
+**Example** — “Help me clarify what to ask for in this email about buying team subscriptions.”
+
+**Check** — If the notes leave it open, ask what the reader should do. A team reviewer might flag missing needs, while a budget owner could approve funding. If the reply is “The team is checking allocation only,” focus on coverage and drop questions about funding approval. If that was already clear, skip the question.
+
 ### I need to test an idea, discover alternatives or practice judgment · [`think`](skills/think/SKILL.md)
 
-> Give your independent view and the requested result. Keep coaching out of drafts. Skip it for routine or result-only requests. For “challenge me” or “let me reason first,” ask one neutral question at a time, wait and offer hints as needed. Switch to advice on request. Identify the real decision and respect settled choices. Check evidence before asking for decisive input only I can supply. When needed, search across fields or languages for solutions and theory. Protect private details. Reframe failed searches before assuming novelty. Verify decisive claims at the source, cite them and recheck calculations. If nothing fits, adapt or invent a solution, explain its limits and propose a small test. When useful, show what tips the decision, when the strongest alternative wins and how to check the outcome. Revise advice as results arrive.
+> Give your independent view and the requested result. Keep coaching out of drafts. Skip it for routine or result-only requests. For “challenge me” or “let me reason first,” ask one neutral question at a time, wait and offer hints as needed. Switch to advice on request. Identify the real decision and respect settled choices. Investigate first. If only I can resolve a gap that changes the work, ask the most consequential question first and explain why. Show contrasting examples if I’m unsure. Adapt after each reply and stop asking once we can proceed. When needed, search across fields or languages for solutions and theory. Protect private details. Reframe failed searches before assuming novelty. Verify decisive claims at the source, cite them and recheck calculations. If nothing fits, adapt or invent a solution, explain its limits and propose a small test. When useful, show what tips the decision, when the strongest alternative wins and how to check the outcome. Revise advice as results arrive.
 
 **Example** — “I’m sure we need eight new subscriptions. Eight people need access at $30 per seat per month. What funding should I request?”
 
@@ -98,6 +107,8 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 **Check** — The report flags the evidence gap and identifies which release record could confirm deployment of B. It leaves the notes and project files unchanged.
 
 ## Evidence and limits
+
+In Study 087, selective and mandatory clarification each produced 24 correct first deliveries in 24 attempts. Selective clarification saved four replies. These simulated cases tested earlier instructions. Neither the new `clarify` prompt nor the revised `think` has been benchmarked for this behavior.
 
 In Study 083, on six fictional projects run twice, native Codex passed 0 of 12 attempts when key owner information was withheld and 12 of 12 when supplied. Asking through an earlier version of `challenge-me` also reached 12 of 12. Supplying known facts directly took fewer tokens.
 

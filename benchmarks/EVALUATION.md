@@ -22,6 +22,8 @@ Define what the user must be able to do at the end. For an order, that may mean 
 
 Use matched cases where the decisive fact is supplied, discoverable in permitted records, known only to the user or unavailable. Include a case where the same choice works across plausible answers. For a user-held fact, prepare two plausible replies that change the decision. Freeze the replies, when to reveal them and the turn limit. Answer equivalent requests identically. A suggestion to ask someone later gets no reply. Never volunteer a correction to one method alone.
 
+For an unclear goal, include a reply that changes the task. Check whether the assistant drops questions that no longer matter and uses the new goal in the result. If the user is unsure, check whether contrasting examples help reveal a preference without assuming one. Repeat with the goal already clear to catch needless interviews.
+
 Report three outcomes separately at the first response and after follow-up.
 
 | Outcome | What to measure |

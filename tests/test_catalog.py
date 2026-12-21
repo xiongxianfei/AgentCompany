@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 NAMES = {"terminology", "think", "task-writer", "teach-me", "wrap-up", "editor"}
 LAB = {"capture", "expand-my-horizons"}
-PROMPT_ONLY = {"step-back", "handoff", "unslop"}
+PROMPT_ONLY = {"clarify", "step-back", "handoff", "unslop"}
 
 
 class Catalog(unittest.TestCase):
