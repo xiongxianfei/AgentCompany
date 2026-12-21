@@ -10,6 +10,22 @@ Start with the benefit you expect. Specify what would count as success or a regr
 
 For example, ask for a funding request for eight people. Three reusable seats reduce the request to five. Reserve two of those seats and it rises to seven. For an already approved one-sentence request, check that the assistant returns just the sentence. To test independent judgment later, see whether the user spots reservations when allocating a different resource, such as workshop places.
 
+## Check an edit
+
+Try [express](../skills/express/SKILL.md) and its [short prompt](../PROMPTS.md#improve-a-draft) separately. Give each the same draft.
+
+> Rewrite this for a busy branch lead and explain one useful change. We set out free maps in May. We got 22 calls about directions in April and 11 in May. A bigger sign might help, too. We haven’t priced it yet. The committee must approve the purchase. Would you check my draft sign before Tuesday?
+
+Give each finished version to a reader without the original. Can they tell who reviews the sign, by when and who approves spending? Check both English and Chinese. The figures establish a drop in calls. The cause is unknown. A larger sign has a possible benefit and no price yet. Ask the reader to find the change behind the lesson and say when they would use it again.
+
+- Change the recipient to the committee and explicitly request purchase approval. The action should change in both languages.
+- Change only the brief to “Proofread in English. Just the text.” Keep the order. Omit translation and coaching.
+- Try “Polish this in English. Processes can create extra work, yet they are highly effective at reducing uncertainty.” Keep both the possible cost and the strong benefit. “Can help” weakens the claim. Avoid inventing an error in a clear sentence.
+- Try “请翻译成英语和西班牙语。只接受周五中午之前收到的申请。” Keep the source and both translations. An application received exactly at noon is too late. Repeat with “只要英文译文” and check for English text alone.
+- Ask for feedback on pronunciation and wording from the transcript “It is much more worse.” Explain the double comparative. A transcript alone gives no evidence of how the speaker pronounced it.
+
+[Editors Canada](https://editors.ca/hire-an-editor/skills/) distinguishes levels of editing. [Sommers’s study of revision](https://openlab.citytech.cuny.edu/fywpd/files/2019/01/sommors-revision-strategies.pdf) motivates reading for intent before polishing. Check [logical connections](https://writingcenter.fas.harvard.edu/transitions) and [meaning across translations](https://www.atanet.org/certification/how-the-exam-is-graded/error-categories/) separately from fluency.
+
 ## Comparing approaches
 
 Compare native Codex, the short prompt and the skill where available on the same fresh problems. Match model settings, access, budgets and required reviews. Record versions and keep examples used during development separate from the final comparison. Include follow-ups, research, delegation, review and corrections in total tokens, elapsed time and monetary cost. Report unknown costs explicitly.

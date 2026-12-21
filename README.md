@@ -20,7 +20,7 @@ Start with ordinary chat for routine work. For a recurring need, [choose a promp
 | [terminology](skills/terminology/SKILL.md) | A clearer request with useful terms explained | Notice when two meanings lead to different work |
 | [task-writer](skills/task-writer/SKILL.md) | A reviewable brief, saved on approval, with results appended later | Define what success looks like before choosing a method |
 | [teach-me](skills/teach-me/SKILL.md) | A walkthrough or feedback on an attempt | Apply the method to a new problem without hints |
-| [editor](skills/editor/SKILL.md) | A draft ready for its reader | Recognize how a change in wording affects the reader’s next action |
+| [express](skills/express/SKILL.md) | A proofread draft, substantial rewrite, translation or feedback on your writing or speech | See how an edit changes what a reader understands and when to use it again |
 | [wrap-up](skills/wrap-up/SKILL.md) | A read-only account of verified work, open questions and the next step | Distinguish evidence of progress from evidence of completion |
 
 All ten [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — `clarify`, `step-back`, `handoff` and `unslop`. See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
@@ -34,6 +34,10 @@ Try `$think We need to match supplier records offline. What can we reuse?` If th
 Use [decision lessons](skills/think/references/knowledge.md), [research choices](skills/think/references/research.md) and [worked methods](skills/think/references/methods.md) only when helpful. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support a recommendation and what could change it. Existing notes can be enough.
 
 Add “Let me reason first” or “Challenge me” to practice. It asks one question at a time, offers hints if needed and steps back as you take the lead. Say “Give me your view” at any point for a recommendation.
+
+Try `$express Rewrite this email for a busy colleague. Explain one change.` A request buried in the last paragraph can move to the opening. “Please review” asks the reader to examine the proposal. “Please approve” gives them a different job. Ask for proofreading to keep the structure.
+
+By default you get a polished original, a translation and brief learning notes drawn from your words. An English draft with English instructions gives you English and Chinese. Ask for “just the revised English text” for a single copyable version without notes.
 
 Try `$task-writer Turn our discussion into a task for review.` Approval saves the task by default when writing is permitted. Execution needs authorization, which you can give in the same message. The [task file](skills/task-writer/assets/task-brief.md) keeps the approved description intact. Append evidence and corrections under Results. For changed scope or acceptance criteria, approve a new task referencing the original.
 
@@ -55,7 +59,7 @@ Explore one unfamiliar concept in a short article connected to your interests. Y
 2. Start a fresh session and select the skill by name, for example `$think` or `$expand-my-horizons`. Installed skills can also be selected automatically.
 3. For continuing projects, merge [the portable instructions](native/AGENTS.md) into your project rules without weakening local restrictions. They request outcome checks and preserve decisions and review boundaries. Instructions guide behavior and cannot guarantee compliance.
 
-**Upgrading** — `think` now includes Search and Innovation. Replace saved calls to `search-and-innovation`, `thought-partner`, `think-with-me` and `challenge-me` with `$think`. Move unmodified copies you intend to replace or retire to a backup outside both skill directories. Record their original locations. Keep personal variants in place. Check that a fresh session lists each selected skill once. To roll back, set the new copies aside, restore the originals and check again.
+**Upgrading** — Replace saved calls to `editor` with `$express`. `think` now includes Search and Innovation. Replace calls to `search-and-innovation`, `thought-partner`, `think-with-me` and `challenge-me` with `$think`. Move unmodified copies you intend to replace or retire to a backup outside both skill directories. Record their original locations. Keep personal variants in place. Check that a fresh session lists each selected skill once. To roll back, set the new copies aside, restore the originals and check again.
 
 ## Maintenance and reporting
 
