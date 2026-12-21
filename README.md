@@ -1,23 +1,31 @@
 # AgentCompany
 
-AgentCompany helps people aim for expert-quality work on the first attempt and build judgment they can use again.
+**Better results today. Better judgment tomorrow. A better life along the way.**
 
-Start with ordinary chat for routine work. For a recurring need, [choose a recommended prompt](PROMPTS.md) or use its linked skill. To try a new idea, visit the [experimental Lab](#experimental-lab).
+AgentCompany is a collection of short prompts and optional Codex skills. We draw on expert practice, research and real work to help you solve the right problem and learn from the choices that matter.
+
+Three principles guide what we build.
+
+- **Better results.** Start with what the recipient needs to do. Check whether the work lets them do it.
+- **Personal growth.** When a choice is worth learning, show what tipped the decision and when another option would work better.
+- **Better life.** Protect your time and attention. You decide when to practice, when to ask for just the result and what to do with the time you save.
+
+Start with ordinary chat for routine work. For a recurring need, [choose a prompt](PROMPTS.md) or use its linked skill. To try a new idea, visit the [experimental Lab](#experimental-lab).
 
 ## Recommended skills
 
-| What you want to do | Optional Codex skill |
-|---|---|
-| Examine a decision, find existing solutions, develop alternatives or practice judgment | [think](skills/think/SKILL.md) · Slow Thinking |
-| Express a request precisely and understand key terms | [terminology](skills/terminology/SKILL.md) |
-| Agree on work, save the approved task and record results | [task-writer](skills/task-writer/SKILL.md) |
-| Learn a method you can use independently | [teach-me](skills/teach-me/SKILL.md) |
-| Improve a draft and learn from the edits | [editor](skills/editor/SKILL.md) |
-| Capture decisions, open issues and the next action | [wrap-up](skills/wrap-up/SKILL.md) |
+| Skill | What you get now | What you can practice |
+|---|---|---|
+| [think](skills/think/SKILL.md) | A decision grounded in evidence and realistic alternatives | Spot the fact that would change your mind |
+| [terminology](skills/terminology/SKILL.md) | A clearer request with useful terms explained | Notice when two meanings lead to different work |
+| [task-writer](skills/task-writer/SKILL.md) | A reviewable brief, saved on approval, with results appended later | Define what success looks like before choosing a method |
+| [teach-me](skills/teach-me/SKILL.md) | A walkthrough or feedback on an attempt | Apply the method to a new problem without hints |
+| [editor](skills/editor/SKILL.md) | A draft ready for its reader | Recognize how a change in wording affects the reader’s next action |
+| [wrap-up](skills/wrap-up/SKILL.md) | A read-only account of verified work, open questions and the next step | Distinguish evidence of progress from evidence of completion |
 
 All nine [recommended prompts](PROMPTS.md) work without installation. Three are prompt only — `step-back`, `handoff` and `unslop`. Recommendations describe when each tool is useful. See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
 
-Try `$think Eight people need access. Should we buy eight subscriptions?` It checks whether existing seats can be reassigned, what evidence supports the count and what would change the recommendation. A single decisive check may be enough.
+Try `$think Eight people need access. Should we buy eight subscriptions?` If three existing seats can be reassigned, request five new ones. If two of those three are reserved, request seven. After allocation, check that everyone has access and the reservations still hold. Ask for just the result to skip coaching.
 
 Try `$think We need to match supplier records offline. What can we reuse?` If the project already settles the question, it answers directly. Otherwise it looks for suitable methods, checks their limits and suggests a small test for any new idea.
 
@@ -33,11 +41,11 @@ The Lab preserves ideas you can try, the reasoning behind them and what happened
 
 **[Capture](lab/capture/README.md)** · [Short prompt](lab/capture/README.md#try-it) · [Installable skill](lab/capture/SKILL.md)
 
-Turn an example from another project or a change in results into a lesson to try again. Start with `$capture What changed between these two attempts?` Review the lesson in chat, ask to save it locally or request a sanitized issue draft. Neither version has been benchmarked.
+Turn an example or a change in results into a lesson you can test. Practice separating what changed from what caused the improvement. Try `$capture What changed between these two attempts?` Review the lesson in chat, ask to save it locally or request a sanitized issue draft. Neither version has been benchmarked.
 
 **[Expand My Horizons](lab/expand-my-horizons/README.md)** · [Short prompt](lab/expand-my-horizons/README.md#try-it) · [Installable skill](lab/expand-my-horizons/SKILL.md)
 
-Discover a concept connected to your work in a short article. The skill adapts to feedback you provide. It produces one article per request. Daily delivery needs a separate schedule. Learning gains are unverified.
+Explore one unfamiliar concept in a short article connected to your interests. You can try applying it in another setting or just read. The skill adapts to feedback you provide. Daily delivery needs a separate schedule. Learning gains are unverified.
 
 ## Optional Codex setup
 
@@ -53,7 +61,7 @@ The maintainer, [xiongxianfei](https://github.com/xiongxianfei), reviews changes
 
 ## Contributing
 
-For a Lab idea, include a short prompt and an installable skill. Explain the problem and record benefits, failures, costs and an open question. Provide a small fictional example, the expected result and a case where the change should have no effect. Keep personal records private. Run `python -B -m unittest discover -s tests` with Python 3.11 or later. The offline checks cover structure, references and instructions. They do not run a model or reproduce the historical comparisons.
+Start with a problem you encountered, an expert practice or a result worth repeating. The [contribution guide](CONTRIBUTING.md) shows how to turn it into a small, safe example. The [evaluation guide](benchmarks/EVALUATION.md) explains how to check delivery, independent learning and the effort a user spends.
 
 ## Licensing
 
