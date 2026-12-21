@@ -26,6 +26,18 @@ Give each finished version to a reader without the original. Can they tell who r
 
 [Editors Canada](https://editors.ca/hire-an-editor/skills/) distinguishes levels of editing. [Sommers’s study of revision](https://openlab.citytech.cuny.edu/fywpd/files/2019/01/sommors-revision-strategies.pdf) motivates reading for intent before polishing. Check [logical connections](https://writingcenter.fas.harvard.edu/transitions) and [meaning across translations](https://www.atanet.org/certification/how-the-exam-is-graded/error-categories/) separately from fluency.
 
+### Check a learning note
+
+Only evaluate teaching when the brief calls for it. Keep the edit and the lesson separate. Hide the method and check three things independently.
+
+1. **Is the advice sound?** Distinguish a language rule from a stylistic choice. Check the reason and any limits on the claim. On English edits, check that the term explains the example. For `make a mistake`, *collocation* names a conventional word pairing. A similar spelling alone is insufficient evidence of a shared root.
+2. **Did the edit do that?** Locate each claimed change in both texts. A deadline can move ahead of the background while remaining in the first paragraph. Check order as well as location. Give credit for a justified choice to preserve wording.
+3. **Could someone reuse it?** Try a different example and a nearby case where the choice should change. Does the note tell the reader when and how to act, or must they infer it? Count a useful contrast even without a second example.
+
+Try the same draft with two edits. In “The labels are ready. Can you review them by 10?”, put a paragraph break before the question. Then try “Can you review the labels by 10? They’re ready.” Only the second version moves the request ahead of the update. A writer can reuse the choice if they know to name the item when the request must stand alone. Check that a review completed at 10 still meets the deadline in both languages.
+
+Record full, partial or missing support for each judgment and show the evidence for disagreements. Keep actual learning unmeasured until a person applies the idea independently. A short note can be sufficient.
+
 ## Comparing approaches
 
 Compare native Codex, the short prompt and the skill where available on the same fresh problems. Match model settings, access, budgets and required reviews. Record versions and keep examples used during development separate from the final comparison. Include follow-ups, research, delegation, review and corrections in total tokens, elapsed time and monetary cost. Report unknown costs explicitly.
