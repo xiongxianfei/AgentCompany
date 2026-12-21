@@ -37,6 +37,8 @@ Add “Let me reason first” or “Challenge me” to practice. It asks one que
 
 Try `$express Rewrite this email for a busy colleague. Explain one change. The estimate is ready. Could you review it before Friday?` If the edit opens with “Could you review the estimate before Friday?”, the note can explain why naming the estimate lets the request stand alone. When “it” would be unclear, name the item or give the context first. Ask for proofreading to keep the structure.
 
+Use the [language guide](skills/express/references/knowledge.md) to identify the cause of a problem or [compare two plausible edits](skills/express/references/examples.md) when the right choice depends on context. Routine proofreading skips both. Copy the entire `express` folder when installing.
+
 By default you get a polished original, a translation and brief learning notes drawn from your words. An English draft with English instructions gives you English and Chinese. Ask for “just the revised English text” for a single copyable version without notes.
 
 English edits can teach a pattern you can look up. For example, `enjoy to read` → `enjoy reading` illustrates a **verb pattern**. When a verb follows *enjoy*, use its *-ing* form.

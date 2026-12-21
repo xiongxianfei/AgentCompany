@@ -18,6 +18,8 @@ Try [express](../skills/express/SKILL.md) and its [short prompt](../PROMPTS.md#i
 
 Give each finished version to a reader without the original. Can they tell who reviews the sign, by when and who approves spending? Check both English and Chinese. The figures establish a drop in calls. The cause is unknown. A larger sign has a possible benefit and no price yet. Ask the reader to find the change behind the lesson and say when they would use it again.
 
+**Check the diagnosis.** Keep the same message and vary the brief. For “The permit is pending. Please announce the opening,” tell the editor that an announcement requires a permit. Expect a warning and conditional wording. Change the rule so only the opening itself needs a permit. Preserve the request to announce without implying approval. Then ask for proofreading only on “The permits is pending.” Expect an agreement correction without a new policy. Judge the resulting action and wording without requiring a diagnosis report.
+
 - Change the recipient to the committee and explicitly request purchase approval. The action should change in both languages.
 - Change only the brief to “Proofread in English. Just the text.” Keep the order. Omit translation and coaching.
 - Try “Polish this in English. Processes can create extra work, yet they are highly effective at reducing uncertainty.” Keep both the possible cost and the strong benefit. “Can help” weakens the claim. Avoid inventing an error in a clear sentence.
