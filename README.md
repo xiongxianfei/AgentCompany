@@ -35,9 +35,11 @@ Use [decision lessons](skills/think/references/knowledge.md), [research choices]
 
 Add “Let me reason first” or “Challenge me” to practice. It asks one question at a time, offers hints if needed and steps back as you take the lead. Say “Give me your view” at any point for a recommendation.
 
-Try `$express Rewrite this email for a busy colleague. Explain one change.` A request buried in the last paragraph can move to the opening. “Please review” asks the reader to examine the proposal. “Please approve” gives them a different job. Ask for proofreading to keep the structure.
+Try `$express Rewrite this email for a busy colleague. Explain one change. The estimate is ready. Could you review it before Friday?` If the edit opens with “Could you review the estimate before Friday?”, the note can explain why naming the estimate lets the request stand alone. When “it” would be unclear, name the item or give the context first. Ask for proofreading to keep the structure.
 
 By default you get a polished original, a translation and brief learning notes drawn from your words. An English draft with English instructions gives you English and Chinese. Ask for “just the revised English text” for a single copyable version without notes.
+
+English edits can teach a pattern you can look up. For example, `enjoy to read` → `enjoy reading` illustrates a **verb pattern**. When a verb follows *enjoy*, use its *-ing* form.
 
 Try `$task-writer Turn our discussion into a task for review.` Approval saves the task by default when writing is permitted. Execution needs authorization, which you can give in the same message. The [task file](skills/task-writer/assets/task-brief.md) keeps the approved description intact. Append evidence and corrections under Results. For changed scope or acceptance criteria, approve a new task referencing the original.
 

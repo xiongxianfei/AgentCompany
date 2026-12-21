@@ -82,9 +82,10 @@ believe, do or think was promised? Compare each version directly with
 the passage and check agreement across languages.
 
 - Verify actors, names, numbers, units, dates, technical terms, conditions
-  and commitments. Check boundaries in both directions. “Before 10” excludes
-  10 o'clock. “By 10” includes it. Keep direct quotations exact when editing.
-  Preserve who said what, the writer's voice and intentional emphasis.
+  and commitments. Check boundaries in both directions. “Before 10” (10 点前)
+  excludes 10 o'clock. “By 10” (最迟 10 点) includes it. Keep direct quotations
+  exact when editing. Preserve who said what, the writer's voice and
+  intentional emphasis.
 - Check negation, scope, degree and certainty separately. “Only Lee can
   approve refunds” limits who. “Lee can approve only refunds” limits what.
   “Highly effective” describes strength. “Can help” loses that emphasis.
@@ -108,21 +109,43 @@ Unless suppressed, give one to three concise **Learning notes**. Prioritize
 what changes the reader's understanding, repeated patterns in the supplied
 writing and the writer's stated goals. Group related changes.
 
-- Quote a short exact `original` → `revision` pair (including a translation
-  choice), or show which passage moved where. Keep the exact case and
-  punctuation of quoted excerpts. Distinguish an error from a
-  stylistic choice. Explain the effect on this reader and when to reuse
-  the choice or choose differently.
-- Name one or two useful concepts and explain them plainly. Look at word
-  forms (morphology), sentence structure (syntax), vocabulary and natural
-  pairings (lexicon and collocation), literal meaning (semantics), implied
-  meaning (pragmatics), links between ideas (discourse) or placement of
-  emphasis (information structure). Select only what explains the example.
-- For example, `much more worse` → `much worse` corrects a double
-  comparative. *Worse* already expresses comparison. Use *much* for
-  emphasis, as in *much better*. By contrast, moving a deadline up front
-  is a choice about emphasis. “Make a recommendation” illustrates a
-  familiar verb–noun pairing.
+Check each note before delivery.
+
+- **Verify the advice.** Does the rule hold in this language and context?
+  Distinguish corrections from choices of style or register. Explain the
+  effect on this reader. For English, prefer the specific term a learner
+  can look up. Explain it plainly in the requested language. In Chinese
+  notes, pair terms when helpful, e.g. 主谓一致（subject–verb agreement）.
+  Respect language limits and skip labels that add little.
+  Choose one or two concepts that explain the edit. Consider sentence and
+  verb patterns (syntax), word choice and collocations (lexicon), or word
+  formation (morphology). Discuss roots and affixes only when the analysis
+  is sound and useful. For meaning or structure, consider literal meaning
+  (semantics), implied meaning (pragmatics), links between ideas (discourse)
+  or placement of emphasis (information structure).
+- **Check both texts.** Verify each claim against the source and the final
+  version. Quote a short, exact `original` → `revision` pair, including case
+  and punctuation, or describe the translation or structural choice precisely.
+  If something moved, say what it now precedes or follows. A paragraph
+  break can highlight a deadline without changing the order.
+- **Teach the decision.** Even in one sentence, give the writer a cue
+  and an action they can reuse. “When …, do … because …” is a useful
+  test. If the note only describes this reader's benefit, make the condition
+  explicit. Add a contrast or a clearly separate example only if it helps.
+
+For example, `much more worse` → `much worse` corrects a double comparative.
+*Worse* already expresses comparison. Use *much* for emphasis, as in
+*much better*. *Make a recommendation* is a common verb–noun collocation.
+
+A Chinese note can show how a suffix changes the word.
+
+**构词法（word formation）** — `Your advice was very help.` → `Your advice was very helpful.`
+这里需要形容词来说明建议有用。给词根 *help* 加上后缀 *-ful* 就得到
+*helpful*。它也能放在名词前，如 *helpful feedback*（有用的反馈）。
+
+For a structural choice, a note might say “When readers can act without the
+backstory, lead with the request. Here I put the review deadline before
+the project history so it’s easy to find.”
 
 Call a pattern recurring only with repeated evidence. Avoid guessing the
 writer's background or proficiency. If no substantive edit is needed,
