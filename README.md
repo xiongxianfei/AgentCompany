@@ -16,14 +16,16 @@ Start with ordinary chat for routine work. For a recurring need, [choose a promp
 
 | Skill | What you get now | What you can practice |
 |---|---|---|
-| [think](skills/think/SKILL.md) | A decision grounded in evidence and realistic alternatives | Spot the fact that would change your mind |
+| [think](skills/think/SKILL.md) | A clearer goal or a decision grounded in evidence and realistic alternatives | Spot the fact that would change your mind |
 | [terminology](skills/terminology/SKILL.md) | A clearer request with useful terms explained | Notice when two meanings lead to different work |
 | [task-writer](skills/task-writer/SKILL.md) | A reviewable brief, saved on approval, with results appended later | Define what success looks like before choosing a method |
 | [teach-me](skills/teach-me/SKILL.md) | A walkthrough or feedback on an attempt | Apply the method to a new problem without hints |
 | [editor](skills/editor/SKILL.md) | A draft ready for its reader | Recognize how a change in wording affects the reader’s next action |
 | [wrap-up](skills/wrap-up/SKILL.md) | A read-only account of verified work, open questions and the next step | Distinguish evidence of progress from evidence of completion |
 
-All nine [recommended prompts](PROMPTS.md) work without installation. Three are prompt only — `step-back`, `handoff` and `unslop`. Recommendations describe when each tool is useful. See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
+All ten [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — `clarify`, `step-back`, `handoff` and `unslop`. See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
+
+If you have a rough idea, try `$think Help me clarify what this budget email should achieve.` Or copy **clarify** from the [catalog](PROMPTS.md). If the reader’s role is unclear, the assistant can help distinguish internal review from a funding decision. If the request is already clear, it goes straight to the work.
 
 Try `$think Eight people need access. Should we buy eight subscriptions?` If three existing seats can be reassigned, request five new ones. If two of those three are reserved, request seven. After allocation, check that everyone has access and the reservations still hold. Ask for just the result to skip coaching.
 

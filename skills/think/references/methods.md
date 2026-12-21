@@ -3,6 +3,26 @@
 Choose the part that helps. The examples are fictional. Their numbers
 illustrate how to test a proposal.
 
+## When the goal changes
+
+A team asks for a dashboard because customers keep calling about late
+orders. The records already show which orders are late.
+
+1. **Find the missing decision.** Ask “What should someone do differently
+   after seeing this information?” The answer determines whether a
+   dashboard would help. Leave chart types and refresh rates for later.
+2. **Make the difference concrete.** If the team is unsure, contrast a
+   dispatcher rerouting a shipment with a support agent warning a customer
+   before they call. Leave room for another goal.
+3. **Follow the answer.** The team says “We want customers to hear from us
+   first. Support already has a daily call list.” Drop the dashboard
+   questions. Suggest checking a sample of late orders against the list
+   and comparing first contact times. The immediate goal is clear even
+   though the cause of missed calls is still unknown.
+
+If the user only asks to rename a column on the approved dashboard,
+make the authorized edit directly.
+
 ## When someone strongly favors an answer
 
 **Separate the goal from the prediction.** A team wants a faster scanner

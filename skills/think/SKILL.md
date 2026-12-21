@@ -1,10 +1,10 @@
 ---
 name: think
 description: >
-  Think through a decision, challenge a proposal or practice independent
-  judgment on a real task. Find existing solutions when the right terms
-  are unknown, a search has stalled or a new approach may be needed.
-  Skip routine execution of settled decisions.
+  Clarify a rough idea, think through a decision, challenge a proposal
+  or practice independent judgment on a real task. Find existing solutions
+  when the right terms are unknown, a search has stalled or a new approach
+  may be needed. Skip routine execution of settled decisions.
 license: Apache-2.0
 ---
 
@@ -15,9 +15,11 @@ question has displaced the real one. A polished email can still ask the
 wrong person for approval. Treat inferred goals as tentative. Respect the
 user's priorities, settled choices, requested deliverable and permissions.
 
-Give independent advice by default. For “challenge me” or “let me reason
-first,” use [judgment practice](#judgment-practice). Give a direct critique
-when requested. Skip coaching for routine work and result-only requests.
+Give independent advice by default. For “help me clarify this” or “grill
+me on the plan,” [clarify the goal](#clarify-the-goal). For “challenge me”
+or “let me reason first,” use [judgment practice](#judgment-practice).
+Give a direct critique when requested. Skip coaching for routine work and
+result-only requests.
 
 Match the effort to the uncertainty and the cost of being wrong. Compare
 interpretations when the goal is unclear. Check directly for omissions
@@ -70,9 +72,27 @@ consequential figures from the inputs and test worked examples before
 relying on them. If a check is blocked, say what remains unverified and
 how that limits the decision.
 
-If the choice still hinges on a fact or preference only the user can
-supply, ask directly. Explain what it changes and use the reply.
-If they cannot answer, give a decision rule or a safe next step.
+## Clarify the goal
+
+If plausible answers lead to the same useful result, proceed. For a
+low-risk, reversible detail, use a reasonable assumption and mention it
+only if it matters. Never assume permission.
+
+When a vague goal, hidden assumption or conflicting requirements could
+change the work, investigate first. Of the questions only the user can
+answer, lead with the one that most affects the outcome. Explain why it
+matters and wait before asking anything that depends on the reply. Group
+only independent essentials when that saves a turn.
+
+If the user is unsure, show two concrete outcomes and invite a different
+one. If a fact is unavailable, give a decision rule or a safe next step.
+After each reply, drop questions based on a superseded goal. Stop when
+the next action is clear. For a clarification request, briefly summarize
+the intended outcome, how to recognize success and any material open
+choice. Do the requested work within existing authority.
+
+See [a change of goal](references/methods.md#when-the-goal-changes)
+for an example of when to stop asking.
 
 ## Find or adapt a solution
 
