@@ -17,11 +17,10 @@ Please review the proposal before Friday.
 
 请在周五之前审阅这份提案。
 
-**Learning note**
+**Pragmatics · Requests（语用学 · 请求）**
 
-`approve` → `review` changes the action the recipient is asked to take
-(pragmatics). Use *review* to ask for scrutiny. Reserve *approve* for a
-decision the recipient can make.
+`approve` → `review`。两句都在提出请求，但同事只能提供意见，所以这里请对方
+审阅。需要有审批权的人作出决定时，才用 *approve*。
 
 If the message goes to Finance for a binding decision, keep *approve*.
 If the brief gives no reason to doubt the request, preserve it.
@@ -39,9 +38,10 @@ signed slips.
 crates, keep the counts first. Clarify the action as “Could you check by
 Wednesday whether the other two crates arrived?”
 
-**Learning note for the first revision** — I placed the check before the
-counts and named the crates in the request. Lead with the action when
-it makes sense on its own.
+**Professional communication · Bottom line up front (BLUF)** — In the
+first revision, I put the request before the counts and named the crates.
+Lead with the action when it makes sense on its own. If the reader needs
+the discrepancy to identify the crates, give the counts first.
 
 The original already contained the deadline in its first paragraph.
 A paragraph number alone would miss the change in order. Missing slips
@@ -68,21 +68,40 @@ faithfully. Neither hypothetical background belongs in the translation.
 
 ## Fluent translations can reverse a time constraint
 
+**Semantics · Temporal boundaries**
+
 “要到周五才公布结果” → “We won’t announce the results until Friday.”
 This rules out an earlier announcement. “We’ll announce the results by
 Friday” allows one. Use *by* for a deadline, as in “Please reply by noon.”
 
 ## Teach the underlying pattern
 
-For example, `much more worse` → `much worse` corrects a double comparative.
+**Semantics · Scope（语义学 · 作用域）** — 若原意是“只有 Lee 能批准退款”，
+就把 `Lee can approve only refunds.` 改为 `Only Lee can approve refunds.`。
+前者限制批准的事项，后者限制审批人。移动 *only* 前，先问“排除的是其他人，
+还是其他事项？”如果原意是限制审批事项，保留原句。
+
+**English grammar · Double comparatives** — `much more worse` → `much worse`.
 *Worse* already expresses comparison. Use *much* for emphasis, as in
-*much better*. *Make a recommendation* is a common verb–noun collocation.
+*much better*.
+
+**Lexicology · Collocation** — `do a recommendation` → `make a recommendation`.
+Learn the conventional verb and noun together. Compare *make a recommendation*
+with *do research*.
 
 A Chinese note can show how a suffix changes the word.
 
-**构词法（word formation）** — `Your advice was very help.` → `Your advice was very helpful.`
+**Morphology · Derivation（形态学 · 派生构词）** — `Your advice was very help.` → `Your advice was very helpful.`
 这里需要形容词来说明建议有用。给词根 *help* 加上后缀 *-ful* 就得到
 *helpful*。它也能放在名词前，如 *helpful feedback*（有用的反馈）。
+
+For `The list of requirements are ready.` → `The list of requirements is ready.`,
+a Chinese-only note can explain the choice without quoting English.
+
+**句法学 · 主谓一致** — 原句主语的中心词是单数的“清单”，所以把动词改成了
+单数形式。主语里有多个名词时，先找中心词，别让离动词最近的复数名词“要求”误导你。
+
+For “Fix the typo in ‘teh list’. Just the text”, return only `the list`.
 
 ## Sometimes the right edit is no edit
 

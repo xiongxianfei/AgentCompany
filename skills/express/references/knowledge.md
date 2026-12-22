@@ -4,6 +4,26 @@ Use the question that matches the reader's difficulty. Name a pattern only
 when it explains a specific choice. Several diagnoses may fit. Prefer the
 one that changes what the writer should do next.
 
+## Choose a field and a concept
+
+Identify what the edit changes first. Name the field that studies it and
+the specific concept a learner could look up. These are examples, not a
+fixed taxonomy. If two labels fit, use the one that explains the decision.
+
+| What changes? | Field · Concept | What to check |
+|---|---|---|
+| What *only* restricts | Semantics · Scope | Who or what is excluded? |
+| What a colleague is asked to do | Pragmatics · Requests | Would feedback suffice, or is a decision needed? |
+| Which noun controls the verb | Syntax · Subject–verb agreement | Find the head of the subject phrase. |
+| Which words usually go together | Lexicology · Collocation | Is the pairing conventional in this context? |
+| How a suffix forms a new word | Morphology · Derivation | What does the base become? |
+| Whether the main request comes first | Professional communication · Bottom line up front (BLUF) | Can the reader act without the background? |
+
+For example, a change from *approve* to *review* can leave the speech act
+itself unchanged. Both sentences can be requests. Explain the difference
+in the action requested. Use a plain explanation if no reliable term fits.
+Never infer an etymology from a resemblance or recast a preference as a rule.
+
 ## Would the reader believe or do something different?
 
 - **Semantics** concerns meaning. Move *only* and ask what it restricts.
@@ -45,6 +65,11 @@ If a word is unclear, mark the uncertainty. A transcript can support
 advice on conversational wording but cannot establish pronunciation.
 
 ## Professional references
+
+The [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/speech-acts/)
+describes speech acts such as requests and promises.
+[Cambridge Grammar](https://dictionary.cambridge.org/us/grammar/british-grammar/subject-verb-agreement)
+explains agreement and cases where group nouns allow variation.
 
 [Editors Canada](https://editors.ca/publications/professional-editorial-standards/)
 distinguishes structural, stylistic and copy editing from proofreading.

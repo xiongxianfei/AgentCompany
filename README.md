@@ -39,7 +39,9 @@ Try `$express Rewrite this email for a busy colleague. Explain one change. The e
 
 If a decision depends on what caused a result, [compare two rewrites](skills/express/references/examples.md#when-a-decision-depends-on-the-cause). The reader should see any important limitation even if they never read the learning note. Use the [language guide](skills/express/references/knowledge.md) for subtle wording choices. Routine proofreading skips both. Copy the entire `express` folder when installing.
 
-By default you get a polished original, a translation and brief learning notes drawn from your words. An English draft with English instructions gives you English and Chinese. Ask for “just the revised English text” for a single copyable version without notes.
+By default you get a polished original, a translation and brief learning notes drawn from your words. Each substantive note names a [field and concept](skills/express/references/knowledge.md#choose-a-field-and-a-concept) when one fits. For example, **Semantics · Scope** explains how moving *only* can change who may approve a refund. The note shows when to apply the same idea again.
+
+An English draft with English instructions gives you English and Chinese. Ask for “just the revised English text” for a single copyable version without notes.
 
 English edits can teach a pattern you can look up. For example, `enjoy to read` → `enjoy reading` illustrates a **verb pattern**. When a verb follows *enjoy*, use its *-ing* form.
 

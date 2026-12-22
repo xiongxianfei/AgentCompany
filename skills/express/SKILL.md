@@ -138,15 +138,18 @@ Unless suppressed, give one to three concise **Learning notes**. Prioritize
 what changes the reader's understanding, repeated patterns in the supplied
 writing and the writer's stated goals. Group related changes.
 
+Start each substantive note with one **Field · Concept** pair in established
+English terms, e.g. **Syntax · Subject–verb agreement**. Explain it in the
+learner's language. Add local equivalents when helpful. If English is
+excluded, use the requested language alone. Choose the pair that best
+explains this choice. Skip notes on trivial fixes. If no reliable term
+fits, explain the choice plainly without forcing a label.
 Check each note before delivery.
 
 - **Verify the advice.** Does the rule hold in this language and context?
   Distinguish corrections from choices of style or register. Explain the
-  effect on this reader. For English, prefer the specific term a learner
-  can look up. Explain it plainly in the requested language. In Chinese
-  notes, pair terms when helpful, e.g. 主谓一致（subject–verb agreement）.
-  Respect language limits and skip labels that add little.
-  Choose a specific sentence pattern, collocation or word part when useful.
+  effect on this reader. Point to the relevant wording, sentence pattern,
+  collocation or word part when useful.
   Consult the [language guide](references/knowledge.md) when the distinction
   is subtle or the writer wants a deeper explanation.
 - **Check both texts.** Verify each claim against the source and the final
@@ -164,5 +167,5 @@ writer's background or proficiency. If no substantive edit is needed,
 briefly identify one effective choice worth keeping, if useful. Never
 invent a correction. Add a short practice exercise only when requested.
 
-For example, `approve` → `review` changes the requested action (pragmatics).
-Use *review* for scrutiny. Reserve *approve* for a decision the reader can make.
+**Pragmatics · Requests** — `approve` → `review` asks a colleague for
+feedback. Keep *approve* when asking an authorized reader for a decision.
