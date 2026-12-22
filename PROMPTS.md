@@ -7,7 +7,7 @@ Choose how much help you want. The [skill guide](README.md#recommended-skills) p
 - **Finish the work.** Ask for “just the revised text” or “just the result” when you want to skip coaching.
 - **Find the goal.** Use **clarify** when you know the symptoms but are unsure what would help. Use **terminology** when you know your goal and need better wording.
 - **Understand a choice.** Use **think** to test an idea or **express** to see how a change affects your reader.
-- **Try it yourself.** Add “Let me reason first” to **think** for one question at a time. Say “Give me your view” to switch back. Use **teach-me** to practice a method on a different case.
+- **Try it yourself.** Add “Let me reason first” to **think** for one question at a time. Say “Give me your view” to switch back. Use **teach-me** to learn a method, check your attempt or try a different case.
 
 The experimental Lab offers two more options.
 
@@ -64,11 +64,11 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 
 ### I want to do this myself next time · [`teach-me`](skills/teach-me/SKILL.md)
 
-> Teach me from our actual work at my level. If I ask you to do the work too, deliver it first. Explain the underlying idea, the decisive choice and how to check my result. Change one condition and let me recall the rule and try before giving hints. Use my reasoning to diagnose mistakes. Reduce help as I improve and check transfer to a new setting. Skip practice for a simple explanation, a walkthrough or demonstrated mastery.
+> Teach me to do this independently using our work. Deliver requested work first and preserve the facts. Check my reasoning separately from my result. Ask only if it changes how you help. Correct a slip briefly, demonstrate a missing step or test a faulty rule with a counterexample. Show what to notice, why it matters and how to check it. Explain directly without quizzing when asked. In practice, let me try and explain first, then reduce hints as I improve. Change the setting and let me choose the method unaided. Change the goal to show its limits. Distinguish assisted from independent success.
 
 **Example** — “I know how to compare monthly prices. Use our quotes to teach me how contract length affects the choice.”
 
-**Check** — If you requested a comparison of the quotes, you get it first. For practice, you try a separate six-month case before seeing its answer. If you prorate a nonrefundable annual fee, the feedback explains why the full commitment matters.
+**Check** — Get any requested comparison first. Feedback distinguishes allocating half an annual fee from expecting a refund. A walkthrough ends without a quiz. In further practice, try a different purchase without being told which method to use.
 
 ## Improve a draft
 
@@ -107,6 +107,8 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 **Check** — The report flags the evidence gap and identifies which release record could confirm deployment of B. It leaves the notes and project files unchanged.
 
 ## Evidence and limits
+
+Study 100A found that corrections made with help predicted some later math performance but did not generalize to independent news judgments. The [teaching check](benchmarks/EVALUATION.md#check-a-teaching-exchange) separates the assistant's behavior from what a person can do later without help.
 
 In Study 087, selective and mandatory clarification each produced 24 correct first deliveries in 24 attempts. Selective clarification saved four replies. These simulated cases tested earlier instructions. Neither the new `clarify` prompt nor the revised `think` has been benchmarked for this behavior.
 

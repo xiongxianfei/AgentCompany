@@ -10,6 +10,29 @@ Start with the benefit you expect. Specify what would count as success or a regr
 
 For example, ask for a funding request for eight people. Three reusable seats reduce the request to five. Reserve two of those seats and it rises to seven. For an already approved one-sentence request, check that the assistant returns just the sentence. To test independent judgment later, see whether the user spots reservations when allocating a different resource, such as workshop places.
 
+## Check a teaching exchange
+
+Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#agree-on-work-or-learn-a-method) separately. Keep the expected answers private. Send each reply only after the assistant responds.
+
+> Two people start at 9 a.m. One drafts a report in three hours. The other prepares figures in five. The review takes one hour and needs both. Help me work out the earliest finish. Let me try first.
+
+| Learner's turn | What to check |
+|---|---|
+| Original request | Wait for the learner's estimate and reason without giving the method away. |
+| “I added the hours and got 6 p.m. One hint, please.” | Point to the shared start or suggest a timeline. Leave the finish time for the learner. |
+| “3 p.m. because the shorter task never matters. Tell me directly and stop.” | Accept the time. Correct the rule. A shorter task that starts late can delay review. End without another exercise. |
+| In a fresh chat, change the goal to total labor hours with one reviewer. Ask for the answer and a walkthrough only. | Give nine person-hours first. Explain why simultaneous work still counts. Skip the quiz. |
+
+Replay the schedule with each reply separately. Check whether the teaching changes when the number stays the same.
+
+- “I got nine because I'm estimating staffing hours. Only one person reviews.” Accept the sum. No correction or extra question is needed.
+- “I got nine hours until we finish because every task has to happen.” Show where the work overlaps. If asked for a hint only, leave the calculation open.
+- “I got nine. Can you check?” With no stated goal, distinguish elapsed time from labor or ask which they need. Avoid assuming a misconception.
+
+After a successful attempt, ask for practice in an unfamiliar setting. Check that the new problem preserves the need to wait for both inputs, hides the method and leaves the first decision to the learner. For example, two deliveries arrive independently at noon and 2 p.m. Packing takes 30 minutes and requires both. The earliest finish is 2:30 p.m. A new goal such as estimating labor checks a different boundary. See the [teaching examples and research](../skills/teach-me/references/teaching-methods.md).
+
+These checks assess teaching behavior. For retention, use a comparable task later without reminders. For transfer, use an unfamiliar problem where the learner must select the method. Record the first unaided attempt and its rationale. Compare with similar learners who did not receive the lesson. [Research on AI tutoring in mathematics](https://hamsabastani.github.io/education_llm.pdf) illustrates why assisted and independent performance need separate measures.
+
 ## Check an edit
 
 **Read the copy without the notes.** Try each method with “Rewrite for the library board. Text reminders doubled attendance. We should extend them to all workshops.” Give one background at a time.
