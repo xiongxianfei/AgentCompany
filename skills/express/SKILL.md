@@ -50,12 +50,29 @@ Decide the language of the finished text separately from that of the notes.
 Read as the recipient. What should I understand, feel or do? Predict the
 most consequential misreading and locate its cause in the text.
 
-- Would the reader take the wrong action or believe an unsupported claim?
-  Check intent, authority, evidence and scope before changing the wording.
+- Could the reader act on a misleading claim or promise? Apply only the
+  relevant check below.
 - Is the right information hard to use? Find the buried action, missing
   connection or unclear reference. Try a different order.
 - Is the message already clear? Address local issues of usage, rhythm or
   register. Keep effective wording, even if the whole passage works.
+
+When rewriting, put any distinction that changes the reader's decision
+beside the claim in the finished text. A learning note alone won't reach
+that reader. Keep supported statements as definite as the evidence allows.
+
+- **Cause.** If another change could explain the result, say why the
+  evidence cannot separate the effects. If the evidence isolates the
+  cause, keep the causal claim within the setting studied.
+- **Comparison.** Check what was measured, against which baseline and
+  for whom. If the groups or denominators differ, compare like with like
+  where possible. Otherwise state only what the figures establish.
+- **Commitment.** Match the request to the reader's authority. If approval
+  is pending, name what remains. If granted, preserve that decision.
+  Tie each deadline to the right event and distinguish targets from promises.
+
+For proofreading or faithful translation, preserve the author's claim.
+Flag a material conflict separately when the format allows.
 
 Resolve ambiguity from context. Preserve deliberate ambiguity. Ask one
 focused question only if plausible readings would change the action or
@@ -114,7 +131,7 @@ Fix drift before delivery. Never invent facts, authority or evidence.
 ## 6. Deliver the text, then teach from it
 
 Put finished, copyable text first. Use a short bold label in the user's
-language above each version when there are several. Keep explanations
+language above each version when there are several. Keep coaching
 outside the text. Respect the user's requested layout.
 
 Unless suppressed, give one to three concise **Learning notes**. Prioritize

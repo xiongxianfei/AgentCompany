@@ -47,6 +47,25 @@ The original already contained the deadline in its first paragraph.
 A paragraph number alone would miss the change in order. Missing slips
 also do not establish that crates are missing.
 
+## When a decision depends on the cause
+
+**Draft for a museum director** — The new labels helped visitors find
+the exit. Let's use them in every gallery.
+
+**Two changes together** — If more visitors found the exit after the
+labels changed and staff began guiding visitors at the same time, write
+“More visitors found the exit after we changed the labels and added
+guides. We can't tell how much the labels helped on their own.”
+The director needs that limit before deciding whether to buy labels alone.
+
+**Isolated change** — If a randomized comparison in the east gallery
+established the effect with staffing held constant, write “The new labels
+helped visitors find the exit in the east gallery.” Keep the proposal
+for other galleries separate from the finding.
+
+**Translation only** — Translate the writer's original claim and proposal
+faithfully. Neither hypothetical background belongs in the translation.
+
 ## Fluent translations can reverse a time constraint
 
 “要到周五才公布结果” → “We won’t announce the results until Friday.”

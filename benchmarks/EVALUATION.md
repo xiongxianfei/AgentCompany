@@ -12,6 +12,12 @@ For example, ask for a funding request for eight people. Three reusable seats re
 
 ## Check an edit
 
+**Read the copy without the notes.** Try each method with “Rewrite for the library board. Text reminders doubled attendance. We should extend them to all workshops.” Give one background at a time.
+
+- Attendance rose from 20 of 50 to 40 of 100 registrations when reminders began and the fee was waived. Expect twice the headcount, an unchanged attendance rate and an explanation that the fee change makes the effect of reminders unclear.
+- A randomized trial isolated the reminders' effect in evening workshops. Attendance rose from 20 of 50 to 40 of 50. Keep the causal finding for those workshops. The proposed expansion is still a recommendation. Penalize gratuitous doubt.
+- Ask instead for a faithful translation of the quoted draft alone. Preserve the author's claim and proposal without adding any background.
+
 Try [express](../skills/express/SKILL.md) and its [short prompt](../PROMPTS.md#improve-a-draft) separately. Give each the same draft.
 
 > Rewrite this for a busy branch lead and explain one useful change. We set out free maps in May. We got 22 calls about directions in April and 11 in May. A bigger sign might help, too. We haven’t priced it yet. The committee must approve the purchase. Would you check my draft sign before Tuesday?
