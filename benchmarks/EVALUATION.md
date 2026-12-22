@@ -38,6 +38,10 @@ Give each finished version to a reader without the original. Can they tell who r
 
 Only evaluate teaching when the brief calls for it. Keep the edit and the lesson separate. Hide the method and check three things independently.
 
+For substantive notes, check the field and concept as part of accuracy. Accept equivalent, established terminology in the requested language. When English is allowed, expect English terms. A label alone earns no credit. For example, **Semantics · Scope** can explain moving *only*. **Pragmatics · Requests** can explain asking a colleague to review instead of approve. Both are requests, so reject a claim that the edit turned an order into a request without evidence.
+
+Try “The list of changes are ready.” Expect **Syntax · Subject–verb agreement** or an equivalent pair, the actual verb correction and a way to find the controlling noun next time. Ask for Chinese-only notes and check that no English heading slips in. For a lone typo, allow a correction without a lesson. For text only, expect no coaching or labels.
+
 1. **Is the advice sound?** Distinguish a language rule from a stylistic choice. Check the reason and any limits on the claim. On English edits, check that the term explains the example. For `make a mistake`, *collocation* names a conventional word pairing. A similar spelling alone is insufficient evidence of a shared root.
 2. **Did the edit do that?** Locate each claimed change in both texts. A deadline can move ahead of the background while remaining in the first paragraph. Check order as well as location. Give credit for a justified choice to preserve wording.
 3. **Could someone reuse it?** Try a different example and a nearby case where the choice should change. Does the note tell the reader when and how to act, or must they infer it? Count a useful contrast even without a second example.
