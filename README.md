@@ -19,7 +19,7 @@ Start with ordinary chat for routine work. For a recurring need, [choose a promp
 | [think](skills/think/SKILL.md) | A clearer goal or a decision grounded in evidence and realistic alternatives | Spot the fact that would change your mind |
 | [terminology](skills/terminology/SKILL.md) | A clearer request with useful terms explained | Notice when two meanings lead to different work |
 | [task-writer](skills/task-writer/SKILL.md) | A reviewable brief, saved on approval, with results appended later | Define what success looks like before choosing a method |
-| [teach-me](skills/teach-me/SKILL.md) | A walkthrough or feedback on an attempt | Apply the method to a new problem without hints |
+| [teach-me](skills/teach-me/SKILL.md) | Understand a sticking point, see a walkthrough or try first | Check your own reasoning and decide when a method fits unfamiliar work |
 | [express](skills/express/SKILL.md) | A proofread draft, substantial rewrite, translation or feedback on your writing or speech | See how an edit changes what a reader understands and when to use it again |
 | [wrap-up](skills/wrap-up/SKILL.md) | A read-only account of verified work, open questions and the next step | Distinguish evidence of progress from evidence of completion |
 
@@ -46,6 +46,8 @@ An English draft with English instructions gives you English and Chinese. Ask fo
 English edits can teach a pattern you can look up. For example, `enjoy to read` → `enjoy reading` illustrates a **verb pattern**. When a verb follows *enjoy*, use its *-ing* form.
 
 Try `$task-writer Turn our discussion into a task for review.` Approval saves the task by default when writing is permitted. Execution needs authorization, which you can give in the same message. The [task file](skills/task-writer/assets/task-brief.md) keeps the approved description intact. Append evidence and corrections under Results. For changed scope or acceptance criteria, approve a new task referencing the original.
+
+Try `$teach-me I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. See [how the same answer can call for different help](skills/teach-me/references/teaching-methods.md).
 
 ## Experimental Lab
 
