@@ -1,39 +1,66 @@
 ---
 name: wrap-up
 description: >
-  Reconcile project commitments against evidence across available sessions
-  and files. Use for a read-only review of what is done, uncertain or still
-  needed and where to resume.
+  Review a day or project across available sessions and files without
+  making changes. Check what was promised, what the evidence establishes,
+  what remains open and where to resume.
 license: Apache-2.0
 ---
 
 # Wrap up
 
-Keep the review read-only. Leave files, drafts, temporary outputs and project
-state unchanged. Flag possible corrections or cleanup for separate authorization.
+Help the next person decide what they can rely on. Keep the review
+read-only and the report in chat. Leave files, drafts and project state
+unchanged. Skip checks that write anything, even temporary output.
+Flag corrections or cleanup for separate authorization.
 
-Use the requested project and period. For a daily review, use today in the
-user's time zone. Include earlier promises affected by today's work. State
-important gaps in access or coverage.
+## Recover the commitments
 
-Compare commitments with available conversations, briefs, reviews and check
-results. For Git work, consider relevant branches, worktrees and uncommitted
-changes. Group by outcome. Follow corrections and later decisions. Keep
-unresolved conflicts visible. A clean worktree cannot establish delivery.
+Use the requested project and period. For a daily review, use today in
+the user's time zone. Include earlier promises affected during the period.
+Compare available conversations, briefs, reviews and decisions. For Git
+work, consider relevant branches, worktrees and uncommitted changes.
+A clean worktree alone cannot establish delivery.
 
-Check the revision, inputs and acceptance criteria behind each claim.
-Compare relevant instructions and documentation with what was actually
-delivered, even for work marked complete. Flag discrepancies and point
-to the evidence. Distinguish local edits, passing checks, publication
-and deployment. If a check would write anything, leave it pending.
+Follow the latest authorized decision for each outcome. Check who could
+change the criteria and where an exception applies. A newer status update
+cannot override an approved decision.
 
-Lead with the most important result or blocker. Keep the report in chat.
+## Check each claim
 
-- **Verified** — what was delivered and the decisive evidence.
-- **Open** — unfinished or unverified work, missing evidence and decisions
-  still awaiting approval.
-- **Resume here** — the first useful action within existing permissions.
-  Give the next person the input and check they can actually use. If they
-  lack access, name what must be provided and by whom, if known.
+Use summaries as leads. Compare instructions and documentation with the
+deliverable and check results, even for work marked complete. Match the
+revision, inputs, time and environment. If a search is incomplete or a
+reference is stale, look for other evidence when it could change the answer.
+State material conflicts and gaps in access or coverage.
 
-Skip empty sections, private excerpts, secrets and activity logs.
+Separate what met the agreed criteria, what happened in practice and
+what anyone may do next. For example, the owner can accept a signed
+build for a milestone while deployment remains unverified. Local tests,
+publication and deployment each need their own evidence. After a rollback,
+distinguish what was deployed from what is running now.
+
+If someone reports “I can't see it,” trace the evidence from their usual
+entry point. A separate preview can confirm the layout. Check whether
+the recipient's view showed the expected result for a known record.
+If the records stop at the preview, say what remains unverified. Keep
+the review read-only.
+
+## Make it possible to resume
+
+Lead with the most important result or blocker. Group by outcome.
+Use these headings only when helpful.
+
+- **Verified** — what the decisive record shows, where to find it and
+  any limit on the claim.
+- **Open** — distinguish a failed check from missing evidence, an
+  unconfirmed report or a pending approval. An assignment alone leaves
+  the transfer of responsibility unconfirmed.
+- **Resume here** — give the first useful action within the recipient's
+  access and permissions. Name the input, what to check and how the
+  result changes the next move. If blocked, identify what must be
+  provided and by whom, if known.
+
+Could the recipient act on this alone without guessing or repeating
+finished work? Skip empty sections, private excerpts, secrets and
+activity logs. If everything is settled, stop there.

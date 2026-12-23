@@ -16,6 +16,8 @@ Suppose an editor changes “review” to “approve” in a message to a collea
 
 Improve an existing example, [prompt](PROMPTS.md) or [skill](README.md#recommended-skills) when it covers the need. Give each catalog entry a recognizable situation, a standalone prompt, an example and an observable check. Mark prompt-only entries explicitly. Link an optional skill when it adds useful guidance beyond the prompt. Keep both forms consistent about user control, permissions and required reviews.
 
+Before a rewrite, pick an actual result users rely on and identify the judgment that made it work. Check which version they used. Try the same work with the candidate and verify that the judgment survives, even if the steps change. If the old behavior caused the problem, keep that example as a failure to correct.
+
 For a pull request, describe what changed, what you compared and what remains uncertain. Follow the [evaluation guide](benchmarks/EVALUATION.md) for claims about outcomes. With Python 3.11 or later, run `python -B -m unittest discover -s tests -p test_catalog.py` from the repository root. These offline checks cover structure, links and instructions. They do not run a model or measure learning.
 
 ## Experimental Lab

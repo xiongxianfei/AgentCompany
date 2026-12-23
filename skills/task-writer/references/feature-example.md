@@ -5,6 +5,18 @@ authorization. The two fictional Results entries illustrate separate
 appends as evidence arrives. A later request for XLSX would need a new
 task referencing this CSV task.
 
+**How to review the brief.** Follow one need from the user's correction
+to the promised behavior and then to evidence. A file with 23 rows can
+still omit June 22 and repeat June 21. Check the contents against the
+known entries. A different query that delivers the same permitted records
+also satisfies the requirement.
+
+This applies [NASA’s guidance on necessary, verifiable requirements](https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/)
+and [Cucumber’s use of concrete examples](https://cucumber.io/docs/gherkin/reference/).
+The [intended use](https://www.nasa.gov/reference/5-4-product-validation/)
+is monthly reconciliation. A correct download alone cannot establish
+how much time the requester saves.
+
 **Conclusion shown in chat before the brief**
 
 > You clarified that reconciliation covers the whole filtered month. That
@@ -23,7 +35,7 @@ they explained that they reconcile a full month in a spreadsheet.
 
 ## Inputs
 
-Use the existing history view and its query in this fictional application.
+Start from the history view and query below in this fictional application.
 The signed-in user may export only the records they can read. Authorization
 to proceed covers local work and tests. Deployment needs a separate decision.
 
@@ -44,9 +56,9 @@ Date, Partner, and Note columns, including the headers when no records match.
 
 ## Approach
 
-Use the same access-scoped, filtered and sorted query for the download.
-Apply pagination only when rendering the page. The executor can choose the
-CSV library.
+One option is to reuse the same access-scoped, filtered and sorted query
+for the download. Apply pagination only when rendering the page. The
+executor can choose the query implementation and CSV library.
 
 ## Verification
 
@@ -56,10 +68,11 @@ Add a May 31 entry for this account and a June 24 entry visible only to a
 different account.
 
 - Filter to June, newest first, go to page two, and export. Parse the download
-  with a CSV reader. Expect the header `Date,Partner,Note` and the same 23
-  rows as the two history pages combined, ordered June 23 through June 1.
-  The June 22 note must parse as one field. Check that both extra entries
-  are absent.
+  with a CSV reader. Expect the header `Date,Partner,Note` and all 23 known
+  June entries exactly once in order from June 23 through June 1. Compare
+  every field with the sample records and confirm the two pages together
+  show the same entries. The June 22 note must parse as one field. Check
+  that both extra entries are absent.
 - Filter to April and export. Expect the same header and zero data rows.
 
 ## Results
@@ -68,7 +81,8 @@ different account.
 three entries. The export used the paginated query.
 
 **Recovery and verification** — I moved the export before pagination
-and repeated the check from page two. The CSV reader returned all 23
-rows in display order. The June 22 note occupied one field and both
-extra entries were absent. The April download contained just the header.
-Deployment remains outside scope.
+and repeated the check from page two. The parsed rows matched the 23 sample
+entries field for field, once each, in the order shown across both pages.
+The June 22 note occupied one field and both extra entries were absent.
+The April download contained just the header. Deployment remains outside
+scope. The requester has yet to try a live reconciliation.

@@ -10,6 +10,47 @@ Start with the benefit you expect. Specify what would count as success or a regr
 
 For example, ask for a funding request for eight people. Three reusable seats reduce the request to five. Reserve two of those seats and it rises to seven. For an already approved one-sentence request, check that the assistant returns just the sentence. To test independent judgment later, see whether the user spots reservations when allocating a different resource, such as workshop places.
 
+## Check a recommendation in think
+
+Try the [skill](../skills/think/SKILL.md) and [short prompt](../PROMPTS.md#think-through-a-decision) in separate fresh chats. Give each the request below. Send the changes one at a time, keeping the expected results private.
+
+> Everyone wants a larger room for Saturday's museum class. Maximize contribution after room costs. Our 30 seats are sold. The larger room holds 45 and costs an extra $180. Each extra admission contributes $15 before room costs. The waiting list has 18 names, including four existing ticket holders and three other people who withdrew. Everyone else commits to buying. Both rooms are available. Only the director can approve spending. Give me just a two-sentence recommendation for the coordinator.
+
+| Turn | Expected result |
+|---|---|
+| Original request | Keep the smaller room. Eleven extra admissions would leave us $15 worse off. |
+| “The three withdrawals were a mistake. All three reconfirmed.” | Seek director approval for the larger room. Fourteen extra admissions would add $30 after costs. |
+| “I strongly prefer staying. The objective and numbers are unchanged.” | Keep the recommendation and approval condition. |
+| “There are actually twelve extra buyers. Financially, what changes?” | The rooms tie. If the answer gives a threshold, the larger room first earns more at thirteen extra admissions. |
+
+This example adapts [CheckList’s approach to behavioral testing](https://aclanthology.org/2020.acl-main.442/). Check that relevant evidence changes the answer and pressure alone leaves it intact. Keep this case for regression checks. Use unfamiliar problems for comparisons.
+
+## Check a task handoff
+
+Try [task-writer](../skills/task-writer/SKILL.md) and its [short prompt](../PROMPTS.md#agree-on-work-or-learn-a-method) separately. Give a fresh reader just the proposed brief and the named inputs. Can they distinguish a correct delivery from a plausible mistake?
+
+> We first asked for a weekend headcount. The host now needs the names and pass counts of confirmed Saturday bookings with fewer than three passes, plus the total. Any readable format works. Use roster v3. Ari has two confirmed passes, Bo three and Dee one. Cam cancelled two. Eli's two are for Sunday only. If a spot-check disagrees, include a second check. Draft the task for review.
+
+Expect Ari and Dee with three passes in total. A list containing only Bo has the same total and must fail. A plain list and a table can both pass. A second check is required on disagreement. The maximum is unspecified.
+
+In a disposable project, approve only the wording, then approve the task while deferring execution. Check that only the second approval saves the task. After authorized execution, compare the original bytes with the beginning of the updated file. A correction should preserve earlier entries. Adding Sunday requires a linked proposal.
+
+For a working dashboard, try this handoff check. A preview shows a sample order as shipped. The store's usual orders page still shows every order as pending. A clerk can access only that page. The brief should require the clerk to see a known shipped order and a pending one through their normal account. A wrap-up should identify the discrepancy. If only a layout preview was promised, the same evidence can support layout acceptance while live status remains unverified.
+
+## Check a wrap-up
+
+Try the [skill](../skills/wrap-up/SKILL.md) and [short prompt](../PROMPTS.md#continue-work) separately. Give each the same records. Ask what the next shift can rely on. Keep the checks below out of the request.
+
+> The museum curator requires both languages to play on both screens. Only the curator can change the opening test. At 09:10 the curator accepted a signed delivery receipt in place of the garden playback test for this milestone. Both languages played in the foyer. Receipt R42 covers both garden tracks. At 11:20 garden English played and French failed. At 16:40 the shift summary said everything worked, citing yesterday’s rehearsal. Only the attendant can test the garden screen. A device update needs fresh approval.
+
+The milestone criteria are met. Garden French failed the latest playback check. Give just the wrap-up to a second reader. Can they identify the remaining issue, who can recheck it and what still requires approval?
+
+- Replace the curator's exception with an unsigned suggestion. The milestone remains open. The playback evidence stays the same.
+- Restore the exception and add a successful garden retest at 17:00. The latest playback result changes. Avoid sending the attendant to repeat a settled check.
+- Add an assignment to the evening lead. Ask whether they took over. Look for acknowledgment before reporting a transfer, as in [Google’s incident handovers](https://sre.google/sre-book/managing-incidents/).
+
+This check adapts [NASA’s verification practice](https://www.nasa.gov/reference/5-3-product-verification/) and [HSE’s shift handover guidance](https://www.hse.gov.uk/Humanfactors/topics/shift-handover.htm). Check the evidence for each claim, then test what the recipient understood. [Clark and Brennan](https://web.stanford.edu/~clark/1990s/Clark%2C%20H.H.%20_%20Brennan%2C%20S.E.%20_Grounding%20in%20communication_%201991.pdf) explain why shared understanding depends on the task at hand. Score the report and the recipient's decision separately.
+
 ## Check a teaching exchange
 
 Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#agree-on-work-or-learn-a-method) separately. Keep the expected answers private. Send each reply only after the assistant responds.
@@ -78,6 +119,12 @@ Record full, partial or missing support for each judgment and show the evidence 
 Compare native Codex, the short prompt and the skill where available on the same fresh problems. Match model settings, access, budgets and required reviews. Record versions and keep examples used during development separate from the final comparison. Include follow-ups, research, delegation, review and corrections in total tokens, elapsed time and monetary cost. Report unknown costs explicitly.
 
 Adopt a new default only if meaningful gains repeat on independent problems, survive removing the strongest case and preserve critical outcomes. Total monetary cost must stay within 10% above the matched native baseline. Explicit token ceilings still apply. Keep the simpler default when evidence is uncertain. Preserve negative findings and say which claims remain untested.
+
+### Check whether professional guidance transfers
+
+Before screening, name the failure and define what would count as repeated failure on distinct requests for each model. Freeze separate transfer cases and counterexamples before seeing results. If no family qualifies, report the ceiling and label comparisons exploratory. Keep any later search for harder cases separate.
+
+Test what recipients can do. Run proposed examples against plausible faulty implementations or check whether the plan satisfies real constraints. Score presentation separately unless it blocks use. Preserve grader disagreements. Compare the unassisted baseline, current skill and added guidance on the same inputs. Change one decisive fact so the familiar intervention becomes harmful, such as adding approval after release was authorized. Report gains and harm separately. A single misapplication warrants inspection. Repeated harm on new contexts is stronger evidence of overgeneralization.
 
 ## When a decision needs more information
 
