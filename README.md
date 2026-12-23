@@ -35,7 +35,7 @@ Try `$think Customers keep calling us about late orders. Should we add staff?` C
 
 Use [decision lessons](skills/think/references/knowledge.md), [research choices](skills/think/references/research.md) and [worked methods](skills/think/references/methods.md) only when helpful. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support a recommendation and what could change it. Existing notes can be enough.
 
-Add “Let me reason first” or “Challenge me” to practice. It asks one question at a time, offers hints if needed and steps back as you take the lead. Say “Give me your view” at any point for a recommendation.
+Add “Let me reason first” or simply “Challenge me” to practice. If a distinction is missing, `think` gives enough context to judge it, then asks one question at a time. Ask for a critique or recommendation to get it directly. When a blind spot changes the decision, look for the change in the plan, figures or wording.
 
 Try `$express Rewrite this email for a busy colleague. Explain one change. The estimate is ready. Could you review it before Friday?` If the edit opens with “Could you review the estimate before Friday?”, the note can explain why naming the estimate lets the request stand alone. When “it” would be unclear, name the item or give the context first. Ask for proofreading to keep the structure.
 

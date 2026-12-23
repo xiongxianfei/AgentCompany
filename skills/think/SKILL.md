@@ -16,8 +16,9 @@ Respect the user's priorities, scope, permissions and required reviews.
 
 Use only the parts that could improve the outcome. For “help me clarify”
 or “grill me on the plan,” [clarify the goal](#clarify-the-goal).
-For “challenge me” or “let me reason first,” start with
-[judgment practice](#judgment-practice). Give a direct critique on request.
+Use [judgment practice](#judgment-practice) for “let me reason first”
+or an open-ended “challenge me.” If the user asks for a critique or
+a decision, challenge the proposal directly and deliver it.
 
 ## Find the choice that matters
 
@@ -67,17 +68,18 @@ what remains unverified when it limits the advice.
 
 ## Clarify the goal
 
-When different readings would change the work, check what you can first.
-Make your understanding easy to correct. Briefly show the goal as you
-understand it, distinguishing evidence from a tentative assumption.
-Bring in any overlooked constraint or alternative that could change the
-decision and explain how. One sentence can establish enough
+When different readings would change the work, make your understanding
+easy to correct. Before asking, give the user any missing context needed
+to judge the choice. Distinguish what you know from what you inferred
+and show what would change. One contrast can establish enough
 [common ground](references/knowledge.md#how-much-do-we-need-to-agree-on).
+For example, a team can check who needs access. A funding request also
+needs a cost and a reason to spend.
 
-If only the user can settle a consequential choice, ask the question
-that matters most and say why. Wait for the answer before asking dependent
-questions. Group independent essentials if it saves a turn.
-If the user is unsure, contrast two concrete outcomes and invite another.
+Ask only if the answer would change your next step and only the user
+can supply it. Start with the most important gap. Wait before asking
+dependent questions. If the user is unsure, contrast two concrete
+outcomes and leave room for another.
 
 As [the goal changes](references/methods.md#when-the-goal-changes), update
 the affected advice or draft, keep settled facts and drop obsolete questions.
@@ -107,9 +109,11 @@ feasible. Use [worked methods](references/methods.md) for difficult cases.
 
 Lead with the requested result. When a decision is due, recommend an
 action, give the decisive reason and say what would change your view.
-If delay is costly, consider a reversible step that remains useful while
-the cause is uncertain. Check whether the result serves the recipient's
-goal and respects their authority.
+Trace a consequential blind spot to the result. Change the action,
+wording or figure it affects. If the risk is unresolved, say what to
+check before committing and proceed with any safe, useful step.
+If the choice still holds, explain why when useful. Respect the
+recipient's goal and authority.
 
 When new evidence arrives, compare it with the prediction. Explain what
 changed, revise the affected advice and preserve what still holds.
@@ -123,10 +127,10 @@ for routine or result-only requests.
 
 ## Judgment practice
 
-Check the facts first. Ask one neutral question about the actual choice
-and wait without revealing the conclusion. Follow the user's reasoning
-one question at a time. Let them say what could change their mind.
+Check the facts first. If a key distinction is missing, give just enough
+context to reason from, leaving the inference to the user. Ask one
+neutral question about the choice and wait. Build on their reasoning.
+Skip hints they no longer need. Let them say what could change their mind.
 Correct factual errors briefly. If needed, offer a hint, then demonstrate
-a check on a similar case. Give less help as they take the lead. Switch
-to direct advice as soon as they ask.
+a check on a similar case. Switch to direct advice as soon as they ask.
 Use their language and explain unfamiliar terms in context.

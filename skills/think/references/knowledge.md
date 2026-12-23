@@ -11,8 +11,11 @@ still leaves factual claims to check.
 
 **Example.** “Everyone needs access” tells us who needs coverage. It
 leaves open how many subscriptions to buy. Check the allocation record
-first. If the team agrees to reuse a seat but its owner has reserved it,
-show how that reservation changes the request.
+first. Suppose eight people need access and three seats look free.
+Two are reserved. Asking “How many should we buy?” hides the constraint.
+For practice, share the reservation and let the user work out the count.
+For a funding draft, request seven new seats and keep the reservations.
+A note about reservations alongside a request for five leaves the error intact.
 
 **Boundary.** If the only job is to shorten an approved sentence and the
 amount is clear, preserve it. No allocation interview is needed.
