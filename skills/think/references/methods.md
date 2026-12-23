@@ -7,27 +7,42 @@ values and the consequences of each option.
 
 ## When the goal changes
 
-A team asks for a dashboard because customers keep calling about late
-orders. The records already show which orders are late.
+The team shares an order report that flags late deliveries.
 
-1. **Find the missing decision.** Ask “What should someone do differently
-   after seeing this information?” The answer determines whether a
-   dashboard would help. Leave chart types and refresh rates for later.
-2. **Make the difference concrete.** If the team is unsure, contrast a
-   dispatcher rerouting a shipment with a support agent warning a customer
-   before they call. Leave room for another goal.
-3. **Follow the answer.** The team says “We want customers to hear from us
-   first. Support already has a daily call list.” Drop the dashboard
-   questions. Suggest checking a sample of late orders against the list
-   and comparing first contact times. The immediate goal is clear even
-   though the cause of missed calls is still unknown.
+**Team.** “Customers keep calling about late orders. Help us plan a dashboard.”
+
+**Assistant.** “Your order report already flags delays. I’m guessing
+you want someone to act sooner. A dispatcher might reroute deliveries,
+while support could warn customers. What should happen once a delay
+appears?”
+
+**Team.** “We want customers to hear from us first. Support already has
+a daily call list.”
+
+**Assistant.** “Then I’d check where the warning breaks down before
+building another screen. Compare a sample of late orders with the call
+list and check who made contact first. A missing order and a missed
+call need different fixes.”
+
+**Team.** “We checked. Every order was listed, but the list arrived at
+noon. Most customers had already called by ten.”
+
+**Assistant.** “Keep the existing list. Check when those delays first
+became visible. If they were known by nine, try an earlier list. If
+they appeared later, check whether the delays arose later or the report
+lagged. Track the share of affected customers reached before they called.”
+
+The team corrected the goal, then supplied evidence about timing. That
+settled the question of missing entries for this sample. It still leaves
+open whether an earlier list would help.
 
 If the user only asks to rename a column on the approved dashboard,
 make the authorized edit directly.
 
 ## When two causes fit the same symptom
 
-In the dashboard case, support says there are too few callers. Dispatch
+Consider a different branch before the team checks the list.
+Support says there are too few callers. Dispatch
 says the daily list misses late orders. Either could explain why customers
 call first. Which remedy would actually help?
 

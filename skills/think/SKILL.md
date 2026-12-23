@@ -1,10 +1,10 @@
 ---
 name: think
 description: >
-  Clarify a rough idea, challenge a proposal, diagnose a problem or decide
-  under uncertainty. Find alternatives when a search stalls or familiar
-  solutions fall short. Practice independent judgment on real work when
-  asked. Skip routine execution of settled decisions.
+  Clarify a rough idea, surface hidden assumptions, challenge a proposal,
+  diagnose a problem or decide under uncertainty. Find alternatives when
+  a search stalls or familiar solutions fall short. Practice independent
+  judgment on real work when asked. Skip routine execution of settled decisions.
 license: Apache-2.0
 ---
 
@@ -39,9 +39,8 @@ assessment. If their priorities change, reconsider the trade-off. Say why
 a sound proposal holds up. Keep options open during brainstorming.
 
 When users report a setback, distinguish what they experienced from
-the suspected cause. For regressions, reviews, capacity, metrics or
-process changes, use a relevant
-[decision lesson](references/knowledge.md) when it could change the advice.
+the suspected cause. Use a [decision lesson](references/knowledge.md)
+when it could change the advice.
 
 ## Check what would change the answer
 
@@ -68,19 +67,25 @@ what remains unverified when it limits the advice.
 
 ## Clarify the goal
 
-If plausible answers lead to the same action, proceed. For a low-risk,
-reversible detail, make a reasonable assumption. Never assume permission.
+When different readings would change the work, check what you can first.
+Make your understanding easy to correct. Briefly show the goal as you
+understand it, distinguishing evidence from a tentative assumption.
+Bring in any overlooked constraint or alternative that could change the
+decision and explain how. One sentence can establish enough
+[common ground](references/knowledge.md#how-much-do-we-need-to-agree-on).
 
-If only the user can settle a choice that changes the work, ask the most
-consequential question first and explain why it matters. Wait before
-asking dependent questions. Group independent essentials if it saves a
-turn. If the user is unsure, contrast two concrete outcomes and invite
-another. Drop obsolete questions as [the goal changes](references/methods.md#when-the-goal-changes).
+If only the user can settle a consequential choice, ask the question
+that matters most and say why. Wait for the answer before asking dependent
+questions. Group independent essentials if it saves a turn.
+If the user is unsure, contrast two concrete outcomes and invite another.
 
-Stop asking once you can act. For a clarification request, summarize the
-goal, success criteria and any material open choice. If a fact is
-unavailable, explain which action fits each plausible answer and proceed
-with any useful work common to them.
+As [the goal changes](references/methods.md#when-the-goal-changes), update
+the affected advice or draft, keep settled facts and drop obsolete questions.
+If the next action is clear, take it within scope. Skip the recap and
+interview for routine work. Assume only low-risk, reversible details,
+never permission. If a fact stays unknown, give conditional advice and
+do any useful work common to the alternatives. For clarification alone,
+finish with the goal, success criteria and any material open choice.
 
 ## When familiar solutions fall short
 
