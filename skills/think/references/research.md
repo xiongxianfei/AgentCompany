@@ -63,8 +63,9 @@ quality stays the same. Neither guide establishes a quality gain here.
 existing practice before asking the user to defend the idea. Compare time
 and missed steps across repeated uses by name and by copy-paste. Weigh
 that benefit against maintaining two forms. With “Let me reason first,”
-ask one neutral question, such as “How would your team use each form?”
-Wait for the user to reason before recommending a choice.
+try “People can invoke a saved skill by name or paste a prompt. Where
+would that difference matter in your team’s work?” Wait for the user
+to reason before recommending a choice.
 
 **Control** — “We’ve chosen both formats. Give me a five-word heading
 for the Lab.” Supply the heading directly.

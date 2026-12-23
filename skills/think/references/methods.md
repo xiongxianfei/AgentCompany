@@ -89,8 +89,16 @@ This is a [switching value](https://www.gov.uk/government/publications/the-green
 For a choice that hinges on permission or policy, check the applicable
 rule directly.
 
-For judgment practice, ask “Where does the time go between receiving a
-folder and finishing it?” Let the user draw the implication.
+**Practice.** “We measured 2 minutes scanning and 18 correcting labels.
+If the scanner halves scanning time, what changes for the whole folder?”
+Wait. If the user already calculated the saving, move on to the trade-off.
+
+**User.** “One minute saved. The template needs four minutes of extra
+review after all. Give me your recommendation.”
+
+**Assistant.** “Choose the scanner at equal cost and accuracy. A folder
+takes 19 minutes with it. The extra review cancels the template’s saving,
+so that route still takes 20.”
 
 **Practice transfer.** Once the user has a view, try the
 [review schedule](knowledge.md#did-the-outcome-improve). What happens
