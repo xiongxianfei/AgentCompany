@@ -1,14 +1,14 @@
 # Capture
 
-**Experimental · Skill and short prompt awaiting comparison**
+**Experimental · Revised skill and short prompt awaiting evaluation**
 
-Use this when you see something worth trying again, even if you cannot yet explain why it worked. A link, an example or two attempts are enough to start.
+Use this when a success, error or correction changes what you would look for next time. A link, an example or two attempts are enough. For a status report, use [wrap-up](../../skills/wrap-up/SKILL.md).
 
 ## Try it
 
 Paste this prompt with your example, or install the [skill](SKILL.md) by copying the `capture` folder into `~/.agents/skills/` after checking for an existing copy. Start a fresh session to use it by name.
 
-> Capture what is valuable in this example or experience. Identify what worked, what changed, why it may have worked and where it could apply or fail. Preserve the decisive evidence and distinguish observations from conclusions. Check whether we already possess this knowledge. Suggest the simplest way to reuse it or improve AgentCompany. Preserve unverified ideas as candidates. Obtain permission before saving or sharing anything.
+> Capture one judgment worth reusing. What could we see at the time, and why did it favor one action? If the facts changed later, show when to reconsider. Cite the evidence. Separate what happened from possible causes. If unsure, suggest a small check. Give a counterexample. Check for an existing lesson and explain only what’s new. If nothing transfers, say so. Keep it brief and in chat. Get permission before saving or sharing.
 
 ```text
 $capture Our first report showed a 12% drop in orders. A reviewer
@@ -20,7 +20,19 @@ in both weeks showed a 2% drop. What should we carry forward?
 
 ### Check the reporting window before explaining a trend
 
-The two report versions give different estimates. Comparing the same hours reduced the apparent drop from 12% to 2%. Check the cutoff and time zone before comparing periods. Matching hours still leaves differences such as holidays unexplained. Try a test with one incomplete day and another with two complete days.
+When the latest day is still open, compare both weeks through the same local cutoff. In the two reports the estimated decline changed from 12% to 2%. The correction changed the comparison. It gives no evidence that orders recovered. If both periods are complete, keep the full comparison. Holidays could still affect demand.
+
+## What was worth learning?
+
+These examples adapt project work. Details are illustrative. Pick the lesson that fits rather than filling out a form.
+
+**A successful rollout.** Two systems had identical skill files on disk. A fresh session on each system also listed the expected skill once, enabled, at the intended path. When a rollout promises availability, check what the application actually discovers. Matching files alone could miss an inactive copy. If the promise was only to publish the source, verifying the published revision is enough. Discovery alone cannot establish teaching quality.
+
+**A failed handoff.** A reviewer returned `**KEEP**` for a sound draft. The receiver recognized only `KEEP` and delivered the marker instead of the draft. Compare the reviewer's message with what the recipient saw before changing the review instructions. Replay both forms against the agreed interface. If the reviewer instead requested the wrong correction, changing the receiver would leave that judgment error intact.
+
+**A late correction.** A buyer requested five new seats for eight people because three existing seats appeared available. The buyer later learned that two were reserved and the third was reusable. Update the request to seven. If the reservations were visible before the first request, check reservations when counting usable seats. If they were made later, recheck availability before committing funds. The same revised total can teach different lessons.
+
+**Several changes at once.** A new prompt, a stronger model and better source data accompanied a better report. Keep the improved report as an example. The prompt's contribution remains a candidate. Compare both prompts on the same input and model before crediting the wording alone.
 
 ## Keep it or contribute it
 
@@ -34,6 +46,8 @@ In a fictional shop, comparing a partial week with a complete week exaggerates a
 
 ## Why try it?
 
+[Cognitive task analysis](https://pubmed.ncbi.nlm.nih.gov/9819582/) helps locate the difficult choice and the cues available to the person making it. [NASA’s lessons learned system](https://llis.nasa.gov/) connects an event with recommendations for future work. Here the event and the reason to act can fit in one short note.
+
 [Claudeception](https://github.com/blader/Claudeception) looks for discoveries that could help on a later task. [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin/blob/main/docs/guides/ce-compound.md) considers whether a test, rule or written lesson would prevent a repeat. Here a useful observation can remain a candidate while the cause is uncertain.
 
 **External example** — A project catches inconsistent totals with a test. Credit its example and consider the same check where the inputs and arithmetic are known. A passing sum cannot establish that the team selected the right contract.
@@ -44,4 +58,6 @@ In a fictional shop, comparing a partial week with a complete week exaggerates a
 
 ## What remains open
 
-Extra notes take time to review. A successful second attempt can also hide changes in the input, audience or workload. Neither version has been benchmarked. Compare a direct request, the prompt and the skill on the same examples. Test the lesson on unfamiliar work where it fits and where it should be ignored. Track repeated errors, inappropriate reuse, human attention, cost and latency.
+Study 112 compared native Codex, an earlier version of this skill and the skill with an extra rule about cause and effect. On three fictional cases run twice, the extra rule gained half a point out of 24 on Sol High and none on Astra High. One disputed judgment accounted for the Sol difference. The study assessed the lesson at the time of writing.
+
+Study 112 did not test this revision, the short prompt or later reuse. Try the lesson on unfamiliar work where it fits and where it should be ignored. Track repeated errors, inappropriate reuse, human attention, cost and latency.
