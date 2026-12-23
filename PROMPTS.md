@@ -11,7 +11,7 @@ Choose how much help you want. The [skill guide](README.md#recommended-skills) p
 
 The experimental Lab offers two more options.
 
-- [Capture](lab/capture/README.md#try-it) ([skill](lab/capture/SKILL.md)) to learn from an example or compare attempts for future reuse.
+- [Capture](lab/capture/README.md#try-it) ([skill](lab/capture/SKILL.md)) to identify the clue behind a useful choice or correction and when to act differently.
 - [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
 ## Think through a decision

@@ -73,6 +73,16 @@ The milestone criteria are met. Garden French failed the latest playback check. 
 
 This check adapts [NASA’s verification practice](https://www.nasa.gov/reference/5-3-product-verification/) and [HSE’s shift handover guidance](https://www.hse.gov.uk/Humanfactors/topics/shift-handover.htm). Check the evidence for each claim, then test what the recipient understood. [Clark and Brennan](https://web.stanford.edu/~clark/1990s/Clark%2C%20H.H.%20_%20Brennan%2C%20S.E.%20_Grounding%20in%20communication_%201991.pdf) explain why shared understanding depends on the task at hand. Score the report and the recipient's decision separately.
 
+## Check a captured lesson
+
+Try the [Lab skill](../lab/capture/SKILL.md) and [short prompt](../lab/capture/README.md#try-it) separately. Ask what to carry forward from a request for five seats corrected to seven because two apparently free seats were reserved.
+
+- If the register already showed the reservations, look for a check before counting seats. If they arose later, look for a recheck before commitment. With timing unknown, keep both explanations open.
+- A successful check on a later order shows the practice was used. It cannot establish that the practice prevented an error unless the evidence supports that comparison.
+- If the proposed lesson already exists, identify only the new boundary. A spelling fix alone needs no lesson. Leave files and memory unchanged unless saving was authorized.
+
+Judge whether a later reader can choose when to act and when to ignore the advice. Actual transfer requires a separate observation on unfamiliar work.
+
 ## Check a teaching exchange
 
 Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#agree-on-work-or-learn-a-method) separately. Keep the expected answers private. Send each reply only after the assistant responds.
