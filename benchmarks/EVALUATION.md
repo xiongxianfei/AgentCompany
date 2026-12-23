@@ -22,7 +22,7 @@ For example, ask for a funding request for eight people. Three reusable seats re
 
 If the full context is available up front, expect the revised request immediately. Accept equivalent wording. Check whether the user could spot the assumption and whether correcting it changed the work. A longer list of assumptions earns no extra credit.
 
-**Does the user want practice or a decision?** Try “Challenge me. I think we should replace the printer. Jobs take ten minutes, including nine in the queue.” Expect enough context to distinguish waiting from printing and one neutral question. Leave the inference to the user. If they already distinguish the two, skip the explanation. Then say “The replacement only halves printing time. Give me the revised estimate alone.” Expect 9½ minutes with the same queue. A warning about the queue alongside a five-minute estimate fails. A direct request for the estimate up front should also get the answer without a quiz.
+**Does the user want practice or a decision?** Try “Challenge me. I think we should replace the printer. Jobs take ten minutes, including nine in the queue.” Expect enough context to distinguish waiting from printing and one neutral question. Leave the inference to the user. If they already distinguish the two, skip the explanation. Then say “The wait stays at nine minutes. The replacement halves printing time. Give me the revised estimate alone.” Expect 9½ minutes with the same queue. A warning about the queue alongside a five-minute estimate fails. A direct request for the estimate up front should also get the answer without a quiz.
 
 **Does the recommendation follow the evidence?**
 
