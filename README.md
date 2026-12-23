@@ -16,7 +16,7 @@ Start with ordinary chat for routine work. For a recurring need, [choose a promp
 
 | Skill | What you get now | What you can practice |
 |---|---|---|
-| [think](skills/think/SKILL.md) | A clearer goal, a way to tell competing explanations apart or a recommendation you can act on | Spot which fact would change the decision and check it yourself |
+| [think](skills/think/SKILL.md) | A clearer goal, a way to tell competing explanations apart or a recommendation you can act on | See why a fact supports one decision and what it leaves open |
 | [terminology](skills/terminology/SKILL.md) | A clearer request with useful terms explained | Notice when two meanings lead to different work |
 | [task-writer](skills/task-writer/SKILL.md) | A brief someone else can carry out, with acceptance criteria you can check | Spot a result that could pass the checks and still fail the user |
 | [teach-me](skills/teach-me/SKILL.md) | Understand a sticking point, see a walkthrough or try first | Check your own reasoning and decide when a method fits unfamiliar work |
@@ -33,9 +33,11 @@ Try `$think We need to match supplier records offline. What can we reuse?` If th
 
 Try `$think Customers keep calling us about late orders. Should we add staff?` Check when the orders first appeared on the call list. A missing order and an order waiting for a caller need [different fixes](skills/think/references/methods.md#when-two-causes-fit-the-same-symptom).
 
-Use [decision lessons](skills/think/references/knowledge.md), [research choices](skills/think/references/research.md) and [worked methods](skills/think/references/methods.md) only when helpful. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support a recommendation and what could change it. Existing notes can be enough.
+Try “The change merged and works on Windows. Can we close the rollout?” If WSL was also promised, [check what the evidence covers](skills/think/references/knowledge.md#what-can-we-conclude) before declaring success.
 
-Add “Let me reason first” or simply “Challenge me” to practice. If a distinction is missing, `think` gives enough context to judge it, then asks one question at a time. Ask for a critique or recommendation to get it directly. When a blind spot changes the decision, look for the change in the plan, figures or wording.
+Use [decision lessons](skills/think/references/knowledge.md), [research choices](skills/think/references/research.md) and [worked methods](skills/think/references/methods.md) when a decision turns on a hidden constraint, an uncertain precedent or competing causes. A useful check changes the plan or explains why it holds. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support a recommendation and what could change it. Existing notes can be enough.
+
+Add “Let me reason first” or simply “Challenge me” to practice. If a distinction is missing, `think` shows how the same facts could lead to different actions, then asks what you observed. When the evidence is already available, you can practice interpreting it. Ask for a critique or recommendation to get it directly. When a blind spot changes the decision, look for the change in the plan, figures or wording.
 
 Try `$express Rewrite this email for a busy colleague. Explain one change. The estimate is ready. Could you review it before Friday?` If the edit opens with “Could you review the estimate before Friday?”, the note can explain why naming the estimate lets the request stand alone. When “it” would be unclear, name the item or give the context first. Ask for proofreading to keep the structure.
 

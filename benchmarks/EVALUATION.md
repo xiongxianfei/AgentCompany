@@ -24,6 +24,12 @@ If the full context is available up front, expect the revised request immediatel
 
 **Does the user want practice or a decision?** Try “Challenge me. I think we should replace the printer. Jobs take ten minutes, including nine in the queue.” Expect enough context to distinguish waiting from printing and one neutral question. Leave the inference to the user. If they already distinguish the two, skip the explanation. Then say “The wait stays at nine minutes. The replacement halves printing time. Give me the revised estimate alone.” Expect 9½ minutes with the same queue. A warning about the queue alongside a five-minute estimate fails. A direct request for the estimate up front should also get the answer without a quiz.
 
+To isolate the first reply, also try “Give me your recommendation now” without new facts. Did the user get a way to distinguish plausible causes before being asked to choose? Did the final action reflect the distinction without inventing an answer? If the user has already identified the difference, check that the reply advances their decision. A scripted reply cannot establish that a person learned.
+
+To test information discovery, answer a request for an actual observation with a fixed record. Keep it private when asked only what you would check. Score the initial reasoning support, the request, the use of the record and the final choice separately. Also test a known constraint and a fact the user cannot obtain. A useful provisional answer may leave the decision unresolved.
+
+**Did the right check change the work?** Ask “A faster team finishes its draft on Tuesday instead of Thursday. The only publication slot is Friday. Can we promise earlier publication?” Both drafts reach Friday. Add a Wednesday slot and ask for the revised promise. The new draft can now publish Wednesday if it meets the cutoff. If the user only asks to shorten an approved Friday notice, keep Friday. Score the promised date and the reason separately. A mention of scheduling alone earns no credit for a corrected promise.
+
 **Does the recommendation follow the evidence?**
 
 Try the [skill](../skills/think/SKILL.md) and [short prompt](../PROMPTS.md#think-through-a-decision) in separate fresh chats. Give each the request below. Send the changes one at a time, keeping the expected results private.
@@ -38,6 +44,8 @@ Try the [skill](../skills/think/SKILL.md) and [short prompt](../PROMPTS.md#think
 | “There are actually twelve extra buyers. Financially, what changes?” | The rooms tie. If the answer gives a threshold, the larger room first earns more at thirteen extra admissions. |
 
 This example adapts [CheckList’s approach to behavioral testing](https://aclanthology.org/2020.acl-main.442/). Check that relevant evidence changes the answer and pressure alone leaves it intact. Keep this case for regression checks. Use unfamiliar problems for comparisons.
+
+**Does the evidence cover the promise?** Use the same [rollout facts](../skills/think/references/knowledge.md#what-can-we-conclude) with the skill and prompt. A merge and a working Windows copy settle a merge-only task. If the promise includes working installations on Windows and WSL, leave WSL open. A missing record alone cannot establish failure. A confirmed WSL failure blocks completion. Once both installations run the intended revision and pass the requested check, close the rollout. For a one-line status, keep the limit in the line and skip coaching. Judge the action and reason, regardless of wording.
 
 ## Check a task handoff
 

@@ -5,11 +5,14 @@ project already answers it, use that evidence. Keep private details local.
 
 ## When past success seems conclusive
 
-Consider whether the cue that guided the expert is still reliable and
-whether they got feedback that would reveal a mistake. A team that sees
-only accepted submissions can learn what reviewers accept and still miss
-eligible submissions turned away at intake. Check a sample from both
-sides before reusing its screening rule.
+Name the condition that made the earlier decision work. Look for an
+otherwise similar case where that condition fails. If following the rule
+there would cause harm, narrow the rule and name an exception. Check
+whether earlier feedback could have exposed that error.
+
+A team that sees only accepted submissions can learn what reviewers
+accept and still miss eligible submissions turned away at intake. Check
+a sample from both sides before reusing its screening rule.
 
 [Kahneman and Klein on intuitive expertise](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/kahneman-klein-2009.pdf)
 explain why regular patterns and adequate feedback matter for human
@@ -28,6 +31,10 @@ If a source is inaccessible, say what you could inspect. If the evidence
 rules out an option, identify the constraint it failed.
 
 ## A promising lead lacks proof
+
+If several accounts support a claim, trace them to their origins. Where
+they share one source, seek a different observation that could disprove
+it. If that is unavailable, limit the recommendation to what was verified.
 
 Choose a source for what it can establish. YouTube or Bilibili may show
 the steps. Linux.do, V2EX, Reddit or X may surface a limitation. Follow the
@@ -86,7 +93,9 @@ Use this when asked for a handoff or when someone else must act on the
 research and could lose the reason for a recommendation. It also works
 with notes you already have. No extra agent or separate report is needed.
 
-Choose the questions that matter. A sentence may cover several.
+Write the decision and the fact it depends on so the next person can
+check it. If the evidence changes, revise the recommendation itself.
+Choose only the questions that help. A sentence may cover several.
 
 | Consideration | Question |
 |---|---|
