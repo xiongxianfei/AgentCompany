@@ -3,6 +3,27 @@
 Use the example to spot a question worth checking. The facts and figures
 below are illustrative. The current decision depends on current evidence.
 
+## How much do we need to agree on?
+
+**Principle.** Establish enough shared understanding for the next action.
+Make the part someone could correct visible. Agreement about the goal
+still leaves factual claims to check.
+
+**Example.** “Everyone needs access” tells us who needs coverage. It
+leaves open how many subscriptions to buy. Check the allocation record
+first. If the team agrees to reuse a seat but its owner has reserved it,
+show how that reservation changes the request.
+
+**Boundary.** If the only job is to shorten an approved sentence and the
+amount is clear, preserve it. No allocation interview is needed.
+
+**Why this helps.** [Clark and Brennan on grounding](https://web.stanford.edu/~clark/1990s/Clark%2C%20H.H.%20_%20Brennan%2C%20S.E.%20_Grounding%20in%20communication_%201991.pdf)
+tie the required level of understanding to the purpose of the conversation.
+[Kirsh on external representations](https://adrenaline.ucsd.edu/kirsh/Articles/Interaction/thinkingexternalrepresentations.pdf)
+explains how a visible statement gives people something they can examine
+together. [Horvitz on mixed initiative](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/chi99horvitz.pdf)
+motivates weighing the cost of a wrong guess against interrupting the user.
+
 ## Review or approval?
 
 **Principle.** The recipient's authority and the next action determine what

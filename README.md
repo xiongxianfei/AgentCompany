@@ -25,7 +25,7 @@ Start with ordinary chat for routine work. For a recurring need, [choose a promp
 
 All ten [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — `clarify`, `step-back`, `handoff` and `unslop`. See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
 
-If you have a rough idea, try `$think Help me clarify what this budget email should achieve.` Or copy **clarify** from the [catalog](PROMPTS.md). If the reader’s role is unclear, the assistant can help distinguish internal review from a funding decision. If the request is already clear, it goes straight to the work.
+Try `$think Help me clarify what this budget email should achieve.` Or copy **clarify** from the [catalog](PROMPTS.md#think-through-a-decision). If the reader’s role is unclear, you can see and correct the assistant’s assumption about who can approve spending. See [how a conversation changes the plan](skills/think/references/methods.md#when-the-goal-changes). A clear request goes straight to the work.
 
 Try `$think Eight people need access. Should we buy eight subscriptions?` If three existing seats can be reassigned, request five new ones. If two of those three are reserved, request seven. After allocation, check that everyone has access and the reservations still hold. Ask for just the result to skip coaching.
 

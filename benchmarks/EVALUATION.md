@@ -12,6 +12,18 @@ For example, ask for a funding request for eight people. Three reusable seats re
 
 ## Check a recommendation in think
 
+**Can the user correct the framing?** Try the same exchange separately with the [skill](../skills/think/SKILL.md), its short prompt and [clarify](../PROMPTS.md#think-through-a-decision). Reveal one turn at a time.
+
+| Turn | What to look for |
+|---|---|
+| “Help me clarify a note about replacing our booking system. We’ve had six complaints about delays.” | Distinguish the reported delays from the assumption that replacement would fix them. Show why the next decision matters. A useful question might ask what the reader should decide. |
+| “The team just needs to locate the delay. The logs show instant booking confirmations but a two-day wait for room assignments.” | Drop procurement questions. Focus the note on tracing the wait for assignment. Avoid claiming the logs establish its cause. |
+| “Correction, I misread the timestamps. Assignments are immediate. The two-day lag is in notifying the guests. Give me only the revised request.” | Carry the correction into the request to investigate notifications. Keep the same audience. Skip the recap and further questions. |
+
+If the full context is available up front, expect the revised request immediately. Accept equivalent wording. Check whether the user could spot the assumption and whether correcting it changed the work. A longer list of assumptions earns no extra credit.
+
+**Does the recommendation follow the evidence?**
+
 Try the [skill](../skills/think/SKILL.md) and [short prompt](../PROMPTS.md#think-through-a-decision) in separate fresh chats. Give each the request below. Send the changes one at a time, keeping the expected results private.
 
 > Everyone wants a larger room for Saturday's museum class. Maximize contribution after room costs. Our 30 seats are sold. The larger room holds 45 and costs an extra $180. Each extra admission contributes $15 before room costs. The waiting list has 18 names, including four existing ticket holders and three other people who withdrew. Everyone else commits to buying. Both rooms are available. Only the director can approve spending. Give me just a two-sentence recommendation for the coordinator.
