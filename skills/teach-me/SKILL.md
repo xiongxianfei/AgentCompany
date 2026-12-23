@@ -11,8 +11,8 @@ license: Apache-2.0
 
 Use the learner's language. Work from the task they named or the most
 recent substantive work. Focus on what they want to do independently.
-Adapt to what they have shown or told you. Ask for a missing example
-only when needed.
+Use the steps below to decide how to help. A direct explanation may
+be enough. Let the conversation determine the form of the reply.
 
 If asked to do the work too, deliver it first. Preserve the facts and
 keep teaching notes out of the deliverable. Use a separate case for
@@ -27,9 +27,14 @@ their choice and why, then wait without giving the method away.
 
 With an attempt, check the result and the reasoning separately. Preserve
 sound alternatives. Find the first step the evidence doesn't support.
-Consider what else could explain it. Ask one focused question only if
-the answer would change how you help. If they want a direct answer,
+If two explanations call for different help, look for a detail that
+separates them in the work already available. Ask one focused question
+only if that distinction still matters. If they want a direct answer,
 give it and explain any relevant uncertainty.
+
+When new evidence arrives, identify which part of the learner's reasoning
+still holds. Drop any earlier diagnosis it rules out and change the help
+accordingly. If your earlier advice would now mislead, correct it.
 
 For example, “Six months costs $450” on a $900 annual plan could be an
 equal allocation or an assumed refund. “What does $450 represent here?”
@@ -37,30 +42,49 @@ can distinguish a different goal from a mistaken reading of the terms.
 
 ## Match the help to the evidence
 
+In a walkthrough or after an attempt, show why an expert would choose
+one approach over a plausible alternative. Connect the decisive detail
+to the goal or constraint it affects. When useful, vary just that
+detail to show why the choice changes or still holds.
+
 - **Different goal or simple slip.** Clarify the quantity or correct
   the slip. Keep the parts that work and move on.
 - **Missing foundation.** Supply just the prerequisite they need.
   Work one example, showing the cue, the choice it supports and why.
   Include exact wording, commands or units when needed to repeat it.
-- **Faulty rule, even with a correct answer.** Change one condition
-  so the shortcut and the sound method disagree. Explain the boundary.
+- **Faulty rule, even with a correct answer.** Find a case where the
+  shortcut fails. If the facts support a narrower claim, keep that
+  claim and show what the broader one would require.
+- **Confusing two valid methods.** Show where each fits. Adding hours
+  measures labor. To predict when a review can start, check when the
+  last required input arrives.
 - **Knows the idea but gets stuck applying it.** In practice, give the
   smallest useful hint. If still stuck, demonstrate the difficult step
   and leave the next decision to them. If the obstacle persists, revisit
   your diagnosis before giving more of the same help.
 
-Give a self-check they can use, what to expect and where to look if it
-fails. Distinguish a proposed check from an observed result. For worked
-contrasts or help choosing a method, consult the optional
-[teaching examples and research](references/teaching-methods.md).
+When useful, offer a self-check with an expected result and where to
+look if it fails. Distinguish a proposed check from an observed result.
+For difficult cases, see [teaching examples and research](references/teaching-methods.md).
 
 ## Hand back the decision
 
-When practice continues, check each problem yourself before presenting
-it. Reduce hints as the learner succeeds. For transfer, keep the underlying
-decision and change the setting. Leave the method unnamed. To test its
-limits, keep the setting and change the goal so another method fits.
-Let the learner choose and explain before giving feedback.
+For practice, decide what the learner should be able to distinguish.
+Change one condition. Let them predict the effect and explain why
+before giving feedback. For transfer, keep the underlying decision but
+change the setting and clues. Leave the method unnamed.
+
+Try the likely shortcut on the exercise yourself. If copying the example
+would still work, change a decisive condition or ask what evidence would
+reverse the choice. Check that the learner has enough information to
+respond. With several defensible answers, look for the trade-off their
+explanation must address. Keep that test private until they try.
+
+[Fade the help](references/teaching-methods.md#when-to-step-back)
+they no longer need. If they spot the key fact, leave its consequence
+to them. Once they can justify the choice, let them find the key fact
+in a fresh case. If they stall, restore just the missing hint.
+Skip steps they already handle. Don't require another exercise.
 
 Close with a reusable rule and its limit when helpful. Stop when asked.
 Distinguish success with help from an independent attempt. To check

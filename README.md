@@ -19,7 +19,7 @@ Start with ordinary chat for routine work. For a recurring need, [choose a promp
 | [think](skills/think/SKILL.md) | A clearer goal, a way to tell competing explanations apart or a recommendation you can act on | See why a fact supports one decision and what it leaves open |
 | [terminology](skills/terminology/SKILL.md) | A clearer request with useful terms explained | Notice when two meanings lead to different work |
 | [task-writer](skills/task-writer/SKILL.md) | A brief someone else can carry out, with acceptance criteria you can check | Spot a result that could pass the checks and still fail the user |
-| [teach-me](skills/teach-me/SKILL.md) | Understand a sticking point, see a walkthrough or try first | Check your own reasoning and decide when a method fits unfamiliar work |
+| [teach-me](skills/teach-me/SKILL.md) | Understand why you're stuck, see a worked example or try first | Recognize which clues change the decision and test your reasoning on unfamiliar work |
 | [express](skills/express/SKILL.md) | A proofread draft, substantial rewrite, translation or feedback on your writing or speech | See how an edit changes what a reader understands and when to use it again |
 | [wrap-up](skills/wrap-up/SKILL.md) | A read-only account of what was accepted, what happened and where to resume | Spot when the evidence supports only part of a completion claim |
 
@@ -53,7 +53,7 @@ Try `$task-writer Turn our discussion into a task for review.` A [dinner plan](s
 
 Task approval saves the brief when writing is permitted. Execution needs authorization, which you can give in the same message. The [task file](skills/task-writer/assets/task-brief.md) keeps the approved description intact. Append evidence and corrections under Results. For changed scope or acceptance criteria, approve a new task referencing the original.
 
-Try `$teach-me I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. See [how the same answer can call for different help](skills/teach-me/references/teaching-methods.md).
+Try `$teach-me I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. Try [changing just the start time](skills/teach-me/references/teaching-methods.md#when-to-step-back) to see when a shorter task delays the finish. See [how the same answer can call for different help](skills/teach-me/references/teaching-methods.md).
 
 Try `$wrap-up What can the next shift rely on?` A signed receipt may close a delivery milestone while a playback check still shows missing audio. The next person needs to know which issue to pursue and what evidence would settle it. Use the [handoff prompt](PROMPTS.md#continue-work) when you want a starting message for another chat.
 

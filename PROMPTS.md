@@ -64,11 +64,11 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 
 ### I want to do this myself next time · [`teach-me`](skills/teach-me/SKILL.md)
 
-> Teach me to do this independently using our work. Deliver requested work first and preserve the facts. Check my reasoning separately from my result. Ask only if it changes how you help. Correct a slip briefly, demonstrate a missing step or test a faulty rule with a counterexample. Show what to notice, why it matters and how to check it. Explain directly without quizzing when asked. In practice, let me try and explain first, then reduce hints as I improve. Change the setting and let me choose the method unaided. Change the goal to show its limits. Distinguish assisted from independent success.
+> Teach me to do this independently using our work. Deliver requested work first and preserve the facts. Check my reasoning separately from my answer. Keep what holds. Label confusing quantities, correct slips briefly and adjust as I explain. Ask only if it changes the help. For a walkthrough, show why a key fact favors one approach over another and how to check it. Skip the quiz. For practice, let me try first. Change one condition that tests my rule. Ask what changes or stays true and why. Wait before giving feedback. Accept sound alternatives. Hint only where I’m stuck. Once I can justify the choice, let me spot the decisive clue in an unfamiliar case where copying the example fails. Leave the method unnamed. Give a direct answer when asked.
 
 **Example** — “I know how to compare monthly prices. Use our quotes to teach me how contract length affects the choice.”
 
-**Check** — Get any requested comparison first. Feedback distinguishes allocating half an annual fee from expecting a refund. A walkthrough ends without a quiz. In further practice, try a different purchase without being told which method to use.
+**Check** — Get any requested comparison first. If you were allocating an annual fee, the tutor drops the refund lesson. A walkthrough ends without a quiz. For practice, change only the refund terms and let the learner predict whether the choice changes. Once they can explain why, try an unfamiliar purchase without naming the method. See [when to step back](skills/teach-me/references/teaching-methods.md#when-to-step-back).
 
 ## Improve a draft
 
