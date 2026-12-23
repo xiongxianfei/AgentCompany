@@ -7,6 +7,10 @@ values and the consequences of each option.
 
 ## When the goal changes
 
+If the user corrects the outcome, revisit the proposed remedy. Remove
+steps that only served the old goal. Keep constraints they left intact.
+Check that the new measure would tell the user whether the fix worked.
+
 The team shares an order report that flags late deliveries.
 
 **Team.** “Customers keep calling about late orders. Help us plan a dashboard.”
@@ -41,6 +45,11 @@ make the authorized edit directly.
 
 ## When two causes fit the same symptom
 
+Find an observation that would separate the remedies. Compare the same
+items across the suspected break. If the problem starts upstream, fixing
+only the last step will leave those items untouched. If the records cannot
+tell the causes apart, choose a small discriminating check before scaling.
+
 Consider a different branch before the team checks the list.
 Support says there are too few callers. Dispatch
 says the daily list misses late orders. Either could explain why customers
@@ -65,6 +74,10 @@ the proposed database explanation. Finding an exception narrows the
 search. It rarely establishes the replacement explanation on its own.
 
 ## When someone strongly favors an answer
+
+Hold the goal and evidence fixed and imagine the opposite preference.
+If the facts still favor the same option, keep it. If an uncertain input
+could flip the choice, estimate where it flips and check that input.
 
 **Separate the goal from the prediction.** A team wants a faster scanner
 because it expects to finish twice as many folders. The goal is faster

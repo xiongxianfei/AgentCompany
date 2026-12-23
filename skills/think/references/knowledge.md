@@ -1,13 +1,18 @@
 # Decision lessons
 
-Use the example to spot a question worth checking. The facts and figures
-below are illustrative. The current decision depends on current evidence.
+Use the cue that could change the decision. Try the check on the user's
+evidence. The examples adapt project decisions and use illustrative figures.
+
+[Applied cognitive task analysis](https://pubmed.ncbi.nlm.nih.gov/9819578/)
+motivates making expert cues and actions explicit. [How People Learn](https://www.bucks.edu/media/bcccmedialibrary/documents/academics/facultywebresources/How_Experts_Differ_Novices.pdf)
+connects expertise with recognizing when knowledge applies. These ideas
+guide the examples. Their effect on model behavior needs separate testing.
 
 ## How much do we need to agree on?
 
-**Principle.** Establish enough shared understanding for the next action.
-Make the part someone could correct visible. Agreement about the goal
-still leaves factual claims to check.
+**Try this.** If two readings lead to different actions, give the user a
+fact they can correct and explain what turns on it. If the next action
+is the same either way, do that work within scope.
 
 **Example.** “Everyone needs access” tells us who needs coverage. It
 leaves open how many subscriptions to buy. Check the allocation record
@@ -27,10 +32,58 @@ explains how a visible statement gives people something they can examine
 together. [Horvitz on mixed initiative](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/chi99horvitz.pdf)
 motivates weighing the cost of a wrong guess against interrupting the user.
 
+## What can we conclude?
+
+**Try this.** Name the action a reader might take. What connects the
+evidence to that action? In [Toulmin’s account of argument](https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html)
+this link is the *warrant*. Explain it in ordinary language when it matters.
+A useful test is to keep the facts fixed and change the claim.
+
+**A release handoff.** “The change merged. Can we close the rollout?”
+A merge settles whether the change reached the branch. If the promise
+was that people can use it on Windows and WSL, check the version each
+environment actually loads and try the affected action in each.
+A working Windows copy and no WSL record leave WSL unverified. A confirmed
+failure on WSL rules out “working on both”. Investigate the failure
+before attributing it to the platform.
+If the task ended at merge, close that task without adding a rollout gate.
+
+**A funding request.** Eight people need access and only three existing
+seats are compatible. All look idle. Even if all three are reusable,
+five new seats are necessary. Five are sufficient only if all three
+can be reassigned in time. If two might be reserved, show the minimum and check the reservations
+before asking for a fixed amount. Once two are confirmed reserved and
+the third is free, [request seven](#review-or-approval).
+
+**Choosing a draft.** In a buying-plan review, the user preferred one
+draft and separately said the discussion surfaced allocation priorities.
+Several drafts covered them. Use the preferred draft and keep the
+priorities explicit. The feedback alone cannot tell us which draft
+prompted the insight. That distinction matters if we plan to recommend
+one writing method to everyone.
+
+**When a result must hold in every case.** In a cutting exercise, 232
+metres are split between two colours in whole metres. Each piece needs
+six metres of one colour. The mill cuts as many pieces as it can.
+
+- Allocations of 137 and 95 metres yield 22 + 15 = 37 pieces. Allocations
+  of 120 and 112 yield 20 + 18 = 38. Both splits are allowed, so the
+  mill can sometimes fill an order for 38 and sometimes cannot.
+- Can it promise 37? Two examples leave other splits unchecked. Each
+  colour leaves at most five metres of scrap. At least 222 metres go
+  into whole pieces, enough for 37 whatever the split. A verified minimum
+  over all permitted splits would also settle it.
+
+**Boundary.** The scrap bound relies on whole metres and two colours.
+With four colours of 58 metres each, the same total yields
+only 9 + 9 + 9 + 9 = 36 pieces. Check the constraint before reusing the
+promise.
+
 ## Review or approval?
 
-**Principle.** The recipient's authority and the next action determine what
-belongs in the request. Internal review can proceed while funding is pending.
+**Try this.** When someone asks for a review, finish “After reading, this
+person should …” Check that they can do it. Put that action in the opening
+line. If they can flag gaps but cannot commit funds, ask for the gaps.
 
 **Example.** For a team review, lead with “Please check the seat allocation
 and flag missing needs by Friday.” For the funding decision, lead with
@@ -58,8 +111,9 @@ alone leaves the commitment period open.
 
 ## How much new capacity?
 
-**Principle.** Count the gap between demand and usable capacity. Check who
-can use each resource, when it is available and which commitments reserve it.
+**Try this.** When a total looks sufficient, match each need to an
+available resource at the required time. Respect reservations and avoid
+counting the same resource twice. Size the request from unmatched needs.
 
 **Example.** Eight people need access. Three existing seats look idle, but
 two are reserved for another team. If the remaining seat can be reassigned,
@@ -72,8 +126,9 @@ unless the work can move.
 
 ## Did the outcome improve?
 
-**Principle.** A convenient measure can improve while the outcome stays
-flat. Follow the work through to the person who needs the result.
+**Try this.** When one step speeds up, follow a comparable job to the
+promised finish. Include waits and corrections. If the same gate still
+sets the finish time, do not promise earlier delivery.
 
 **Example.** A new review tool cuts first response time from two days to
 one. If it also causes another day of corrections, the team delivers no
@@ -90,8 +145,10 @@ the earlier submission made a difference.
 
 ## What changed for the user?
 
-**Principle.** A report that a familiar task got harder is evidence about
-the experience. The proposed cause still needs a check.
+**Try this.** When a user reports a setback, find the first difference
+between the working and failing attempts. Hold the input and goal fixed.
+Check what actually ran before changing the design. If the change never
+reached the user, fix delivery first.
 
 **Example.** An editor reports that a new writing assistant changed a
 request for advice into a request for approval. Find the version they
@@ -106,8 +163,9 @@ action, even when the old wording no longer fits.
 
 ## Can the metric reverse the ranking?
 
-**Principle.** Ask what could make the measured quantity rise while the
-real cost falls. Identify the rate or constraint that connects the two.
+**Try this.** When usage stands in for cost, price the same finished
+work at each applicable rate. Include work shifted to someone else.
+Rank by the requested unit and enforce any separate hard limit.
 
 **Example.** At illustrative rates, 100,000 uncached input tokens at $8
 per million cost $0.80. With 150,000 input tokens, of which 120,000 are
@@ -120,9 +178,10 @@ it requires twice as many participants.
 
 ## Would another rule help?
 
-**Principle.** Identify the failure and who bears its cost. Compare adding
-a step with changing, combining or removing existing steps. Preserve room
-to explore when the team still disagrees about the problem.
+**Try this.** Before adding a control, replay a failure. At what point
+was there enough information to catch it? If the proposed check would
+pass the bad case, change what it examines. Try a valid case too, to
+catch unnecessary rejection. Keep required reviews in place.
 
 **Example.** A team adds a second review after a wrong total reaches a
 customer. If the inputs were correct, an automatic recalculation could
