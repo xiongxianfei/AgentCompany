@@ -18,6 +18,20 @@ goes. A funding source identifies which budget would pay for it.
 on timing and responsibilities. Revisit approval only if the plan exceeds it
 or new evidence calls it into question.
 
+**Same seats, different decision.** Seven new seats at $30 per month
+cost $210 per month. If the commitment is twelve months at that rate,
+the base cost is $2,520. Use the wording that fits the recipient.
+
+- Team reviewer — “Please check whether the seven new seats and one
+  reassigned seat cover everyone who needs access.”
+- Budget owner — “Please approve $2,520 for twelve months of access for
+  seven new seats. We can cover the eighth person by reassigning a seat.”
+- After approval — “Please confirm the eight assignments and flag any
+  access problems before rollout.”
+
+Use those figures only when the inputs are confirmed. A monthly rate
+alone leaves the commitment period open.
+
 ## How much new capacity?
 
 **Principle.** Count the gap between demand and usable capacity. Check who
@@ -49,6 +63,22 @@ to 10:00. With one review each day at noon, the work reaches review a
 day earlier. With one review at 16:00, both submissions make the same
 review. Compare actual review times for similar jobs to see whether
 the earlier submission made a difference.
+
+## What changed for the user?
+
+**Principle.** A report that a familiar task got harder is evidence about
+the experience. The proposed cause still needs a check.
+
+**Example.** An editor reports that a new writing assistant changed a
+request for advice into a request for approval. Find the version they
+actually used. Replay the passage on that version and the proposed fix.
+Check whether both respect the reader's authority. If the fix works
+but never reached the editor, changing the writing rules again would
+leave the problem in place.
+
+**Boundary.** If the reader now has authority and the writer wants a
+decision, asking for approval is appropriate. Preserve the intended
+action, even when the old wording no longer fits.
 
 ## Can the metric reverse the ranking?
 

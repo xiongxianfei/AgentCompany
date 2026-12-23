@@ -16,12 +16,12 @@ Start with ordinary chat for routine work. For a recurring need, [choose a promp
 
 | Skill | What you get now | What you can practice |
 |---|---|---|
-| [think](skills/think/SKILL.md) | A clearer goal or a decision grounded in evidence and realistic alternatives | Spot the fact that would change your mind |
+| [think](skills/think/SKILL.md) | A clearer goal, a way to tell competing explanations apart or a recommendation you can act on | Spot which fact would change the decision and check it yourself |
 | [terminology](skills/terminology/SKILL.md) | A clearer request with useful terms explained | Notice when two meanings lead to different work |
-| [task-writer](skills/task-writer/SKILL.md) | A reviewable brief, saved on approval, with results appended later | Define what success looks like before choosing a method |
+| [task-writer](skills/task-writer/SKILL.md) | A brief someone else can carry out, with acceptance criteria you can check | Spot a result that could pass the checks and still fail the user |
 | [teach-me](skills/teach-me/SKILL.md) | Understand a sticking point, see a walkthrough or try first | Check your own reasoning and decide when a method fits unfamiliar work |
 | [express](skills/express/SKILL.md) | A proofread draft, substantial rewrite, translation or feedback on your writing or speech | See how an edit changes what a reader understands and when to use it again |
-| [wrap-up](skills/wrap-up/SKILL.md) | A read-only account of verified work, open questions and the next step | Distinguish evidence of progress from evidence of completion |
+| [wrap-up](skills/wrap-up/SKILL.md) | A read-only account of what was accepted, what happened and where to resume | Spot when the evidence supports only part of a completion claim |
 
 All ten [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — `clarify`, `step-back`, `handoff` and `unslop`. See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
 
@@ -30,6 +30,8 @@ If you have a rough idea, try `$think Help me clarify what this budget email sho
 Try `$think Eight people need access. Should we buy eight subscriptions?` If three existing seats can be reassigned, request five new ones. If two of those three are reserved, request seven. After allocation, check that everyone has access and the reservations still hold. Ask for just the result to skip coaching.
 
 Try `$think We need to match supplier records offline. What can we reuse?` If the project already settles the question, it answers directly. Otherwise it looks for suitable methods, checks their limits and suggests a small test for any new idea.
+
+Try `$think Customers keep calling us about late orders. Should we add staff?` Check when the orders first appeared on the call list. A missing order and an order waiting for a caller need [different fixes](skills/think/references/methods.md#when-two-causes-fit-the-same-symptom).
 
 Use [decision lessons](skills/think/references/knowledge.md), [research choices](skills/think/references/research.md) and [worked methods](skills/think/references/methods.md) only when helpful. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support a recommendation and what could change it. Existing notes can be enough.
 
@@ -45,9 +47,13 @@ An English draft with English instructions gives you English and Chinese. Ask fo
 
 English edits can teach a pattern you can look up. For example, `enjoy to read` → `enjoy reading` illustrates a **verb pattern**. When a verb follows *enjoy*, use its *-ing* form.
 
-Try `$task-writer Turn our discussion into a task for review.` Approval saves the task by default when writing is permitted. Execution needs authorization, which you can give in the same message. The [task file](skills/task-writer/assets/task-brief.md) keeps the approved description intact. Append evidence and corrections under Results. For changed scope or acceptance criteria, approve a new task referencing the original.
+Try `$task-writer Turn our discussion into a task for review.` A [dinner plan](skills/task-writer/references/everyday-example.md) can fit in a paragraph. For a [monthly export](skills/task-writer/references/feature-example.md), a file can have the right row count and still omit a transaction. Check each expected entry exactly once.
+
+Task approval saves the brief when writing is permitted. Execution needs authorization, which you can give in the same message. The [task file](skills/task-writer/assets/task-brief.md) keeps the approved description intact. Append evidence and corrections under Results. For changed scope or acceptance criteria, approve a new task referencing the original.
 
 Try `$teach-me I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. See [how the same answer can call for different help](skills/teach-me/references/teaching-methods.md).
+
+Try `$wrap-up What can the next shift rely on?` A signed receipt may close a delivery milestone while a playback check still shows missing audio. The next person needs to know which issue to pursue and what evidence would settle it. Use the [handoff prompt](PROMPTS.md#continue-work) when you want a starting message for another chat.
 
 ## Experimental Lab
 

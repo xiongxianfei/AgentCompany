@@ -3,6 +3,19 @@
 Start with the uncertainty that could change the recommendation. If the
 project already answers it, use that evidence. Keep private details local.
 
+## When past success seems conclusive
+
+Consider whether the cue that guided the expert is still reliable and
+whether they got feedback that would reveal a mistake. A team that sees
+only accepted submissions can learn what reviewers accept and still miss
+eligible submissions turned away at intake. Check a sample from both
+sides before reusing its screening rule.
+
+[Kahneman and Klein on intuitive expertise](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/kahneman-klein-2009.pdf)
+explain why regular patterns and adequate feedback matter for human
+judgment. Treat an expert's confidence as a reason to examine the cue.
+Check the cue against current conditions before trusting the prediction.
+
 ## A familiar term leads to the same answers
 
 Describe the outcome without naming a product. Try a neighboring field's

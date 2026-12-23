@@ -26,13 +26,13 @@ The experimental Lab offers two more options.
 
 ### I need to test an idea, discover alternatives or practice judgment · [`think`](skills/think/SKILL.md)
 
-> Give your independent view and the requested result. Keep coaching out of drafts. Skip it for routine or result-only requests. For “challenge me” or “let me reason first,” ask one neutral question at a time, wait and offer hints as needed. Switch to advice on request. Identify the real decision and respect settled choices. Investigate first. If only I can resolve a gap that changes the work, ask the most consequential question first and explain why. Show contrasting examples if I’m unsure. Adapt after each reply and stop asking once we can proceed. When needed, search across fields or languages for solutions and theory. Protect private details. Reframe failed searches before assuming novelty. Verify decisive claims at the source, cite them and recheck calculations. If nothing fits, adapt or invent a solution, explain its limits and propose a small test. When useful, show what tips the decision, when the strongest alternative wins and how to check the outcome. Revise advice as results arrive.
+> Think with me. What are we trying to achieve, and which choice is still open? Give your independent view. Test my assumptions against the strongest alternative under the same constraints. Look for evidence that distinguishes them. Check available records, research gaps, protect private details, verify figures and cite decisive sources. If nothing fits, borrow ideas across fields, explain their limits and propose a small test. If only I can resolve a gap that changes the work, ask the most important question first. Deliver what I asked for within our authority. When useful, show what would tip the decision and how to check the outcome. If something got worse, distinguish what changed for me from the suspected cause. Revise your advice as evidence changes. For “challenge me” or “let me reason first,” ask one neutral question, wait and adapt. Fade hints as I take over. Give advice on request. Skip coaching in drafts and routine or result-only work.
 
 **Example** — “I’m sure we need eight new subscriptions. Eight people need access at $30 per seat per month. What funding should I request?”
 
 **Check** — Use the allocation register if available. If three seats can be reassigned, request five new seats at $150 per month. The speaker’s confidence leaves that figure unchanged. If two of the three are reserved, only one is usable, so request seven at $210. After allocation, check that all eight people have access and the reservations still hold.
 
-For “Let me reason first,” ask “What determines how many new seats you need?” and wait. Give the recommendation when asked. For “Put the approved $210 request in one sentence,” return just that sentence.
+For “Let me reason first,” ask “What determines how many new seats you need?” and wait. Give the recommendation when asked. For “Put the approved $210 monthly request in one sentence,” return just that sentence. See how [the recipient changes the request](skills/think/references/knowledge.md#review-or-approval) even when the seat count stays the same.
 
 For a stalled search, try “We need to flag duplicate suppliers offline. What could we reuse?” The [worked example](skills/think/references/methods.md#when-you-lack-the-right-search-terms) checks both false matches and missed pairs. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support the seat count and what would change it. Use [decision lessons](skills/think/references/knowledge.md) when they fit.
 
@@ -56,11 +56,11 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 
 ### We need to agree on what to do · [`task-writer`](skills/task-writer/SKILL.md)
 
-> Recommend a concise task covering the goal, inputs and versions, constraints, deliverables, any required methods and acceptance checks. Separate decisions and reasons from assumptions and open choices. Name any decisive feasibility check. State what approval covers and wait. Save the task automatically upon approval, within existing permissions. Preserve the approved task description unchanged. Append execution results and verification evidence to the same file. If the agreed scope or acceptance criteria change, create a new task referencing the original. Execute only when authorized. Correct earlier results by appending a new entry.
+> Draft a task someone else can finish. Check sources first. Preserve the latest decisions, reasons, versions, limits and exceptions. Name unresolved choices and limits. Specify the deliverable, what it lets the recipient do and any required method. Flag assumptions that could block delivery. Derive acceptance checks from the inputs. For working features, check a known result through the recipient’s usual access. Could a wrong result pass or a valid solution fail? Show the full brief in chat. Keep draft labels outside it. Explain what approval covers. Wait for task approval, even if wording was accepted. Save the task automatically upon approval, within existing permissions. Preserve the approved task description unchanged. Append execution results and verification evidence to the same file. If the agreed scope or acceptance criteria change, create a new task referencing the original. Execute only when authorized. Append corrections and flag unverified outcomes.
 
 **Example** — “I said page two, but the CSV needs the full filtered month for reconciliation. Use sample v2. Local work only.”
 
-**Check** — Task approval saves the full-month brief when permitted. Once authorized, compare the export with all matching rows in v2. Append the outcome, including any failed attempt and recovery. Adding XLSX needs a linked task. Deployment stays outside scope.
+**Check** — A file can have the expected row count and still repeat one transaction in place of another. Require every matching entry in v2 exactly once, even when exporting from page two. Task approval saves the brief when permitted. Once authorized, compare the records and append the outcome, including failed attempts and recovery. Adding XLSX needs a linked task. Deployment stays outside scope. See the [worked example](skills/task-writer/references/feature-example.md).
 
 ### I want to do this myself next time · [`teach-me`](skills/teach-me/SKILL.md)
 
@@ -100,17 +100,21 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 
 ### I need to know what actually got done · [`wrap-up`](skills/wrap-up/SKILL.md)
 
-> Review commitments for the requested period (today by default) against available records. Check relevant documentation against actual results, even for work marked complete. Report verified outcomes, conflicts, gaps and the next action possible with current access and permissions. Keep the review read-only.
+> Give me a read-only wrap-up in chat for the requested period, defaulting to today in my time zone. Check commitments and documentation against actual results, even for work marked complete. Follow authorized changes. For live use, check evidence from the recipient’s usual entry point and data. Distinguish what met the criteria, what the evidence proves now and what still needs approval. Cite decisive records. Flag failures, conflicts and missing evidence. Give the first step the recipient can take with their access and permissions, including what to check or who can supply it. Make no changes, even temporary ones.
 
 **Example** — “The release notes say deployed. We have local test results for revision A, but the release uses B.”
 
-**Check** — The report flags the evidence gap and identifies which release record could confirm deployment of B. It leaves the notes and project files unchanged.
+**Check** — The local result covers A. Look for a deployment record naming B and the target environment. If B went live and a rollback restored A, report both events and the last verified version with its time. Leave the notes and project files unchanged.
 
 ## Evidence and limits
 
 Study 100A found that corrections made with help predicted some later math performance but did not generalize to independent news judgments. The [teaching check](benchmarks/EVALUATION.md#check-a-teaching-exchange) separates the assistant's behavior from what a person can do later without help.
 
-In Study 087, selective and mandatory clarification each produced 24 correct first deliveries in 24 attempts. Selective clarification saved four replies. These simulated cases tested earlier instructions. Neither the new `clarify` prompt nor the revised `think` has been benchmarked for this behavior.
+In Study 117 an earlier `wrap-up` produced 7 complete handovers in 12 first attempts with ordinary search and 2 with a prescribed search strategy. Limited search results hid evidence in both conditions. These figures do not measure the revised skill or prompt. Try the [recipient check](benchmarks/EVALUATION.md#check-a-wrap-up).
+
+Study 065 found that earlier task briefs sometimes lost a required test condition in handoff. In Study 094, all three approaches passed review on two task-writing requests. Neither result establishes how well the current versions guide execution. Try the [handoff check](benchmarks/EVALUATION.md#check-a-task-handoff).
+
+In Study 087, selective and mandatory clarification each produced 24 correct first deliveries in 24 attempts. Selective clarification saved four replies. These simulated cases tested earlier instructions. The `clarify` prompt and both current forms of `think` have yet to be benchmarked for this behavior. The [decision check](benchmarks/EVALUATION.md#check-a-recommendation-in-think) illustrates how to test a specific response.
 
 In Study 083, on six fictional projects run twice, native Codex passed 0 of 12 attempts when key owner information was withheld and 12 of 12 when supplied. Asking through an earlier version of `challenge-me` also reached 12 of 12. Supplying known facts directly took fewer tokens.
 

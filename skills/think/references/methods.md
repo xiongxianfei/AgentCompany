@@ -1,7 +1,9 @@
 # Worked methods for difficult decisions
 
-Choose the part that helps. The examples are fictional. Their numbers
-illustrate how to test a proposal.
+Choose the part that helps. The scenarios and numbers are illustrative.
+These examples apply [structured decision making](https://www.usgs.gov/publications/participatory-modeling-and-structured-decision-making)
+to everyday work. A useful comparison starts with the outcome the user
+values and the consequences of each option.
 
 ## When the goal changes
 
@@ -23,6 +25,30 @@ orders. The records already show which orders are late.
 If the user only asks to rename a column on the approved dashboard,
 make the authorized edit directly.
 
+## When two causes fit the same symptom
+
+In the dashboard case, support says there are too few callers. Dispatch
+says the daily list misses late orders. Either could explain why customers
+call first. Which remedy would actually help?
+
+Compare the time a delay became known, the time it appeared on the list
+and the first contact for the same orders.
+
+- If orders known to be late by 9 a.m. are missing from the 10 a.m. list,
+  check the inclusion rule. Extra callers would still miss those orders.
+- If the list was complete and on time, check whether calls waited for
+  staff, assignments or usable contact details before adding capacity.
+- If both happened, separate the affected orders. Cover urgent omissions
+  with an authorized manual check while testing the likely causes.
+
+Judge the change by whether more affected customers hear from support
+before calling. A shorter queue can hide orders that never appeared.
+
+[Google's SRE troubleshooting case](https://sre.google/sre-book/effective-troubleshooting/)
+shows the same move. Slow requests that bypassed the database challenged
+the proposed database explanation. Finding an exception narrows the
+search. It rarely establishes the replacement explanation on its own.
+
 ## When someone strongly favors an answer
 
 **Separate the goal from the prediction.** A team wants a faster scanner
@@ -37,11 +63,27 @@ completion at the same error rate. The prediction is testable.
 3. Reverse the speaker's preference. If they now dislike the scanner,
    the one-minute saving stays the same. New measurements can change
    the decision. A label template saving 4 minutes beats the scanner.
-   If a required review leaves only half a minute of savings, switch
-   to the scanner.
+   How much extra review would erase the template's advantage?
+
+**Find the threshold.** If only the template adds review, it ties the
+scanner at 3 extra minutes per folder. At 3½ minutes it saves just half
+a minute, so choose the scanner. If observed review times range from 1
+to 4 minutes, compare total times on representative folders before
+committing. Keep the required review in both the test and the estimate.
+This is a [switching value](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026).
+For a choice that hinges on permission or policy, check the applicable
+rule directly.
 
 For judgment practice, ask “Where does the time go between receiving a
 folder and finishing it?” Let the user draw the implication.
+
+**Practice transfer.** Once the user has a view, try the
+[review schedule](knowledge.md#did-the-outcome-improve). What happens
+when an earlier submission still reaches the same review? Let the user
+identify what determines the finish time in both examples.
+[Research on comparing cases](https://groups.psych.northwestern.edu/gentner/papers/GentnerLoewensteinThompson03.pdf)
+found benefits for novice negotiators. Whether someone learned this
+judgment requires seeing them apply it on unfamiliar work without hints.
 
 ## When you lack the right search terms
 

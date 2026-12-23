@@ -2,33 +2,34 @@
 
 ## Motivation
 
-[What prompted this task, and why does it matter to the people affected?]
+[Who is trying to do what? What prevents it today?]
 
 ## Inputs
 
-Start from [source and relevant version or selection rule].
-Honor [constraint or prior decision] because [reason it matters].
-[What approval would authorize and what requires a separate decision.]
-[What is verified? Which assumption could change feasibility, and how
-can it be checked?]
+[Source, version or rule for selecting the applicable input.]
+[Agreed constraints, exceptions and reasons. Which decisions are still open?]
+[Which assumption could block delivery? How can it be checked?]
+[What approval covers and what needs a separate decision.]
 
 ## Output
 
-Produce [deliverable or recommendation] for [who will use it] so they can
-[take an action or make a decision]. Include [observable behavior or scope
-the recipient needs].
+[What will the recipient receive and be able to do? Clarify any likely
+misunderstanding about scope.]
 
 ## Approach
 
-[Agreed method or first useful step. Identify any required steps and leave
-suggested methods recognizable as options.]
+[Required steps, reviews and affected components. Label suggested methods
+as options. Leave room to investigate an unknown cause.]
 
 ## Verification
 
-[How to check the outcome and what to expect.]
+[For each important condition, what action should produce what observable
+result? How will you check it against a trusted example or rule? Include
+a case that would expose a plausible mistake. Identify any benefit that
+can only be evaluated later.]
 
 ## Results
 
-<!-- Append only after approval. Keep everything above this heading and all
-earlier entries unchanged. Include evidence, meaningful failures or recovery
-and any remaining work. -->
+<!-- Append only after approval. Preserve the approved description and every
+earlier entry. Compare expected and observed results on the actual inputs.
+Include decisive evidence, meaningful failures or recovery and open checks. -->
