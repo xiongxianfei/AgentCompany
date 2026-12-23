@@ -7,6 +7,8 @@ values and the consequences of each option.
 
 ## When the goal changes
 
+The team shares an order report that flags late deliveries.
+
 **Team.** “Customers keep calling about late orders. Help us plan a dashboard.”
 
 **Assistant.** “Your order report already flags delays. I’m guessing
@@ -27,8 +29,8 @@ noon. Most customers had already called by ten.”
 
 **Assistant.** “Keep the existing list. Check when those delays first
 became visible. If they were known by nine, try an earlier list. If
-they appeared later, investigate the reporting delay. In either case,
-track the share of affected customers reached before they called.”
+they appeared later, check whether the delays arose later or the report
+lagged. Track the share of affected customers reached before they called.”
 
 The team corrected the goal, then supplied evidence about timing. That
 settled the question of missing entries for this sample. It still leaves
