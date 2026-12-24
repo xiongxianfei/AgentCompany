@@ -55,10 +55,12 @@ All eleven [recommended prompts](PROMPTS.md) work without installation. Four are
 
 ## Optional Codex setup
 
-1. **Choose one location.** Use the project’s `.agents/skills/` directory for that project alone. For personal use, choose `%USERPROFILE%\.agents\skills` on Windows or `~/.agents/skills/` in WSL. Each environment has its own home.
-2. **Check for duplicates.** Look in `.agents/skills` and `.codex/skills` in your home directory and in `.agents/skills` from the current directory up to the repository root. Keep customized copies. Two skills with the same name can both appear in the picker.
-3. **Copy one complete folder.** On GitHub, choose [Code → Download ZIP](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives) and extract it. Beside `PROMPTS.md`, open [skills](skills/) or the [Lab](lab/). Copy one folder, such as [think](skills/think/), to your chosen location. Check for both `think/SKILL.md` and `think/references/`. A skill can appear enabled with missing examples.
-4. **Try it from the project.** In a fresh Codex CLI session, type `$` or run `/skills`. Look for one entry at the expected location. Try a familiar [example](#examples) and check the result.
+1. **Look first.** In your usual project, type `$` or run `/skills` in Codex CLI. Even a new project can see your personal skills. If the version you want is there, skip to step 4.
+2. **Choose one location.** For one project, use its `.agents/skills/` directory. For personal use, choose `%USERPROFILE%\.agents\skills` on Windows or `~/.agents/skills/` in WSL. Each environment has its own home.
+3. **Copy one complete folder.** On GitHub, choose [Code → Download ZIP](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives) and extract it. Beside `PROMPTS.md`, open [skills](skills/) or the [Lab](lab/). Copy one folder, such as [think](skills/think/), to your chosen location. Keep customized copies intact.
+4. **Check the copy you will use.** Start a fresh session in the project. Check the skill's location and files. For example, `think` can appear in the picker with just `SKILL.md` even if the [worked examples](skills/think/references/methods.md) in `think/references/` are missing. Try a familiar [example](#examples) and check the result.
+
+**Seeing the same name twice?** [Codex can list both copies](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills). Look in `.agents/skills` and `.codex/skills` in your home directory and in `.agents/skills` from the current directory up to the repository root. Check which location you want before replacing anything.
 
 **Using the [Codex skill installer](https://learn.chatgpt.com/docs/build-skills) instead?** Give it the GitHub URL for one skill folder at the revision you want. Check where it installed the skill before retrying. A batch can stop at a duplicate after installing earlier entries.
 

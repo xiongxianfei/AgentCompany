@@ -92,16 +92,24 @@ misses.
 Match each page to the original in sequence. If the job were simply
 to check that the printer fed six sheets, the count could be enough.
 
-**Transfer.** “Eight volunteers each need one shift. The schedule has
-a name in each of eight slots. The coordinator sends you the sign-up
-list. Would you publish the schedule? Why?” Let the learner decide.
-If they assume a name must be missing, ask what would settle that.
-If the same eight volunteers appear once each, the stated requirement
-is met. Avoid teaching automatic rejection.
+**Transfer.** “A club runs one workshop each day from Monday through
+Thursday. Each needs a leader. Four qualified volunteers can each lead
+up to two workshops. Which schedules would work, and why?”
 
-The [research on teaching with counterexamples](https://www.sciencedirect.com/science/article/pii/S0732312325000847)
-concerns mathematics. The useful test here is whether an example keeps
-the learner's conditions intact and reveals why the conclusion can fail.
+| Plan | Confirmed assignments |
+|---|---|
+| A | Mon Jo, Tue Kim, Wed Lee, Thu Kim |
+| B | Mon Jo, Tue Kim, Tue Lee, Thu Rui |
+
+**For the tutor.** Both plans have four assignments. Rejecting repeated
+names would favor B, which leaves Wednesday uncovered. A covers all four
+days. If the learner raises fairness, ask how a promise of one turn per
+volunteer would change the decision. Neither plan meets both requirements.
+
+[Jarry-Shore and colleagues](https://doi.org/10.1016/j.jmathb.2025.101316)
+studied how teachers in training use counterexamples in mathematics.
+Here, check that the example keeps the learner's conditions intact
+and reveals why the conclusion can fail.
 
 ## When the example gives away the answer
 
