@@ -29,7 +29,7 @@ authorizing a purchase.
 If that gets you ready for the meeting, stop here. To practice, try
 “Now the team has confirmed the split and I need the director to approve
 funding. Let me write the opening first, then tell me what my wording
-asks the director to do.” [Compare your opening](best-practices.md#before-you-write-the-email).
+asks the director to do.” [Compare the review and approval examples](best-practices.md).
 
 ## Choose by what you need
 
@@ -63,5 +63,5 @@ offers a short article connected to your interests.
   A prompt alone gives no access to another chat. For a private
   reflection, say “Keep this in chat. Don’t save a note.”
 
-Next, try [a case where the obvious fix could make things worse](best-practices.md#before-you-try-again)
+Next, [find a phrase you use at work](best-practices.md)
 or practice [on one sheet of paper](daily-work.md) without an assistant.
