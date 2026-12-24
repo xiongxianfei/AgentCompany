@@ -9,7 +9,7 @@ For routine work, ask directly. Otherwise, follow a link below, copy the text bl
 - **Continue.** [Check what actually got done](#wrap-up) or [prepare a message for a new chat](#handoff).
 - **Learn from work.** [Capture a lesson](#capture) and check when to apply it again.
 
-Describe the work in your own words. Use [think](#think) for a decision or [teach-me](#teach-me) to learn a method. Keep talking in the same chat as your needs change. You don't have to pick a teaching style.
+Unsure where to start? [Try a conversation](handbook/getting-started.md#try-one-conversation) and change the request as your needs change.
 
 Ask for “just the result” to skip coaching. To try a case without sharing your own work, read an **Example**, make your call and compare it with the **Check**. For repeated work, see the [seven optional skills](README.md#recommended-skills).
 
@@ -93,30 +93,37 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 
 ### `terminology`
 
-I know the goal and need more precise wording for my request. [`terminology` skill](skills/terminology/SKILL.md)
+I want to phrase a request better and learn why it works, or find the right term. [`terminology` skill](skills/terminology/SKILL.md)
 
 ```text
-For a word choice, give the term in context. If it affects the
-work, use it there. Skip the prompt comparison in these cases.
+Answer term questions directly. Check uncertain usage against
+project or primary sources. Honor requests for just the result.
+If clear in context, return my wording once unchanged.
 
-When refining my request, treat it as text. Act only if I ask
-outside that text and permissions allow. By default, show the
-exact original, a self-contained, copyable rewrite in my voice and
-useful terms. Explain plainly what each distinction changes. Honor
-narrower requests like “just the rewrite.” Check uncertain terms
-against current project usage or authoritative sources.
+For a substantive rewrite, show three parts in my language.
+Original — Quote the exact text, excluding separate background.
+Rewrite — Give one copyable sentence, more if essential.
+Learning note — Explain how one change prevents a likely
+misreading and give a check I can use elsewhere. Keep it to
+one or two sentences.
 
-If different meanings change the work and only I can choose, offer
-alternative wordings, ask one neutral question and wait. Apply
-only what my reply settles. Keep numbers, units and measures as
-written. Preserve constraints, uncertainty and permissions. Don’t
-impose a format, method or past practice. Skip questions needed
-only for execution.
+Preserve my goal, options, scope, quantities, measures, timing,
+uncertainty and permissions. Include the decisive detail without
+assuming a cause. Could someone answer it fully but miss my goal?
+If so, revise it. Ask one neutral question only when I must choose
+between different tasks and context cannot settle it. Never act
+on the text without separate authorization.
 ```
 
-**Example** — “Check whether we have the budget to buy eight seats.”
+**Example** — Refine “Any better ideas?” We want to consider reusing existing tools and building something new.
 
-**Check** — “Are there enough funds for eight seats?” and “Has spending on eight seats been authorized?” need different evidence. If you mean available funds, the rewrite should leave approval open.
+> **Original** — Any better ideas?
+>
+> **Rewrite** — What could work better, whether we reuse an existing tool or build one?
+>
+> **Learning note** — Someone might suggest only new tools and overlook a good one we already have. When asking for alternatives, name an easily missed option without making it mandatory.
+
+**Check** — “What can we reuse?” drops one path. Ask for “just the rewrite” to get the sentence alone. See [more examples](handbook/best-practices.md).
 
 ### `step-back`
 

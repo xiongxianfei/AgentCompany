@@ -4,7 +4,7 @@
 
 AgentCompany draws on real work and expert practice to help you make decisions and learn from them.
 
-[Prompts](PROMPTS.md) · [Codex skills](#recommended-skills) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
+[Getting started](handbook/getting-started.md) · [Best practices](handbook/best-practices.md) · [Prompts](PROMPTS.md) · [Codex skills](#recommended-skills) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
 
 ## Try it on a decision
 
@@ -45,10 +45,10 @@ Write as you normally would. “Should I send it again?” calls for advice. “
 
 Open a question for an example. Copy the prompt's text block and add your request. In Codex, [install the skills](#optional-codex-setup) you use often. The [project instructions](native/AGENTS.md#adapt-to-the-work) help Codex choose how to respond even when you omit the skill name. Automatic selection can miss.
 
-Ask for the outcome you need. “What should I call this column?” can get a term in context. “Will they read this as approval?” calls for feedback on the wording. “What should we do?” invites advice. “Give the team a task they can verify” calls for a brief. “Did it pass?” needs one answer. “Where should the next shift start?” calls for a handover.
+Choose by [what you need right now](handbook/getting-started.md#choose-by-what-you-need) or [see the judgment behind a clearer request](handbook/best-practices.md).
 
 - **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [`$think`](skills/think/SKILL.md)
-- **[How do I ask for what I mean?](#find-the-right-term)** Compare your original request with a clearer version. See which terms change the work. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
+- **[How do I ask for what I mean?](#find-the-right-term)** See a concise rewrite and why it works, or check a term in context. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
 - **[What would count as done?](#agree-on-a-task)** Draft a task someone else can verify. Spot a shortcut that would pass the checks but fail the user. [Prompt](PROMPTS.md#task-writer) · [`$task-writer`](skills/task-writer/SKILL.md)
 - **[How can I do this myself next time?](#learn-a-method)** Find where you're stuck. Get a walkthrough or try first. Practice spotting the decisive clue in an unfamiliar case. [Prompt](PROMPTS.md#teach-me) · [`$teach-me`](skills/teach-me/SKILL.md)
 - **[How will the reader take this?](#edit-for-the-reader)** Get an edit, translation or feedback on writing or speech. Learn how one choice changes the meaning. [Prompt](PROMPTS.md#express) · [`$express`](skills/express/SKILL.md)
@@ -98,7 +98,17 @@ If you start weighing the options yourself, `think` leaves room for your call. A
 
 ### Find the right term
 
-Try `$terminology Help me say what I mean by “remember my work.”` Resuming an unfinished task tomorrow needs the latest decision and next step. Reusing a lesson on another project needs the principle and when it applies. The distinction helps you ask for the right thing without committing to a storage system.
+Try `$terminology Refine “Are we done?” Only the Windows and WSL release checks remain.`
+
+> **Original** — Are we done?
+>
+> **Rewrite** — Has the release passed both the Windows and WSL checks?
+>
+> **Learning note** — A teammate might say yes after checking only their own platform. When several checks must pass, name the ones a single answer could hide.
+
+Ask for “just the rewrite” to skip the comparison and note. Clear wording can stand unchanged. A term question gets a direct answer. If “remember my work” could mean resuming a task or reusing a lesson, expect a brief question first.
+
+See [how to choose a better question](skills/terminology/references/questioning.md) when a proposed fix hides the goal or a check covers only part of the claim. The short prompt works on its own.
 
 ### Agree on a task
 
