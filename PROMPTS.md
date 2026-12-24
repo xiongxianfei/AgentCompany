@@ -9,7 +9,7 @@ For routine work, ask directly. Otherwise, follow a link below, copy the text bl
 - **Continue.** [Check what actually got done](#wrap-up) or [prepare a message for a new chat](#handoff).
 - **Learn from work.** [Capture a lesson](#capture) and check when to apply it again.
 
-Describe the work in your own words. Use [think](#think) for a decision or [teach-me](#teach-me) to learn a method. Keep talking in the same chat as your needs change. You don't have to pick a teaching style.
+Unsure where to start? [Try a conversation](handbook/getting-started.md#try-one-conversation) and change the request as your needs change.
 
 Ask for “just the result” to skip coaching. To try a case without sharing your own work, read an **Example**, make your call and compare it with the **Check**. For repeated work, see the [seven optional skills](README.md#recommended-skills).
 

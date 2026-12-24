@@ -16,7 +16,9 @@ Write repository content and internal records in English. Follow the requested l
 
 ## Handbook
 
-Write for someone working without AI. In [Daily work on one sheet of paper](handbook/daily-work.md), the reader can revise a decision and try a different case with fewer hints. Reconstruct examples without private details, distinguish what happened from what might happen and give readers a way to check their own judgment.
+Start with a real choice. [Getting started](handbook/getting-started.md) shows how to ask for help. [Best practices](handbook/best-practices.md) lets readers make a choice before seeing a worked answer. Keep the [paper guide](handbook/daily-work.md) usable without AI.
+
+Reconstruct examples without private details. Distinguish what happened from practice scenarios and give readers a way to check their own judgment. Link to the existing prompt or skill instead of copying its instructions.
 
 ## Skills and prompts
 
