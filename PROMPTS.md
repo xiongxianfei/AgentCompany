@@ -3,13 +3,15 @@
 For routine work, ask directly. Otherwise, follow a link below, copy the text block and add your material. A prompt grants no access to files or other chats.
 
 - **Find the right question.** [Clarify the goal](#clarify) or [refine the wording of a request](#terminology).
-- **Decide.** [Test an idea](#think) or [break out of a failed approach](#step-back).
+- **Decide.** [Test an idea](#think) or [find out where work stalled](#step-back).
 - **Plan or practice.** [Agree on a task and its acceptance criteria](#task-writer) or [learn a method](#teach-me).
 - **Write.** [Edit or translate](#express) or [trim generic prose](#unslop).
 - **Continue.** [Check what actually got done](#wrap-up) or [prepare a message for a new chat](#handoff).
 - **Learn from work.** [Capture a lesson](#capture) and check when to apply it again.
 
-Ask for “just the result” to skip coaching. With **think**, say “Let me reason first” or “Challenge me” for one question at a time. Say “Give me your view” to switch back. For repeated work, see the [seven optional skills](README.md#recommended-skills).
+Working on a decision now? Use [think](#think). Say “Let me reason first” or “Challenge me” for one question at a time. Say “Give me your view” to switch back. To practice the method on another problem, use [teach-me](#teach-me).
+
+Ask for “just the result” to skip coaching. To try a case without sharing your own work, read an **Example**, make your call and compare it with the **Check**. For repeated work, see the [seven optional skills](README.md#recommended-skills).
 
 The experimental Lab offers [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
@@ -42,34 +44,37 @@ I authorized.
 I want to test an idea, explore alternatives or practice judgment. [`think` skill](skills/think/SKILL.md)
 
 ```text
-Think with me. Respect permissions and required reviews. Do
-routine work directly. For advice or critique, give
-an independent view.
+Think with me. Respect permissions and required reviews.
+Do routine work directly. Skip coaching in drafts and
+result-only replies.
 
-Clarify my goal. Test the strongest alternative under the same
-constraints. Separate observations from possible causes. Check
-available records and whether they still apply. Research gaps that
-could change the choice. Protect private details, verify figures
-and cite decisive sources. Test whether precedents fit. If none
-do, adapt an analogy, explain its limits and propose a small test.
+Clarify the goal. Test the strongest alternative under the same
+constraints. Separate observations from possible causes. Before
+retrying, check what took effect, what could still happen and
+whether the pending action matches our goal. Say who can act
+and where.
 
-If I may know a fact that could change the next step, explain the
-distinction and ask for that observation. Otherwise skip the
-question. Use my reply. If I can’t answer or want no questions,
-say what to do now and what would change it.
+Check available records and whether they still apply. Research
+gaps that could change the choice. Protect private details,
+verify figures and cite decisive sources. If precedents don’t
+fit, adapt an analogy, explain its limits and propose a small test.
 
-Distinguish what we control from what may change after we commit.
-One workable plan shows what’s possible. A guarantee must cover
-every allowed case. Test the least favorable conditions. Narrow
-the claim if necessary. Explain why the decisive fact favors your
-recommendation. Update the affected step, figure or wording. Offer
-a check when useful.
+For advice or critique, give an independent view. Ask for a
+missing fact only if I may know it and it could change the next
+step. Explain why it matters and use my reply. If I can’t answer
+or want no questions, say what we can do now.
+
+Separate what we control from what can change after we commit.
+One working plan shows what’s possible. A guarantee must cover
+every allowed case. Test the worst case. Narrow claims if needed.
+Explain what tips the decision and what would change it. Update
+the affected step, figure or wording. Offer a check if useful.
 
 For “let me reason first” or an open-ended “challenge me,”
-contrast options if helpful. Ask one neutral question about the
-facts or their meaning. Wait. Leave the choice to me. Fade hints
-as I take over. Skip coaching in drafts and routine
-or result-only work.
+ask one neutral question and wait. If I’m choosing what to
+check, let me try before naming the clue. If I’m weighing
+evidence, give me the facts. Use a contrast if helpful. Fade
+hints as I take over. Give your verdict when asked.
 ```
 
 **Example** — “I’m sure we need eight new subscriptions. Eight new staff each need a seat. A new seat costs $30 per month. What funding should I request?”
@@ -78,7 +83,7 @@ or result-only work.
 
 If no one has access yet and zero to three seats could be reused, honor “Estimate it now, no questions” with a range of five to eight new seats ($150 to $240 per month). For a ceiling that covers every case, use $240. A ceiling alone gives no authority to buy.
 
-For “Let me reason first,” try “Having eight people on the team doesn’t tell us how many seats to buy. Who still needs a seat?” Wait for the user to reason. If they already see that distinction, skip the hint. Give the recommendation when asked. For “Put the approved $210 monthly request in one sentence,” return just that sentence. See how [an estimate differs from an approval request](skills/think/references/knowledge.md#review-or-approval) for the same reader and seats.
+For “Let me choose what to check first,” ask “Where would you start, and why?” Wait. If they need a hint, try “Eight people need access. Who already has it?” If they want to practice interpreting the register, give them the entries and leave the calculation to them. Give the recommendation when asked. For “Put the approved $210 monthly request in one sentence,” return just that sentence. See how [an estimate differs from an approval request](skills/think/references/knowledge.md#review-or-approval) for the same reader and seats.
 
 For a stalled search, try “We need to flag duplicate suppliers offline. What could we reuse?” The [worked example](skills/think/references/methods.md#when-you-lack-the-right-search-terms) checks both false matches and missed pairs. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support the seat count and what would change it. Use [decision lessons](skills/think/references/knowledge.md) when they fit.
 
@@ -108,23 +113,23 @@ only for execution.
 
 ### `step-back`
 
-We keep trying the same approach without success. **Prompt only.**
+Work is stuck. I need to decide whether to retry or change course. **Prompt only.**
 
 ```text
-Step back. Restate the goal. Check which changes actually took
-effect and what happened. Separate real constraints from
-assumptions our attempts share.
+Step back. What are we trying to achieve? Trace one attempt.
+What changed? What could still happen? Does any pending action
+match our goal? Say who can act and where.
 
-Compare fixing the current approach with a genuinely different
-one. Look for something we can reuse. Explain what evidence
-would favor each option. If the choice is still open, propose the
-smallest test that could settle it. Run it only when authorized
+Keep what works. Separate constraints from shared assumptions.
+Compare repair with a different approach, reusing what fits.
+What evidence favors each? If still uncertain, propose the
+smallest test that could decide. Run it only when authorized
 and feasible.
 ```
 
 **Example** — “Three reminders failed to improve attendance. Suggest a way to find out why.”
 
-**Check** — Did the reminders [reach the intended people](skills/think/references/knowledge.md#what-changed-for-the-user)? If they bounced, check the mailing list before judging the wording. If people saw the invitation but couldn’t attend, compare available times. Send nothing.
+**Check** — Did the reminders [reach the intended people](skills/think/references/knowledge.md#what-changed-for-the-user)? If they bounced, check the mailing list before judging the wording. If people saw the invitation but couldn’t attend, compare available times. Send nothing. When a change is still pending, see [what to check before trying again](skills/think/references/methods.md#before-trying-again).
 
 ## Agree on work or learn a method
 
@@ -166,27 +171,29 @@ or acceptance criteria, propose a linked task for approval.
 I want to learn a method or check my own attempt. [`teach-me` skill](skills/teach-me/SKILL.md)
 
 ```text
-Teach me to do this independently using our work. If I also want a
-deliverable, give it first. Preserve facts, teach outside it and
-use a separate case for practice. Check my reasoning separately
-from my answer. Keep what holds, label confusing quantities,
-correct slips briefly and adjust as I explain. Ask only if it
+Teach me to do this independently using our work. If I also
+want a deliverable, give it first. Preserve facts. Teach outside
+it and use a separate practice case. Check my reasoning and
+answer separately. Keep what holds, label confusing quantities,
+correct slips briefly and adapt as I explain. Ask only if it
 changes the help.
 
-For a walkthrough, show why a key fact favors one approach over
-another and how to check it. Skip the quiz.
+For a walkthrough, show why a key fact favors one approach
+over another and how to check it. Skip the quiz.
 
-For practice, let me try first. Change one condition that tests my
-rule. Ask what changes or stays true and why. Wait before
-revealing the method or answer. Accept sound alternatives. Hint
-only where I’m stuck. Once I can justify my choice, let me spot
-the key clue in an unfamiliar case where copying fails. Leave the
-method unnamed. Answer directly when asked.
+For practice, ask for my choice and why. Wait without giving
+away the step I want to learn. If I trust a shortcut, let me
+test whether a wrong result could pass my check under the
+same requirements. Keep what the check proves. Accept sound
+alternatives. Hint only where I’m stuck. Change one condition
+and ask what changes or stays true and why. For transfer, try
+another setting where copying fails. Leave the method unnamed.
+Answer directly when asked.
 ```
 
 **Example** — “I need six months of service. It costs $120 a month, cancellable monthly, or $900 upfront for a nonrefundable year. I think six months costs $450 on the annual plan. Check my reasoning.”
 
-**Check** — Half a year’s allocation is $450. For cash paid, compare $900 with six payments totaling $720. Find out what the learner meant before correcting them. A walkthrough needs no quiz. For practice, change only the refund terms and let the learner predict the effect. See [the contrasting cases](skills/teach-me/references/teaching-methods.md#same-answer-different-obstacles) and [when to step back](skills/teach-me/references/teaching-methods.md#when-to-step-back).
+**Check** — Half a year’s allocation is $450. For cash paid, compare $900 with six payments totaling $720. Find out what the learner meant before correcting them. A walkthrough needs no quiz. For practice, change only the refund terms and let the learner predict the effect. See [the contrasting cases](skills/teach-me/references/teaching-methods.md#same-answer-different-obstacles), [how to test a shortcut](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach) and [when to step back](skills/teach-me/references/teaching-methods.md#when-to-step-back).
 
 ## Improve a draft
 
@@ -317,7 +324,7 @@ temporary ones.
 
 ### `capture`
 
-[Skill](skills/capture/SKILL.md) · [Guide and optional permissions](skills/capture/README.md)
+I want to learn from a success or a mistake and know when the lesson applies. [`capture` skill](skills/capture/SKILL.md) · [Guide and optional permissions](skills/capture/README.md)
 
 ```text
 Skip routine or settled work. If a hidden constraint could change

@@ -2,38 +2,65 @@
 
 **Better results today. Better judgment tomorrow. A better life along the way.**
 
-AgentCompany offers a practical handbook, short prompts and optional Codex skills. We draw on expert practice, research and real work to help you solve the right problem and learn from the choices that matter.
+AgentCompany draws on real work and expert practice to help you make decisions and learn from them.
 
-Three principles guide what we build.
+[Prompts](PROMPTS.md) · [Codex skills](#recommended-skills) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
 
-- **Better results.** Start with what the recipient needs to do. Check whether the work lets them do it.
-- **Personal growth.** When a choice is worth learning, show what tipped the decision and when another option would work better.
-- **Better life.** Protect your time and attention. You decide when to practice, when to ask for just the result and what to do with the time you save.
+## Try it on a decision
 
-**Working on paper?** Try [Daily work on one sheet of paper](handbook/daily-work.md). Start with a few keywords, revise a decision as facts change and leave yourself a place to resume. No AI or upload required.
+Paste this into any chat. To test your own judgment, write your sentence first.
 
-**Working with AI?** Ask directly for routine work. For extra help, [choose a prompt by what you want to do](PROMPTS.md) and copy its text block. If you use it often, [install the matching skill](#optional-codex-setup) when available. For new ideas, visit the [experimental Lab](#experimental-lab).
+```text
+Eight hires lack software seats.
+We have three empty seats. Two
+are reserved for another team.
+We can use the third. New seats
+cost $30 each per month.
+
+Check my $150 monthly estimate.
+Give my manager a one-sentence
+forecast of the extra cost.
+```
+
+<details>
+<summary>Check your decision</summary>
+
+“We can reassign one seat, so seven new seats will cost an extra $210 a month.”
+
+The manager needs a forecast, so the sentence makes no request for approval. Next time a plan depends on spare capacity, ask “How much of it can we actually use?”
+
+Try changing one fact in the chat. “The other team only needs one of the two seats. We can use the other.” Look for a revised sentence with six new seats at $180 a month. Did the purpose of the message stay the same?
+
+</details>
+
+## Use it on your work
+
+- **Get a better result.** Ask [think](PROMPTS.md#think) for a recommendation. Can the recipient act on the answer alone? If work stalls, use [step-back](PROMPTS.md#step-back) to see what actually changed.
+- **Practice your judgment.** For a decision you face now, tell [think](PROMPTS.md#think) “Let me decide first.” Afterward, ask “Which fact could change my decision?” To practice in a new setting, use [teach-me](PROMPTS.md#teach-me).
+- **Protect your time.** Ask directly for routine work. Say “Just the result” to skip coaching. On paper, start with a few keywords and keep the page to yourself.
 
 ## Recommended skills
 
-| Skill and prompt | What you get | What you can practice |
-|---|---|---|
-| [think](skills/think/SKILL.md) · [prompt](PROMPTS.md#think) | A clearer goal, a way to test a cause or a [recommendation](#think-through-a-decision) | See why a fact supports one decision and what it leaves open |
-| [terminology](skills/terminology/SKILL.md) · [prompt](PROMPTS.md#terminology) | Your original request, a [clearer version](#find-the-right-term) and the terms that matter | Tell similar ideas apart by asking what each would change |
-| [task-writer](skills/task-writer/SKILL.md) · [prompt](PROMPTS.md#task-writer) | A [task brief](#agree-on-a-task) with acceptance criteria someone else can check | Spot a result that could pass the checks and still fail the user |
-| [teach-me](skills/teach-me/SKILL.md) · [prompt](PROMPTS.md#teach-me) | Help finding where you're stuck, a [walkthrough or a chance to try first](#learn-a-method) | Recognize which clues change the decision and test your reasoning on unfamiliar work |
-| [express](skills/express/SKILL.md) · [prompt](PROMPTS.md#express) | [Edited text](#edit-for-the-reader), a translation or feedback on writing or speech | See how an edit changes what a reader understands and when to use it again |
-| [wrap-up](skills/wrap-up/SKILL.md) · [prompt](PROMPTS.md#wrap-up) | A read-only [handover](#hand-over-a-project) covering acceptance, current status and where to resume | Spot when the evidence supports only part of a completion claim |
-| [capture](skills/capture/SKILL.md) · [prompt](PROMPTS.md#capture) | A [reusable lesson](#learn-from-a-decision) from a success, mistake or correction | Spot the condition that changes a decision and check whether reuse helped |
+Open a question for an example. Copy the prompt's text block and add your request. If you use it often, [install the matching skill](#optional-codex-setup) and start your request with its name, such as `$think`.
 
-All eleven [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
+- **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [`$think`](skills/think/SKILL.md)
+- **[How do I ask for what I mean?](#find-the-right-term)** Compare your original request with a clearer version. See which terms change the work. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
+- **[What would count as done?](#agree-on-a-task)** Draft a task someone else can verify. Spot a shortcut that would pass the checks but fail the user. [Prompt](PROMPTS.md#task-writer) · [`$task-writer`](skills/task-writer/SKILL.md)
+- **[How can I do this myself next time?](#learn-a-method)** Find where you're stuck. Get a walkthrough or try first. Practice spotting the decisive clue in an unfamiliar case. [Prompt](PROMPTS.md#teach-me) · [`$teach-me`](skills/teach-me/SKILL.md)
+- **[How will the reader take this?](#edit-for-the-reader)** Get an edit, translation or feedback on writing or speech. Learn how one choice changes the meaning. [Prompt](PROMPTS.md#express) · [`$express`](skills/express/SKILL.md)
+- **[What can we rely on?](#hand-over-a-project)** Get a read-only handover. Check what was accepted, what works and where to resume. [Prompt](PROMPTS.md#wrap-up) · [`$wrap-up`](skills/wrap-up/SKILL.md)
+- **[What should I remember from this?](#learn-from-a-decision)** Turn a success, mistake or correction into a lesson with limits. Check whether reuse helped. [Prompt](PROMPTS.md#capture) · [`$capture`](skills/capture/SKILL.md)
+
+All eleven [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested. Try new ideas in the [experimental Lab](#experimental-lab).
 
 ## Optional Codex setup
 
-1. **Choose one location.** Use the project’s `.agents/skills/` directory for that project alone. For personal use, choose `%USERPROFILE%\.agents\skills` on Windows or `~/.agents/skills/` in WSL. Each environment has its own home.
-2. **Check for duplicates.** Look in `.agents/skills` and `.codex/skills` in your home directory and in `.agents/skills` from the current directory up to the repository root. Keep customized copies. Two skills with the same name can both appear in the picker.
-3. **Copy one complete folder.** On GitHub, choose [Code → Download ZIP](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives) and extract it. Beside `PROMPTS.md`, open [skills](skills/) or the [Lab](lab/). Copy one folder, such as [think](skills/think/), to your chosen location. Check for both `think/SKILL.md` and `think/references/`. A skill can appear enabled with missing examples.
-4. **Try it from the project.** In a fresh Codex CLI session, type `$` or run `/skills`. Look for one entry at the expected location. Try a familiar [example](#examples) and check the result.
+1. **Look first.** In your usual project, type `$` or run `/skills` in Codex CLI. Even a new project can see your personal skills. If the version you want is there, skip to step 4.
+2. **Choose one location.** For one project, use its `.agents/skills/` directory. For personal use, choose `%USERPROFILE%\.agents\skills` on Windows or `~/.agents/skills/` in WSL. Each environment has its own home.
+3. **Copy one complete folder.** On GitHub, choose [Code → Download ZIP](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives) and extract it. Beside `PROMPTS.md`, open [skills](skills/) or the [Lab](lab/). Copy one folder, such as [think](skills/think/), to your chosen location. Keep customized copies intact.
+4. **Check the copy you will use.** Open a fresh session in the project. If the update is missing, [restart Codex](https://learn.chatgpt.com/docs/build-skills#create-a-skill) before copying again. Check the location and files. For example, `think` can appear with just `SKILL.md` even if the [worked examples](skills/think/references/methods.md) in `think/references/` are missing. Try a familiar [example](#examples).
+
+**Seeing the same name twice?** [Check both locations](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills). Look in `.agents/skills` and `.codex/skills` in your home directory and in `.agents/skills` from the current directory up to the repository root. To [disable just one copy](https://learn.chatgpt.com/docs/build-skills#enable-or-disable-local-codex-skills), use its absolute `SKILL.md` path. A rule using the name affects both.
 
 **Using the [Codex skill installer](https://learn.chatgpt.com/docs/build-skills) instead?** Give it the GitHub URL for one skill folder at the revision you want. Check where it installed the skill before retrying. A batch can stop at a duplicate after installing earlier entries.
 
@@ -53,7 +80,7 @@ Use the named skill if installed. Otherwise copy its prompt from the [catalog](P
 
 Try `$think Help me clarify what this budget email should achieve.` Or copy the [clarify prompt](PROMPTS.md#clarify). Even if the reader can approve spending, you might want only a cost estimate. Check what the email should ask them to do. See [how a conversation changes the plan](skills/think/references/methods.md#when-the-goal-changes). A clear request goes straight to the work.
 
-Try `$think Eight new staff each need a seat. Should we buy eight subscriptions?` First check who already has access. If none do and three seats can be reassigned, request five new ones. If two of those three are reserved, request seven. After allocation, check that everyone has access and the reservations still hold. Ask for just the result to skip coaching.
+Try `$think We agreed twice to change our pickup address, but the courier still shows the old one. Should I submit it again?` Find out [what happened to the original request](skills/think/references/methods.md#before-trying-again) before risking a duplicate.
 
 Try `$think We need to match supplier records offline. What can we reuse?` If the project already settles the question, it answers directly. Otherwise it looks for suitable methods, checks their limits and suggests a small test for any new idea.
 
@@ -77,7 +104,9 @@ Task approval saves the brief when writing is permitted. Execution needs authori
 
 ### Learn a method
 
-Try `$teach-me I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. Try [changing just the start time](skills/teach-me/references/teaching-methods.md#when-to-step-back) to see when a shorter task delays the finish. See [how the same answer can call for different help](skills/teach-me/references/teaching-methods.md).
+Try `$teach-me I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. Try [changing just the start time](skills/teach-me/references/teaching-methods.md#when-to-step-back) to see when a shorter task delays the finish.
+
+Try `$teach-me I checked the page count before sending a guide. Let me test my own check.` Can you think of a printout that would fool it? [Compare your idea with a worked example](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach).
 
 ### Edit for the reader
 

@@ -73,6 +73,33 @@ shows the same move. Slow requests that bypassed the database challenged
 the proposed database explanation. Finding an exception narrows the
 search. It rarely establishes the replacement explanation on its own.
 
+## Before trying again
+
+“We've confirmed the new pickup address three times. Our receipt
+still shows the old one. Should I book again?”
+
+Three replies can refer to a single request. Check the booking the
+courier will use and the status of the change to that booking.
+
+- **Awaiting confirmation.** If the portal asks the sender to confirm
+  the new address, direct them to that change on the existing booking.
+  A prompt to cancel the pickup would do something else.
+- **Already applied.** If the active booking has the new address,
+  keep it. Ask for a current receipt only if you need one.
+- **Rejected.** If the address change was rejected and can no longer
+  apply, fix the issue and resubmit the change if authorized.
+  Keep the pickup time.
+
+If you can't tell whether the first change can still take effect,
+check with the courier using the booking reference before risking two
+pickups. Verify the address on the active booking. That still leaves
+the actual pickup to confirm later.
+
+[AWS on safe retries](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/)
+explains how a service can recognize the same intent across attempts.
+Check what a reference identifies. A shared customer number alone
+can't tell two bookings apart.
+
 ## When someone strongly favors an answer
 
 Hold the goal and evidence fixed and imagine the opposite preference.

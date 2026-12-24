@@ -14,13 +14,15 @@ guide the examples. Their effect on model behavior needs separate testing.
 fact they can correct and explain what turns on it. If the next action
 is the same either way, do that work within scope.
 
-**Example.** “Everyone needs access” tells us who needs coverage. It
-leaves open how many subscriptions to buy. Check the allocation record
-first. Suppose eight people lack seats. The register shows three idle
-seats. Two are reserved and one can be reassigned in time. For
-practice, show the register and let the user work out the
-count. For a funding draft, request seven new seats. If the transfer is
-still uncertain, [check it before fixing the amount](#what-can-we-conclude).
+**Example.** “Everyone needs access” leaves open how many subscriptions
+to buy. Suppose eight people lack seats. The register shows three idle
+seats. Two are reserved and one can be reassigned in time.
+
+If the user wants to choose what to check, let them try before you
+mention the register. If they want to interpret it, show the entries
+and leave the count to them. For a funding draft, check the register
+and request seven new seats. If the transfer is still uncertain,
+[check it before fixing the amount](#what-can-we-conclude).
 A note about reservations beside a request for five leaves the error intact.
 
 **Boundary.** If the only job is to shorten an approved sentence and the
