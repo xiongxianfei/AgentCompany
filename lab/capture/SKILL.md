@@ -11,8 +11,8 @@ license: Apache-2.0
 
 # Capture a lesson
 
-For a pending decision, see [Reuse](#reuse). For a review of saved
-notes, go to [Review](#review).
+For a pending decision, see [Reuse](#reuse). For reflection or a
+review of saved notes, use [Review](#review) and its separate save rule.
 
 ## Reuse
 
@@ -124,12 +124,26 @@ it should stay out of the way. A single success is a lead. Keep the
 proposal tentative until independently checked.
 Changing a skill takes separate approval.
 
+## What belongs in one note?
+
+Keep one independently useful decision per note. Write enough for a
+future reader to recognize the situation without this conversation.
+Use a few sentences, not a mandatory form.
+
+- Name the decision in searchable words. What cue was visible then?
+- Date the observation and give a safe source cue. What changed and
+  what was observed? Distinguish a reminder from independent discovery.
+- Explain why the cue matters, what to do and how to check the result.
+  Use a technical term or source only if it helps apply the lesson.
+- Change one condition. When would the action fail or be unnecessary?
+
+Keep the original case with the principle it supports. A useful example
+of transfer changes the setting while preserving the reason to act.
+Label invented cases. They cannot confirm the principle.
+
 ## Give the user a short note
 
-Lead with the useful action. In a few sentences connect it to the clue,
-source and limit. Title a saved note by the decision or failure
-someone might search for in another field. Keep the concrete cue that makes it apply. Skip the
-analysis steps and any extra sections the user doesn't need.
+Lead with the useful action. Omit details the reader does not need.
 
 **Default to chat.** A request to capture something alone authorizes no
 file or memory write. Respect read-only limits. Save only under explicit
@@ -143,12 +157,9 @@ keep only genuinely new evidence or a new limit. Verify the saved text before re
 With standing permission, save at most one new, reusable judgment
 after an eligible task. Skip sensitive or uncertain material, routine
 work, result-only requests and read-only tasks. Omit names, private
-paths, transcripts and raw logs. Keep the date, a safe source cue,
-the action, observed result and a limit in a few lines. For a correction,
-say whether you noticed the lesson independently or the user had to
-flag it for capture. Correcting the work alone is not a capture request. Label hypotheses.
-Check related notes for the same decision first. Record a new boundary
-separately if useful. Create exclusively. If the shared location is
+paths, transcripts and raw logs. Correcting the work alone is not a
+capture request. Label hypotheses. Check related notes by meaning.
+A new title or domain alone adds nothing. Create exclusively. If the shared location is
 unavailable or the name collides, leave files alone. Never fall back
 to a second store.
 
@@ -166,9 +177,8 @@ coverage. Use the sequence of events to distinguish independent
 recognition from capture after a reminder. A missing file alone
 does not prove a miss. Check for a chat-only lesson, missing permission
 or incomplete evidence. Flag a miss only when an eligible lesson
-was overlooked, not when saving was correctly skipped. Leave uncertain cases open. Surface at most
-one uncovered judgment with a counterexample in the report only.
-Never write back or infer an overall capture rate from this sample.
+was overlooked, not when saving was correctly skipped. Leave uncertain
+cases open. Never infer an overall capture rate from this sample.
 
 Check new notes and dated reuse entries on older notes for the
 period, plus any outcome evidence already in scope. Allow a small
@@ -192,7 +202,25 @@ Offer one decision the user can practice by changing a key condition.
 For a real gap, name the smallest improvement and the contrasting
 checks above. Skip proposals when existing guidance suffices. If there
 is nothing new, say so briefly. Distinguish inaccessible notes from
-an empty period. Reviews are read-only. Never capture the review itself.
+an empty period.
+
+**Review saves are a separate opt-in.** By default, report only.
+Ordinary save and append permissions do not authorize review writes.
+With permission to save during review, choose at most one missed lesson
+or newly derived judgment that would change a future action. Apply
+the private note safeguards above. Explicit read-only work never writes.
+
+Trace it to original evidence. Would the judgment still hold without
+the review text? Check another setting and a counterexample. With
+one event, keep the claim local unless independent evidence supports
+the broader mechanism. Skip weak or conflicting claims.
+
+Before saving, compare the cue, action and boundary across related
+notes, including previous reflections. Save only a new decision or a
+material change in when to act. A report, reminder or rereading is
+not fresh evidence. Never save a recap, count the review as reuse,
+append feedback or edit existing files. End after verifying any new
+note. Do not review that note again in the same run.
 
 ## Contribute
 

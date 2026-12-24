@@ -18,4 +18,6 @@ With proactive capture enabled, finish the work first. After a user correction t
 
 With separate standing permission, save only new, non-sensitive judgments in the approved private folder. Respect read-only work. Never overwrite notes or switch locations. Write new note filenames and content in English.
 
-Only with separate append permission, use the installed $capture helper after work to add one brief, non-sensitive English observation per task and lesson actually considered, including rejection, no change or harm. Preserve the original and every prior entry. Skip searches without a relevant lesson. Reviews are read-only and do not generate captures or feedback.
+Only with separate append permission, use the installed $capture helper after work to add one brief, non-sensitive English observation per task and lesson actually considered, including rejection, no change or harm. Preserve the original and every prior entry. Skip searches without a relevant lesson.
+
+Reviews default to no writes. With explicit permission to save during review, create at most one new private note for a missed lesson or a transferable insight grounded in original work. Skip duplicates and sensitive material. Never save the review, append reuse feedback during review or change prior records. Read-only always forbids writes.
