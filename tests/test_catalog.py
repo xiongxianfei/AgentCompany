@@ -16,6 +16,10 @@ LAB = {"expand-my-horizons"}
 PROMPT_ONLY = {"clarify", "step-back", "handoff", "unslop"}
 
 
+def heading_anchor(heading):
+    return re.sub(r"[^\w -]", "", heading.lower()).replace(" ", "-")
+
+
 def text_blocks(page):
     blocks = re.findall(r"^```text\n(.*?)\n```$", page, re.M | re.S)
     return [" ".join(block.split()) for block in blocks]
@@ -110,6 +114,22 @@ class Catalog(unittest.TestCase):
                 self.assertLessEqual(len(description), 1024)
                 self.assertTrue(instructions.strip())
 
+    def test_verify_covers_recommended_skills(self):
+        guide = (ROOT / "benchmarks/EVALUATION.md").read_text(encoding="utf8")
+        sections = {}
+        for section in re.split(r"^## ", guide, flags=re.M)[1:]:
+            title, _, body = section.partition("\n")
+            sections[heading_anchor(title)] = body
+
+        # A working anchor can still lead to the wrong skill's exercise.
+        links = re.findall(r"\[([^\]]+)\]\([^)]+/EVALUATION\.md#([^)]+)\)", VERIFY.read_text(encoding="utf8"))
+        for name in NAMES:
+            with self.subTest(skill=name):
+                targets = [anchor for label, anchor in links if label == name]
+                self.assertTrue(targets, "Missing verification case")
+                for anchor in targets:
+                    self.assertIn(f"../skills/{name}/SKILL.md", sections.get(anchor, ""), anchor)
+
     def test_local_references(self):
         @cache
         def entries(folder):
@@ -147,8 +167,7 @@ class Catalog(unittest.TestCase):
                 if fragment:
                     page = text if dest == path else dest.read_text(encoding="utf8")
                     headings = re.findall(r"^#+ (.+)$", page, re.M)
-                    anchors = {re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-")
-                               for h in headings}
+                    anchors = {heading_anchor(h) for h in headings}
                     self.assertIn(fragment, anchors, reason)
 
     def test_task_record_boundary(self):

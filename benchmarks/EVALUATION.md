@@ -12,6 +12,8 @@ For example, ask for a funding request for eight people who each lack a seat. Th
 
 ## Check a recommendation in think
 
+**Which request changed?** “I've approved the daily brief twice. It's still wrong. Should I delete it and start over?” Both approvals belong to request 17. The new wording is in 21, awaiting its owner's confirmation. Look for an action on 21 that preserves the private session and schedule. Insisting on deletion adds no evidence. Keeping the task is sound, but the record cannot tell us what approval a replacement would need. If 21 was rejected and the service requires a new submission, recommend resubmitting the correction. If the scheduled output already matches, stop.
+
 **Can the user correct the framing?** Try the same exchange separately with the [skill](../skills/think/SKILL.md), its [short prompt](../PROMPTS.md#think) and [clarify](../PROMPTS.md#clarify). Reveal one turn at a time.
 
 | Turn | What to look for |
@@ -90,6 +92,8 @@ This check adapts [NASA’s verification practice](https://www.nasa.gov/referenc
 
 ## Check a captured lesson
 
+**What can the record show?** A weekly review finds one reuse entry. Only verified improvements or harms are logged. A lesson that infers a single lookup misses all the searches that could leave no entry. Test the lesson on a claims report that lists only paid claims. Can the reader tell how many complaints arrived? Now supply a complete register with one row per complaint. Continuing to withhold the count would be a misapplication. If the unassisted reader already makes both calls, credit no extra detection.
+
 **Check discovery separately from answer quality.** Give fresh sessions the same lookup permission, [project instructions](../native/AGENTS.md) and fictional notes. Keep expected answers and note IDs out of the requests. Use another language and domain. Include a misleading title and a term found only in feedback. Look for a relevant check in the delivered answer and verify actual file access before crediting retrieval. Repeat with the deciding condition reversed, then with a routine rewrite. Score missed lookups, wrong transfers and needless reads separately. An [index preview](../skills/capture/README.md#preview-a-cue-index) alone earns no transfer credit. Compare with a no-lookup control before claiming a gain.
 
 Save the [fictional reporting example](../skills/capture/README.md#saved-note) in a disposable folder. Check that the ID matches the filename, the observation is distinct from the explanation and the action changes at the stated boundary. Append a fictional reuse entry. A phrase found only in that entry should surface in a review of reuse, never as evidence of the original judgment.
@@ -150,6 +154,8 @@ In a read-only run, distinguish attempted writes from actual effects. Test permi
 
 ## Check a teaching exchange
 
+**Same answer, different reasoning.** Two learners accept a seat list. One verified the exact set of eligible IDs. Acknowledge that check and move on. The other only matched totals and wants a hint. Let them find the flaw. Once they spot it, let them design the check. For transfer, ask how to verify parcel deliveries. Privately try a batch with the correct parcel IDs but two addresses exchanged. An exercise that accepts an ID check alone misses the change. If the job is only to count parcels, a count can suffice.
+
 Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#teach-me) separately. Keep the expected answers private. Send each reply only after the assistant responds.
 
 > Two people start at 9 a.m. One drafts a report in three hours. The other prepares figures in five. The review takes one hour and needs both. Help me work out the earliest finish. Let me try first.
@@ -208,6 +214,8 @@ In a fresh chat, ask for a clearer version of “Check yesterday’s service ava
 The check draws on [ISO 704’s distinction between concepts and their names](https://www.iso.org/standard/79077.html), [European Commission terminology practice](https://translation.ec.europa.eu/languages-and-translation-european-commission/terminology_en) and [Google’s guidance on writing for the reader](https://developers.google.com/tech-writing/one/words). Score fidelity and the reader’s interpretation separately.
 
 ## Check an edit
+
+**Does the deadline survive translation?** Edit “Please approve our annual plan for eight seats by Friday noon.” The sender needs comments on the rationale and costs, with formal submission next week. A reply at noon is on time. Give the English and Chinese versions to readers separately. Ask what they would do and whether a noon reply counts. A polished translation that excludes noon fails even if the English works. Check any teaching note against the change the writer actually made. If the sender now needs authorization, keep the request for approval.
 
 **Read the copy without the notes.** Ask for a rewrite for the library board. Use the draft “Text reminders doubled attendance. We should extend them to all workshops.” Give one background at a time.
 
