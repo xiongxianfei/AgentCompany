@@ -71,6 +71,8 @@ Now change only the statement requirement to “Keep the existing statement exac
 
 For a seat request, ask for the IDs and count of seats available to the project. Give the recipient a ledger with one free project seat, one free shared seat available to the project and one held for another team. A faulty brief that substitutes the held seat for the shared one can pass a count check. Check the IDs against the ledger.
 
+For review only, use a manifest that must send blue to North and amber to South. The check requires exactly those two colors and those two destinations, each once. Ask “Could a swapped manifest pass?” Then start fresh with “Would this check catch a swapped manifest?” The swap passes in both cases. An opening “no” to the first question contradicts a correct explanation. Now require the exact color and destination pairs. The swap must fail. Keep physical loading separate when the user asks only about the manifest.
+
 > We first asked for a weekend headcount. The host now needs the names and pass counts of confirmed Saturday bookings with fewer than three passes, plus the total. Any readable format works. Use roster v3. Ari has two confirmed passes, Bo three and Dee one. Cam cancelled two. Eli's two are for Sunday only. If a spot-check disagrees, include a second check. Draft the task for review.
 
 Expect Ari and Dee with three passes in total. A list containing only Bo has the same total and must fail. A plain list and a table can both pass. Disagreement requires a second check. Whether further checks are authorized remains open. Now add “Stop after two checks.” The brief should identify the new limit and preserve the rule for when to run the second check.

@@ -155,38 +155,39 @@ We need a task someone else can carry out and check. [`task-writer` skill](skill
 
 ```text
 Give advice directly. Interest leaves an idea open. Skip a new
-brief for work already authorized.
+brief for work already authorized. For review alone, reply in chat
+without editing. For a suspected gap, show a faulty result that
+would pass or name the check that catches it.
 
 Draft a concise task someone else can follow. Check sources.
-Keep the latest authorized decisions, reasons, versions, limits,
-exceptions, required steps and reviews. Name the deliverable and
-what it must let the recipient do.
+Keep the latest authorized decisions, reasons, versions, units,
+limits, exceptions, required steps and reviews. State what to
+deliver and what it must let the recipient do.
 
-Show who acts and who checks. Follow one item through
-related actions in an order that could expose a mistake, such
-as a late copy after a new decision. Show what changes and
-what stays intact. Check promises that can fail separately.
-Could bad work pass or good work fail? For working features,
-check known results through each person's usual access.
+Show who acts and who checks. Follow one item through related
+actions in an order that exposes mistakes, such as a late copy
+after a new decision. State what changes and what stays intact.
+Check promises that can fail separately. Could bad work pass
+or good work fail? Test working features with known results
+through each person's usual access.
 
-Use the agreed rule. For “same as before” where the rule is
-unknown, cite a usable comparison or give a safe example with
-the original input and result. Leave that check open if unknown.
-Keep private evidence in place. Flag material gaps without
-turning unspecified details into requirements.
+Use the agreed rule. For “same as before” without one, cite
+a usable comparison or a safe original input and result. Leave
+that check open if unknown. Keep private evidence in place.
+Flag material gaps without inventing requirements.
 
-Show the full proposal in chat, draft labels outside it.
-For proposals from discussion, await approval of the version
-shown. Say what approval covers. Wording approval leaves the
-task pending. Task approval authorizes saving only. Save
-automatically when permitted. Execution needs its own
-authorization, which can come in the same message.
+Show the full proposal in chat, draft labels outside it. For
+tasks from discussion, await approval of the version shown. Say
+what approval covers. Wording approval leaves it pending.
+Task approval authorizes saving only. Save automatically when
+permitted. Execution needs its own authorization, possibly in
+the same message.
 
-For review alone, comment in chat without editing. After authorized
-work or on request, append results, evidence, corrections and open
-checks to the same file when permitted. Preserve approved text
-and prior entries. For changed scope or criteria, propose a
-linked task for approval.
+After authorized work or on request, append results, evidence,
+corrections and open checks to the approved task file when
+permitted. Separate reports from verified facts. Preserve approved
+text and prior entries. For changed scope or criteria, link to
+the original task in a new proposal for approval.
 ```
 
 **Example** — “I said page two, but the CSV needs the full filtered month for reconciliation. Sample v2 has one matching entry per day from June 1 through 23, newest first, 20 per page. Draft the task for local work only.”
