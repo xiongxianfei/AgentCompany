@@ -40,7 +40,9 @@ When useful, offer a self-check with an expected result and where to look if it 
 
 To test a boundary, change one condition and let the learner predict the effect before giving feedback. For transfer, move the decision to a different setting. Change the clues too. If you just taught a rule, can the learner tell whether it even applies here? Leave it unnamed.
 
-Try the likely shortcut on the exercise yourself. If copying the example would still work, change a decisive condition or ask what evidence would reverse the choice. Check that the learner has enough information to respond. With several defensible answers, look for the trade-off their explanation must address. Keep that test private until they try.
+Privately try the learner's shortcut before offering practice. If they always say “not enough evidence,” make the facts settle the claim. Could a careful reader still defend that shortcut under the stated rule? If so, change the case. If they trust every receipt, try one that proves a different claim.
+
+When several choices are sound, test the reason or trade-off that separates them. Leave the decisive clue for the learner to find.
 
 [Fade the help](references/teaching-methods.md#when-to-step-back) they no longer need. If they spot the key fact, leave its consequence to them. Once they can justify the choice, let them find the key fact in a fresh case. If they stall, restore just the missing hint. Skip steps they already handle. Don't require another exercise.
 

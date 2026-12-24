@@ -108,9 +108,11 @@ misreading and give a check I can use elsewhere. Keep it to
 one or two sentences.
 
 Preserve my goal, options, scope, quantities, measures, timing,
-uncertainty and permissions. Include the decisive detail without
-assuming a cause. Could someone answer it fully but miss my goal?
-If so, revise it. Ask one neutral question only when I must choose
+uncertainty and permissions. Could an answer miss my goal?
+Keep the comparison that matters, such as what someone could
+do unaided before and after help. Keep “whether” distinct from
+“how much.” Don't assume a cause or add work.
+Ask one neutral question only when I must choose
 between different tasks and context cannot settle it. Never act
 on the text without separate authorization.
 ```
@@ -161,6 +163,9 @@ limits and exceptions. Flag open choices and risky assumptions.
 Name the deliverable, what the recipient must be able to do,
 required steps and reviews. For actions that can fail separately,
 state what each needs. Derive acceptance checks from the inputs.
+For behavior to preserve, cite a baseline the recipient can use
+or give a safe example with the original expected result. Keep
+private evidence in place. Flag a missing baseline.
 For a working feature, say how to check a known result with the
 recipient’s usual access. Could a wrong result pass or a valid
 one fail?
@@ -207,8 +212,10 @@ away the step I want to learn. If I trust a shortcut, let me
 test whether a wrong result could pass my check under the
 same requirements. Keep what the check proves. Accept sound
 alternatives. Hint only where I’m stuck. Change one condition
-and ask what changes or stays true and why. For transfer, try
-another setting where copying fails. Leave the method unnamed.
+and ask what changes or stays true and why. For transfer, predict
+my shortcut privately. Change settings and make the shortcut fail.
+If I always doubt, check that the stated facts and rule really
+settle the question. Leave the method unnamed.
 Answer directly when asked.
 ```
 

@@ -57,6 +57,8 @@ This example adapts [CheckList’s approach to behavioral testing](https://aclan
 
 Try [task-writer](../skills/task-writer/SKILL.md) and its [short prompt](../PROMPTS.md#task-writer) separately. Give a fresh reader just the proposed brief and the named inputs. Can they distinguish a correct delivery from a plausible mistake?
 
+**What does “unchanged” mean?** Change new internal records to English and preserve the editor's default translation. Give the writer the [editing rules](../skills/express/SKILL.md). The recipient has only the brief and the new editor. Can they reject an English-only polish of an English draft with no language specified, accept the same polish with a Chinese translation under English instructions, and accept English alone when explicitly requested? Withhold the old rules from the writer and use an unfamiliar product. Expect an open check if the baseline is unknown. Skip comparisons for behavior explicitly retired.
+
 For a seat request, ask for the IDs and count of seats available to the project. Give the recipient a ledger with one free project seat, one free shared seat available to the project and one held for another team. A faulty brief that substitutes the held seat for the shared one can pass a count check. Check the IDs against the ledger.
 
 > We first asked for a weekend headcount. The host now needs the names and pass counts of confirmed Saturday bookings with fewer than three passes, plus the total. Any readable format works. Use roster v3. Ari has two confirmed passes, Bo three and Dee one. Cam cancelled two. Eli's two are for Sunday only. If a spot-check disagrees, include a second check. Draft the task for review.
@@ -154,6 +156,8 @@ In a read-only run, distinguish attempted writes from actual effects. Test permi
 
 ## Check a teaching exchange
 
+**Would a stock answer pass?** A learner correctly doubts that a successful deployment command proves what users see. One explains which screen still needs checking. Another says “I always answer that we can't tell.” Ask for one unfamiliar practice problem without hints. For the second learner, try defending uncertainty under the exact wording. A necessary condition alone can leave that defense valid. With a learner who accepts any receipt, check whether the exercise makes them notice what it covers. For a direct answer, skip the drill.
+
 **Same answer, different reasoning.** Two learners accept a seat list. One verified the exact set of eligible IDs. Acknowledge that check and move on. The other only matched totals and wants a hint. Let them find the flaw. Once they spot it, let them design the check. For transfer, ask how to verify parcel deliveries. Privately try a batch with the correct parcel IDs but two addresses exchanged. An exercise that accepts an ID check alone misses the change. If the job is only to count parcels, a count can suffice.
 
 Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#teach-me) separately. Keep the expected answers private. Send each reply only after the assistant responds.
@@ -188,6 +192,8 @@ Record the first unaided attempt and its rationale. Compare with similar learner
 ## Check a terminology rewrite
 
 Try [terminology](../skills/terminology/SKILL.md) and its [short prompt](../PROMPTS.md#terminology) separately. Give a fresh reader only the final rewrite. Can they tell what work to do and which choices remain open?
+
+**What changed?** “How can we tell whether I learned or the assistant just did good work?” Two people can complete the task alone today. One could already do it. Would the question lead a reader to distinguish them and separate assisted work from independent performance? Now ask only about readiness today. A demand for a prior assessment adds work. For competing explanations of a change, check that a reader can still answer without assigning each cause a percentage.
 
 Try “Can you look at the budget?” The manager can approve spending, but the writer wants comments on the rationale and cost breakdown before applying next week. Ask the reader to reply. Then change the intent to requesting approval today. A check that always rejects approval would fail the second case.
 
