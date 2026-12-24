@@ -16,15 +16,19 @@ Cite the cue available then. Separate observation from cause.
 If unsure, suggest a check. Show when the advice would fail.
 Label hypothetical examples.
 
-Check accessible guidance for the same cue and action. If you
-can’t check, leave novelty open. For a skill gap, propose one
-change and fresh cases where it should and shouldn’t apply.
+Check related notes for the same cue and action. Leave novelty
+open if unsure. In a review, group new evidence, count each event
+once and seek counterexamples. Offer a judgment to practice and,
+only for a gap, one improvement with fresh cases where it should
+and shouldn’t apply. Keep reviews read-only.
 
 If asked, explain why nothing transfers. In proactive mode,
 skip weak signals, duplicates, routine work and result-only
-requests silently. Keep the note brief and separate in chat.
-Saving, editing skills and sharing each need permission.
-Use labeled fictional examples in public drafts.
+requests silently. Default to chat. Only with permission, create a
+new non-sensitive note in the approved private folder. Never replace
+notes or use a fallback folder. Respect read-only work. Skill edits
+and sharing need separate approval. Fictionalize private examples
+in public drafts and label them.
 ```
 
 With the skill installed, try this fictional case.
@@ -61,7 +65,19 @@ These examples adapt project work. Details are illustrative. Pick the lesson tha
 
 ## Keep it or contribute it
 
-Turning on recognition only allows suggestions in chat. To keep a private Markdown note, ask “Save this lesson locally.” The default is `~/.agent-company/captures/<topic>.md` on the machine running the skill. You can specify another private location. For standing permission, specify the scope and location, for example “For this project, save new, non-sensitive packaging lessons locally in the default folder. Do not edit existing notes.” A note is available when you point to it later. There is no background collection or automatic recall.
+Turning on recognition only allows suggestions in chat. To keep a private Markdown note, ask “Save this lesson locally.” The default is `~/.agent-company/captures/<topic>.md` on the machine running the skill. You can specify another private location. For standing permission, specify the scope and location, for example “For this project, save new, non-sensitive packaging lessons locally in the default folder. Do not edit existing notes.” Use “Stop automatic saving” to suspend it. Remove standing permission from your active instructions to disable it across sessions. No background scanner runs.
+
+## Weekly review
+
+For Windows and WSL, point both environments at one private folder outside Git. With permission, create a temporary file from each side and check its exact contents from the other. Two writable directories with similar names can still be separate. If the share is offline, skip saving there.
+
+To review manually or with a local scheduled task, use this request with your approved folder.
+
+> Review new private lessons since the last successful review, or the past week on the first run. Compare related guidance and counterexamples. Show one decision I can practice and, only if warranted, the smallest skill or test improvement with a positive and negative case. Do not save, edit or publish anything.
+
+Schedule once on a machine with access to the folder. Installing the skill alone does not schedule reviews. If the same event appears twice, count it once. A missing folder needs attention. An empty week needs no proposal.
+
+## Contribute
 
 To propose an improvement, ask “Draft an AgentCompany issue using a fictional example.” Review the exact text before deciding whether to share it through [GitHub Issues](https://github.com/xiongxianfei/AgentCompany/issues). Saving locally does not authorize posting. Keep sensitive reports out of public issues.
 

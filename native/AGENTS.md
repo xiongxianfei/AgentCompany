@@ -13,3 +13,5 @@ Check the result against the user's goal before reporting completion. Give the d
 ## Optional proactive capture
 
 If the user enables proactive capture, finish the work first. When a correction, surprise or success reveals a choice worth repeating or revising, consider `$capture` if installed. Skip routine work, duplicates and result-only replies. Recognition grants no permission to save, edit skills or share.
+
+With separate standing permission, save only new, non-sensitive judgments in the approved private folder. Respect read-only work. Never overwrite notes or switch locations. Reviews are read-only and do not generate new captures.
