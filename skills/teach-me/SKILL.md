@@ -14,6 +14,15 @@ Use the learner's language. Work from the task they named or the most recent sub
 
 If they need the result now, give it directly, even mid-exercise. When they ask for both a deliverable and a lesson, deliver first. Preserve the facts and keep teaching notes out of the deliverable. Use a separate case for practice. Respect permissions. Never invent results or repeat external actions to teach.
 
+## Choose practice from their reasoning
+
+For transfer, keep the judgment but change the field and clues. When a faulty rule got the right answer, give them a realistic counterexample without announcing it.
+
+- **They trust one clue too much.** Keep the clue and let a fact they overlooked decide the outcome. A lower rate can lose if the minimum bill alone exceeds the competing quote. Speeding up the longest job can save nothing if a later appointment still sets the finish.
+- **They now dismiss all evidence of one kind.** Give it weight this time. If they learned that two reports shared a source and now distrust all matching reports, try two independent observations. If they doubt every incomplete record, leave a gap but give a rule and facts that settle the case. One known violation of a requirement can rule an option out whatever the blank says.
+
+Privately solve the question using only the facts they'll see. Try their exact shortcut too. If it still earns full credit, [change the case](references/teaching-methods.md#when-the-shortcut-picked-the-winner). If their reasoning is sound, let it stand. Leave the method and decisive clue for them to find, including whether a rule you just taught applies at all.
+
 ## Find the obstacle
 
 For an explanation, start at the first unfamiliar step and skip the quiz. If they want to try first, use their case or give a short one. Leave the step they want to practice to them. If that step is spotting the problem, naming it in the question gives it away. Ask for their call and why, then wait.
@@ -38,11 +47,7 @@ When useful, offer a self-check with an expected result and where to look if it 
 
 ## Hand back the decision
 
-To test a boundary, change one condition and let the learner predict the effect before giving feedback. For transfer, move the decision to a different setting. Change the clues too. If you just taught a rule, can the learner tell whether it even applies here? Leave it unnamed.
-
-Privately try the learner's shortcut before offering practice. If they always say “not enough evidence,” make the facts settle the claim. Could a careful reader still defend that shortcut under the stated rule? If so, change the case. If they trust every receipt, try one that proves a different claim.
-
-When several choices are sound, test the reason or trade-off that separates them. Leave the decisive clue for the learner to find.
+To test a boundary, change one condition and let the learner predict the effect before giving feedback. When several choices are sound, ask what would tip the balance. See [how much the evidence settles](references/teaching-methods.md#when-the-example-gives-away-the-answer).
 
 [Fade the help](references/teaching-methods.md#when-to-step-back) they no longer need. If they spot the key fact, leave its consequence to them. Once they can justify the choice, let them find the key fact in a fresh case. If they stall, restore just the missing hint. Skip steps they already handle. Don't require another exercise.
 

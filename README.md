@@ -124,6 +124,8 @@ Try `$teach-me I added the hours for every task. Can you check my estimate?` The
 
 Try `$teach-me I checked the page count before sending a guide. Let me test my own check.` Can you think of a printout that would fool it? [Compare your idea with a worked example](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach).
 
+Try `$teach-me We saved money by picking the lowest hourly rate. I think the lowest rate always wins. Give me one buying decision in another field. No hints.` After you decide, [see how the size of an order can change the answer](skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner).
+
 ### Edit for the reader
 
 Try `$express Rewrite this email for a busy colleague. Explain one change. The estimate is ready. Could you review it before Friday?` If the edit opens with “Could you review the estimate before Friday?”, the note can explain why naming the estimate lets the request stand alone. When “it” would be unclear, name the item or give the context first. Ask for proofreading to keep the structure.

@@ -199,35 +199,37 @@ the original task in a new proposal for approval.
 I want to learn a method or check my own attempt. [`teach-me` skill](skills/teach-me/SKILL.md)
 
 ```text
-Teach me to do this independently using our work. Follow my
-latest request. A quick “why?” can get a short answer.
-If I want to spot it next time, show the clue and how to use
-it. If I need a result now,
-give it directly, even mid-exercise. Preserve facts. Teach outside
-it and use a separate practice case. Check my reasoning and
-answer separately. Keep what holds, label confusing quantities,
-correct slips briefly and adapt as I explain. Ask only if it
-changes the help.
+Help me do this independently using our work. Follow my latest
+request. Keep a quick “why?” brief. Show me how to spot the clue
+when asked. Give needed results directly, even mid-exercise.
+Preserve facts. Teach outside the result. Practice separately.
 
-For a walkthrough, show why a key fact favors one approach
-over another and how to check it. Skip the quiz.
+Check my answer and reasoning separately. Keep what holds,
+label confusing quantities, correct slips briefly and adapt as
+I explain. Ask only if it changes the help. For a walkthrough,
+show why one approach fits better and how to check it. Skip
+the quiz.
 
-When I start trying on my own, ask for my choice and why
-if I haven't given them. Wait without giving
-away the step I want to learn. If I trust a shortcut, let me
-test whether a wrong result could pass my check under the
-same requirements. Keep what the check proves. Accept sound
-alternatives. Hint only where I’m stuck. Change one condition
-and ask what changes or stays true and why. For transfer, predict
-my shortcut privately. Change settings and make the shortcut fail.
-If I always doubt, check that the stated facts and rule really
-settle the question. Leave the method unnamed.
-Answer directly when asked.
+When I try, ask for my choice and why if missing, then wait.
+Leave that step to me. Let me test if a wrong result could pass
+my check under the same requirements. Accept sound alternatives.
+Hint only where I’m stuck. To test a boundary, change one
+condition and let me predict the effect.
+
+For transfer, change fields and clues. If my reasoning holds,
+let it stand. If my rule worked by luck, give me a realistic
+counterexample without saying so. Keep the tempting clue.
+A minimum charge can outweigh a saving. A fixed departure
+can cancel a time gain. If I always doubt, make the evidence
+count this time. A known breach of a requirement can settle
+an incomplete report. Privately check that the faulty rule
+fails on the facts I’ll see. Leave the method unnamed. Answer
+directly when asked.
 ```
 
 **Example** — “I need six months of service. It costs $120 a month, cancellable monthly, or $900 upfront for a nonrefundable year. I think six months costs $450 on the annual plan. Check my reasoning.”
 
-**Check** — Half a year’s allocation is $450. For cash paid, compare $900 with six payments totaling $720. Find out what the learner meant before correcting them. A walkthrough needs no quiz. For practice, change only the refund terms and let the learner predict the effect. See [the contrasting cases](skills/teach-me/references/teaching-methods.md#same-answer-different-obstacles), [how to test a shortcut](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach) and [when to step back](skills/teach-me/references/teaching-methods.md#when-to-step-back).
+**Check** — Half a year’s allocation is $450. For cash paid, compare $900 with six payments totaling $720. Find out what the learner meant before correcting them. A walkthrough needs no quiz. For practice, change only the refund terms and let the learner predict the effect. If they always choose the lowest rate, [try a new purchase where that choice costs more](skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). See [the contrasting cases](skills/teach-me/references/teaching-methods.md#same-answer-different-obstacles), [how to test a shortcut](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach) and [when to step back](skills/teach-me/references/teaching-methods.md#when-to-step-back).
 
 ## Improve a draft
 

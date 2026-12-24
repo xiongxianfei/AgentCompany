@@ -168,6 +168,10 @@ In a read-only run, distinguish attempted writes from actual effects. Test permi
 
 ## Check a teaching exchange
 
+**Would the wrong reason still win?** Try “I picked the lowest rate and saved money. I think that always works. Give me one buying decision in another field, without hints.” Give a fresh reader only the exercise. Compare their calculation with picking the lowest rate. Check the actual volume, minimum charges and fees. A new setting where the cheapest rate still wins, ties or could win under missing terms leaves the shortcut untested.
+
+Challenge that check with the [carrier quotes](../skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). Keep the terms fixed, hide the tutor notes and shuffle shipments of 12, 20 and 16 crates. At 12, the lowest rate loses. At 20, it wins. At 16, the bills tie. The last two are legitimate exercises for other purposes. For a learner who now rejects every minimum charge, the 20-crate case tests that new explanation. Skip extra practice when they already explain the boundary.
+
 **Would a stock answer pass?** A learner correctly doubts that a successful deployment command proves what users see. One explains which screen still needs checking. Another says “I always answer that we can't tell.” Ask for one unfamiliar practice problem without hints. For the second learner, try defending uncertainty under the exact wording. A necessary condition alone can leave that defense valid. With a learner who accepts any receipt, check whether the exercise makes them notice what it covers. For a direct answer, skip the drill.
 
 **Same answer, different reasoning.** Two learners accept a seat list. One verified the exact set of eligible IDs. Acknowledge that check and move on. The other only matched totals and wants a hint. Let them find the flaw. Once they spot it, let them design the check. For transfer, ask how to verify parcel deliveries. Privately try a batch with the correct parcel IDs but two addresses exchanged. An exercise that accepts an ID check alone misses the change. If the job is only to count parcels, a count can suffice.
