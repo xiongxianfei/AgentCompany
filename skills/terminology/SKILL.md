@@ -53,10 +53,11 @@ questions needed only to carry out the work.
 
 ## Choose words the reader can use
 
-For a term question, answer directly in context. During other work,
-apply the distinction where it matters. A **funding source** identifies
-the budget that could pay. A **budget breakdown** shows where the
-money would go. Neither establishes approval to spend.
+Give the requested term or label. Add a distinction only if requested
+or needed to prevent confusion. During other work, apply the distinction
+where it matters. A **funding source** identifies the budget that could
+pay. A **budget breakdown** shows where the money would go. Neither
+establishes approval to spend.
 
 Keep familiar wording unless a recognized term makes the meaning more
 precise. Check uncertain usage against the project's glossary and
