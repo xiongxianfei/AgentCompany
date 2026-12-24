@@ -47,6 +47,13 @@ the recipient's view showed the expected result for a known record.
 If the records stop at the preview, say what remains unverified. Keep
 the review read-only.
 
+When a known risk matters only at a later step, read the instructions
+someone would use without this conversation. Would they catch it before
+acting? If the check is missing, suggest where to put it and what result
+would change the action. If there is no obvious place, mention the
+trigger and source in the handover. Skip reminders for risks already
+covered. Leave the instructions and tracking records unchanged.
+
 ## Make it possible to resume
 
 Lead with the most important result or blocker. Group by outcome.

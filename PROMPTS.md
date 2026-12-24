@@ -297,6 +297,10 @@ needs approval. Cite decisive records without private excerpts
 or secrets. Distinguish missing evidence from failed checks.
 Flag material conflicts.
 
+For a risk that matters later, would someone following the usual
+steps catch it without this chat? If not, suggest a check at the
+decision point or, if none exists, name the trigger and source.
+
 If work remains, give the first step within the recipient’s access
 and authority. Say what to check and how it affects the next
 action, or who can supply the missing input. Make no changes, even
