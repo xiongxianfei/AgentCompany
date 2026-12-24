@@ -1,18 +1,11 @@
 # Maintaining AgentCompany
 
-These instructions guide work on this repository. For optional setup
-in another project, use [native/AGENTS.md](native/AGENTS.md).
+These instructions guide work on this repository. For optional setup in another project, use [native/AGENTS.md](native/AGENTS.md).
 
-For routine fixes, make the change and check it directly. For a decision,
-read the guidance that could change it.
+For routine fixes, make the change and check it directly. For a decision, read the guidance that could change it.
 
-- **What should users get?** Use the [product principles](docs/PRODUCT.md)
-  when quality, learning and attention compete or a default might change.
-- **How should it work?** Use the [design principles](docs/DESIGN.md)
-  when revising a skill, prompt or example. Check what the current version
-  does well before replacing it.
-- **What needs permission?** Check [security boundaries](SECURITY.md)
-  before changing how private data, tools or external actions are handled.
+- **What should users get?** Use the [product principles](docs/PRODUCT.md) when quality, learning and attention compete or a default might change.
+- **How should it work?** Use the [design principles](docs/DESIGN.md) when revising a skill, prompt or example. Check what the current version does well before replacing it.
+- **What needs permission?** Check [security boundaries](SECURITY.md) before changing how private data, tools or external actions are handled.
 
-Follow the [contribution guide](CONTRIBUTING.md) for checks and reporting.
-State what you verified and what remains uncertain.
+Follow the [contribution guide](CONTRIBUTING.md) for checks and reporting. State what you verified and what remains uncertain.

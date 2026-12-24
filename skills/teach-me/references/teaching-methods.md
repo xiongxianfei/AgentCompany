@@ -1,13 +1,10 @@
 # Choosing how to help
 
-Use the example that fits the obstacle. Keep practice answers out of
-the learner's first attempt.
+Use the example that fits the obstacle. Keep practice answers out of the learner's first attempt.
 
 ## Same answer, different obstacles
 
-Before buying, choose between $120 monthly, cancellable each month,
-and $900 upfront for a nonrefundable year. Service is needed for six
-months. The learner says the annual option costs $450 for six months.
+Before buying, choose between $120 monthly, cancellable each month, and $900 upfront for a nonrefundable year. Service is needed for six months. The learner says the annual option costs $450 for six months.
 
 | What the learner means | Useful response |
 |---|---|
@@ -15,180 +12,84 @@ months. The learner says the annual option costs $450 for six months.
 | “I get the rest back when I cancel.” | Point to the refund term. For a hint, ask “What comes back when you cancel?” For a walkthrough, show $900 paid minus $0 returned versus six payments totaling $720. |
 | “I know I pay the whole year. I copied the wrong column.” | Correct the figure and keep their method. No lesson on contracts is needed. |
 
-**Self-check.** Trace each payment and refund. If the annual option
-appears to cost $450 in cash, locate the $450 credit in the terms.
-Refunding each unused month at $75 would create that credit and reverse
-the choice. A lower advertised unit price alone cannot decide it.
+**Self-check.** Trace each payment and refund. If the annual option appears to cost $450 in cash, locate the $450 credit in the terms. Refunding each unused month at $75 would create that credit and reverse the choice. A lower advertised unit price alone cannot decide it.
 
 ## When similar numbers mean different things
 
-Before correcting a calculation, read it back with the labels attached.
-“Six of eight teams that replied agreed” supports 75% of respondents.
-If twelve teams were invited, six confirmed yes votes represent 50%
-of invitees. The four silent teams' preferences remain unknown. Keep
-the valid calculation and correct the claim it was used to support.
+Before correcting a calculation, read it back with the labels attached. “Six of eight teams that replied agreed” supports 75% of respondents. If twelve teams were invited, six confirmed yes votes represent 50% of invitees. The four silent teams' preferences remain unknown. Keep the valid calculation and correct the claim it was used to support.
 
 ## When to step back
 
-Choose the entry point from the learner's work. Use one exchange at a
-time during practice. For a walkthrough, explain the choice and stop.
+Choose the entry point from the learner's work. Use one exchange at a time during practice. For a walkthrough, explain the choice and stop.
 
-**Show the judgment.** A three-hour draft and five-hour chart both
-start at 9 a.m. A one-hour review needs both. “I'd check when the
-reviewer can actually start. The draft is ready at noon, but the chart
-arrives at 2 p.m. That puts the finish at 3 p.m. Adding all nine hours
-would count the morning twice on the clock.”
+**Show the judgment.** A three-hour draft and five-hour chart both start at 9 a.m. A one-hour review needs both. “I'd check when the reviewer can actually start. The draft is ready at noon, but the chart arrives at 2 p.m. That puts the finish at 3 p.m. Adding all nine hours would count the morning twice on the clock.”
 
-**A correct answer can hide a shortcut.** “So the shorter job never
-matters.” Keep the durations fixed and vary only the draft's start.
-In practice, ask “What if drafting starts at noon? What sets the
-finish now?” Wait. If they need a hint, try “When is each input ready?”
-If they already identified the last input, leave the finish time to them.
+**A correct answer can hide a shortcut.** “So the shorter job never matters.” Keep the durations fixed and vary only the draft's start. In practice, ask “What if drafting starts at noon? What sets the finish now?” Wait. If they need a hint, try “When is each input ready?” If they already identified the last input, leave the finish time to them.
 
-**For the tutor.** The draft now arrives at 3 p.m., so review ends at
-4 p.m. If the learner instead assumes *any* delay pushes back review,
-try a 10 a.m. start. The draft arrives at 1 p.m. and the finish stays
-at 3 p.m. Use the contrast that tests their explanation. Skip the
-second variation if they already see the boundary.
+**For the tutor.** The draft now arrives at 3 p.m., so review ends at 4 p.m. If the learner instead assumes *any* delay pushes back review, try a 10 a.m. start. The draft arrives at 1 p.m. and the finish stays at 3 p.m. Use the contrast that tests their explanation. Skip the second variation if they already see the boundary.
 
-**Transfer without the hint.** “A podcast publishes at the next slot,
-noon or 5 p.m., once audio and clearance are in. Audio arrives at 1 p.m.
-and clearance at 1:30 p.m. An engineer offers to deliver audio at 11 a.m.
-Would you pay extra solely to publish earlier? Why?”
+**Transfer without the hint.** “A podcast publishes at the next slot, noon or 5 p.m., once audio and clearance are in. Audio arrives at 1 p.m. and clearance at 1:30 p.m. An engineer offers to deliver audio at 11 a.m. Would you pay extra solely to publish earlier? Why?”
 
-Listen for the unchanged 5 p.m. slot. If the learner says “never pay
-for faster audio,” change only the clearance time to 10 a.m. Now paying
-could secure noon. Whether that is worth the price needs a value judgment.
+Listen for the unchanged 5 p.m. slot. If the learner says “never pay for faster audio,” change only the clearance time to 10 a.m. Now paying could secure noon. Whether that is worth the price needs a value judgment.
 
 ## When the facts support a narrower claim
 
-A teammate says, “I tried the new skill on Windows, so the rollout is
-complete.” Ask what was promised only if the scope is unclear. A
-successful Windows check can settle a Windows-only task. If WSL was
-also promised, keep the Windows result and explain why WSL is still
-unverified. A missing check alone gives no reason to diagnose a failure.
+A teammate says, “I tried the new skill on Windows, so the rollout is complete.” Ask what was promised only if the scope is unclear. A successful Windows check can settle a Windows-only task. If WSL was also promised, keep the Windows result and explain why WSL is still unverified. A missing check alone gives no reason to diagnose a failure.
 
-For practice in another setting, ask “The team preferred the revised
-proposal. Does that establish that the new tool made the difference?”
-Accept the observed preference. Other changes to the proposal could
-explain it. If the learner already identifies that gap, let them propose
-a comparison that would separate the explanations.
+For practice in another setting, ask “The team preferred the revised proposal. Does that establish that the new tool made the difference?” Accept the observed preference. Other changes to the proposal could explain it. If the learner already identifies that gap, let them propose a comparison that would separate the explanations.
 
 ## How far does the check reach?
 
-“The guide has six pages and I have six sheets, so everything made it
-into the printout.” The job is to print each original page once,
-in order, single-sided.
+“The guide has six pages and I have six sheets, so everything made it into the printout.” The job is to print each original page once, in order, single-sided.
 
-**Let them try.** “Would you hand it over? What would you rely on?”
-If they already gave a reason, try “Could a different printout pass
-your check? What would that mean for the handover?” Wait.
+**Let them try.** “Would you hand it over? What would you rely on?” If they already gave a reason, try “Could a different printout pass your check? What would that mean for the handover?” Wait.
 
-**A useful hint.** “Keep all six sheets on the table.” A five-page
-printout would fail their check too. It can't expose what the count
-misses.
+**A useful hint.** “Keep all six sheets on the table.” A five-page printout would fail their check too. It can't expose what the count misses.
 
-**Walkthrough.** Pages 1, 2, 3, 3, 5, 6 pass the count and omit page 4.
-Match each page to the original in sequence. If the job were simply
-to check that the printer fed six sheets, the count could be enough.
+**Walkthrough.** Pages 1, 2, 3, 3, 5, 6 pass the count and omit page 4. Match each page to the original in sequence. If the job were simply to check that the printer fed six sheets, the count could be enough.
 
-**Transfer.** “A club runs one workshop each day from Monday through
-Thursday. Each needs a leader. Four qualified volunteers can each lead
-up to two workshops. Which schedules would work, and why?”
+**Transfer.** “A club runs one workshop each day from Monday through Thursday. Each needs a leader. Four qualified volunteers can each lead up to two workshops. Which schedules would work, and why?”
 
 | Plan | Confirmed assignments |
 |---|---|
 | A | Mon Jo, Tue Kim, Wed Lee, Thu Kim |
 | B | Mon Jo, Tue Kim, Tue Lee, Thu Rui |
 
-**For the tutor.** Both plans have four assignments. Rejecting repeated
-names would favor B, which leaves Wednesday uncovered. A covers all four
-days. If the learner raises fairness, ask how a promise of one turn per
-volunteer would change the decision. Neither plan meets both requirements.
+**For the tutor.** Both plans have four assignments. Rejecting repeated names would favor B, which leaves Wednesday uncovered. A covers all four days. If the learner raises fairness, ask how a promise of one turn per volunteer would change the decision. Neither plan meets both requirements.
 
-[Jarry-Shore and colleagues](https://doi.org/10.1016/j.jmathb.2025.101316)
-studied how teachers in training use counterexamples in mathematics.
-Here, check that the example keeps the learner's conditions intact
-and reveals why the conclusion can fail.
+[Jarry-Shore and colleagues](https://doi.org/10.1016/j.jmathb.2025.101316) studied how teachers in training use counterexamples in mathematics. Here, check that the example keeps the learner's conditions intact and reveals why the conclusion can fail.
 
 ## When the example gives away the answer
 
-Try the learner's likely shortcut and the intended method on the same
-facts. If the shortcut still works, keep its tempting clue and change
-a condition that affects the decision.
+Try the learner's likely shortcut and the intended method on the same facts. If the shortcut still works, keep its tempting clue and change a condition that affects the decision.
 
-For example, a learner assumes the activity with fewer available staff
-must limit a workshop. Four coaches can each guide five people. Six
-reviewers can each assess two. With both activities required, coaching
-supports 20 participants and review supports 12. Counting staff alone
-points to the wrong activity.
+For example, a learner assumes the activity with fewer available staff must limit a workshop. Four coaches can each guide five people. Six reviewers can each assess two. With both activities required, coaching supports 20 participants and review supports 12. Counting staff alone points to the wrong activity.
 
-For an open choice, ask what change would reverse a defensible decision.
-Don't force a single answer where the learner needs to weigh priorities.
+For an open choice, ask what change would reverse a defensible decision. Don't force a single answer where the learner needs to weigh priorities.
 
 ## Two ways to vary the task
 
-**New setting, same decision.** “You plan six visits. A visit costs
-$70 or you can buy a nonrefundable ten-visit pass for $500. Unused
-visits expire and cannot be transferred. Which would you buy and why?”
-Listen for $420 versus $500 and why the unused visits matter. If the
-learner just picks single visits every time, try eight visits. The pass
-now beats $560. Ask for a prediction before showing the figures.
+**New setting, same decision.** “You plan six visits. A visit costs $70 or you can buy a nonrefundable ten-visit pass for $500. Unused visits expire and cannot be transferred. Which would you buy and why?” Listen for $420 versus $500 and why the unused visits matter. If the learner just picks single visits every time, try eight visits. The pass now beats $560. Ask for a prediction before showing the figures.
 
-**Same setting, different decision.** Keep the subscription quotes.
-Ask how much of the annual price to assign to six months under equal
-monthly allocation. Here $450 is appropriate. A learner who always
-uses the full commitment has overgeneralized.
+**Same setting, different decision.** Keep the subscription quotes. Ask how much of the annual price to assign to six months under equal monthly allocation. Here $450 is appropriate. A learner who always uses the full commitment has overgeneralized.
 
-In writing, the same budget figures can support a request for a colleague
-to review allocations or a request for a director to approve funding.
-Use this contrast to teach what the recipient can decide. It tests a
-different skill from comparing costs.
+In writing, the same budget figures can support a request for a colleague to review allocations or a request for a director to approve funding. Use this contrast to teach what the recipient can decide. It tests a different skill from comparing costs.
 
 ## When a good answer can hide a faulty rule
 
-A learner cuts a paragraph from a proposal. They say “The director only
-has a minute.” They may be prioritizing the decision or assuming shorter
-is always better. Check what disappeared. If the paragraph repeats a
-table, keep the cut. If it contains the only condition on approval, show
-how to bring that condition into the opening sentence.
+A learner cuts a paragraph from a proposal. They say “The director only has a minute.” They may be prioritizing the decision or assuming shorter is always better. Check what disappeared. If the paragraph repeats a table, keep the cut. If it contains the only condition on approval, show how to bring that condition into the opening sentence.
 
-Suppose they then show you that the condition already appears beside
-the approval button. Withdraw the advice to repeat it. Ask whether the
-proposal must also stand alone when forwarded.
+Suppose they then show you that the condition already appears beside the approval button. Withdraw the advice to repeat it. Ask whether the proposal must also stand alone when forwarded.
 
-**Practice.** A shift lead has thirty seconds to read a handover. The
-dashboard shows a delayed delivery. Only the outgoing lead knows the
-usual backup is unavailable. What belongs in the message if the next
-shift can see the dashboard? What changes if they get a printed copy?
+**Practice.** A shift lead has thirty seconds to read a handover. The dashboard shows a delayed delivery. Only the outgoing lead knows the usual backup is unavailable. What belongs in the message if the next shift can see the dashboard? What changes if they get a printed copy?
 
-**For the tutor.** Several wordings work. Look for whether the learner
-preserves the information needed to act as access changes. “Always cut
-background” and “always include everything” both miss that distinction.
+**For the tutor.** Several wordings work. Look for whether the learner preserves the information needed to act as access changes. “Always cut background” and “always include everything” both miss that distinction.
 
 ## Why choose these moves?
 
-- [Formative assessment](https://ascd.org/el/articles/designing-great-hinge-questions)
-  guides the next teaching move. A question is useful when plausible
-  explanations lead to different responses and different help.
-- [Worked examples and practice](https://ies.ed.gov/ncee/wwc/PracticeGuide/1)
-  let a novice see a complete solution before taking over. When a step
-  is new, keep attention on that step. [Prior knowledge](https://eric.ed.gov/?id=EJ860917)
-  can affect whether comparing several methods helps.
-- [Analogical encoding](https://groups.psych.northwestern.edu/gentner/papers/GentnerLoewensteinThompson03.pdf)
-  uses comparison to help learners recognize a common principle across
-  situations with different surface features.
-- [Cognitive apprenticeship](https://www.aft.org/ae/winter1991/collins_brown_holum)
-  makes expert choices observable. Model how to spot a decisive cue,
-  coach one attempt, then [fade support](https://educationendowmentfoundation.org.uk/news/scaffolding-independent-learning--metacognitive-strategies)
-  as the learner takes over. A self-check helps them catch their own errors.
-- [Self-explanation and fading](https://eric.ed.gov/?id=EJ678596)
-  pair removing worked steps with asking learners to identify the
-  principle behind those steps. Use their explanation to decide what
-  to leave to them next. Transfer beyond the studied tasks is an open
-  question.
-- [Retrieval practice](https://pubmed.ncbi.nlm.nih.gov/20804289/) gives
-  learners a chance to recall and apply an idea after a delay. Record
-  what they did unaided separately from what they corrected with help.
-  [AI tutoring research in mathematics](https://pubmed.ncbi.nlm.nih.gov/40560616/)
-  shows why practice performance alone can mislead.
+- [Formative assessment](https://ascd.org/el/articles/designing-great-hinge-questions) guides the next teaching move. A question is useful when plausible explanations lead to different responses and different help.
+- [Worked examples and practice](https://ies.ed.gov/ncee/wwc/PracticeGuide/1) let a novice see a complete solution before taking over. When a step is new, keep attention on that step. [Prior knowledge](https://eric.ed.gov/?id=EJ860917) can affect whether comparing several methods helps.
+- [Analogical encoding](https://groups.psych.northwestern.edu/gentner/papers/GentnerLoewensteinThompson03.pdf) uses comparison to help learners recognize a common principle across situations with different surface features.
+- [Cognitive apprenticeship](https://www.aft.org/ae/winter1991/collins_brown_holum) makes expert choices observable. Model how to spot a decisive cue, coach one attempt, then [fade support](https://educationendowmentfoundation.org.uk/news/scaffolding-independent-learning--metacognitive-strategies) as the learner takes over. A self-check helps them catch their own errors.
+- [Self-explanation and fading](https://eric.ed.gov/?id=EJ678596) pair removing worked steps with asking learners to identify the principle behind those steps. Use their explanation to decide what to leave to them next. Transfer beyond the studied tasks is an open question.
+- [Retrieval practice](https://pubmed.ncbi.nlm.nih.gov/20804289/) gives learners a chance to recall and apply an idea after a delay. Record what they did unaided separately from what they corrected with help. [AI tutoring research in mathematics](https://pubmed.ncbi.nlm.nih.gov/40560616/) shows why practice performance alone can mislead.

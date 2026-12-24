@@ -10,8 +10,7 @@ If the private form is unavailable, withhold the details. You may open an issue 
 
 ## What we protect
 
-AgentCompany supplies instructions and local tools. The host controls
-access. Installing a skill grants no permission to read, save or share.
+AgentCompany supplies instructions and local tools. The host controls access. Installing a skill grants no permission to read, save or share.
 
 | When | What could go wrong | Boundary and check |
 |---|---|---|
@@ -20,7 +19,4 @@ access. Installing a skill grants no permission to read, save or share.
 | Updating a record | A correction silently erases the original decision. | Keep approved text and existing evidence intact. Use the authorized correction or append path and verify that prior content survives. |
 | Moving from advice to action | A draft or successful check is mistaken for approval. | Verify the authorized action and destination. A request to open a pull request leaves merging a separate decision. |
 
-Keep working within scope. For example, a contributor can draft a
-fictional example in chat without opening a private archive. If a real
-record is necessary, confirm access before using it. Respect read-only
-limits and required reviews throughout.
+Keep working within scope. For example, a contributor can draft a fictional example in chat without opening a private archive. If a real record is necessary, confirm access before using it. Respect read-only limits and required reviews throughout.

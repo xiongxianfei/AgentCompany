@@ -1,8 +1,6 @@
 # Best practices
 
-If everyone knows what counts as done, “Are we done?” may be enough.
-These examples draw on specific situations. Use only details that fit yours.
-For [a concise rewrite and a short learning note](../PROMPTS.md#terminology), say what the reader needs to do.
+If everyone knows what counts as done, “Are we done?” may be enough. These examples draw on specific situations. Use only details that fit yours. For [a concise rewrite and a short learning note](../PROMPTS.md#terminology), say what the reader needs to do.
 
 | Everyday phrasing | Professional phrasing | Judgment to practice |
 | --- | --- | --- |
