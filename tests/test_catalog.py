@@ -3,6 +3,8 @@ from functools import cache
 import os
 from pathlib import Path
 import re
+import runpy
+import tempfile
 from textwrap import dedent
 import unittest
 
@@ -153,6 +155,26 @@ class Catalog(unittest.TestCase):
                 headings = re.findall(r"^## (.+)$", path.read_text(encoding="utf8"), re.M)
                 self.assertEqual(headings[-2:], ["Verification", "Results"])
                 self.assertEqual(headings.count("Results"), 1)
+
+    def test_reuse_append(self):
+        append = runpy.run_path(str(ROOT / "lab/capture/scripts/append.py"))["append"]
+        with tempfile.TemporaryDirectory() as folder:
+            note = Path(folder).resolve() / "lesson.md"
+            with self.assertRaises(FileNotFoundError):
+                append(note, "abcdef123456", "Applied", "Missing")
+            original = "Earlier lesson \\u65e7\\r\\n- Existing evidence".encode()
+            note.write_bytes(original)
+            append(note, "abcdef123456", "Rejected", "Conditions differ.")
+            first = note.read_bytes()
+            self.assertTrue(first.startswith(original))
+            self.assertIn(b"Conditions differ.", first)
+            append(note, "abcdef123456", "Applied", "Retry")
+            self.assertEqual(note.read_bytes(), first)
+            with self.assertRaises(ValueError):
+                append(note, "abcdef123457", "Applied", "First\nSecond")
+            append(note, "abcdef123457", "No change", "Already covered.")
+            self.assertTrue(note.read_bytes().startswith(first))
+            self.assertEqual(list(note.parent.iterdir()), [note])
 
     def test_execution_rules(self):
         rules = (ROOT / "native/AGENTS.md").read_text(encoding="utf8")
