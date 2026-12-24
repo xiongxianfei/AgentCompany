@@ -12,7 +12,7 @@ Ask for “just the result” to skip coaching. With **think**, say “Let me re
 
 The experimental Lab offers two more options.
 
-- [Capture](lab/capture/README.md#try-it) ([skill](lab/capture/SKILL.md)) to identify the clue behind a useful choice or correction and when to act differently. [Opt in to suggestions](lab/capture/README.md#optional-proactive-capture), [save a judgment and link corrections](lab/capture/README.md#saved-note), [reuse a lesson](lab/capture/README.md#reuse-a-lesson) across fields or [record the effect](lab/capture/README.md#record-reuse). [Weekly reviews](lab/capture/README.md#weekly-review) only report unless you opt into [saving a judgment](lab/capture/README.md#saving-a-judgment-from-reflection).
+- [Capture](lab/capture/README.md#try-it) ([skill](lab/capture/SKILL.md)) to identify the clue behind a useful choice or correction and when to act differently. [Opt in to suggestions](lab/capture/README.md#optional-proactive-capture), [save a judgment and link corrections](lab/capture/README.md#saved-note), [reuse a lesson](lab/capture/README.md#reuse-a-lesson) across fields with an optional [cue index](lab/capture/README.md#preview-a-cue-index) or [record the effect](lab/capture/README.md#record-reuse). [Weekly reviews](lab/capture/README.md#weekly-review) only report unless you opt into [saving a judgment](lab/capture/README.md#saving-a-judgment-from-reflection).
 - [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
 ## Think through a decision

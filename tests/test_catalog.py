@@ -178,6 +178,23 @@ class Catalog(unittest.TestCase):
             self.assertEqual(original, example.removesuffix(marker))
             self.assertIn("Both school terms were complete.", feedback)
 
+    def test_temporary_lesson_index(self):
+        entries = runpy.run_path(str(ROOT / "lab/capture/scripts/index.py"))["entries"]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder).resolve()
+            (root / "period.md").write_text(
+                "---\nsource: hidden\n---\n## Summary\nMatch hours.\n"
+                "## Recognition\nPartial\nday.\n## Evidence\nhidden\n"
+                "## Reuse Evidence\nhidden\n", encoding="utf8")
+            (root / "older.md").write_text("# \u65e7\n- Reuse hidden\n", encoding="utf8")
+            before = {p: p.read_bytes() for p in root.iterdir()}
+            self.assertEqual(list(entries(root)), ["older | # \u65e7", "period | Partial day. | Match hours."])
+            self.assertEqual(list(entries(root, ["closed", "HOURS"])), ["period | Partial day. | Match hours."])
+            self.assertEqual(list(entries(root, ["hidden"])), [])
+            self.assertEqual(before, {p: p.read_bytes() for p in root.iterdir()})
+            with self.assertRaises(FileNotFoundError):
+                list(entries(root / "missing"))
+
     def test_reuse_append(self):
         append = runpy.run_path(str(ROOT / "lab/capture/scripts/append.py"))["append"]
         with tempfile.TemporaryDirectory() as folder:
