@@ -35,13 +35,15 @@ Try changing one fact in the chat. “The other team only needs one of the two s
 
 ## Use it on your work
 
+Write as you normally would. “Should I send it again?” calls for advice. “How could I have spotted this?” calls for a clue you can reuse. “Let me check my idea first” leaves the next step to you. You can switch mid-conversation without memorizing commands.
+
 - **Get a better result.** Ask [think](PROMPTS.md#think) for a recommendation. Can the recipient act on the answer alone? If work stalls, use [step-back](PROMPTS.md#step-back) to see what actually changed.
 - **Practice your judgment.** For a decision you face now, tell [think](PROMPTS.md#think) “Let me decide first.” Afterward, ask “Which fact could change my decision?” To practice in a new setting, use [teach-me](PROMPTS.md#teach-me).
 - **Protect your time.** Ask directly for routine work. Say “Just the result” to skip coaching. On paper, start with a few keywords and keep the page to yourself.
 
 ## Recommended skills
 
-Open a question for an example. Copy the prompt's text block and add your request. If you use it often, [install the matching skill](#optional-codex-setup) and start your request with its name, such as `$think`.
+Open a question for an example. Copy the prompt's text block and add your request. In Codex, [install the skills](#optional-codex-setup) you use often. The [project instructions](native/AGENTS.md#adapt-to-the-work) help Codex choose how to respond even when you omit the skill name. Automatic selection can miss.
 
 - **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [`$think`](skills/think/SKILL.md)
 - **[How do I ask for what I mean?](#find-the-right-term)** Compare your original request with a clearer version. See which terms change the work. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
@@ -90,7 +92,7 @@ Try “The change merged and works on Windows. Can we close the rollout?” If W
 
 Use [decision lessons](skills/think/references/knowledge.md), [research choices](skills/think/references/research.md) and [worked methods](skills/think/references/methods.md) when a decision turns on a hidden constraint, an uncertain precedent or competing causes. A useful check changes the plan or explains why it holds. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support a recommendation and what could change it. Existing notes can be enough.
 
-Add “Let me reason first” or simply “Challenge me” to practice. If a distinction is missing, `think` shows how the same facts could lead to different actions, then asks what you observed. When the evidence is already available, you can practice interpreting it. Ask for a critique or recommendation to get it directly. Check that new information changes the plan, figures or wording when it should.
+If you start weighing the options yourself, `think` leaves room for your call. Ask for a critique or recommendation to get it directly. Check that new information changes the plan, figures or wording when it should.
 
 ### Find the right term
 

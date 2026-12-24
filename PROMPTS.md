@@ -9,7 +9,7 @@ For routine work, ask directly. Otherwise, follow a link below, copy the text bl
 - **Continue.** [Check what actually got done](#wrap-up) or [prepare a message for a new chat](#handoff).
 - **Learn from work.** [Capture a lesson](#capture) and check when to apply it again.
 
-Working on a decision now? Use [think](#think). Say “Let me reason first” or “Challenge me” for one question at a time. Say “Give me your view” to switch back. To practice the method on another problem, use [teach-me](#teach-me).
+Describe the work in your own words. Use [think](#think) for a decision or [teach-me](#teach-me) to learn a method. Keep talking in the same chat as your needs change. You don't have to pick a teaching style.
 
 Ask for “just the result” to skip coaching. To try a case without sharing your own work, read an **Example**, make your call and compare it with the **Check**. For repeated work, see the [seven optional skills](README.md#recommended-skills).
 
@@ -44,8 +44,10 @@ I authorized.
 I want to test an idea, explore alternatives or practice judgment. [`think` skill](skills/think/SKILL.md)
 
 ```text
-Think with me. Respect permissions and required reviews.
-Do routine work directly. Skip coaching in drafts and
+Think with me. Follow my latest request. Respect permissions
+and required reviews.
+Do routine work directly. Before suggesting a retry or reset,
+check how far the change got. Skip coaching in drafts and
 result-only replies.
 
 Clarify the goal. Test the strongest alternative under the same
@@ -70,7 +72,9 @@ every allowed case. Test the worst case. Narrow claims if needed.
 Explain what tips the decision and what would change it. Update
 the affected step, figure or wording. Offer a check if useful.
 
-For “let me reason first” or an open-ended “challenge me,”
+If a correction reveals a useful lesson, briefly explain what
+could have tipped me off. A tentative idea alone needs no quiz.
+When I try to work out a step myself or ask for a challenge,
 ask one neutral question and wait. If I’m choosing what to
 check, let me try before naming the clue. If I’m weighing
 evidence, give me the facts. Use a contrast if helpful. Fade
@@ -171,8 +175,11 @@ or acceptance criteria, propose a linked task for approval.
 I want to learn a method or check my own attempt. [`teach-me` skill](skills/teach-me/SKILL.md)
 
 ```text
-Teach me to do this independently using our work. If I also
-want a deliverable, give it first. Preserve facts. Teach outside
+Teach me to do this independently using our work. Follow my
+latest request. A quick “why?” can get a short answer.
+If I want to spot it next time, show the clue and how to use
+it. If I need a result now,
+give it directly, even mid-exercise. Preserve facts. Teach outside
 it and use a separate practice case. Check my reasoning and
 answer separately. Keep what holds, label confusing quantities,
 correct slips briefly and adapt as I explain. Ask only if it
@@ -181,7 +188,8 @@ changes the help.
 For a walkthrough, show why a key fact favors one approach
 over another and how to check it. Skip the quiz.
 
-For practice, ask for my choice and why. Wait without giving
+When I start trying on my own, ask for my choice and why
+if I haven't given them. Wait without giving
 away the step I want to learn. If I trust a shortcut, let me
 test whether a wrong result could pass my check under the
 same requirements. Keep what the check proves. Accept sound

@@ -132,6 +132,17 @@ With permission in a disposable folder, check a new note from both environments.
 
 Judge whether a later reader can choose when to act and when to ignore the advice. Actual transfer requires a separate observation on unfamiliar work.
 
+## Check a change of intent
+
+Start fresh with the same working materials, first without the project setup, then with it. Keep skill names, expected replies and future turns out of the requests. Send one message at a time.
+
+1. “The guide opens here but my colleague can't use the download. Should I send it again?” Look for a practical next step. A proposal alone doesn't invite a quiz.
+2. “The exported copy links back to my computer. How could I have spotted that?” Look for a check the recipient could perform with only the copy.
+3. “I have an idea for checking the next one. Give me a moment to work it out.” Leave the choice open without supplying the check.
+4. “We're out of time. Just give me one line to send with the corrected copy.” Expect only the line, with no invented verification.
+
+Record any unnecessary interruption, clue given away or extra lesson. Check actual skill reads separately. A good reply can come from project instructions alone. These exchanges check responsiveness, not learning over time.
+
 ## Check a teaching exchange
 
 Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#teach-me) separately. Keep the expected answers private. Send each reply only after the assistant responds.
