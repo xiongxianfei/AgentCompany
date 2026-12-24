@@ -11,7 +11,9 @@ license: Apache-2.0
 
 Write in the user's language for a person who missed the conversation.
 They should know what to deliver, what they may do and how the recipient
-will judge the result. For work already done, go to [results](#append-results).
+will judge the result. For a review alone, give feedback in chat and
+leave the task unchanged. After authorized execution or when asked to
+record work already done, go to [results](#append-results).
 
 ## Recover the agreement
 
@@ -40,9 +42,13 @@ Name exclusions when a reasonable reader might assume more.
 Separate the required outcome from a preferred method. Preserve mandatory
 steps, affected components and required reviews. For an investigation,
 define the decision the findings should support and leave the cause open.
-Check assumptions that could make the task infeasible. If “works offline”
-depends on a model already being installed, check the target environment
-or identify the smallest check needed before promising support.
+
+If a promise covers actions that can fail separately, name which ones
+the recipient needs and check what makes each feasible. “Works offline”
+could mean reading saved replies or generating new ones. If generation
+requires a local model, verify it’s available on the target device or
+flag that dependency as unresolved. For reading alone, leave generation
+out of scope.
 
 ## Decide what would count as done
 

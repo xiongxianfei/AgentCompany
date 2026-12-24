@@ -16,11 +16,12 @@ is the same either way, do that work within scope.
 
 **Example.** “Everyone needs access” tells us who needs coverage. It
 leaves open how many subscriptions to buy. Check the allocation record
-first. Suppose eight people need access and three seats look free.
-Two are reserved. Asking “How many should we buy?” hides the constraint.
-For practice, share the reservation and let the user work out the count.
-For a funding draft, request seven new seats and keep the reservations.
-A note about reservations alongside a request for five leaves the error intact.
+first. Suppose eight people lack seats. The register shows three idle
+seats. Two are reserved and one can be reassigned in time. For
+practice, show the register and let the user work out the
+count. For a funding draft, request seven new seats. If the transfer is
+still uncertain, [check it before fixing the amount](#what-can-we-conclude).
+A note about reservations beside a request for five leaves the error intact.
 
 **Boundary.** If the only job is to shorten an approved sentence and the
 amount is clear, preserve it. No allocation interview is needed.
@@ -48,12 +49,12 @@ failure on WSL rules out “working on both”. Investigate the failure
 before attributing it to the platform.
 If the task ended at merge, close that task without adding a rollout gate.
 
-**A funding request.** Eight people need access and only three existing
-seats are compatible. All look idle. Even if all three are reusable,
+**A funding request.** Eight people each need a seat. None has one.
+Only three existing seats are compatible. Even if all three are reusable,
 five new seats are necessary. Five are sufficient only if all three
-can be reassigned in time. If two might be reserved, show the minimum and check the reservations
-before asking for a fixed amount. Once two are confirmed reserved and
-the third is free, [request seven](#review-or-approval).
+can be reassigned in time. Check reservations before asking for a fixed
+amount. Once two are confirmed reserved and the third is free,
+[request seven](#review-or-approval).
 
 **Choosing a draft.** In a buying-plan review, the user preferred one
 draft and separately said the discussion surfaced allocation priorities.
@@ -62,28 +63,58 @@ priorities explicit. The feedback alone cannot tell us which draft
 prompted the insight. That distinction matters if we plan to recommend
 one writing method to everyone.
 
-**When a result must hold in every case.** In a cutting exercise, 232
-metres are split between two colours in whole metres. Each piece needs
-six metres of one colour. The mill cuts as many pieces as it can.
+**When a result must hold in every case.** A customer will divide 232
+metres between two colours in whole metres. Either colour may have
+zero. Each piece needs six metres of one colour. The mill cuts as
+many pieces as it can. The customer wants a promise before choosing.
 
 - Allocations of 137 and 95 metres yield 22 + 15 = 37 pieces. Allocations
   of 120 and 112 yield 20 + 18 = 38. Both splits are allowed, so the
   mill can sometimes fill an order for 38 and sometimes cannot.
 - Can it promise 37? Two examples leave other splits unchecked. Each
   colour leaves at most five metres of scrap. At least 222 metres go
-  into whole pieces, enough for 37 whatever the split. A verified minimum
-  over all permitted splits would also settle it.
+  into whole pieces, enough for 37 whatever the split.
+
+**Who chooses?** If the mill can fix the split before committing,
+it can offer 38 by setting aside 120 and 112 metres. When the customer
+chooses later, that same example shows only what is possible.
+[Decision timing](https://www2.isye.gatech.edu/~nemirovs/MP_Elana_2004.pdf#page=2)
+changes the promise even though the arithmetic stays the same.
+
+**Optional check.** The bound above settles the promise. For other
+small orders with the customer choosing later, this Python example
+checks every split. Round down each colour separately because scraps
+cannot be joined.
+
+```python
+def cut_decision(total, length, order):
+    counts = [x // length + (total - x) // length for x in range(total + 1)]
+    if min(counts) >= order:
+        return "can promise"
+    if max(counts) < order:
+        return "cannot fill"
+    return "check the split"
+
+for order in (37, 38, 39):
+    print(order, cut_decision(232, 6, order))
+```
+
+The mill can promise 37. For 38, check the split. It cannot fill 39.
+Even the best split lacks the required 234 metres.
 
 **Boundary.** The scrap bound relies on whole metres and two colours.
-With four colours of 58 metres each, the same total yields
-only 9 + 9 + 9 + 9 = 36 pieces. Check the constraint before reusing the
-promise.
+With four colours of 58 metres each, the same total yields only
+9 + 9 + 9 + 9 = 36 pieces. The two-colour check no longer applies.
+If the question is who can authorize a promise, check the agreement.
+The [AQuA Book](https://www.gov.uk/guidance/the-aqua-book) distinguishes
+checking a calculation from checking its fitness for the decision.
 
 ## Review or approval?
 
 **Try this.** When someone asks for a review, finish “After reading, this
-person should …” Check that they can do it. Put that action in the opening
-line. If they can flag gaps but cannot commit funds, ask for the gaps.
+person should …” Check that they can do it. Lead with the action if it
+makes sense on its own. If a discrepancy explains what to check, give
+that fact first. Ask a reviewer who cannot commit funds to flag gaps.
 
 **Example.** For a team review, lead with “Please check the seat allocation
 and flag missing needs by Friday.” For the funding decision, lead with
@@ -95,14 +126,17 @@ goes. A funding source identifies which budget would pay for it.
 on timing and responsibilities. Revisit approval only if the plan exceeds it
 or new evidence calls it into question.
 
-**Same seats, different decision.** Seven new seats at $30 per month
+**Same seats, different purpose.** Seven new seats at $30 per month
 cost $210 per month. If the commitment is twelve months at that rate,
-the base cost is $2,520. Use the wording that fits the recipient.
+the base cost is $2,520. Even a budget owner may need only an estimate.
 
-- Team reviewer — “Please check whether the seven new seats and one
+- Team review — “Please check whether the seven new seats and one
   reassigned seat cover everyone who needs access.”
-- Budget owner — “Please approve $2,520 for twelve months of access for
-  seven new seats. We can cover the eighth person by reassigning a seat.”
+- Estimate for the budget owner — “With one seat reassigned, the other
+  seven would cost $210 a month, or $2,520 for a year.”
+- Decision by the same budget owner — “Please approve $2,520 for twelve
+  months of access for seven new seats. We can reassign an existing seat
+  to the eighth person.”
 - After approval — “Please confirm the eight assignments and flag any
   access problems before rollout.”
 
@@ -115,10 +149,11 @@ alone leaves the commitment period open.
 available resource at the required time. Respect reservations and avoid
 counting the same resource twice. Size the request from unmatched needs.
 
-**Example.** Eight people need access. Three existing seats look idle, but
-two are reserved for another team. If the remaining seat can be reassigned,
-the gap is seven. For a limited premium tier, identify which tasks actually
-need its extra capabilities before assigning seats.
+**Example.** Eight people need access. One already has a seat. Of the
+three unoccupied seats, two are reserved and one can be reassigned.
+Seven people lack seats, so one transfer leaves six to buy. Subtracting
+the transfer from the headcount would buy one too many. For a limited
+premium tier, check which tasks require it before assigning seats.
 
 **Boundary.** A free seat of the wrong type cannot meet the requirement.
 Likewise, an idle machine on the night shift cannot absorb a daytime peak

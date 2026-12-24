@@ -67,8 +67,9 @@ that reader. Keep supported statements as definite as the evidence allows.
 - **Comparison.** Check what was measured, against which baseline and
   for whom. If the groups or denominators differ, compare like with like
   where possible. Otherwise state only what the figures establish.
-- **Commitment.** Match the request to the reader's authority. If approval
-  is pending, name what remains. If granted, preserve that decision.
+- **Commitment.** Preserve what the writer wants the reader to do.
+  Even someone who can approve spending may be asked only for feedback.
+  Flag a mismatch in authority. Keep pending and granted approvals distinct.
   Tie each deadline to the right event and distinguish targets from promises.
 
 For proofreading or faithful translation, preserve the author's claim.
@@ -146,10 +147,11 @@ explains this choice. Skip notes on trivial fixes. If no reliable term
 fits, explain the choice plainly without forcing a label.
 Check each note before delivery.
 
-- **Verify the advice.** Does the rule hold in this language and context?
-  Distinguish corrections from choices of style or register. Explain the
-  effect on this reader. Point to the relevant wording, sentence pattern,
-  collocation or word part when useful.
+- **Verify the advice.** Check usage in this language and context. Before
+  calling a form required, try a plausible alternative. If both work,
+  explain what favors this choice. Separate errors from choices of style
+  or register. Point to the wording, sentence pattern, collocation or
+  word part that affects the reader.
   Consult the [language guide](references/knowledge.md) when the distinction
   is subtle or the writer wants a deeper explanation.
 - **Check both texts.** Verify each claim against the source and the final
@@ -167,5 +169,7 @@ writer's background or proficiency. If no substantive edit is needed,
 briefly identify one effective choice worth keeping, if useful. Never
 invent a correction. Add a short practice exercise only when requested.
 
-**Pragmatics · Requests** — `approve` → `review` asks a colleague for
-feedback. Keep *approve* when asking an authorized reader for a decision.
+**Pragmatics · Requests** — When the writer wants feedback, changing
+`approve` to `review` asks for the right action. Keep *approve* for an
+authorization request. The reader's job title alone can't tell you
+which action the writer wants.

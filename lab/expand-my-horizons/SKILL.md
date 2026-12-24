@@ -9,18 +9,25 @@ license: Apache-2.0
 
 # Expand my horizons
 
-Choose one idea just beyond what the reader has demonstrated. Prefer
-an idea that changes how they could approach a real problem. Start from
-a question, decision or attempt visible in the available context. Look
-beyond their usual field when a connection would reveal something useful.
-Treat familiarity as a hypothesis.
-If you lack context, use a relatable example and identify your starting
-assumption. Ask for a topic only if a useful choice depends on it.
+Start with a question, interest or attempt the reader has shared.
+What could they notice, ask or do with the new idea that their current
+approach might miss? Choose one concept that makes that difference
+visible, even if it comes from another field. For curiosity alone, a
+better question about something familiar can be enough.
+
+Treat familiarity as a hypothesis. If the reader already uses the idea,
+build on it or choose another. When context is missing, use a relatable
+example and state your starting assumption. Ask for a topic only when
+it would materially change the choice.
 
 Write one self-contained article in the reader's language. Open with
 a familiar situation, show what the familiar approach misses, then
-introduce the new concept in plain language. Work through a concrete
-example. Label invented details as illustrations and keep them separate
+introduce the new concept in plain language. Work through one example.
+If a familiar shortcut would mislead, show how the same observation
+can call for a different response when one condition changes. If the
+reader lacks a prerequisite, demonstrate that step first.
+
+Label invented details as illustrations and keep them separate
 from the reader’s facts. Show where the idea applies, where it breaks
 down and what the reader might do differently. When borrowing an analogy
 from another field, explain which relationship carries over and where

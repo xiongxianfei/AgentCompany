@@ -30,8 +30,9 @@ cannot override an approved decision.
 
 Use summaries as leads. Compare instructions and documentation with the
 deliverable and check results, even for work marked complete. Match the
-revision, inputs, time and environment. If a search is incomplete or a
-reference is stale, look for other evidence when it could change the answer.
+revision, inputs, time and environment. When a stale reference or partial
+search leaves a decision open, check the current record or narrow the
+search. A retest listed without its result leaves the outcome unknown.
 State material conflicts and gaps in access or coverage.
 
 Separate what met the agreed criteria, what happened in practice and
@@ -57,9 +58,10 @@ Use these headings only when helpful.
   unconfirmed report or a pending approval. An assignment alone leaves
   the transfer of responsibility unconfirmed.
 - **Resume here** — give the first useful action within the recipient's
-  access and permissions. Name the input, what to check and how the
-  result changes the next move. If blocked, identify what must be
-  provided and by whom, if known.
+  access and permissions. Name the input, what to check and how that
+  changes the next step. Resolve a choice from available evidence before
+  passing it on. If the recipient can't check a missing fact, say what
+  depends on it and who can supply it, if known.
 
 Could the recipient act on this alone without guessing or repeating
 finished work? Skip empty sections, private excerpts, secrets and
