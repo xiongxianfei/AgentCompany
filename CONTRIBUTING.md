@@ -12,6 +12,10 @@ Focus on the benefit you expect and the trade-offs that matter. A shorter correc
 
 Suppose an editor changes “review” to “approve” in a message to a colleague who can only advise. A useful fix preserves the reader’s role. Check that a genuine request for approval still asks for it, and that “just the revised text” gets no lesson.
 
+Write repository content in English. Keep example languages illustrative.
+Private outputs follow the user's language preferences. Keep personal
+settings out of shared instructions.
+
 ## Skills and prompts
 
 Improve an existing example, [prompt](PROMPTS.md) or [skill](README.md#recommended-skills) when it covers the need. Give each catalog entry a recognizable situation, a standalone prompt in a `text` code block, an example and an observable check. Keep examples and installation instructions outside the block so the copied text works on its own. Mark prompt-only entries explicitly. Link an optional skill when it adds useful guidance beyond the prompt. Keep both forms consistent about user control, permissions and required reviews.

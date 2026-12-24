@@ -9,18 +9,13 @@ For example, if a colleague can advise but Finance must authorize the
 purchase, the draft “Please approve the proposal before Friday” conflicts
 with the brief. Flag that conflict and offer the following wording.
 
-**English**
-
 Please review the proposal before Friday.
 
-**Chinese**
+**Pragmatics · Requests**
 
-请在周五之前审阅这份提案。
-
-**Pragmatics · Requests（语用学 · 请求）**
-
-`approve` → `review`。两句都在提出请求，但同事只能提供意见，所以这里请对方
-审阅。需要有审批权的人作出决定时，才用 *approve*。
+`approve` → `review`. Both ask for action. Only the second fits a
+colleague who can advise but cannot authorize the purchase. Preserve
+that distinction in any requested translation.
 
 If the message goes to Finance for a binding decision, keep *approve*.
 If the brief gives no reason to doubt the request, preserve it.
@@ -75,17 +70,18 @@ faithfully. Neither hypothetical background belongs in the translation.
 
 **Semantics · Temporal boundaries**
 
-“要到周五才公布结果” → “The results won’t be announced until Friday.”
+A source meaning “no earlier than Friday” can be rendered as
+“The results won’t be announced until Friday.”
 This rules out an earlier announcement. “The results will be announced by
 Friday” allows one. Use *by* for a deadline, as in “Please reply by noon.”
 The original leaves open who will make the announcement. So does the translation.
 
 ## Teach the underlying pattern
 
-**Semantics · Scope（语义学 · 作用域）** — 若原意是“只有 Lee 能批准退款”，
-就把 `Lee can approve only refunds.` 改为 `Only Lee can approve refunds.`。
-前者限制批准的事项，后者限制审批人。移动 *only* 前，先问“排除的是其他人，
-还是其他事项？”如果原意是限制审批事项，保留原句。
+**Semantics · Scope** — If the restriction concerns the approver, change
+`Lee can approve only refunds.` to `Only Lee can approve refunds.`
+Before moving *only*, ask who or what is excluded. If the restriction
+concerns the transactions Lee can approve, keep the original.
 
 **English grammar · Double comparatives** — `much more worse` → `much worse`.
 *Worse* already expresses comparison. Use *much* for emphasis, as in
@@ -95,17 +91,17 @@ The original leaves open who will make the announcement. So does the translation
 Learn the conventional verb and noun together. Compare *make a recommendation*
 with *do research*.
 
-A Chinese note can show how a suffix changes the word.
-
-**Morphology · Derivation（形态学 · 派生构词）** — `Your advice was very help.` → `Your advice was very helpful.`
-这里需要形容词来说明建议有用。给词根 *help* 加上后缀 *-ful* 就得到
-*helpful*。它也能放在名词前，如 *helpful feedback*（有用的反馈）。
+**Morphology · Derivation** — `Your advice was very help.` → `Your advice was very helpful.`
+Here the sentence needs an adjective. Adding *-ful* to *help* gives
+*helpful*. It can also modify a noun directly, as in *helpful feedback*.
 
 For `The list of requirements are ready.` → `The list of requirements is ready.`,
-a Chinese-only note can explain the choice without quoting English.
+a learner may want notes entirely in another language. Explain the
+following distinction in that language without quoting the source.
 
-**句法学 · 主谓一致** — 原句主语的中心词是单数的“清单”，所以把动词改成了
-单数形式。主语里有多个名词时，先找中心词，别让离动词最近的复数名词“要求”误导你。
+**Syntax · Subject–verb agreement** — The subject names one list.
+Choose the verb by the head noun, even when the nearest noun names
+several requirements.
 
 For “Fix the typo in ‘teh list’. Just the text”, return only `the list`.
 

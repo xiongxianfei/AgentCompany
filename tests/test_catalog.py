@@ -159,15 +159,25 @@ class Catalog(unittest.TestCase):
     def test_reuse_append(self):
         append = runpy.run_path(str(ROOT / "lab/capture/scripts/append.py"))["append"]
         with tempfile.TemporaryDirectory() as folder:
-            note = Path(folder).resolve() / "lesson.md"
+            note = Path(folder).resolve() / "\u7ecf\u9a8c.md"
             with self.assertRaises(FileNotFoundError):
                 append(note, "abcdef123456", "Applied", "Missing")
-            original = "Earlier lesson \\u65e7\\r\\n- Existing evidence".encode()
+            original = ("Earlier lesson \u65e7\r\n"
+                        "- Reuse 2026-01-01T00:00:00+00:00 | Applied | Checked. "
+                        "<!-- reuse:abcdef123455 -->\n").encode()
             note.write_bytes(original)
-            append(note, "abcdef123456", "Rejected", "Conditions differ.")
+            append(note, "abcdef123455", "Applied", "Legacy retry")
+            self.assertEqual(note.read_bytes(), original)
+            detail = "\u6761\u4ef6\u4e0d\u540c"
+            append(note, "abcdef123456", "Rejected", detail)
             first = note.read_bytes()
             self.assertTrue(first.startswith(original))
-            self.assertIn(b"Conditions differ.", first)
+            entry = first[len(original):].decode()
+            visible = re.sub(r"<!--.*?-->", "", entry)
+            self.assertIn(detail, visible)
+            self.assertNotIn("Rejected", visible)
+            self.assertNotIn("Reuse", visible)
+            self.assertIn("<!-- outcome:Rejected -->", entry)
             append(note, "abcdef123456", "Applied", "Retry")
             self.assertEqual(note.read_bytes(), first)
             with self.assertRaises(ValueError):

@@ -40,7 +40,8 @@ def append(note, key, outcome, detail):
             if marker in original.decode("utf-8"):
                 return "Already recorded"
             when = datetime.now(timezone.utc).isoformat(timespec="seconds")
-            entry = f"\n\n- Reuse {when} | {outcome} | {detail} {marker}\n".encode()
+            # Keep the original retry marker readable by older writers.
+            entry = f"\n\n- {when} | {detail} <!-- outcome:{outcome} --> {marker}\n".encode()
             f.seek(0, os.SEEK_END)
             if f.write(entry) != len(entry):
                 raise OSError("Partial append. Inspect before retrying.")

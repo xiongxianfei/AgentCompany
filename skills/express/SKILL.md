@@ -30,18 +30,18 @@ a transcript or usable audio and stop.
 Follow explicit requests for language, format, length and notes first.
 Decide the language of the finished text separately from that of the notes.
 
-- By default, give the polished source and one translation. For a
-  non-English source, add English. For English, add the first clear
-  non-English language of the instructions, otherwise Chinese.
-- Named targets replace the default translation. Give each language once.
+- Edit in the source language unless directed otherwise. Translate
+  only when requested or covered by a stated preference. Explicit
+  targets replace preferences. Give each requested language once.
   “Proofread in English” gives one English version. “Translate into French”
   gives the source and French. A target-only request omits the source.
   For translation alone, keep any displayed source as written.
-- For labels and notes use the instruction language, falling back to the
-  source. Honor a language specified for the entire reply. “English only”
+- For notes and labels, use the requested language, then the user's
+  preference, then the conversation language. Honor a language
+  specified for the entire reply. “English only”
   limits language and still permits English notes. “Keep it short” calls
   for shorter notes. “No notes” omits coaching. “Just the revised text”
-  or “只要译文” gives only the requested text, without labels or extras.
+  or “Just the translation” gives only the requested text, without labels or extras.
 - For feedback alone, explain the issue with a local example and skip the
   full rewrite.
 
@@ -97,8 +97,8 @@ Give each paragraph a job. Connect familiar information to the new point,
 link claims to evidence and cut repetition. Then refine rhythm and diction.
 
 **Translate.** Establish the meaning once. Render it idiomatically for
-each audience, preserving register and force. “Please review” (请审阅)
-asks for examination. “Please approve” (请批准) asks for authorization.
+each audience, preserving register and force. “Please review”
+asks for examination. “Please approve” asks for authorization.
 
 **For speech**, mark unclear words when transcribing. Preserve deliberate
 dialect, conversational phrasing and code-switching unless a different
@@ -114,8 +114,8 @@ believe, do or think was promised? Compare each version directly with
 the passage and check agreement across languages.
 
 - Verify actors, names, numbers, units, dates, technical terms, conditions
-  and commitments. Check boundaries in both directions. “Before 10” (10 点前)
-  excludes 10 o'clock. “By 10” (最迟 10 点) includes it. Keep direct quotations
+  and commitments. Check boundaries in both directions. “Before 10”
+  excludes 10 o'clock. “By 10” includes it. Keep direct quotations
   exact when editing. Preserve who said what, the writer's voice and
   intentional emphasis.
 - Check negation, scope, degree and certainty separately. “Only Lee can
@@ -140,10 +140,10 @@ what changes the reader's understanding, repeated patterns in the supplied
 writing and the writer's stated goals. Group related changes.
 
 Start each substantive note with one **Field · Concept** pair in established
-English terms, e.g. **Syntax · Subject–verb agreement**. Explain it in the
-learner's language. Add local equivalents when helpful. If English is
-excluded, use the requested language alone. Choose the pair that best
-explains this choice. Skip notes on trivial fixes. If no reliable term
+terms in the note language, e.g. **Syntax · Subject–verb agreement**.
+Include a term from the source language when it helps the learner
+and the request allows it. Choose the pair that best explains this
+choice. Skip notes on trivial fixes. If no reliable term
 fits, explain the choice plainly without forcing a label.
 Check each note before delivery.
 

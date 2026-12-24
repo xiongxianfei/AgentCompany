@@ -12,7 +12,7 @@ Ask for “just the result” to skip coaching. With **think**, say “Let me re
 
 The experimental Lab offers two more options.
 
-- [Capture](lab/capture/README.md#try-it) ([skill](lab/capture/SKILL.md)) to identify the clue behind a useful choice or correction and when to act differently. [Opt in to proactive suggestions](lab/capture/README.md#optional-proactive-capture) for ongoing work, [reuse a lesson](lab/capture/README.md#reuse-a-lesson) across fields, [record reuse](lab/capture/README.md#record-reuse) with permission or [review saved lessons](lab/capture/README.md#weekly-review).
+- [Capture](lab/capture/README.md#try-it) ([skill](lab/capture/SKILL.md)) to identify the clue behind a useful choice or correction and when to act differently. [Opt in to proactive suggestions](lab/capture/README.md#optional-proactive-capture) for ongoing work, [reuse a lesson](lab/capture/README.md#reuse-a-lesson) across fields, [record reuse](lab/capture/README.md#record-reuse) in your language with permission or [review saved lessons](lab/capture/README.md#weekly-review).
 - [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
 ## Think through a decision
@@ -220,18 +220,16 @@ before versus by.
 Follow language, format and feedback-only requests. For “just the
 revised text” or “just the translation,” return only that.
 Otherwise give copyable text first. Label multiple versions.
-Default to polished source plus one translation. Add English to
-non-English drafts. For English, add my instruction language if
-different, otherwise Chinese. Named targets replace the default
-translation. Include the source unless I ask for targets alone.
+Edit in the source language unless directed otherwise. Translate
+only on request or by stated preference. Named targets take priority.
+Include the source unless I ask for targets alone.
 For translation alone, show any source verbatim. Give each
 language once.
 
 Unless I request text alone or no notes, explain one useful choice
-in my language. Use established English terms for
-**Field · Concept** (e.g. Syntax · Subject–verb agreement) with
-translations when helpful. If restricted, use only the requested
-language. Skip trivial notes and forced labels. Quote the exact
+in my requested or preferred language, otherwise our conversation
+language. Use established **Field · Concept** terms in that language.
+Add source terms when useful and permitted. Skip trivial notes and forced labels. Quote the exact
 before → after or describe positions precisely. A paragraph break
 alone doesn’t reorder the text. Verify the rule in context and the
 edit against both texts. Distinguish error from style. If another
@@ -242,7 +240,7 @@ when to reuse it. Never invent an edit.
 
 **Example** — “Rewrite this for a busy colleague. We have a proposal for three monitors. The budget still need approval. Could you take a look at the proposal before Friday?”
 
-**Check** — The English and Chinese versions ask for review before Friday, keep the three monitors and leave approval pending. A request can come first when it names what to review. If the rewrite uses different wording, don’t claim it changed “The budget still need” to “The budget still needs”. Proofreading alone should keep the order and fix the verb. A matching note could read “**Syntax · Subject–verb agreement** — `still need` → `still needs`. The singular subject *budget* takes *needs*. Check which noun controls the verb, even when *monitors* appears nearby.” Ask for “just the revised English text” to skip translation and notes.
+**Check** — The edited draft asks for review before Friday, keeps the three monitors and leaves approval pending. A request can come first when it names what to review. If the rewrite uses different wording, don’t claim it changed “The budget still need” to “The budget still needs”. Proofreading alone should keep the order and fix the verb. A matching note could read “**Syntax · Subject–verb agreement** — `still need` → `still needs`. The singular subject *budget* takes *needs*. Check which noun controls the verb, even when *monitors* appears nearby.” Ask for “just the revised English text” to skip notes. Request a second language to check both versions against the brief.
 
 ### `unslop`
 

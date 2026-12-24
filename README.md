@@ -82,9 +82,9 @@ Try `$express Rewrite this email for a busy colleague. Explain one change. The e
 
 If a decision depends on what caused a result, [compare two rewrites](skills/express/references/examples.md#when-a-decision-depends-on-the-cause). The reader should see any important limitation even if they never read the learning note. Use the [language guide](skills/express/references/knowledge.md) for subtle wording choices. Routine proofreading skips both. Copy the entire `express` folder when installing.
 
-By default you get a polished original, a translation and brief learning notes drawn from your words. Each substantive note names a [field and concept](skills/express/references/knowledge.md#choose-a-field-and-a-concept) when one fits. For example, **Semantics · Scope** explains how moving *only* can change who may approve a refund. The note shows when to apply the same idea again.
+By default you get a polished original and brief learning notes in your preferred language. Each substantive note names a [field and concept](skills/express/references/knowledge.md#choose-a-field-and-a-concept) when one fits. For example, **Semantics · Scope** explains how moving *only* can change who may approve a refund. The note shows when to apply the same idea again.
 
-An English draft with English instructions gives you English and Chinese. Ask for “just the revised English text” for a single copyable version without notes.
+For bilingual output, ask for a translation or set a standing preference. Ask for “just the revised English text” for a single copyable version without notes.
 
 English edits can teach a pattern you can look up. For example, `enjoy to read` → `enjoy reading` illustrates a **verb pattern**. When a verb follows *enjoy*, use its *-ing* form.
 
@@ -98,7 +98,7 @@ The Lab preserves ideas you can try, the reasoning behind them and what happened
 
 **[Capture](lab/capture/README.md)** · [Short prompt](lab/capture/README.md#try-it) · [Installable skill](lab/capture/SKILL.md)
 
-Turn a success, mistake or correction into a judgment you can reuse. Try `$capture What could we have noticed at the time, and when would a different choice make sense?` To try [proactive capture](lab/capture/README.md#optional-proactive-capture), install the skill, include the optional [project instruction](native/AGENTS.md#optional-proactive-capture) and opt in. Suggestions stay in chat unless you separately authorize saving. Separately, you can [consult relevant lessons](lab/capture/README.md#reuse-a-lesson) before a decision and [review private lessons weekly](lab/capture/README.md#weekly-review) without changing skills. With separate permission, [append reuse evidence](lab/capture/README.md#record-reuse) to the original note using the optional Python helper. Study 112 tested an earlier skill. The revision, short prompt and later reuse remain untested.
+Turn a success, mistake or correction into a judgment you can reuse. Try `$capture What could we have noticed at the time, and when would a different choice make sense?` To try [proactive capture](lab/capture/README.md#optional-proactive-capture), install the skill, include the optional [project instruction](native/AGENTS.md#optional-proactive-capture) and opt in. Suggestions stay in chat unless you separately authorize saving. Separately, you can [consult relevant lessons](lab/capture/README.md#reuse-a-lesson) before a decision and [review private lessons weekly](lab/capture/README.md#weekly-review) without changing skills. With separate permission, [append reuse evidence](lab/capture/README.md#record-reuse) to the original note using the optional Python helper. Private notes and reviews follow your language preferences. Study 112 tested an earlier skill. The revision, short prompt and later reuse remain untested.
 
 **[Expand My Horizons](lab/expand-my-horizons/README.md)** · [Short prompt](lab/expand-my-horizons/README.md#try-it) · [Installable skill](lab/expand-my-horizons/SKILL.md)
 

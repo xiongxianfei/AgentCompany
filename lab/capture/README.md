@@ -33,9 +33,11 @@ and shouldn't apply.
 If asked, explain why nothing transfers. In proactive mode,
 skip weak signals, duplicates, routine work and result-only
 requests silently. Default to chat. Only with permission, create a
-new private, non-sensitive note in English with an English filename.
+new private, non-sensitive note. For new filenames, notes, feedback
+and reviews, follow my request, then my language preference, then
+our conversation language. Keep technical identifiers intact.
 With separate append permission and the installed capture helper,
-append one non-sensitive English line to each original lesson
+append one non-sensitive line to each original lesson
 considered, once per task. Reuse the same task key on retries.
 Include how lookup started, action or rejection, harm, no change
 and unknown outcomes as applicable. Skip mere hits and reviews.
@@ -72,7 +74,7 @@ You can authorize lookup independently of saving. For example, add “For this p
 
 ## Record reuse
 
-Lookup and saving a new lesson grant no right to append. To opt in, add “After work, automatically append non-sensitive reuse evidence to the original notes in my authorized lesson folder using the installed capture helper.” Remove that permission to stop. Notes and feedback use English. Discuss them in the user's language.
+Lookup and saving a new lesson grant no right to append. To opt in, add “After work, automatically append non-sensitive reuse evidence to the original notes in my authorized lesson folder using the installed capture helper.” Remove that permission to stop. Use the language requested for each private output, then the user's preference, then the conversation language. For example, a French-speaking user can keep French notes while reviewing an English draft. Leave older records untouched.
 
 The optional [Python helper](scripts/append.py) takes the [arguments in the skill](SKILL.md#record-reuse-after-the-work). Example for a fictional note in a test folder:
 
@@ -80,7 +82,7 @@ The optional [Python helper](scripts/append.py) takes the [arguments in the skil
 python3 -I -B scripts/append.py "$PWD/attendance.md" a013ec209d47 "No change" "Proactive. Both terms were complete. Kept the full comparison. Outcome unknown."
 ```
 
-Run from the installed capture folder with Python 3.11+ only after checking scope and privacy. Without the helper, skip automatic appends. Check the text for English and privacy before passing it in. The helper does not screen the content. A shared directory lock serializes cooperating writers. The helper verifies the original bytes and new entry. It cannot judge sensitivity, guarantee recovery after a crash or protect against other editors. If a lock persists, stop and inspect before any manual recovery.
+Run from the installed capture folder with Python 3.11+ only after checking scope and privacy. Without the helper, skip automatic appends. Write a self-contained observation in the chosen language and check privacy before passing it in. The helper stores its fixed outcome code and task key in Markdown comments. The helper does not screen the content. A shared directory lock serializes cooperating writers. The helper verifies the original bytes and new entry. It cannot judge sensitivity, guarantee recovery after a crash or protect against other editors. If a lock persists, stop and inspect before any manual recovery.
 
 ## What was worth learning?
 
@@ -104,7 +106,7 @@ For Windows and WSL, point both environments at one private folder outside Git. 
 
 To review manually or with a local scheduled task, use this request with your approved folder.
 
-> Review new lessons and dated reuse entries on older notes since the last successful review, or the past week on the first run. Allow a small overlap for clock skew and deduplicate by task key. Separate proactive, requested and in-context use. Missing records leave coverage unknown. Use any reuse evidence already in scope, including when no new note was saved. What changed in the work, with what result? Check counterexamples and unnecessary work. Leave the benefit open without a fair comparison. Show one decision I can practice and, only if warranted, the smallest skill or test improvement with a positive and negative case. Do not save, edit or publish anything.
+> Review new lessons and dated reuse entries on older notes (including legacy entries with visible status codes) since the last successful review, or the past week on the first run. Allow a small overlap for clock skew and deduplicate by task key. Separate proactive, requested and in-context use. Use the requested review language, then my preference, then the conversation language. Missing records leave coverage unknown. Use any reuse evidence already in scope, including when no new note was saved. What changed in the work, with what result? Check counterexamples and unnecessary work. Leave the benefit open without a fair comparison. Show one decision I can practice and, only if warranted, the smallest skill or test improvement with a positive and negative case. Do not save, edit or publish anything.
 
 Schedule once on a machine with access to the folder. Installing the skill alone does not schedule reviews. If the same event appears twice, count it once. A missing folder needs attention. An empty week needs no proposal.
 
