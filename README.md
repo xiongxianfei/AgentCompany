@@ -2,7 +2,7 @@
 
 **Better results today. Better judgment tomorrow. A better life along the way.**
 
-AgentCompany is a collection of short prompts and optional Codex skills. We draw on expert practice, research and real work to help you solve the right problem and learn from the choices that matter.
+AgentCompany offers a practical handbook, short prompts and optional Codex skills. We draw on expert practice, research and real work to help you solve the right problem and learn from the choices that matter.
 
 Three principles guide what we build.
 
@@ -10,7 +10,9 @@ Three principles guide what we build.
 - **Personal growth.** When a choice is worth learning, show what tipped the decision and when another option would work better.
 - **Better life.** Protect your time and attention. You decide when to practice, when to ask for just the result and what to do with the time you save.
 
-Ask directly for routine work. For extra help, [choose a prompt by what you want to do](PROMPTS.md) and copy its text block. If you use it often, [install the matching skill](#optional-codex-setup) when available. For new ideas, visit the [experimental Lab](#experimental-lab).
+**Working on paper?** Try [Daily work on one sheet of paper](handbook/daily-work.md). Start with a few keywords, revise a decision as facts change and leave yourself a place to resume. No AI or upload required.
+
+**Working with AI?** Ask directly for routine work. For extra help, [choose a prompt by what you want to do](PROMPTS.md) and copy its text block. If you use it often, [install the matching skill](#optional-codex-setup) when available. For new ideas, visit the [experimental Lab](#experimental-lab).
 
 ## Recommended skills
 
@@ -117,6 +119,6 @@ Start with a problem you encountered, an expert practice or a result worth repea
 
 ## Licensing
 
-All recommended skills, Lab skills and short prompts are licensed under [Apache-2.0](LICENSE). When redistributing a single skill, include the root license and mark any files you modified.
+The handbook, recommended skills, Lab skills and short prompts are licensed under [Apache-2.0](LICENSE). When redistributing a single skill, include the root license and mark any files you modified.
 
 This edition includes work by xiongxianfei originally published in [Skillsmith](https://github.com/xiongxianfei/skillsmith/tree/ae71fc8cbb0680db3289d2341b7b8ebf05803971).
