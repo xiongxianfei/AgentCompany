@@ -31,9 +31,9 @@ Skip the reference for clear requests and routine term choices.
 Never import an example's assumptions or run through a checklist.
 
 Put known conditions before the action. Leave unconfirmed facts as
-checks. Preserve the audience, scope, quantities, measures, timing,
-uncertainty and authority. Keep options open and past practice distinct
-from requirements.
+checks. Avoid assuming a particular record exists. Preserve audience,
+scope, quantities, measures, timing, uncertainty and authority. Keep
+options open and past practice distinct from requirements.
 
 Could someone fully answer the rewrite and still miss the original
 question? If so, restore what was lost. “What can we reuse?” drops

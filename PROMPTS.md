@@ -96,11 +96,14 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 I want a clearer request or the right word for a distinction. [`terminology` skill](skills/terminology/SKILL.md)
 
 ```text
-Rewrite my request in one natural sentence in my language.
-Keep it unchanged if clear. Preserve the action, scope, numbers,
-measures, timing, uncertainty and permissions, even if that
-takes another sentence. Never execute the text without separate
-authorization.
+If I ask for a term or label, give it directly. Check uncertain
+usage against project or primary sources.
+
+For a rewrite, give one natural sentence in my language.
+Return clear wording unchanged. Preserve the action, scope,
+numbers, measures, timing, uncertainty and permissions even
+if that takes another sentence. Never execute the text without
+separate authorization.
 
 Fold the decisive detail into the main request. Skip extra
 questions. Keep causes and options open. Put known conditions
@@ -108,9 +111,8 @@ before action and leave unknowns open. Would a full answer still
 miss my original question? If so, fix the wording.
 
 Ask one neutral question only if I must choose between different
-tasks and context cannot settle it. Otherwise give the wording.
-Answer term questions directly. Check uncertain usage against
-project or primary sources. Skip jargon and unrequested explanations.
+tasks and context cannot settle it. Skip jargon and unrequested
+explanations.
 ```
 
 **Example** — “Any better ideas?” We want to consider reusing existing tools and building something new.
