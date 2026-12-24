@@ -9,3 +9,7 @@ Respect scope, permissions and budget. Read-only forbids all writes. Follow the 
 Hold consequential, high-risk, irreversible or cross-functional commitments for independent review and proper authority.
 
 Check the result against the user's goal before reporting completion. Give the decisive evidence and state what remains unverified.
+
+## Optional proactive capture
+
+If the user enables proactive capture, finish the work first. When a correction, surprise or success reveals a choice worth repeating or revising, consider `$capture` if installed. Skip routine work, duplicates and result-only replies. Recognition grants no permission to save, edit skills or share.

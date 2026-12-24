@@ -12,7 +12,7 @@ Ask for “just the result” to skip coaching. With **think**, say “Let me re
 
 The experimental Lab offers two more options.
 
-- [Capture](lab/capture/README.md#try-it) ([skill](lab/capture/SKILL.md)) to identify the clue behind a useful choice or correction and when to act differently.
+- [Capture](lab/capture/README.md#try-it) ([skill](lab/capture/SKILL.md)) to identify the clue behind a useful choice or correction and when to act differently. [Opt in to proactive suggestions](lab/capture/README.md#optional-proactive-capture) for ongoing work.
 - [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
 ## Think through a decision
