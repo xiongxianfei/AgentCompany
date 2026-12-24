@@ -2,7 +2,9 @@
 
 **Better results today. Better judgment tomorrow. A better life along the way.**
 
-AgentCompany offers prompts, Codex skills and a handbook for everyday work. They draw on real decisions and expert practice to help you spot what matters next time.
+AgentCompany draws on real work and expert practice to help you make decisions and learn from them.
+
+[Prompts](PROMPTS.md) · [Codex skills](#recommended-skills) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
 
 ## Try it on a decision
 
@@ -25,7 +27,7 @@ forecast of the extra cost.
 
 “We can reassign one seat, so seven new seats will cost an extra $210 a month.”
 
-The estimate depends on which seats you can use. The manager needs a forecast, so the sentence makes no request for approval.
+The manager needs a forecast, so the sentence makes no request for approval. Next time a plan depends on spare capacity, ask “How much of it can we actually use?”
 
 Try changing one fact in the chat. “The other team only needs one of the two seats. We can use the other.” Look for a revised sentence with six new seats at $180 a month. Did the purpose of the message stay the same?
 
@@ -33,15 +35,13 @@ Try changing one fact in the chat. “The other team only needs one of the two s
 
 ## Use it on your work
 
-- **Get a better result.** Test a decision with [think](PROMPTS.md#think). Stuck after several attempts? Use [step-back](PROMPTS.md#step-back) to see what actually changed.
+- **Get a better result.** Test a decision with [think](PROMPTS.md#think). Can the recipient act on the answer alone? If work stalls, use [step-back](PROMPTS.md#step-back) to see what actually changed.
 - **Practice your judgment.** Say “Let me decide before you give me hints.” Afterward, ask “Which fact would change your recommendation?” Use [teach-me](PROMPTS.md#teach-me) to practice on a different problem.
-- **Protect your time.** Ask directly for routine work. Say “Just the result” to skip coaching. Prefer paper? [Start with a few keywords](handbook/daily-work.md) and keep the page to yourself.
-
-Choose a [prompt by goal](PROMPTS.md), copy its text block and add your request. Check what the recipient could do with the answer alone. If you use a prompt often, [install the matching skill](#optional-codex-setup) when available. For new ideas, visit the [experimental Lab](#experimental-lab).
+- **Protect your time.** Ask directly for routine work. Say “Just the result” to skip coaching. On paper, start with a few keywords and keep the page to yourself.
 
 ## Recommended skills
 
-Open a question for an example. Copy the prompt into any chat. In Codex, you can start with the skill name, such as `$think`, if you installed it.
+Open a question for an example. Copy the prompt's text block and add your request. If you use it often, [install the matching skill](#optional-codex-setup) and start your request with its name, such as `$think`.
 
 - **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [`$think`](skills/think/SKILL.md)
 - **[How do I ask for what I mean?](#find-the-right-term)** Compare your original request with a clearer version. See which terms change the work. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
@@ -51,7 +51,7 @@ Open a question for an example. Copy the prompt into any chat. In Codex, you can
 - **[What can we rely on?](#hand-over-a-project)** Get a read-only handover. Check what was accepted, what works and where to resume. [Prompt](PROMPTS.md#wrap-up) · [`$wrap-up`](skills/wrap-up/SKILL.md)
 - **[What should I remember from this?](#learn-from-a-decision)** Turn a success, mistake or correction into a lesson with limits. Check whether reuse helped. [Prompt](PROMPTS.md#capture) · [`$capture`](skills/capture/SKILL.md)
 
-All eleven [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
+All eleven [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested. Try new ideas in the [experimental Lab](#experimental-lab).
 
 ## Optional Codex setup
 
