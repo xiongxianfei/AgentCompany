@@ -18,6 +18,6 @@ With proactive capture enabled, finish the work first. After a user correction t
 
 With separate standing permission, create at most one new, non-sensitive English Markdown note per eligible task in the approved private folder. Follow the installed `$capture` saved-note format. Link corrections through `revises`. Never rewrite, migrate or switch locations.
 
-Only with separate append permission, use the installed $capture helper after work to add one brief, non-sensitive English observation per task and lesson actually considered, including rejection, no change or harm. Preserve the original and every prior entry. Skip searches without a relevant lesson.
+Only with separate append permission, use the installed `$capture` helper after work to record a verified improvement or harm once per task and lesson. Show what reuse changed and the observed effect in one non-sensitive English line. Skip lookups alone, unchanged or uncertain results and simulations. Preserve all prior entries.
 
 Reviews default to no writes. Check actual effects and contrary cases before crediting reuse. With explicit review-save permission, create at most one new private note in the same format for a missed lesson or a transferable judgment grounded in original work. Skip duplicates and sensitive material. Never save the review, append reuse feedback during review or change prior records. Read-only always forbids writes.

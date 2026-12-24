@@ -130,15 +130,15 @@ private and rebuildable, with reuse feedback separate from the judgment.
 
 ## Record reuse
 
-Lookup and saving a new lesson grant no right to append. To opt in, add “After work, automatically append non-sensitive reuse evidence to the original notes in my authorized lesson folder using the installed capture helper.” Remove that permission to stop. Notes and feedback use English. Discuss them in the user's language.
+Lookup and saving a new lesson grant no right to append. To opt in, add “After work, append only non-sensitive evidence of verified improvements or harm from reuse to the original notes in my authorized lesson folder using the installed capture helper.” Remove that permission to stop. Notes and feedback use English. Discuss them in the user's language.
 
 The optional [Python helper](scripts/append.py) takes the [arguments in the skill](SKILL.md#record-reuse-after-the-work). Example for a fictional note in a test folder:
 
 ```sh
-python3 -I -B scripts/append.py "$PWD/attendance.md" a013ec209d47 "No change" "Proactive. Both terms were complete. Kept the full comparison. Outcome unknown."
+python3 -I -B scripts/append.py "$PWD/attendance.md" a013ec209d47 "Improved" "The draft compared unequal periods. Matching elapsed days corrected the reported decline from 12% to 2%."
 ```
 
-Run from the installed capture folder with Python 3.11+ only after checking scope and privacy. Without the helper, skip automatic appends. Check the text for English and privacy before passing it in. The helper does not screen the content. A shared directory lock serializes cooperating writers. The helper verifies the original bytes and new entry. It cannot judge sensitivity, guarantee recovery after a crash or protect against other editors. If a lock persists, stop and inspect before any manual recovery.
+Run from the installed capture folder with Python 3.11+ only after checking scope and privacy. Without the helper, skip automatic appends. Check the text for English and privacy before passing it in. The helper accepts only `Improved` and `Harmful`. The caller must verify the effect and privacy before writing. A shared directory lock serializes cooperating writers. The helper verifies the original bytes and new entry. It cannot judge sensitivity, guarantee recovery after a crash or protect against other editors. If a lock persists, stop and inspect before any manual recovery.
 
 ## What was worth learning?
 
@@ -150,14 +150,16 @@ ledger, test what happens when the share disappears. In a disposable
 copy, an accepted local booking can reveal a second ledger. A system
 designed for offline work needs a reconciliation check instead.
 
-What did recalling that lesson add? Compare these hypothetical cases.
+What did recalling that lesson add? These examples illustrate the
+decision for real work. Never log a simulation. Skip unverified effects
+without a placeholder. Keep existing records unchanged.
 
 | Earlier plan | After lookup | Supported conclusion |
 | --- | --- | --- |
-| Check online writes only | The added disconnect test exposed a local copy | Found a defect. Prevented losses remain unknown. |
-| Already test the same outage | Same check and result | No observed change. |
-| No record of the plan | Outage test passed | The test passed. Added value is unknown. |
-| Offline drafts are required | Blocking drafts interrupted work | Applying the rule outside its boundary caused harm. |
+| Check online writes only | The added disconnect test exposed a local copy | Improved. Record the defect found only. |
+| Already test the same outage | Same check and result | Skip. No observed change. |
+| No record of the plan | Outage test passed | Skip. The test passed but added value is unknown. |
+| Offline drafts are required | Blocking drafts interrupted work | Harmful if reuse caused the interruption. |
 
 **A successful rollout.** Matching files on two machines tell us what was copied. Fresh sessions also showed one enabled skill at the expected path on each machine. In a separate test, copying just `SKILL.md` produced the same listing with three references missing. If the examples are part of the promise, open one from the installed folder and check the rest of the links. For source publication alone, verify the published revision. Neither check establishes teaching quality.
 
@@ -198,7 +200,7 @@ To review manually or with a local scheduled task, use this request with your ap
 
 > Use $capture. First sample up to three consequential corrections from this chat or explicitly authorized records since the last successful review (the past week on the first run). Do not scan other chats. Check earlier cues, reminders and possible misses even if no notes were saved. Missing records leave coverage unknown.
 >
-> Check new notes, related corrections in both directions and dated reuse entries on older notes. Allow a small overlap for clock skew. Count each task key once across notes and keep each judgment's result separate. Distinguish proactive, requested and in-context use. What could slip through the usual check? What changed in the work? Which consequence was actually observed? Compare with the earlier plan or a comparable attempt without the lesson. Separate a changed check from a defect found and any downstream benefit. Include rejection, no change, needless work and harm. Link an effect to reuse only if the lesson changed the work. Without a fair comparison leave its value open.
+> Check new notes, related corrections in both directions and dated reuse entries on older notes. Allow a small overlap for clock skew. Count each task key once across notes and keep each judgment's result separate. Compare the earlier plan with what reuse changed and the observed result. Report only verified improvements and harm in real work. Preserve historical entries without treating their labels as proof. A quiet log cannot establish a usage or success rate.
 >
 > Offer one decision to practice and, only for a real gap, a small improvement with contrasting checks. Report only unless review saving is explicitly enabled. Never append feedback, edit prior records or publish during review.
 

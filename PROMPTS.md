@@ -337,18 +337,17 @@ changed. Use H2 headings for Summary, Recognition, Evidence,
 Reasoning, Application, Boundaries, optional Transfer and empty
 Reuse Evidence. Never overwrite or switch folders.
 
-Only with separate append permission outside reviews, use the
-installed capture helper once per task and lesson weighed. Reuse
-the task key on retries. Record in English how use began, the prior
-plan if known, action or rejection and result. Skip mere hits.
+With separate append permission outside reviews, use the installed
+capture helper once per task and lesson only for verified real effects
+(Improved or Harmful). Compare the prior plan, what reuse changed
+and the observed result in one non-sensitive English line. Reuse the
+task key on retries. Skip unchanged or uncertain results, lookups
+alone and experiments. A real defect found qualifies. A changed
+plan alone does not.
 
 In reviews first sample up to three material corrections in scope.
-Check reminders and prior coverage. Count events once. Compare with
-the original plan or a similar attempt without the lesson. Separate
-changed checks, defects found and demonstrated benefits. Report no
-change or harm. Link either gain or harm to reuse only with evidence
-that the lesson changed the work. Without a fair comparison leave
-added value open.
+Check reminders and prior coverage. Count events once. Preserve old
+entries. Report only supported effects. Never infer rates from the log.
 Offer practice and suggest changes only for real gaps.
 Only separate review permission allows one new missed lesson or
 judgment grounded in original evidence. Never save recaps or append
