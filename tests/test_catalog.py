@@ -173,10 +173,10 @@ class Catalog(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             note = Path(folder).resolve() / f"{note_id}.md"
             note.write_bytes(example.encode())
-            append(note, "abcdef123456", "Rejected", "Both school terms were complete.")
+            append(note, "abcdef123456", "Improved", "Matching school days corrected a false decline.")
             original, feedback = note.read_text(encoding="utf8").split(marker)
             self.assertEqual(original, example.removesuffix(marker))
-            self.assertIn("Both school terms were complete.", feedback)
+            self.assertIn("Matching school days corrected a false decline.", feedback)
 
     def test_temporary_lesson_index(self):
         entries = runpy.run_path(str(ROOT / "skills/capture/scripts/index.py"))["entries"]
@@ -200,18 +200,23 @@ class Catalog(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             note = Path(folder).resolve() / "lesson.md"
             with self.assertRaises(FileNotFoundError):
-                append(note, "abcdef123456", "Applied", "Missing")
-            original = "Earlier lesson \\u65e7\\r\\n- Existing evidence".encode()
+                append(note, "abcdef123456", "Improved", "Missing")
+            original = "Earlier lesson \\u65e7\\r\\n- Reuse 2026-01-01 | No change | Kept plan. <!-- reuse:111111111111 -->".encode()
             note.write_bytes(original)
-            append(note, "abcdef123456", "Rejected", "Conditions differ.")
+            for outcome in ("Applied", "Rejected", "No change", "Pending"):
+                with self.assertRaises(ValueError):
+                    append(note, "abcdef123456", outcome, "Unverified.")
+                self.assertEqual(note.read_bytes(), original)
+            append(note, "abcdef123456", "Improved", "New check exposed a duplicate.")
             first = note.read_bytes()
             self.assertTrue(first.startswith(original))
-            self.assertIn(b"Conditions differ.", first)
-            append(note, "abcdef123456", "Applied", "Retry")
+            self.assertIn(b"Improved | New check exposed a duplicate.", first)
+            append(note, "abcdef123456", "Improved", "Retry")
             self.assertEqual(note.read_bytes(), first)
             with self.assertRaises(ValueError):
-                append(note, "abcdef123457", "Applied", "First\nSecond")
-            append(note, "abcdef123457", "No change", "Already covered.")
+                append(note, "abcdef123457", "Improved", "First\nSecond")
+            append(note, "abcdef123457", "Harmful", "Extra check delayed delivery.")
+            self.assertIn(b"Harmful | Extra check delayed delivery.", note.read_bytes())
             self.assertTrue(note.read_bytes().startswith(first))
             self.assertEqual(list(note.parent.iterdir()), [note])
 

@@ -11,8 +11,8 @@ import time
 def append(note, key, outcome, detail):
     if not re.fullmatch(r"[a-f0-9]{12,32}", key):
         raise ValueError("Reuse the same 12-32 hex task key on retries")
-    if outcome not in ("Applied", "Rejected", "No change", "Harmful"):
-        raise ValueError("Unknown outcome")
+    if outcome not in ("Improved", "Harmful"):
+        raise ValueError("Expected Improved or Harmful for verified reuse")
     if not detail.strip() or len(detail) > 500 or not detail.isprintable() or "<!--" in detail:
         raise ValueError("Expected one short line")
     if (note.suffix != ".md" or ":" in note.name or not note.is_absolute()
