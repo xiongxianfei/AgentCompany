@@ -3,7 +3,8 @@ name: capture
 description: >
   Extract a reusable lesson from a success, mistake, correction or
   outside example. Use on request or, with proactive capture enabled,
-  when a result changes what to do next time. Also use to consult authorized
+  when a user reverses a decision, restores a lost capability or
+  reveals a better check. Also use to consult authorized
   lessons for a decision or review their later use. Experimental.
 license: Apache-2.0
 ---
@@ -58,7 +59,12 @@ rewrite a note or use a fallback log.
 ## Capture after the work
 
 When the user has opted into proactive capture, finish the requested
-work first. What would you repeat or change next time, and why?
+work first. Before closing, revisit any decision the user corrected
+during the task, even if the last step was routine. Compare the
+intended result, the rejected choice and the verified fix. What
+could you have noticed before the correction? Keep a lesson only
+if that clue would change a decision in a different task. Skip
+one-off preferences and changes of mind alone.
 Share at most one brief lesson outside the deliverable. Skip routine
 edits, status recaps and result-only replies.
 Stay silent for duplicates or weak signals. Don't interrupt to ask
@@ -138,13 +144,31 @@ With standing permission, save at most one new, reusable judgment
 after an eligible task. Skip sensitive or uncertain material, routine
 work, result-only requests and read-only tasks. Omit names, private
 paths, transcripts and raw logs. Keep the date, a safe source cue,
-the action, observed result and a limit in a few lines. Label hypotheses.
+the action, observed result and a limit in a few lines. For a correction,
+say whether you noticed the lesson independently or the user had to
+flag it for capture. Correcting the work alone is not a capture request. Label hypotheses.
 Check related notes for the same decision first. Record a new boundary
 separately if useful. Create exclusively. If the shared location is
 unavailable or the name collides, leave files alone. Never fall back
 to a second store.
 
 ## Review
+
+Before looking at saved notes, sample at most three consequential
+corrections from the period in the current conversation or records
+explicitly authorized for review. Do this even in a week with no new
+notes. Never search other chats for candidates. Combine repeated
+turns about one decision. Skip trivial fixes and preferences alone.
+
+For each, identify the earlier cue and a different decision it would
+change. Compare with permitted notes by meaning, including prior
+coverage. Use the sequence of events to distinguish independent
+recognition from capture after a reminder. A missing file alone
+does not prove a miss. Check for a chat-only lesson, missing permission
+or incomplete evidence. Flag a miss only when an eligible lesson
+was overlooked, not when saving was correctly skipped. Leave uncertain cases open. Surface at most
+one uncovered judgment with a counterexample in the report only.
+Never write back or infer an overall capture rate from this sample.
 
 Check new notes and dated reuse entries on older notes for the
 period, plus any outcome evidence already in scope. Allow a small
