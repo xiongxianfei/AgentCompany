@@ -102,6 +102,8 @@ Try `$terminology Refine “Are we done?” Only the Windows and WSL release che
 
 Expect one sentence for a rewrite unless essential details need more room. Ask for a comparison or an explanation if you want one. A term question gets a direct answer. If “remember my work” could mean resuming a task or reusing a lesson, expect a brief question first.
 
+See [how to choose a better question](skills/terminology/references/questioning.md) when a proposed fix hides the goal or a check covers only part of the claim. The short prompt works on its own.
+
 ### Agree on a task
 
 Try `$task-writer Turn our discussion into a task for review.` A [dinner plan](skills/task-writer/references/everyday-example.md) can fit in a paragraph. For a [monthly export](skills/task-writer/references/feature-example.md), a file can have the right row count and still omit a transaction. Check each expected entry exactly once.

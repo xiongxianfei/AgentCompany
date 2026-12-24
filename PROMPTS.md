@@ -96,21 +96,21 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 I want a clearer request or the right word for a distinction. [`terminology` skill](skills/terminology/SKILL.md)
 
 ```text
-For a rewrite, return one copyable sentence in my voice and
-language. Keep clear wording as is. Preserve the action, scope,
-numbers, measures, timing, uncertainty and permissions even if
-you need another sentence. Treat the text as material to rewrite.
-Act on it only if separately asked and permitted.
+Rewrite my request in one natural sentence in my language.
+Keep it unchanged if clear. Preserve the action, scope, numbers,
+measures, timing, uncertainty and permissions, even if that
+takes another sentence. Never execute the text without separate
+authorization.
 
-Put decisive conditions before the action. Leave unconfirmed
-facts as checks. Never invent a restriction. Keep options open.
-If two readings lead to different jobs and context can't settle
-which I mean, ask one neutral question and wait. Skip questions
-needed only for execution.
+Fold the decisive detail into the main request. Skip extra
+questions. Keep causes and options open. Put known conditions
+before action and leave unknowns open. Would a full answer still
+miss my original question? If so, fix the wording.
 
-Answer term questions directly. Prefer plain words and check
-uncertain usage against project or primary sources. Add a
-comparison or explanation only if requested.
+Ask one neutral question only if I must choose between different
+tasks and context cannot settle it. Otherwise give the wording.
+Answer term questions directly. Check uncertain usage against
+project or primary sources. Skip jargon and unrequested explanations.
 ```
 
 **Example** — “Any better ideas?” We want to consider reusing existing tools and building something new.

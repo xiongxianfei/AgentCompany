@@ -19,27 +19,26 @@ separately requested and permitted.
 
 ## Find the distinction that matters
 
-What should the reader do? What could they reasonably misunderstand?
-Choose wording that prevents that mistake. When estimating new seats,
-“Is the count right?” could become “Did we deduct only seats we can
-reassign?” Leave unconfirmed facts as checks. An unreserved seat
-might still be unusable.
+What does the user want to learn, decide or ask someone to do?
+Keep that goal. If a misunderstanding could change the answer,
+fold the decisive detail into the main request. Avoid repeating the
+question or stringing together checks the reader can do in one step.
 
-Use context to decide what belongs. When the last release checks are
-on Windows and WSL, “Are we done?” could mean “Has the release passed
-both the Windows and WSL checks?” If everyone already knows what counts
-as done, “Are we done?” works. Never borrow requirements from an example.
+Consult the [questioning methods](references/questioning.md) when the
+wording could bias the answer, narrow the options, overstate the
+evidence or stretch an analogy. Use only the contrast that helps.
+Skip the reference for clear requests and routine term choices.
+Never import an example's assumptions or run through a checklist.
 
-If a known condition determines whether to act, put it before the action.
-Could someone follow the rewrite and still make the mistake? A warning
-alone can leave the instruction unchanged. Preserve explicit choices
-and never invent a restriction.
+Put known conditions before the action. Leave unconfirmed facts as
+checks. Preserve the audience, scope, quantities, measures, timing,
+uncertainty and authority. Keep options open and past practice distinct
+from requirements.
 
-Read the rewrite alone. Would the reader still do the original job?
-“Any better ideas?” leaves room for new solutions. “What can we reuse?”
-would rule some out. Preserve the action, audience, quantities, units,
-timing, uncertainty and authority. Keep open choices open. Leave past
-practice and suggestions distinct from requirements.
+Could someone fully answer the rewrite and still miss the original
+question? If so, restore what was lost. “What can we reuse?” drops
+new solutions from “Any better ideas?” Check the reverse too.
+Remove any extra work the user never asked for.
 
 ## Resolve ambiguity
 
