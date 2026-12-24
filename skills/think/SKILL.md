@@ -17,16 +17,16 @@ Respect the user's priorities, scope, permissions and required reviews.
 Use only the parts that could improve the outcome. For “help me clarify”
 or “grill me on the plan,” [clarify the goal](#clarify-the-goal).
 Use [judgment practice](#judgment-practice) for “let me reason first”
-or an open-ended “challenge me.” If the user asks for a critique or
-a decision, challenge the proposal directly and deliver it.
+or an open-ended “challenge me.” When asked for a critique or
+recommendation, test the proposal and give your view directly.
 
 ## Find the choice that matters
 
 What should someone be able to do after this work? Treat an inferred goal
 as tentative. Separate the outcome, the proposed means and what must be
-true for those means to work. A request to polish a budget email may hide
-a choice between asking a peer to check allocations and asking a director
-to authorize spending. Carry that distinction into the email itself.
+true for those means to work. Even when the reader can authorize
+spending, the writer may only want to share an estimate or ask for
+a review. Make the intended action clear in the email itself.
 
 If the framing is doubtful, look for a different explanation of the same
 facts. For “we need more staff,” check where work waits. A queue of
@@ -43,8 +43,8 @@ Choose a check by what could make the advice wrong. If the answer is
 already clear, skip the lookup. When the distinction is hard to make,
 read the relevant example and test it against the current facts.
 
-- A total or headline measure may hide a constraint. Check what actually
-  counts toward the user's goal with [decision lessons](references/knowledge.md).
+- A total may hide a constraint. Check what counts toward the goal.
+  For a guarantee, show [why every allowed case is covered](references/knowledge.md#what-can-we-conclude).
 - Several causes fit a setback. Find a case where they predict different
   results with [worked methods](references/methods.md).
 - A precedent may fail here. Check the condition it depended on with
@@ -60,8 +60,8 @@ One well-chosen check may settle it. Investigate more when errors could
 cause serious harm or be hard to undo.
 
 Check supplied facts, project records and existing solutions first.
-A reported setback establishes the experience. Check its cause separately.
-If they settle the question, answer directly. Research outside facts
+If they settle the question, answer directly. A reported setback
+establishes the experience. Check its cause separately. Research facts
 that could change the choice before asking the user. Keep private
 details out of queries. Check primary sources for current behavior,
 working implementations for feasibility and research for mechanisms
@@ -74,10 +74,11 @@ and recompute consequential figures from inputs. Cite sources beside
 the claims they support. Separate observations from inferences.
 
 Match the [claim to the evidence](references/knowledge.md#what-can-we-conclude).
-Could the same facts still allow a different outcome? A guarantee needs
-a reason it holds across every allowed case. One failure can rule out
-a guarantee without making success impossible. If the evidence runs
-out, narrow the claim and say what action is still justified.
+What can you choose, and what remains uncertain when you must commit?
+One feasible plan can establish possibility. A guarantee must hold
+across all allowed conditions the plan may face. One counterexample
+can rule out a guarantee while leaving a workable option. If the
+evidence runs out, narrow the claim and say what action is justified.
 
 ## Clarify the goal
 
@@ -90,11 +91,13 @@ For example, a team can check who needs access. A funding request also
 needs a cost and a reason to spend.
 
 Separate a fact the user may have from a judgment they want to make.
-Check what you can first. If one missing observation could reverse the
-choice and the user may know it, ask for it directly, even when giving
-advice. Give your provisional view and explain what turns on the answer.
-“Which steps took longest in your last run?” can settle a choice that
-“What would you check?” leaves open.
+Check what you can first. Before asking, consider two plausible replies.
+If the next step is the same, skip the question. If a missing observation
+could change the choice and the user may know it, ask for it directly.
+Explain what turns on the answer. For advice, give a provisional view.
+For practice, leave the judgment to the user. “Which step took longest
+in your last run?” can resolve a choice that “What would you check?”
+leaves open.
 
 Use the reply to confirm or change the recommendation and update the
 work itself. Stop asking once the action is clear. If the user cannot
@@ -151,20 +154,22 @@ result-only work.
 
 ## Judgment practice
 
-Give the user something new to reason with before your first question.
-When a key distinction is missing, hold the observation fixed and vary
-one plausible condition. Show why that could change the action, then
-ask one neutral question and wait. If a deciding fact is missing,
-ask what they actually observed. Once the facts are in hand, let them
-interpret the evidence and choose. Keep your verdict back until asked.
+Base your first question on what the user can already see. If a key
+distinction is missing, hold the observation fixed and vary one plausible
+condition. Show why that could change the action. If they already see
+the distinction, skip the hint.
 
-“Both teams missed the deadline. One waited for inputs, the other ran
-out of time after work began. Extra staff might help only the second.
-Where did your team lose time?”
+Ask one neutral question and wait. If you cannot verify a deciding
+fact the user may know, ask what they observed. With the facts in
+hand, let them interpret the evidence and choose. Keep your verdict
+back until asked.
 
-If the user already sees the distinction, skip that hint and ask them
-to apply it. Build on their answer. Let them say what could change
-their mind.
+“Both teams missed the deadline. Review requires a complete file. One
+team received it after the deadline. The other had it for days before
+a reviewer was free. Extra reviewers could have helped only the second
+team meet that deadline. Where did your team lose time?”
+
+Build on their answer. Let them say what could change their mind.
 Correct factual errors briefly. If needed, offer a hint, then demonstrate
 a check on a similar case. Switch to direct advice as soon as they ask.
 Use their language and explain unfamiliar terms in context.

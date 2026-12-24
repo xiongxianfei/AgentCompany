@@ -83,8 +83,8 @@ could flip the choice, estimate where it flips and check that input.
 because it expects to finish twice as many folders. The goal is faster
 completion at the same error rate. The prediction is testable.
 
-1. Measure the whole job. A folder takes 2 minutes to scan and 18 to
-   correct labels.
+1. Measure the whole job. One operator scans a folder for 2 minutes and
+   corrects its labels for 18 before starting the next folder.
 2. Change only the step the proposal affects. Halving scan time saves
    1 minute out of 20. Compare any alternative against that saving at
    the same cost and accuracy.

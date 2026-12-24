@@ -27,6 +27,10 @@ If the brief gives no reason to doubt the request, preserve it.
 
 ## A request can come first only if the reader can identify it
 
+**Brief** — The board lists one crate per return. Seven signed slips match
+seven distinct entries. The sender needs to know whether the remaining
+crates arrived. Wednesday is the deadline for checking.
+
 **Draft** — The board shows nine returns. I have seven signed slips.
 Could you check the other two by Wednesday?
 
@@ -45,7 +49,8 @@ the discrepancy to identify the crates, give the counts first.
 
 The original already contained the deadline in its first paragraph.
 A paragraph number alone would miss the change in order. Missing slips
-also do not establish that crates are missing.
+also do not establish that crates are missing. With only the two counts,
+check that each slip matches a different return before writing “two”.
 
 ## When a decision depends on the cause
 
@@ -70,9 +75,10 @@ faithfully. Neither hypothetical background belongs in the translation.
 
 **Semantics · Temporal boundaries**
 
-“要到周五才公布结果” → “We won’t announce the results until Friday.”
-This rules out an earlier announcement. “We’ll announce the results by
+“要到周五才公布结果” → “The results won’t be announced until Friday.”
+This rules out an earlier announcement. “The results will be announced by
 Friday” allows one. Use *by* for a deadline, as in “Please reply by noon.”
+The original leaves open who will make the announcement. So does the translation.
 
 ## Teach the underlying pattern
 

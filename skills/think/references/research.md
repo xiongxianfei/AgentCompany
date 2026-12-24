@@ -46,12 +46,13 @@ For a demo claiming offline operation, check the matching version and test
 on a representative input with network access disabled if permitted.
 Distinguish a model already downloaded from a clean installation.
 
-**When two sources share a blind spot.** A team uses the overlap between
-two literature searches to estimate how many papers both missed. A simple
-capture–recapture estimate assumes independent searches. If both followed
-the same bibliography, [positive dependence can depress the estimate](https://pmc.ncbi.nlm.nih.gov/articles/PMC5821606/).
-Try a different index or vocabulary before treating the overlap as evidence
-of broad coverage.
+**When two searches share a blind spot.** Suppose two searches find the
+same 20 papers. If both followed one bibliography, [a simple capture–recapture
+estimate can undercount the missing papers](https://www.bmj.com/content/313/7053/342)
+because it assumes independent searches. When coverage matters, try a
+different index or vocabulary. [Check for a known relevant paper](https://library.cumc.columbia.edu/kb/developing-and-validating-comprehensive-literature)
+found another way. If both searches missed it, the overlap hid a gap.
+Finding it would still leave overall coverage open.
 
 ## When the assistant asked too soon
 
@@ -61,7 +62,7 @@ The assistant asked the user to justify a skill before checking established
 practice. It assumed answer quality was the only reason to package one.
 The user had to redirect the investigation.
 
-[OpenAI's skill guide](https://developers.openai.com/codex/skills/) explains
+[OpenAI's skill guide](https://learn.chatgpt.com/docs/build-skills) explains
 how users invoke reusable instructions by name. [Claude Code's guide](https://code.claude.com/docs/en/features-overview)
 also describes reusable workflows. Convenience can matter even when answer
 quality stays the same. Neither guide establishes a quality gain here.

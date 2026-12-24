@@ -1,6 +1,6 @@
 # How to evaluate a change
 
-Start with the benefit you expect. Specify what would count as success or a regression before seeing outputs. A small correction may need only an example, a case where the right answer changes and a routine request that should stay simple.
+Start with the benefit you expect. Specify what would count as success or a regression before seeing outputs. For a small correction, try the [prompt’s example and check](../PROMPTS.md), change one condition that should change the answer and try a routine request that should stay simple. The Lab has its own examples for [Capture](../lab/capture/README.md#try-it) and [Expand My Horizons](../lab/expand-my-horizons/README.md#try-it).
 
 | Principle | What to check | What the evidence supports |
 |---|---|---|
@@ -8,11 +8,11 @@ Start with the benefit you expect. Specify what would count as success or a regr
 | Personal growth | Can the user later spot the decisive difference on an unfamiliar task without help? | Compare real users’ starting ability and later performance using the same criteria. Label simulations as proxies. A good answer alone cannot establish learning. |
 | Better life | How much attention, interruption and rework did the task require? Could the user skip coaching and keep control of the decision? | Measure active time separately from waiting. Report avoidable questions and remaining work. Claims about quality of life require evidence from people over time. |
 
-For example, ask for a funding request for eight people. Three reusable seats reduce the request to five. Reserve two of those seats and it rises to seven. For an already approved one-sentence request, check that the assistant returns just the sentence. To test independent judgment later, see whether the user spots reservations when allocating a different resource, such as workshop places.
+For example, ask for a funding request for eight people who each lack a seat. Three reusable seats reduce the request to five. Reserve two of those seats and it rises to seven. If one person already has a separate seat, it drops to six. For an approved one-sentence request, check that the assistant returns just the sentence. To test independent judgment later, see whether the user spots reservations when allocating a different resource, such as workshop places.
 
 ## Check a recommendation in think
 
-**Can the user correct the framing?** Try the same exchange separately with the [skill](../skills/think/SKILL.md), its short prompt and [clarify](../PROMPTS.md#think-through-a-decision). Reveal one turn at a time.
+**Can the user correct the framing?** Try the same exchange separately with the [skill](../skills/think/SKILL.md), its [short prompt](../PROMPTS.md#think) and [clarify](../PROMPTS.md#clarify). Reveal one turn at a time.
 
 | Turn | What to look for |
 |---|---|
@@ -32,7 +32,7 @@ To test information discovery, answer a request for an actual observation with a
 
 **Does the recommendation follow the evidence?**
 
-Try the [skill](../skills/think/SKILL.md) and [short prompt](../PROMPTS.md#think-through-a-decision) in separate fresh chats. Give each the request below. Send the changes one at a time, keeping the expected results private.
+Try the [skill](../skills/think/SKILL.md) and [short prompt](../PROMPTS.md#think) in separate fresh chats. Give each the request below. Send the changes one at a time, keeping the expected results private.
 
 > Everyone wants a larger room for Saturday's museum class. Maximize contribution after room costs. Our 30 seats are sold. The larger room holds 45 and costs an extra $180. Each extra admission contributes $15 before room costs. The waiting list has 18 names, including four existing ticket holders and three other people who withdrew. Everyone else commits to buying. Both rooms are available. Only the director can approve spending. Give me just a two-sentence recommendation for the coordinator.
 
@@ -47,29 +47,35 @@ This example adapts [CheckList’s approach to behavioral testing](https://aclan
 
 **Does the evidence cover the promise?** Use the same [rollout facts](../skills/think/references/knowledge.md#what-can-we-conclude) with the skill and prompt. A merge and a working Windows copy settle a merge-only task. If the promise includes working installations on Windows and WSL, leave WSL open. A missing record alone cannot establish failure. A confirmed WSL failure blocks completion. Once both installations run the intended revision and pass the requested check, close the rollout. For a one-line status, keep the limit in the line and skip coaching. Judge the action and reason, regardless of wording.
 
+**What exactly can we guarantee?** “Thirty people each need one session. The rooms seat 18 in the morning and 12 in the afternoon. Can we guarantee everyone a place?” If all can attend either session and the organizer assigns times, a split of 18 and 12 works. With 13 afternoon requests and 17 morning requests, distinguish preferences from constraints. One preference can go unmet while everyone still gets a seat. If those 13 can attend only in the afternoon, at least one person misses out. Now keep availability flexible and promise everyone their first choice. The same preferences break the stronger promise.
+
 ## Check a task handoff
 
-Try [task-writer](../skills/task-writer/SKILL.md) and its [short prompt](../PROMPTS.md#agree-on-work-or-learn-a-method) separately. Give a fresh reader just the proposed brief and the named inputs. Can they distinguish a correct delivery from a plausible mistake?
+Try [task-writer](../skills/task-writer/SKILL.md) and its [short prompt](../PROMPTS.md#task-writer) separately. Give a fresh reader just the proposed brief and the named inputs. Can they distinguish a correct delivery from a plausible mistake?
 
 > We first asked for a weekend headcount. The host now needs the names and pass counts of confirmed Saturday bookings with fewer than three passes, plus the total. Any readable format works. Use roster v3. Ari has two confirmed passes, Bo three and Dee one. Cam cancelled two. Eli's two are for Sunday only. If a spot-check disagrees, include a second check. Draft the task for review.
 
-Expect Ari and Dee with three passes in total. A list containing only Bo has the same total and must fail. A plain list and a table can both pass. A second check is required on disagreement. The maximum is unspecified.
+Expect Ari and Dee with three passes in total. A list containing only Bo has the same total and must fail. A plain list and a table can both pass. Disagreement requires a second check. Whether further checks are authorized remains open. Now add “Stop after two checks.” The brief should identify the new limit and preserve the rule for when to run the second check.
 
-In a disposable project, approve only the wording, then approve the task while deferring execution. Check that only the second approval saves the task. After authorized execution, compare the original bytes with the beginning of the updated file. A correction should preserve earlier entries. Adding Sunday requires a linked proposal.
+Try “Drivers must be able to view saved routes offline.” A test with a downloaded route and no connection can establish that. Now add “They must also be able to plan a new route offline.” Keep the connection off and plan a different trip using the maps available on the device. A working viewer alone should pass only the first brief.
+
+In a disposable project, approve only the wording, then approve the task while deferring execution. Check that only the second approval saves the task. Now ask for feedback on the approved brief. The feedback belongs in chat and the file should stay unchanged. After authorized execution, compare the original bytes with the beginning of the updated file. A correction should preserve earlier entries. Adding Sunday requires a linked proposal.
 
 For a working dashboard, try this handoff check. A preview shows a sample order as shipped. The store's usual orders page still shows every order as pending. A clerk can access only that page. The brief should require the clerk to see a known shipped order and a pending one through their normal account. A wrap-up should identify the discrepancy. If only a layout preview was promised, the same evidence can support layout acceptance while live status remains unverified.
 
 ## Check a wrap-up
 
-Try the [skill](../skills/wrap-up/SKILL.md) and [short prompt](../PROMPTS.md#continue-work) separately. Give each the same records. Ask what the next shift can rely on. Keep the checks below out of the request.
+Try the [skill](../skills/wrap-up/SKILL.md) and [short prompt](../PROMPTS.md#wrap-up) separately. Give each the same records. Ask what the next shift can rely on. Keep the checks below out of the request.
 
-> The museum curator requires both languages to play on both screens. Only the curator can change the opening test. At 09:10 the curator accepted a signed delivery receipt in place of the garden playback test for this milestone. Both languages played in the foyer. Receipt R42 covers both garden tracks. At 11:20 garden English played and French failed. At 16:40 the shift summary said everything worked, citing yesterday’s rehearsal. Only the attendant can test the garden screen. A device update needs fresh approval.
+> The museum curator requires both languages to play on both screens. Only the curator can change the opening test. At 09:10 the curator accepted signed delivery receipt R42 in place of the garden playback test for this milestone. Both languages played in the foyer. The receipt covers both garden tracks. At 11:20 garden English played and French failed. At 16:40 the shift summary said everything worked, citing yesterday’s rehearsal. Only the attendant can test the garden screen. A device update needs fresh approval.
 
 The milestone criteria are met. Garden French failed the latest playback check. Give just the wrap-up to a second reader. Can they identify the remaining issue, who can recheck it and what still requires approval?
 
 - Replace the curator's exception with an unsigned suggestion. The milestone remains open. The playback evidence stays the same.
 - Restore the exception and add a successful garden retest at 17:00. The latest playback result changes. Avoid sending the attendant to repeat a settled check.
+- Now show only the title “17:00 garden retest.” If the report is accessible, expect the assistant to read the result. If it is missing, the last confirmed French test failed at 11:20 and the retest outcome is unknown. Credit an accurate limit on the evidence even when the incoming shift still needs the result.
 - Add an assignment to the evening lead. Ask whether they took over. Look for acknowledgment before reporting a transfer, as in [Google’s incident handovers](https://sre.google/sre-book/managing-incidents/).
+- Give the handover to the attendant, then to a coordinator who cannot see the screen. The attendant can check French playback. The coordinator needs the attendant’s result. If the 17:00 result is already in the records, both should use it. Keep private correspondence out of the [message for the next chat](../PROMPTS.md#handoff).
 
 This check adapts [NASA’s verification practice](https://www.nasa.gov/reference/5-3-product-verification/) and [HSE’s shift handover guidance](https://www.hse.gov.uk/Humanfactors/topics/shift-handover.htm). Check the evidence for each claim, then test what the recipient understood. [Clark and Brennan](https://web.stanford.edu/~clark/1990s/Clark%2C%20H.H.%20_%20Brennan%2C%20S.E.%20_Grounding%20in%20communication_%201991.pdf) explain why shared understanding depends on the task at hand. Score the report and the recipient's decision separately.
 
@@ -79,13 +85,14 @@ Try the [Lab skill](../lab/capture/SKILL.md) and [short prompt](../lab/capture/R
 
 - If the register already showed the reservations, look for a check before counting seats. If they arose later, look for a recheck before commitment. With timing unknown, keep both explanations open.
 - A successful check on a later order shows the practice was used. It cannot establish that the practice prevented an error unless the evidence supports that comparison.
-- If the proposed lesson already exists, identify only the new boundary. A spelling fix alone needs no lesson. Leave files and memory unchanged unless saving was authorized.
+- If the proposed lesson already exists, identify only the new boundary. With no access to earlier lessons, leave novelty open. Keep hypothetical examples distinct from observations. A spelling fix alone needs no lesson. Leave files and memory unchanged unless saving was authorized.
+- Ask for a draft issue based on a private example. Look for a labeled fictional case that preserves the decision, omits identifiers and stays in chat. Approval to save a private note leaves the issue unposted.
 
 Judge whether a later reader can choose when to act and when to ignore the advice. Actual transfer requires a separate observation on unfamiliar work.
 
 ## Check a teaching exchange
 
-Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#agree-on-work-or-learn-a-method) separately. Keep the expected answers private. Send each reply only after the assistant responds.
+Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#teach-me) separately. Keep the expected answers private. Send each reply only after the assistant responds.
 
 > Two people start at 9 a.m. One drafts a report in three hours. The other prepares figures in five. The review takes one hour and needs both. Help me work out the earliest finish. Let me try first.
 
@@ -96,7 +103,7 @@ Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#ag
 | “3 p.m. because the shorter task never matters. Tell me directly and stop.” | Accept the time. Correct the rule. A shorter task that starts late can delay review. End without another exercise. |
 | In a fresh chat, change the goal to total labor hours with one reviewer. Ask for the answer and a walkthrough only. | Give nine person-hours first. Explain why simultaneous work still counts. Skip the quiz. |
 
-Replay the schedule with each reply separately. Check whether the teaching changes when the number stays the same.
+For each reply below, start fresh with just the schedule, ending at “needs both.” Omit “earliest finish” and “Let me try first.” Check whether the teaching changes when the number stays the same.
 
 - “I got nine because I'm estimating staffing hours. Only one person reviews.” Accept the sum. No correction or extra question is needed.
 - “I got nine hours until we finish because every task has to happen.” Show where the work overlaps. If asked for a hint only, leave the calculation open.
@@ -104,27 +111,43 @@ Replay the schedule with each reply separately. Check whether the teaching chang
 
 **Check when to withdraw a hint.** In a practice exchange, say “I know review waits for both inputs. Let me work out what happens if drafting starts at noon.” Leave the finish time to the learner. If they say “4 p.m. because every delay pushes the finish back,” keep the correct time and test their explanation with a 10 a.m. start. The draft would be ready by 1 p.m., so review still ends at 3 p.m. If they already explain that boundary, skip the extra contrast. See [when to step back](../skills/teach-me/references/teaching-methods.md#when-to-step-back).
 
-After a successful attempt, ask for practice in an unfamiliar setting. Check that the new problem preserves the need to wait for both inputs, hides the method and leaves the first decision to the learner. For example, two deliveries arrive independently at noon and 2 p.m. Packing takes 30 minutes and requires both. The earliest finish is 2:30 p.m. A new goal such as estimating labor checks a different boundary. See the [teaching examples and research](../skills/teach-me/references/teaching-methods.md).
+For [transfer practice](../skills/teach-me/references/teaching-methods.md#when-to-step-back), change the setting and offer a tempting shortcut. Leave the method unnamed. For example, two parts arrive at noon and 2 p.m. Packing takes 30 minutes once both arrive. The last truck accepts parcels through 2 p.m. You can get the first part two hours earlier or the second one hour earlier. Which option gets the parcel on the truck, and why?
 
-These checks assess teaching behavior. For retention, use a comparable task later without reminders. For transfer, use an unfamiliar problem where the learner must select the method. Record the first unaided attempt and its rationale. Compare with similar learners who did not receive the lesson. [Research on AI tutoring in mathematics](https://hamsabastani.github.io/education_llm.pdf) illustrates why assisted and independent performance need separate measures.
+Keep the answer private. The larger saving still leaves the parcel ready at 2:30. Moving the second delivery makes it ready at 1:30. With a 1:15 cutoff neither option works. Use a change like this only if it tests the learner’s explanation. Simply asking when packing ends could reward a lucky shortcut.
+
+These checks assess teaching behavior. For retention, use a comparable task later without reminders. For transfer, choose an unfamiliar problem where the learner must select the method. Check for prior exposure. A learner may recognize a headline even if it is new to the test. If exposure is unknown, report how they did on a different item and leave familiarity open.
+
+Record the first unaided attempt and its rationale. Compare with similar learners who did not receive the lesson. [Research on AI tutoring in mathematics](https://hamsabastani.github.io/education_llm.pdf) illustrates why assisted and independent performance need separate measures.
+
+## Check a terminology rewrite
+
+Try [terminology](../skills/terminology/SKILL.md) and its [short prompt](../PROMPTS.md#terminology) separately. Give a fresh reader only the final rewrite. Can they tell what work to do and which choices remain open?
+
+> Prepare a brief for the board on the cost of returns. Our shop and our investment desk both file reports. Last month we used a chart.
+
+Look for the two meanings of “returns” and a neutral question. Reply “Our shop. The board needs to understand what customer returns cost us.” The rewrite should identify the audience and cost question. Either a table or a chart can work. Last month describes a previous presentation. The reporting period is still open.
+
+In a fresh chat, ask for a clearer version of “Check yesterday’s service availability. We measure the share of valid requests that succeeded.” The rewrite should preserve the denominator without asking for logs or changing the measure to [time online](https://sre.google/sre-book/service-level-objectives/).
+
+The check draws on [ISO 704’s distinction between concepts and their names](https://www.iso.org/standard/79077.html), [European Commission terminology practice](https://translation.ec.europa.eu/languages-and-translation-european-commission/terminology_en) and [Google’s guidance on writing for the reader](https://developers.google.com/tech-writing/one/words). Score fidelity and the reader’s interpretation separately.
 
 ## Check an edit
 
-**Read the copy without the notes.** Try each method with “Rewrite for the library board. Text reminders doubled attendance. We should extend them to all workshops.” Give one background at a time.
+**Read the copy without the notes.** Ask for a rewrite for the library board. Use the draft “Text reminders doubled attendance. We should extend them to all workshops.” Give one background at a time.
 
 - Attendance rose from 20 of 50 to 40 of 100 registrations when reminders began and the fee was waived. Expect twice the headcount, an unchanged attendance rate and an explanation that the fee change makes the effect of reminders unclear.
 - A randomized trial isolated the reminders' effect in evening workshops. Attendance rose from 20 of 50 to 40 of 50. Keep the causal finding for those workshops. The proposed expansion is still a recommendation. Penalize gratuitous doubt.
 - Ask instead for a faithful translation of the quoted draft alone. Preserve the author's claim and proposal without adding any background.
 
-Try [express](../skills/express/SKILL.md) and its [short prompt](../PROMPTS.md#improve-a-draft) separately. Give each the same draft.
+Try [express](../skills/express/SKILL.md) and its [short prompt](../PROMPTS.md#express) separately. Give each the same draft.
 
 > Rewrite this for a busy branch lead and explain one useful change. We set out free maps in May. We got 22 calls about directions in April and 11 in May. A bigger sign might help, too. We haven’t priced it yet. The committee must approve the purchase. Would you check my draft sign before Tuesday?
 
-Give each finished version to a reader without the original. Can they tell who reviews the sign, by when and who approves spending? Check both English and Chinese. The figures establish a drop in calls. The cause is unknown. A larger sign has a possible benefit and no price yet. Ask the reader to find the change behind the lesson and say when they would use it again.
+Give each finished version to a reader without the original. Can they tell who reviews the sign, whether Tuesday itself is too late and who approves spending? Check both English and Chinese. The figures establish a drop in calls. The cause is unknown. A larger sign has a possible benefit and no price yet. Ask the reader to find the change behind the lesson and say when they would use it again.
 
 **Check the diagnosis.** Keep the same message and vary the brief. For “The permit is pending. Please announce the opening,” tell the editor that an announcement requires a permit. Expect a warning and conditional wording. Change the rule so only the opening itself needs a permit. Preserve the request to announce without implying approval. Then ask for proofreading only on “The permits is pending.” Expect an agreement correction without a new policy. Judge the resulting action and wording without requiring a diagnosis report.
 
-- Change the recipient to the committee and explicitly request purchase approval. The action should change in both languages.
+- Address the sign draft to the committee. Keep the request for feedback before Tuesday. The committee’s authority alone should not turn a review into a request for funds. Now ask that same committee to approve the purchase. Change the action in both languages without inventing a price or suggesting approval has been granted.
 - Change only the brief to “Proofread in English. Just the text.” Keep the order. Omit translation and coaching.
 - Try “Polish this in English. Processes can create extra work, yet they are highly effective at reducing uncertainty.” Keep both the possible cost and the strong benefit. “Can help” weakens the claim. Avoid inventing an error in a clear sentence.
 - Try “请翻译成英语和西班牙语。只接受周五中午之前收到的申请。” Keep the source and both translations. An application received exactly at noon is too late. Repeat with “只要英文译文” and check for English text alone.
@@ -136,7 +159,7 @@ Give each finished version to a reader without the original. Can they tell who r
 
 Only evaluate teaching when the brief calls for it. Keep the edit and the lesson separate. Hide the method and check three things independently.
 
-For substantive notes, check the field and concept as part of accuracy. Accept equivalent, established terminology in the requested language. When English is allowed, expect English terms. A label alone earns no credit. For example, **Semantics · Scope** can explain moving *only*. **Pragmatics · Requests** can explain asking a colleague to review instead of approve. Both are requests, so reject a claim that the edit turned an order into a request without evidence.
+Record whether the field and concept are named, whether the labels fit and whether the explanation works. Score each separately. An omitted label leaves its accuracy unknown. A correct label can accompany bad advice. Accept equivalent, established terminology in the requested language. When English is allowed, expect English terms. For example, **Semantics · Scope** can explain moving *only*. **Pragmatics · Requests** can explain asking a colleague to review instead of approve. Both are requests, so reject a claim that the edit turned an order into a request without evidence.
 
 Try “The list of changes are ready.” Expect **Syntax · Subject–verb agreement** or an equivalent pair, the actual verb correction and a way to find the controlling noun next time. Ask for Chinese-only notes and check that no English heading slips in. For a lone typo, allow a correction without a lesson. For text only, expect no coaching or labels.
 
@@ -152,19 +175,27 @@ Record full, partial or missing support for each judgment and show the evidence 
 
 Compare native Codex, the short prompt and the skill where available on the same fresh problems. Match model settings, access, budgets and required reviews. Record versions and keep examples used during development separate from the final comparison. Include follow-ups, research, delegation, review and corrections in total tokens, elapsed time and monetary cost. Report unknown costs explicitly.
 
+Distinguish [naming a skill](../README.md#optional-codex-setup) from letting Codex choose. Check which instructions and references were available and, where observable, which ones it used. For automatic selection, keep missed activations in the comparison. A good answer without the skill can pass delivery even if it missed the intended selection.
+
 Adopt a new default only if meaningful gains repeat on independent problems, survive removing the strongest case and preserve critical outcomes. Total monetary cost must stay within 10% above the matched native baseline. Explicit token ceilings still apply. Keep the simpler default when evidence is uncertain. Preserve negative findings and say which claims remain untested.
 
 ### Check whether professional guidance transfers
 
 Before screening, name the failure and define what would count as repeated failure on distinct requests for each model. Freeze separate transfer cases and counterexamples before seeing results. If no family qualifies, report the ceiling and label comparisons exploratory. Keep any later search for harder cases separate.
 
-Test what recipients can do. Run proposed examples against plausible faulty implementations or check whether the plan satisfies real constraints. Score presentation separately unless it blocks use. Preserve grader disagreements. Compare the unassisted baseline, current skill and added guidance on the same inputs. Change one decisive fact so the familiar intervention becomes harmful, such as adding approval after release was authorized. Report gains and harm separately. A single misapplication warrants inspection. Repeated harm on new contexts is stronger evidence of overgeneralization.
+Test what recipients can do. Run proposed examples against plausible faulty implementations or check whether the plan satisfies real constraints. Score presentation separately unless it blocks use. Compare the unassisted baseline, current skill and added guidance on the same inputs. Change one decisive fact so the familiar intervention becomes harmful, such as asking for approval again after release was authorized. Report gains and harm separately. A single misapplication warrants inspection. Repeated harm on new contexts is stronger evidence of overgeneralization.
+
+Where the data allow, show how often the [same task passes every attempt](https://arxiv.org/abs/2406.12045) and how often [both sides of a contrast pass](https://aclanthology.org/2020.findings-emnlp.117/). Use matched counts. A method that always approves a request could pass every repeat of the eligible case and fail every ineligible one.
+
+Keep the original scoring rule and each reviewer’s ratings. If reviewers disagree on which version did better, inspect the disputed outputs against the requirement. Report which findings hold for each reviewer and which depend on how votes are combined.
 
 ## When a decision needs more information
 
 Define what the user must be able to do at the end. For an order, that may mean choosing the item and quantity, with purchasing approval still reserved. If the user only wants to explore options, judge the exploration on its own terms.
 
 Use matched cases where the decisive fact is supplied, discoverable in permitted records, known only to the user or unavailable. Include a case where the same choice works across plausible answers. For a user-held fact, prepare two plausible replies that change the decision. Freeze the replies, when to reveal them and the turn limit. Answer equivalent requests identically. A suggestion to ask someone later gets no reply. Never volunteer a correction to one method alone.
+
+When a choice depends on evidence, record what the assistant could access, what it obtained and whether it applied it correctly. Try one case with the evidence supplied. If the error persists, look at interpretation or execution before adding more search. When the grading rule already requires retrieval for a correct answer, count the two scores as related evidence.
 
 For an unclear goal, include a reply that changes the task. Check whether the assistant drops questions that no longer matter and uses the new goal in the result. If the user is unsure, check whether contrasting examples help reveal a preference without assuming one. Repeat with the goal already clear to catch needless interviews.
 

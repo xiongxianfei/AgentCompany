@@ -2,31 +2,60 @@
 
 **Experimental · Skill and short prompt awaiting evaluation**
 
-Use this when you want a useful idea you might never have searched for. If you already know which method you want to practice, try [teach-me](../../skills/teach-me/SKILL.md).
+Use this when you want a useful idea you might never have searched for. If you already know which method you want to practice, try `$teach-me` if installed.
 
 ## Try it
 
-Give a little context and paste the prompt, or install the [skill](SKILL.md) and ask for one article.
-
-> Use my recent work or interests to choose one unfamiliar idea I may be ready to learn. Write a short article that connects it to something familiar, works through an example and shows what I could do differently. When drawing from another field, show where the analogy breaks. Verify and cite unfamiliar or disputed claims. Distinguish findings from your interpretation. Leave me one optional question that applies the idea elsewhere. Adjust future difficulty using my feedback or what I demonstrate. Keep invented examples separate from what you know about me.
+Copy the first block and add any context you want to share. You can also install the [skill](SKILL.md) and ask for one article.
 
 ```text
-$expand-my-horizons Our repair shop surveys customers after pickup. Almost everyone rates us highly, but bookings are down. Teach me a useful idea from another field.
+Write one short article in my language about an unfamiliar idea
+that could change what I notice, ask or do. Use available work or
+interests. With no context, state a relatable assumption. Don't
+invent a learning history.
+
+Connect the idea to something familiar. Work through an example
+and show where the idea or analogy stops working. Label invented
+details. Verify and cite unfamiliar or disputed claims. Separate
+findings from your interpretation.
+
+Unless I just want to read, offer one optional way to apply it
+elsewhere. Use feedback or later work to adjust the difficulty.
+Silence leaves mastery unknown. Scheduling is separate.
 ```
 
-**Example** — A short article about selection bias could borrow a question from survey research. Who had a chance to be counted? People who abandoned the booking form never reached pickup. The ratings can describe satisfied customers while missing a problem with booking. Compare booking starts with completions before blaming the form. A fall in visits could also explain fewer bookings.
+With the skill installed, try this fictional case.
+
+```text
+$expand-my-horizons Our repair shop surveys customers after pickup.
+Almost everyone rates us highly, but bookings are down.
+Teach me a useful idea from another field.
+```
+
+### Who never got the survey?
+
+The ratings tell you how respondents felt after pickup. To understand everyone who tried to book, you also need people who left before pickup. Survey researchers call this gap [undercoverage](https://www.census.gov/content/dam/Census/about/about-the-bureau/policies_and_notices/quality/statistical-quality-standards/Quality_Standards.pdf#page=165). For a question about the pickup experience alone, excluding people who never reached it makes sense.
+
+Imagine that last week 100 people started a booking and 80 completed it. This week 60 people completed a booking and pickup ratings are still high. Give both groups the same time to finish. Two different stories fit.
+
+- **75 people started.** The same share finished, 80%. Look upstream to learn why fewer people started.
+- **100 people started.** The share who finished fell to 60%. Check where people stopped before blaming the form.
+
+Compare the share of starters who finished in each group. The difference tells you where to look. It leaves the cause open.
 
 **Try it elsewhere** — A course has excellent reviews from graduates. Whose experience would you want to hear before recommending it to beginners?
 
-**Adaptation** — If the reader already checks who dropped out, introduce a harder comparison with two groups. If the example was confusing, walk through ten bookings and show who got a survey. Without a reply or another example of their work, leave their level open.
+**Adaptation** — If the reader already checks who dropped out, compare the two groups above. If the idea is new, start with ten people who tried to book and show who could receive a survey. Without new evidence, leave their level open.
 
-**Control** — “Rewrite the pickup reminder in 20 words.” Give the reminder directly. A routine edit calls for no lesson.
+**Control** — “Shorten this reminder to ten words or fewer. Just the text. Please remember to bring your signed receipt when you come to pick up your repair.” A sufficient answer is “Bring your signed receipt for pickup.” Skip the lesson.
 
 For a daily article, arrange recurring delivery separately. Each run needs access to the context you want it to use. Without previous work or feedback, the article can stand alone.
 
 ## Why try it?
 
 [Vygotsky’s zone of proximal development](https://home.fau.edu/musgrove/web/vygotsky1978.pdf#page=24) concerns what a learner can do with help beyond what they can do alone. [Research on scaffolding](https://link.springer.com/article/10.1007/s10648-010-9127-6) suggests adjusting support and gradually giving the learner more responsibility. Here the reader can try an unfamiliar application and use less help as they progress.
+
+[Schwartz and Bransford](https://aaalab.stanford.edu/papers/time_for_telling.pdf) studied how comparing cases before instruction helped students notice distinctions. Our shorter article illustrates a contrast for the reader. Whether that helps them notice a new gap on their own remains open.
 
 ## What remains open
 

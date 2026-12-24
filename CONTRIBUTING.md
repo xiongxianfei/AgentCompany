@@ -14,11 +14,13 @@ Suppose an editor changes “review” to “approve” in a message to a collea
 
 ## Skills and prompts
 
-Improve an existing example, [prompt](PROMPTS.md) or [skill](README.md#recommended-skills) when it covers the need. Give each catalog entry a recognizable situation, a standalone prompt, an example and an observable check. Mark prompt-only entries explicitly. Link an optional skill when it adds useful guidance beyond the prompt. Keep both forms consistent about user control, permissions and required reviews.
+Improve an existing example, [prompt](PROMPTS.md) or [skill](README.md#recommended-skills) when it covers the need. Give each catalog entry a recognizable situation, a standalone prompt in a `text` code block, an example and an observable check. Keep examples and installation instructions outside the block so the copied text works on its own. Mark prompt-only entries explicitly. Link an optional skill when it adds useful guidance beyond the prompt. Keep both forms consistent about user control, permissions and required reviews.
 
 Before a rewrite, pick an actual result users rely on and identify the judgment that made it work. Check which version they used. Try the same work with the candidate and verify that the judgment survives, even if the steps change. If the old behavior caused the problem, keep that example as a failure to correct.
 
-For a pull request, describe what changed, what you compared and what remains uncertain. Follow the [evaluation guide](benchmarks/EVALUATION.md) for claims about outcomes. With Python 3.11 or later, run `python -B -m unittest discover -s tests -p test_catalog.py` from the repository root. These offline checks cover structure, links and instructions. They do not run a model or measure learning.
+For a pull request, describe what changed, what you compared and what remains uncertain. Follow the [evaluation guide](benchmarks/EVALUATION.md) for claims about outcomes. With Python 3.11 or later, run `python -B -m unittest discover -s tests -p test_catalog.py` from the repository root. These offline checks cover structure, local links and basic metadata. Match the case of each directory and filename, including on Windows. They do not run a model or measure learning.
+
+When changing [skill metadata](https://agentskills.io/specification), check the skill in a fresh project too. Verify its name, description and location in Codex. A description can start in any language. An empty or repeated field can prevent loading. The catalog tests check common forms. Use the actual loader to check compatibility.
 
 ## Experimental Lab
 

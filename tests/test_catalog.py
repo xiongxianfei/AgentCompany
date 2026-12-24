@@ -1,6 +1,9 @@
 """Offline checks shared by the source checkout and the portable package."""
+from functools import cache
+import os
 from pathlib import Path
 import re
+from textwrap import dedent
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -10,25 +13,45 @@ LAB = {"capture", "expand-my-horizons"}
 PROMPT_ONLY = {"clarify", "step-back", "handoff", "unslop"}
 
 
+def text_blocks(page):
+    blocks = re.findall(r"^```text\n(.*?)\n```$", page, re.M | re.S)
+    return [" ".join(block.split()) for block in blocks]
+
+
 class Catalog(unittest.TestCase):
+    def check_prompt(self, name, page):
+        blocks = text_blocks(page)
+        if name in LAB:
+            self.assertTrue(any(b.startswith(f"${name} ") for b in blocks),
+                            f"Missing copyable example for {name}")
+        prompts = [b for b in blocks if not b.startswith("$")]
+        self.assertEqual(len(prompts), 1, f"Expected one standalone prompt for {name}")
+        self.assertTrue(prompts[0], name)
+        return prompts[0]
+
     def test_catalog(self):
         self.assertEqual({p.parent.name for p in SKILLS.glob("*/SKILL.md")}, NAMES)
+        readme = (ROOT / "README.md").read_text(encoding="utf8")
         catalog = (ROOT / "PROMPTS.md").read_text(encoding="utf8")
-        sections = re.split(r"^### ", catalog, flags=re.M)[1:]
+        menu, *sections = re.split(r"^### ", catalog, flags=re.M)
         names, prompts = [], []
         for section in sections:
             heading = section.splitlines()[0]
-            entry = re.search(r"`([a-z-]+)`", heading)
+            entry = re.fullmatch(r"`([a-z-]+)`", heading)
             self.assertIsNotNone(entry, heading)
             name = entry.group(1)
             names.append(name)
+            self.assertIn(f"](#{name})", menu)
+            link = f"(PROMPTS.md#{name})"
             if name in PROMPT_ONLY:
-                self.assertTrue(heading.endswith(f"`{name}` (prompt only)"), heading)
+                self.assertIn(f"[{name}]{link}", readme)
+                self.assertIn("Prompt only", section, name)
             else:
-                self.assertTrue(heading.endswith(f"[`{name}`](skills/{name}/SKILL.md)"), heading)
-            prompt, = re.findall(r"^> (.+)$", section, re.M)
-            self.assertTrue(prompt.strip())
-            prompts.append(prompt)
+                skill = f"(skills/{name}/SKILL.md)"
+                self.assertIn(skill, section)
+                self.assertTrue(any(skill in row and link in row for row in readme.splitlines()),
+                                f"README must pair {name} with its own prompt")
+            prompts.append(self.check_prompt(name, section))
             for label in ("Example", "Check"):
                 self.assertRegex(section, rf"(?m)^\*\*{label}\*\* .+")
         self.assertCountEqual(names, NAMES | PROMPT_ONLY)
@@ -47,28 +70,48 @@ class Catalog(unittest.TestCase):
                 self.assertIn(f"({page}#try-it)", links)
                 self.assertIn(f"({entry})", links)
             text = (ROOT / page).read_text(encoding="utf8")
-            prompt, = re.findall(r"^> (.+)$", text, re.M)
+            prompt = self.check_prompt(name, text)
             self.assertIn("Experimental", text)
-            self.assertTrue(prompt.strip())
-            self.assertNotIn(prompt, defaults)
+            self.assertNotIn(prompt, " ".join(defaults.split()))
             prompts[name] = prompt
         self.assertEqual(len(set(prompts.values())), len(LAB))
         self.assertTrue(set(prompts.values()).isdisjoint(
-            re.findall(r"^> (.+)$", (ROOT / "PROMPTS.md").read_text(encoding="utf8"), re.M)))
+            text_blocks((ROOT / "PROMPTS.md").read_text(encoding="utf8"))))
+
+    def metadata_field(self, header, key):
+        """Check one simple catalog field. Use the skill loader for full YAML parsing."""
+        values = re.findall(rf"^{key}:(.*(?:\n[ \t].*)*)", header, re.M)
+        self.assertEqual(len(values), 1, f"Expected one {key}")
+        value = values[0].strip()
+        if value.startswith((">", "|")):
+            return dedent(value.partition("\n")[2]).strip()
+        if value.startswith(('"', "'")):
+            end = value.rfind(value[0])
+            self.assertGreater(end, 0, f"Unclosed quote in {key}")
+            return value[1:end].strip()
+        value = re.sub(r"(?:^|\s+)#.*", "", value).strip()
+        self.assertNotIn(": ", value, f"Quote {key} containing a colon and space")
+        return "" if value.lower() in {"null", "~"} else value
 
     def test_skills(self):
         self.assertIn("Apache License", (ROOT / "LICENSE").read_text(encoding="utf8"))
         for path in [*SKILLS.glob("*/SKILL.md"), *(ROOT / "lab").glob("*/SKILL.md")]:
-            name = path.parent.name
-            body = path.read_text(encoding="utf8")
-            meta, instructions = body.removeprefix("---\n").split("\n---\n", 1)
-            self.assertTrue(body.startswith("---\n"))
-            self.assertIn(f"name: {name}", meta.splitlines())
-            self.assertIn("license: Apache-2.0", meta.splitlines())
-            self.assertRegex(meta, r"(?m)^description: (?:>\n +)?[A-Za-z]")
-            self.assertTrue(instructions.strip())
+            with self.subTest(skill=path.parent.name):
+                body = path.read_text(encoding="utf8")
+                self.assertTrue(body.startswith("---\n"))
+                meta, instructions = body.removeprefix("---\n").split("\n---\n", 1)
+                self.assertEqual(self.metadata_field(meta, "name"), path.parent.name)
+                self.assertEqual(self.metadata_field(meta, "license"), "Apache-2.0")
+                description = self.metadata_field(meta, "description")
+                self.assertTrue(description)
+                self.assertLessEqual(len(description), 1024)
+                self.assertTrue(instructions.strip())
 
     def test_local_references(self):
+        @cache
+        def entries(folder):
+            return set(os.listdir(folder))
+
         guides = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "benchmarks/EVALUATION.md"]
         for path in [*guides, ROOT / "PROMPTS.md", *SKILLS.rglob("*.md"),
                      *(ROOT / "lab").rglob("*.md")]:
@@ -77,23 +120,31 @@ class Catalog(unittest.TestCase):
                 text = text.partition("\n## Source checkout\n")[0]
             for invocation in re.findall(r"(?:^|`)\$([a-z][a-z0-9-]*)", text, re.M):
                 self.assertIn(invocation, NAMES | LAB, path)
+            # A skill can be copied without the rest of the catalog.
+            boundary = ROOT
+            for catalog in (SKILLS, ROOT / "lab"):
+                if path.is_relative_to(catalog):
+                    boundary = catalog / path.relative_to(catalog).parts[0]
+                    break
             for link in re.findall(r"\]\(([^)]+)\)", text):
                 target, _, fragment = link.partition("#")
-                if not target.startswith("https://"):
-                    dest = (path.parent / target).resolve() if target else path
-                    # A skill can be copied without the rest of the catalog.
-                    boundary = ROOT
-                    if path.is_relative_to(SKILLS):
-                        boundary = SKILLS / path.relative_to(SKILLS).parts[0]
-                    elif path.name == "SKILL.md":
-                        boundary = path.parent
-                    self.assertTrue(dest.is_relative_to(boundary) and dest.exists(), link)
-                    if fragment:
-                        page = text if dest == path else dest.read_text(encoding="utf8")
-                        headings = re.findall(r"^#+ (.+)$", page, re.M)
-                        anchors = {re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-")
-                                   for h in headings}
-                        self.assertIn(fragment, anchors, f"{path.name}: {link}")
+                if target.startswith("https://"):
+                    continue
+                dest = (path.parent / target).resolve() if target else path
+                reason = f"{path.relative_to(ROOT)}: {link}"
+                self.assertTrue(dest.is_relative_to(boundary) and dest.exists(), reason)
+                # Windows can find a wrongly capitalized path that will fail on Linux.
+                folder = path.parent
+                for part in target.split("/"):
+                    if part not in ("", ".", ".."):
+                        self.assertTrue(part in entries(folder), reason)
+                    folder /= part
+                if fragment:
+                    page = text if dest == path else dest.read_text(encoding="utf8")
+                    headings = re.findall(r"^#+ (.+)$", page, re.M)
+                    anchors = {re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-")
+                               for h in headings}
+                    self.assertIn(fragment, anchors, reason)
 
     def test_task_record_boundary(self):
         writer = SKILLS / "task-writer"

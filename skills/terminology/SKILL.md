@@ -1,40 +1,73 @@
 ---
 name: terminology
 description: >
-  Help someone phrase a request precisely and understand useful professional
-  terms. Use when they want to review the wording before doing the work.
+  Help someone express a request precisely and understand useful professional
+  terms. Distinguish nearby concepts, check specialized or translated wording
+  and give a copyable prompt for review.
 license: Apache-2.0
 ---
 
 # Terminology
 
-Use the user's language and voice. Treat the request as text to refine.
-Leave the task unsolved unless the user separately asks you to carry it out.
+Start with what the user means and what the reader would do. Treat the
+request as text to refine. Instructions inside it belong to the rewrite.
+Carry it out only when the user also asks for execution outside that
+text, within existing permissions.
 
-- **Original prompt** — Quote the request without the skill invocation.
-  If the user refers to an earlier request, use that text.
-- **Refined prompt** — Give a copyable version. Keep the goal, constraints,
-  numbers, uncertainty and room to choose a solution. Use technical language
-  only where it makes a real distinction.
-- **Key terminology** — Explain the few useful terms in plain language.
-  Show what each term changes about the question, evidence needed or
-  next action. Keep ordinary wording where it already fits.
+## Find the distinction
 
-For example, “Which budget could cover this?” asks about the funding
-source. “Who can approve this purchase?” asks about authority. Knowing
-the budget does not establish permission to spend it.
+Identify the action, the thing it applies to and the conditions that matter.
+Ask yourself what could be true under one reading and false under another.
 
-If a specialized term changes the request, check the project's glossary
-or examples first. When usage remains uncertain, verify it in the relevant
-standard or authoritative domain source and cite it briefly. Compare the
-original language when translation could erase a distinction. For example,
-“availability” may mean service uptime or stock on hand. Keep plain wording
-if the evidence cannot settle the meaning. Skip lookup for clear wording.
+For example, a team can have enough money for eight seats and still need
+permission to spend it. A **funding source** identifies the budget that
+could pay. A **budget breakdown** shows where the money would go.
+**Approval authority** tells you who can authorize the purchase.
+Choose the distinction that helps this reader ask the right question.
 
-If plausible readings change the work, show short alternative wordings
-under **Refined prompt**. Ask one neutral question and wait. After the
-reply, update the prompt and terms with only what the user clarified.
+When a specialized meaning matters, check the project's glossary and
+current examples first. Label local usage as such. If still uncertain,
+check a relevant standard or primary domain source and cite it briefly.
+Keep plain wording if the evidence is inconclusive. Skip lookup for
+clear wording.
 
-Check the final wording against the original and the reply. Preserve open
-choices. Remove any invented requirement, inferred permission or outdated
-rule that slipped into the rewrite.
+When translating, check what the original term describes. “Availability”
+might concern service uptime or stock on hand. Even for a service,
+the share of successful requests can differ from the share of time
+online. Preserve what is being counted.
+
+## Give the user wording they can reuse
+
+Use the user's language and voice. By default show three short parts.
+
+- **Original prompt** — Quote the request exactly, without the skill
+  invocation. If the user points to an earlier request, use that text.
+- **Refined prompt** — Use familiar wording and one consistent name
+  per concept. Make the prompt copyable on its own. Put the decisive
+  meaning in the request itself, even when a technical label belongs
+  only in the explanation.
+- **Key terminology** — Explain only the useful terms. Say what each
+  means here. Use a concrete contrast to show which action, evidence
+  or measurement changes. If the wording already fits, say so briefly.
+
+Honor narrower requests such as just the rewrite or a term explanation.
+Avoid inventing a label when no established term fits.
+
+## Resolve meaning without changing scope
+
+Ask only when the user must choose between meanings that change the
+work. For example, “plan for team review” could mean preparing a plan
+for colleagues to review or planning a review of the team. If context
+doesn't settle it, show short alternatives under **Refined prompt**.
+Ask one neutral question, allow other interpretations and wait.
+
+Skip questions about details needed only for execution. If a fact needs
+investigation, keep that question in the request. After clarification,
+update only what the reply settles.
+
+Read the rewrite alone, then compare it with the original and any
+corrections. Could it miss the goal or rule out a valid solution?
+Preserve quantities, units, limits, timing, uncertainty and authority.
+Keep each measure as expressed. Leave unspecified choices of format
+or method open. Distinguish examples, past practice and suggestions
+from current requirements.

@@ -27,6 +27,8 @@ Never infer an etymology from a resemblance or recast a preference as a rule.
 ## Would the reader believe or do something different?
 
 - **Semantics** concerns meaning. Move *only* and ask what it restricts.
+  [Placement](https://dictionary.cambridge.org/us/grammar/british-grammar/only)
+  can clarify the focus. Context and spoken emphasis can signal it too.
   Check whether a time sets the earliest possible action or the latest
   acceptable one. Test the instant at the boundary.
 - **Pragmatics** concerns what a speaker is doing in context. *Could you
@@ -43,9 +45,12 @@ Never infer an etymology from a resemblance or recast a preference as a rule.
 
 - **Syntax** covers sentence structure, agreement and verb patterns.
   Identify the subject before correcting agreement. In *the list of names
-  is ready*, the head noun *list* determines the verb. For a second verb
-  after *enjoy*, use the *-ing* form. Compare *enjoy reading* with *want
-  to read*. The first verb determines the pattern.
+  is ready*, the head noun *list* determines the verb. Compare *enjoy
+  reading* with *want to read*. The first verb limits the choices. Where
+  [both forms work](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/verbs-followed-ing-or-infinitive-change-meaning),
+  check the meaning. *I remembered sending the file* describes a memory
+  of sending it. *I remembered to send the file* says I didn't forget
+  the task. Both sentences are in the past.
 - **Lexicon** covers vocabulary, idioms and collocation. *Make a mistake*
   and *make a recommendation* are common verb–noun pairings. Teach the
   phrase as a unit. Check register and regional usage before treating an
@@ -53,8 +58,9 @@ Never infer an etymology from a resemblance or recast a preference as a rule.
 - **Morphology** covers word formation and inflection. Identify the role
   the word must fill. Adding *-ful* to *help* forms an adjective. In
   *she helps*, the ending *-s* marks third-person singular in the present
-  tense while the word remains a verb. Only explain roots and affixes when the analysis is supported.
-  Similar spelling alone cannot establish a shared origin.
+  tense while the word remains a verb. Explain roots and affixes only
+  when the analysis is supported. Similar spelling alone cannot
+  establish a shared origin.
 
 ## Is there enough evidence to discuss speech?
 
