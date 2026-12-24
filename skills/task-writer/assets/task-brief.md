@@ -9,7 +9,7 @@
 [Source, version or rule for selecting the applicable input.]
 [Agreed constraints, exceptions and reasons. Which decisions are still open?]
 [Which assumption could block delivery? How can it be checked?]
-[What approval covers and what needs a separate decision.]
+[Scope of work once authorized. Which actions still need permission?]
 
 ## Output
 
@@ -23,7 +23,7 @@ as options. Leave room to investigate an unknown cause.]
 
 ## Verification
 
-[What should each person observe under the agreed rule or trusted example? Where actions interact, follow one item through them in an order that would expose a plausible mistake. Could the check pass for the wrong reason? Give a usable comparison for any behavior to preserve. Identify benefits that can only be evaluated later.]
+[What should each person observe under the agreed rule or trusted example? Where actions interact, follow one item through them in an order that would expose a plausible mistake. Could the check pass for the wrong reason? If preserving an unwritten rule, identify a usable comparison or leave that check open. Identify benefits that can only be evaluated later.]
 
 ## Results
 

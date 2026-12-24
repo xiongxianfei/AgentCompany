@@ -20,7 +20,7 @@ Read the request, corrections, existing brief and relevant sources. For a discus
 
 Follow the latest authorized decision. Separate commitments from suggestions, assumptions and unresolved choices. Check the source when records conflict. Preserve quantities, units, exceptions, permissions and which version applies. “Allow a second attempt” leaves the maximum unknown. An unspecified limit doesn't grant unlimited attempts. Never invent targets, owners, deadlines or approval.
 
-If two readings would change the work, give one case where they produce different results. Check available evidence first. Ask before drafting only when a missing decision prevents a useful proposal. Otherwise flag what depends on it. Let the executor choose details that don't affect acceptance.
+If two readings would change the work, give one case where they produce different results. Check available evidence first. Ask before drafting only when a missing decision prevents a useful proposal. Otherwise identify the affected check. Leave choices that cannot change acceptance to the executor.
 
 ## Start with the recipient
 
@@ -32,15 +32,17 @@ If a promise covers actions that can fail separately, name which ones the recipi
 
 ## Decide what would count as done
 
-For each important promise, give an action and the result someone should observe under the agreed rule. One example can cover several requirements. Check what each rule applies to. A change to one line of an order can leave another line for the same buyer untouched. Where a limit matters, include the boundary and a nearby case with a different outcome.
+For each important promise, give an action and its observable result under the agreed rule. Let one example cover related checks. If a buyer changes one of two bookings, change just one in the example and check both. At a limit, include the boundary and a nearby case with a different outcome.
 
-When actions interact, follow one item through them in the order most likely to expose a mistake. For example, replay an old message after a new decision. Say what each person should see change and what must stay intact. If someone needs to reuse a released resource, include that next use in the check.
+When actions interact, follow one item through them. Put the steps in an order that exposes a plausible mistake. If immediate reuse matters, include the next use. An “available” label could hide a failed booking.
 
-Could a check pass for the wrong reason? A full class could turn away even an early applicant. To test the booking deadline, leave a place free. If the first attempt fills it, use an equivalent starting point for the second. See [how to test approval after an edit](references/sequence-example.md).
+For example, a customer approves proof A. The designer replaces it with B. Now replay A's approval. The clerk must still be unable to queue B. Once the customer approves B, the clerk can queue it. [Why this order?](references/sequence-example.md) Repeating the approval before the edit would miss a late copy applied to the wrong design.
 
-For “keep this working,” use the stated rule when it settles the question. If the expected behavior depends on the old version, cite a baseline the recipient can use or give a safe example with the original input and result. Keep private evidence in place. If the baseline is missing, say what would settle that check and leave it open. The new version cannot establish its own baseline.
+Could another condition explain a refusal? Try the invalid case while the action would otherwise succeed. A full class could turn away even an early applicant. Leave a place free when testing the deadline. Use equivalent starting conditions if one attempt would block the next.
 
-If the handoff promises a working feature, start the check where the recipient normally works, with their access. Pick a known case whose result would distinguish connected data from a placeholder. For a layout review, sample data can be enough. Keep integration out of scope unless agreed.
+Check “show the current total” against known inputs. For “keep the old calculation” without a stated rule, cite an accessible baseline or give a safe example with the original input and result. Keep private evidence in place. If the comparison is missing, say what would settle that check and leave it open. The new version cannot establish its own baseline.
+
+For a working feature, say who performs each action and who checks its effect. Use their normal access. If the customer moves a booking and the clerk checks capacity, let each do their part. Pick a known case that distinguishes connected data from a placeholder. Sample data can suffice for a layout review. Leave integration out unless agreed.
 
 Try a plausible mistake and a valid alternative. A CSV with the right row count could repeat one record and omit another. Compare the actual records with the intended set. Allow any method that respects the agreement.
 
@@ -52,13 +54,13 @@ Show the complete proposal in chat. Follow the requested or project format. A [s
 
 Keep temporary status labels and the request for approval outside the task description. Show the full proposal after revisions, including any link to an earlier task. For a proposal drawn from discussion, wait for approval of the version shown, even if an earlier message said to proceed. Keep drafts in chat unless the user requests a saved draft. Mark a saved draft pending.
 
-Say what approval covers. Approval of wording alone leaves the task pending. Approval of the task authorizes saving it, with no permission to execute implied. Save automatically when permitted, even if execution is deferred. When writing is prohibited, keep the brief in chat and say it was not saved.
+Say what approval covers. “The wording looks good” leaves the task pending. “I approve this task” authorizes saving it. Save automatically when permitted, even if execution is deferred. “Approved, run the local check” also authorizes that check. When writing is prohibited, keep the brief in chat and say it was not saved.
 
 Use the requested path or project convention. Otherwise use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`. Link inputs relative to the file. Reuse an existing copy of the same approved task. Avoid overwriting other tasks. Confirm the saved description matches the approved brief before reporting success.
 
 ## Execute within authority
 
-Start only when authorized. One message can approve the task and authorize execution. For an ordinary brief, proceed immediately after showing it only if explicitly requested. Preserve unrelated work and required reviews. Check deployment and publication authority separately.
+Start only when authorized. For an ordinary brief, proceed immediately after showing it only if explicitly requested. Preserve unrelated work and required reviews. Check deployment and publication authority separately.
 
 Fix failures within scope. If a change would alter an approved commitment, pause the affected work. Explain what changed and why in the linked proposal. Apply the same review and save rules to the new task.
 

@@ -16,7 +16,7 @@ The history page shows 20 records at a time. The requester asked for a button to
 
 ## Inputs
 
-Start from the history view and query below in this fictional application. The signed-in user may export only the records they can read. Authorization to proceed covers local work and tests. Deployment needs a separate decision.
+Start from the history view and query below in this fictional application. The signed-in user may export only the records they can read. Once authorized, work and test locally. Deployment needs a separate decision.
 
 ### History view and query
 

@@ -1,6 +1,6 @@
 # When the order of the checks matters
 
-**Request** — “We can queue a poster only if the customer approved that exact proof. Editing the design creates a new proof. Approval emails sometimes arrive twice. Draft a short rehearsal for the print clerk. Use the training queue only.”
+**Request** — “The print clerk can queue a poster once the customer approves the current proof. Editing the design creates a new proof that needs fresh approval. Approval emails sometimes arrive twice. Draft a short rehearsal for the clerk. Use the training queue only.”
 
 **Brief for review**
 
