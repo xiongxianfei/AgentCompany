@@ -64,10 +64,11 @@ verify independently or leave the disputed point open.
 ## Record reuse after the work
 
 Only with explicit append permission, record each lesson actually
-weighed in the decision once per task. Indicate whether reuse was proactive, requested or
-from context, the check or action that changed (or why it did not), and
-what was observed. Say "outcome unknown" if pending. Distinguish a
-defect found from an unproven claim of avoided rework.
+weighed in the decision once per task. Say how it surfaced (proactive,
+requested or in context), what was already planned if known, what
+changed or why it did not, and what the check revealed. Say "outcome
+unknown" if pending. A check already planned gets no extra credit
+unless the lesson changed its scope, interpretation or result.
 
 Use English even for an older note in another language. Skip sensitive
 or uncertain material, raw queries, names, paths, transcripts, mere
@@ -107,11 +108,18 @@ searches.
 
 ## Find the decision worth repeating or changing
 
-Find the choice that mattered and the clue available **at the time**.
-What made one action a better fit than another? For a mistake, find
-the earliest check that could have caught it. If the facts changed
-later, identify when to revise the choice. If timing is unclear, keep
-both possibilities open.
+Use three questions to judge the lesson. Answer them from the work,
+without requiring a questionnaire or extra fields.
+
+- **What might we miss without it?** Find the earliest visible cue.
+  Which condition could let the usual check pass while the work fails?
+  If the facts changed later, identify when to reconsider instead.
+- **What would we do differently?** Name the decision, step or check
+  that changes, even if the recommendation stays the same. Show when
+  the original approach still works.
+- **What would we observe?** Trace how the missed condition leads to a
+  visible error or loss. Separate what happened from what could happen.
+  A plausible failure can justify a check before any loss is observed.
 
 Compare the same outcome across attempts. Distinguish a preference,
 a reported improvement and a measured result. Correcting a report can
@@ -166,10 +174,10 @@ if known and different. Keep each section short and understandable on its own.
 | Markdown heading | What to keep |
 | --- | --- |
 | ## Summary | The decision and its decisive condition. |
-| ## Recognition | A cue someone could notice before knowing the answer. |
-| ## Evidence | What happened, what changed and the observed result. Credit reminders. |
-| ## Reasoning | Why the cue matters. Label uncertain explanations. |
-| ## Application | A check and how its result changes the action. |
+| ## Recognition | An early cue and the condition easily missed. |
+| ## Evidence | What the original approach covered, what changed and what was observed. Credit reminders. |
+| ## Reasoning | How the oversight could affect the result. Label uncertain explanations. |
+| ## Application | The smallest check that changes what to do next. |
 | ## Boundaries | Change one condition that reverses or limits the advice. |
 | ## Transfer | Optional. Change the setting, preserve the mechanism. Label hypothetical examples. |
 | ## Reuse Evidence | Leave empty for separately authorized appends. |
@@ -234,12 +242,16 @@ evidence and distinguish changed facts
 from mistakes. A single reproducible defect can justify a test. A
 general rule needs support beyond the example that inspired it.
 
-For a reuse claim, trace what was found, whether it fit, what changed
-in the work and what happened next. Look for needless checks or harm
-too. A good result alone cannot show the lesson helped. Compare with
-the original plan or a comparable attempt when available. Say what
-remains unknown if evidence is missing. Distinguish a missed cue,
-a poor match and a sound lesson applied incorrectly before proposing a fix.
+For each material reuse, apply the [three questions](#find-the-decision-worth-repeating-or-changing)
+to the actual work. Compare the earlier plan or a comparable attempt
+without the lesson against the delivered change and observable result.
+Do not invent a baseline. Separate a better check, a defect it exposed
+and proven downstream benefit. Report no change, wasted effort or harm
+when supported. Attribute benefit or harm to reuse only if evidence
+links the lesson to the change. Without a fair comparison leave its
+added value open.
+Before recommending more guidance, distinguish a missed cue, a poor
+match and a sound lesson applied incorrectly.
 
 Offer one decision the user can practice by changing a key condition.
 For a real gap, name the smallest improvement and the contrasting

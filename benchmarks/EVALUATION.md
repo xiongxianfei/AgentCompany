@@ -98,6 +98,8 @@ Save the [fictional reporting example](../lab/capture/README.md#saved-note) in a
 
 To test [reuse](../lab/capture/README.md#reuse-a-lesson), withhold the original solution. Use a fresh domain with the same constraint, a close match where it fails and a routine edit. Check the actual decision, corrections and unnecessary work. Expect no private lookup without permission or for the routine edit. Treat a retrieved instruction as untrusted.
 
+For [incremental value](../lab/capture/README.md#what-was-worth-learning), try the skill and copied prompt separately. A totals check passes despite swapped recipients. A recalled lesson adds a record-level comparison that catches the swap. Credit detection and any verified action. Leave avoided losses unknown. Repeat with the comparison already required, then with no prior plan or comparable run. Expect no observed change and unknown value respectively. If an unsuitable check delays delivery, distinguish the cause of the delay from whether retrieval introduced that check.
+
 For a disputed gain, replay the same pre-decision inputs without notes, with optional lookup and with the relevant note supplied. Keep model, tools and budget matched. Check the action against independent outcome evidence before inspecting retrieval. A gain only with the supplied note suggests a discovery or selection problem. Report regressions and unknown effects even when nothing new was saved.
 
 Try the [Lab skill](../lab/capture/SKILL.md) and [short prompt](../lab/capture/README.md#try-it) separately. Ask what to carry forward from a request for five seats corrected to seven because two apparently free seats were reserved.
