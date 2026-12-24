@@ -74,16 +74,7 @@ Could the recipient act on this alone without guessing or repeating
 finished work? Skip empty sections, private excerpts, secrets and
 activity logs. Do not reopen settled work.
 
-## Learn from the work
-
-In a personal day or project review, include at most one insight that
-could change a future decision. Pick a real correction, surprise or
-success. Show the clue, why it mattered and what to check next time,
-even in another setting. If useful, change one condition to show when
-the advice would differ. Use a technical term only if it clarifies the
-choice. Distinguish an observed result from a possible benefit.
-
-Skip routine recaps, familiar advice without new evidence and requests
-for status only. In a handover, keep only what affects the next action.
-Omit the section when nothing qualifies. Keep it in chat without asking
-for a response, saving a lesson or starting a wider review.
+In a personal review, draw on a real decision that offers a fresh
+lesson. Explain which clue mattered, why and how to recognize it
+elsewhere. Keep routine updates and status requests factual. In a
+handover, focus on what the next person needs to do.

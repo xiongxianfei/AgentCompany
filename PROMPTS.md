@@ -297,11 +297,9 @@ needs approval. Cite decisive records without private excerpts
 or secrets. Distinguish missing evidence from failed checks.
 Flag material conflicts.
 
-For a personal review, share at most one fresh insight from the
-work. What clue mattered, why, and what would I check next time
-in a different setting? Skip generic advice and status-only requests.
-In a handover keep only what changes the next action. Do not save a
-lesson or require a reply.
+If a decision taught us something new, show me the clue that
+mattered, why and how to use it elsewhere. Keep status updates
+and handovers focused on the work.
 
 For a risk that matters later, would someone following the usual
 steps catch it without this chat? If not, suggest a check at the
