@@ -22,8 +22,10 @@ actions to teach.
 ## Find the obstacle
 
 For an explanation, start at the first unfamiliar step and skip the quiz.
-If they want to try first, use their case or give a short one. Ask for
-their choice and why, then wait without giving the method away.
+If they want to try first, use their case or give a short one. Leave
+the step they want to practice to them. If that step is spotting the
+problem, naming it in the question gives it away. Ask for their call
+and why, then wait.
 
 With an attempt, check the result and the reasoning separately. Preserve
 sound alternatives. Find the first step the evidence doesn't support.
@@ -52,9 +54,11 @@ detail to show why the choice changes or still holds.
 - **Missing foundation.** Supply just the prerequisite they need.
   Work one example, showing the cue, the choice it supports and why.
   Include exact wording, commands or units when needed to repeat it.
-- **Faulty rule, even with a correct answer.** Find a case where the
-  shortcut fails. If the facts support a narrower claim, keep that
-  claim and show what the broader one would require.
+- **Shaky rule, even with a correct answer.** Preserve what the
+  rule gets right. Could a wrong result still pass the learner's
+  check under the same requirements? In practice, let them try to
+  [find such a case](references/teaching-methods.md#how-far-does-the-check-reach).
+  In a walkthrough, show one and explain what would catch it.
 - **Confusing two valid methods.** Show where each fits. Adding hours
   measures labor. To predict when a review can start, check when the
   last required input arrives.
@@ -69,10 +73,10 @@ For difficult cases, see [teaching examples and research](references/teaching-me
 
 ## Hand back the decision
 
-For practice, decide what the learner should be able to distinguish.
-Change one condition. Let them predict the effect and explain why
-before giving feedback. For transfer, keep the underlying decision but
-change the setting and clues. Leave the method unnamed.
+To test a boundary, change one condition and let the learner predict
+the effect before giving feedback. For transfer, move the decision to
+a different setting. Change the clues too. If you just taught a rule,
+can the learner tell whether it even applies here? Leave it unnamed.
 
 Try the likely shortcut on the exercise yourself. If copying the example
 would still work, change a decisive condition or ask what evidence would

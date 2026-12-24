@@ -2,17 +2,38 @@
 
 **Better results today. Better judgment tomorrow. A better life along the way.**
 
-AgentCompany offers a practical handbook, short prompts and optional Codex skills. We draw on expert practice, research and real work to help you solve the right problem and learn from the choices that matter.
+AgentCompany is a collection of prompts, Codex skills and a handbook for everyday work. Each draws on real decisions and expert practice to help you spot what matters next time.
 
-Three principles guide what we build.
+## Try it on a decision
 
-- **Better results.** Start with what the recipient needs to do. Check whether the work lets them do it.
-- **Personal growth.** When a choice is worth learning, show what tipped the decision and when another option would work better.
-- **Better life.** Protect your time and attention. You decide when to practice, when to ask for just the result and what to do with the time you save.
+Paste this into any chat. To test your own judgment, write your sentence first.
 
-**Working on paper?** Try [Daily work on one sheet of paper](handbook/daily-work.md). Start with a few keywords, revise a decision as facts change and leave yourself a place to resume. No AI or upload required.
+```text
+Eight new colleagues each need a software seat. None has one.
+Three seats are empty. Two are reserved for another team.
+We can use the third. Each new seat costs $30 a month.
+I think we'll need $150 more per month. Check my estimate.
+Write just one sentence for my manager forecasting the extra cost.
+```
 
-**Working with AI?** Ask directly for routine work. For extra help, [choose a prompt by what you want to do](PROMPTS.md) and copy its text block. If you use it often, [install the matching skill](#optional-codex-setup) when available. For new ideas, visit the [experimental Lab](#experimental-lab).
+<details>
+<summary>Check your decision</summary>
+
+“We can reassign one seat, so seven new seats will cost an extra $210 a month.”
+
+The estimate depends on which seats you can use. The manager needs a forecast, so the sentence makes no request for approval.
+
+Try changing one fact in the chat. “The other team only needs one of the two seats. We can use the other.” Look for a revised sentence with six new seats at $180 a month. Did the purpose of the message stay the same?
+
+</details>
+
+## Use it on your work
+
+- **Get a better result.** For a difficult decision, add your proposal and the facts behind it to [think](PROMPTS.md#think). Check what the recipient could do with the answer alone.
+- **Practice your judgment.** Say “Let me decide before you give me hints.” Afterward, ask “Which fact would change your recommendation?” Use [teach-me](PROMPTS.md#teach-me) to practice on a different problem.
+- **Protect your time.** Ask directly for routine work. Say “Just the result” to skip coaching. Prefer paper? [Start with a few keywords](handbook/daily-work.md) and keep the page to yourself.
+
+Choose a [prompt by goal](PROMPTS.md) and copy its text block. If you use it often, [install the matching skill](#optional-codex-setup) when available. For new ideas, visit the [experimental Lab](#experimental-lab).
 
 ## Recommended skills
 
@@ -53,7 +74,7 @@ Use the named skill if installed. Otherwise copy its prompt from the [catalog](P
 
 Try `$think Help me clarify what this budget email should achieve.` Or copy the [clarify prompt](PROMPTS.md#clarify). Even if the reader can approve spending, you might want only a cost estimate. Check what the email should ask them to do. See [how a conversation changes the plan](skills/think/references/methods.md#when-the-goal-changes). A clear request goes straight to the work.
 
-Try `$think Eight new staff each need a seat. Should we buy eight subscriptions?` First check who already has access. If none do and three seats can be reassigned, request five new ones. If two of those three are reserved, request seven. After allocation, check that everyone has access and the reservations still hold. Ask for just the result to skip coaching.
+Try `$think We agreed twice to change our pickup address, but the courier still shows the old one. Should I submit it again?` Find out [what happened to the original request](skills/think/references/methods.md#before-trying-again) before risking a duplicate.
 
 Try `$think We need to match supplier records offline. What can we reuse?` If the project already settles the question, it answers directly. Otherwise it looks for suitable methods, checks their limits and suggests a small test for any new idea.
 
@@ -77,7 +98,9 @@ Task approval saves the brief when writing is permitted. Execution needs authori
 
 ### Learn a method
 
-Try `$teach-me I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. Try [changing just the start time](skills/teach-me/references/teaching-methods.md#when-to-step-back) to see when a shorter task delays the finish. See [how the same answer can call for different help](skills/teach-me/references/teaching-methods.md).
+Try `$teach-me I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. Try [changing just the start time](skills/teach-me/references/teaching-methods.md#when-to-step-back) to see when a shorter task delays the finish.
+
+Try `$teach-me I checked the page count before sending a guide. Let me test my own check.` Can you think of a printout that would fool it? [Compare your idea with a worked example](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach).
 
 ### Edit for the reader
 

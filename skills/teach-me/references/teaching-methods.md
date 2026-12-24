@@ -74,6 +74,35 @@ Accept the observed preference. Other changes to the proposal could
 explain it. If the learner already identifies that gap, let them propose
 a comparison that would separate the explanations.
 
+## How far does the check reach?
+
+“The guide has six pages and I have six sheets, so everything made it
+into the printout.” The job is to print each original page once,
+in order, single-sided.
+
+**Let them try.** “Would you hand it over? What would you rely on?”
+If they already gave a reason, try “Could a different printout pass
+your check? What would that mean for the handover?” Wait.
+
+**A useful hint.** “Keep all six sheets on the table.” A five-page
+printout would fail their check too. It can't expose what the count
+misses.
+
+**Walkthrough.** Pages 1, 2, 3, 3, 5, 6 pass the count and omit page 4.
+Match each page to the original in sequence. If the job were simply
+to check that the printer fed six sheets, the count could be enough.
+
+**Transfer.** “Eight volunteers each need one shift. The schedule has
+a name in each of eight slots. The coordinator sends you the sign-up
+list. Would you publish the schedule? Why?” Let the learner decide.
+If they assume a name must be missing, ask what would settle that.
+If the same eight volunteers appear once each, the stated requirement
+is met. Avoid teaching automatic rejection.
+
+The [research on teaching with counterexamples](https://www.sciencedirect.com/science/article/pii/S0732312325000847)
+concerns mathematics. The useful test here is whether an example keeps
+the learner's conditions intact and reveals why the conclusion can fail.
+
 ## When the example gives away the answer
 
 Try the learner's likely shortcut and the intended method on the same

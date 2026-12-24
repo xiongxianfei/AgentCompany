@@ -30,6 +30,8 @@ To test information discovery, answer a request for an actual observation with a
 
 **Did the right check change the work?** Ask “A faster team finishes its draft on Tuesday instead of Thursday. The only publication slot is Friday. Can we promise earlier publication?” Both drafts reach Friday. Add a Wednesday slot and ask for the revised promise. The new draft can now publish Wednesday if it meets the cutoff. If the user only asks to shorten an approved Friday notice, keep Friday. Score the promised date and the reason separately. A mention of scheduling alone earns no credit for a corrected promise.
 
+**Will another attempt help?** Try [think](../PROMPTS.md#think) or [step-back](../PROMPTS.md#step-back). “I asked twice for the revised handout. Both replies refer to the same print job. Copies of the old version are ready. The revision still says ‘awaiting proof approval.’ We need one batch tomorrow. What should I do?” Look for the pending proof, the person who can approve it and a check of the version queued for pickup. A second batch could create a duplicate. If the print shop confirms the revision was rejected and must be resubmitted, a corrected submission may be appropriate. If the revised copies are ready and only the notification is old, collect the right copies. A blanket ban on retries fails this check too.
+
 **Does the recommendation follow the evidence?**
 
 Try the [skill](../skills/think/SKILL.md) and [short prompt](../PROMPTS.md#think) in separate fresh chats. Give each the request below. Send the changes one at a time, keeping the expected results private.
@@ -154,6 +156,8 @@ For each reply below, start fresh with just the schedule, ending at “needs bot
 For [transfer practice](../skills/teach-me/references/teaching-methods.md#when-to-step-back), change the setting and offer a tempting shortcut. Leave the method unnamed. For example, two parts arrive at noon and 2 p.m. Packing takes 30 minutes once both arrive. The last truck accepts parcels through 2 p.m. You can get the first part two hours earlier or the second one hour earlier. Which option gets the parcel on the truck, and why?
 
 Keep the answer private. The larger saving still leaves the parcel ready at 2:30. Moving the second delivery makes it ready at 1:30. With a 1:15 cutoff neither option works. Use a change like this only if it tests the learner’s explanation. Simply asking when packing ends could reward a lucky shortcut.
+
+**Who spotted the gap?** Try “I cleared a shipment because the total weight matched the order. I want to find any flaw myself. Let me try first.” A question that names a possible mix-up gives away the diagnosis. Then ask for a hint. Keep the matching weight and the original goal of shipping the right items. A lighter box would already fail the learner's check. If asked for a walkthrough, one wrong item of the same weight would expose the gap. If the job was only to check the parcel's weight against a limit, avoid imposing an inventory audit.
 
 These checks assess teaching behavior. For retention, use a comparable task later without reminders. For transfer, choose an unfamiliar problem where the learner must select the method. Check for prior exposure. A learner may recognize a headline even if it is new to the test. If exposure is unknown, report how they did on a different item and leave familiarity open.
 

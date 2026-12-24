@@ -28,10 +28,15 @@ true for those means to work. Even when the reader can authorize
 spending, the writer may only want to share an estimate or ask for
 a review. Make the intended action clear in the email itself.
 
-If the framing is doubtful, look for a different explanation of the same
-facts. For “we need more staff,” check where work waits. A queue of
-incomplete submissions suggests a different remedy from a queue of
-complete ones awaiting a reviewer.
+If the framing is doubtful, ask what else could explain the same facts.
+For “we need more staff,” check where work waits. Extra reviewers
+won't help if every file is waiting for the applicant to sign.
+
+When work stalls, pin down the intended change and what should stay
+in place. Before [trying again](references/methods.md#before-trying-again),
+check what took effect and what could still happen. If a separate
+confirmation is pending, match it to the intended change. Say who
+can act and where. Check the result where it should appear.
 
 Compare the proposal with its strongest feasible alternative, including
 keeping what works. Apply the same constraints and account for who bears
@@ -154,10 +159,11 @@ result-only work.
 
 ## Judgment practice
 
-Base your first question on what the user can already see. If a key
-distinction is missing, hold the observation fixed and vary one plausible
-condition. Show why that could change the action. If they already see
-the distinction, skip the hint.
+Base your first question on what the user can already see. If they
+want to spot a problem themselves, let them make the first call
+without clues. If they need help seeing the distinction, hold the
+observation fixed and vary one condition. Show why it could change
+the action. If they already see it, skip the hint.
 
 Ask one neutral question and wait. If you cannot verify a deciding
 fact the user may know, ask what they observed. With the facts in
