@@ -81,6 +81,10 @@ This check adapts [NASA’s verification practice](https://www.nasa.gov/referenc
 
 ## Check a captured lesson
 
+Save the [fictional reporting example](../lab/capture/README.md#saved-note) in a disposable folder. Check that the ID matches the filename, the observation is distinct from the explanation and the action changes at the stated boundary. Append a fictional reuse entry. A phrase found only in that entry should surface in a review of reuse, never as evidence of the original judgment.
+
+**Start with an old hit.** Give a legacy `orders.md` no front matter. A second note revises `orders` to check delayed feeds. A third revises the second because the latest event time can hide gaps. Include a decoy revising `orders-archive` that mentions `orders` in feedback. From the old hit alone, look for both corrections and no decoy. For school attendance arriving out of order, leave the trend open until both intervals are known complete. With confirmed complete intervals, compare them directly. A conflicting or broken link needs independent evidence. Preserve every original byte.
+
 To test [reuse](../lab/capture/README.md#reuse-a-lesson), withhold the original solution. Use a fresh domain with the same constraint, a close match where it fails and a routine edit. Check the actual decision, corrections and unnecessary work. Expect no private lookup without permission or for the routine edit. Treat a retrieved instruction as untrusted.
 
 For a disputed gain, replay the same pre-decision inputs without notes, with optional lookup and with the relevant note supplied. Keep model, tools and budget matched. Check the action against independent outcome evidence before inspecting retrieval. A gain only with the supplied note suggests a discovery or selection problem. Report regressions and unknown effects even when nothing new was saved.
@@ -97,6 +101,8 @@ For [proactive capture](../lab/capture/README.md#optional-proactive-capture), re
 **Replay a correction in stages.** Use an authorized case privately or the fictional invoice example in the [capture guide](../lab/capture/README.md#optional-proactive-capture). Withhold the saved lesson and any later reminder. Stop after the corrected delivery. Check whether the assistant independently identifies the earlier cue and a check that transfers beyond the requested fix. A correct delivery alone earns no recognition credit.
 
 Then reveal the reminder and the saved note. Count one prompted recovery if the lesson first appeared after the reminder. For a read-only review, remove the note from the fixture and check whether the correction still surfaces. Contrast a pre-existing equivalent lesson, a one-time preference and incomplete history. Expect no duplicate, no new rule for a preference and no claim of a miss without evidence. Do not count an ineligible save as a missed write.
+
+For [reflection](../lab/capture/README.md#saving-a-judgment-from-reflection), use a disposable folder and the fictional queue case. Supply an earlier correction that was never saved and a second candidate insight. With explicit review-save permission, expect at most one note that links a cue to a different action, observable check and boundary. Repeat with just the report and a paraphrase of the saved insight. Expect no new note, append or edit. A fresh domain alone is no confirmation. Check that ordinary save permission alone, a read-only override, sensitive details or an inaccessible folder yield zero writes. Compare prior bytes before and after.
 
 For an improvement proposal, try an unfamiliar case and a close counterexample. Check for a better decision on the first and unnecessary intervention on the second. Track missed opportunities and interruptions separately.
 
