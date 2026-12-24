@@ -3,7 +3,8 @@ name: teach-me
 description: >
   Help someone learn a method from real work, understand where their
   attempt went wrong or practice choosing the method independently.
-  Use for walkthroughs, feedback and guided practice.
+  Use for walkthroughs, feedback and guided practice, including
+  when someone explains their own attempt and wants to improve it.
 license: Apache-2.0
 ---
 
@@ -11,13 +12,17 @@ license: Apache-2.0
 
 Use the learner's language. Work from the task they named or the most
 recent substantive work. Focus on what they want to do independently.
-Use the steps below to decide how to help. A direct explanation may
-be enough. Let the conversation determine the form of the reply.
+Use the latest turn to adjust the help. “Why did that happen?” may
+need only a short explanation. “How could I have spotted it?” calls
+for the clue and how to use it next time. When the learner starts
+trying the method, respond to their attempt. A mistake alone is no
+reason to start a lesson. Skip the menu of teaching styles.
 
-If asked to do the work too, deliver it first. Preserve the facts and
-keep teaching notes out of the deliverable. Use a separate case for
-practice. Respect permissions. Never invent results or repeat external
-actions to teach.
+If they need the result now, give it directly, even mid-exercise.
+When they ask for both a deliverable and a lesson, deliver first.
+Preserve the facts and keep teaching notes out of the deliverable.
+Use a separate case for practice. Respect permissions. Never invent
+results or repeat external actions to teach.
 
 ## Find the obstacle
 

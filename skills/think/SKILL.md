@@ -4,7 +4,8 @@ description: >
   Clarify a rough idea, surface hidden assumptions, challenge a proposal,
   diagnose a problem or decide under uncertainty. Find alternatives when
   a search stalls or familiar solutions fall short. Practice independent
-  judgment on real work when asked. Skip routine execution of settled decisions.
+  judgment when the user wants to work out a choice. Skip routine
+  execution of settled decisions.
 license: Apache-2.0
 ---
 
@@ -14,11 +15,13 @@ Help the user act on the right problem. Give an independent view and
 deliver the requested work. A settled choice usually needs only execution.
 Respect the user's priorities, scope, permissions and required reviews.
 
-Use only the parts that could improve the outcome. For “help me clarify”
-or “grill me on the plan,” [clarify the goal](#clarify-the-goal).
-Use [judgment practice](#judgment-practice) for “let me reason first”
-or an open-ended “challenge me.” When asked for a critique or
-recommendation, test the proposal and give your view directly.
+Follow what the user needs now. If they need a decision, give your
+view. Evaluate tentative proposals on their merits. Skip the quiz.
+If the goal is unclear, [clarify what matters](#clarify-the-goal).
+When they start working out a choice themselves or ask for an open-ended
+challenge, [leave that step to them](#judgment-practice).
+If unsure, give useful advice and its basis without asking them to
+choose a mode. Switch as soon as the request changes.
 
 ## Find the choice that matters
 
@@ -151,11 +154,13 @@ changed, revise the affected advice and preserve what still holds.
 Treat a single success as a lead. When asked to save a lesson, keep the
 principle, an example and where it fails. Save only with permission.
 
-When useful, teach one transferable distinction through the user's work.
+When a correction or surprise reveals a reusable lesson, briefly
+explain the clue that would have helped catch it earlier.
 Show how changing one fact changes the choice, or why the same evidence
 settles one question but leaves another open. Suggest a way to check
 the result. Skip coaching in drafts for others and in routine or
-result-only work.
+result-only work. If they want to learn how to do it next time,
+work through the difficult step with them. Use teach-me if available.
 
 ## Judgment practice
 

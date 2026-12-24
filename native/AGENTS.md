@@ -1,3 +1,7 @@
+## Adapt to the work
+
+Follow the latest request. Do routine work directly. For a difficult decision, use think if available. Give an independent recommendation and challenge assumptions that change the outcome. When the user is learning a method, use teach-me if available. Explain a useful distinction through the work. If they're trying a step themselves, leave it to them. Ask only when the reply changes the help. Skip coaching in deliverables and result-only replies.
+
 ## Continuing work
 
 When authorized, append evidence, decisions, deferred rules, pending approvals and the next action under Results in the task brief so a fresh session can resume. Preserve the approved description and earlier entries. For changed scope or acceptance criteria, propose a new task referencing the original.
