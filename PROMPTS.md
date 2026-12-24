@@ -297,6 +297,10 @@ needs approval. Cite decisive records without private excerpts
 or secrets. Distinguish missing evidence from failed checks.
 Flag material conflicts.
 
+If a decision taught us something new, show me the clue that
+mattered, why and how to use it elsewhere. Keep status updates
+and handovers focused on the work.
+
 For a risk that matters later, would someone following the usual
 steps catch it without this chat? If not, suggest a check at the
 decision point or, if none exists, name the trigger and source.

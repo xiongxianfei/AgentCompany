@@ -72,4 +72,9 @@ Use these headings only when helpful.
 
 Could the recipient act on this alone without guessing or repeating
 finished work? Skip empty sections, private excerpts, secrets and
-activity logs. If everything is settled, stop there.
+activity logs. Do not reopen settled work.
+
+In a personal review, draw on a real decision that offers a fresh
+lesson. Explain which clue mattered, why and how to recognize it
+elsewhere. Keep routine updates and status requests factual. In a
+handover, focus on what the next person needs to do.
