@@ -28,6 +28,10 @@ For a pull request, describe what changed, what you compared and what remains un
 
 When changing [skill metadata](https://agentskills.io/specification), check the skill in a fresh project too. Verify its name, description and location in Codex. A description can start in any language. An empty or repeated field can prevent loading. The catalog tests check common forms. Use the actual loader to check compatibility.
 
+## Markdown source
+
+Keep each prose paragraph on one source line and let your editor wrap it. This applies to paragraphs in list items and block quotes too. Preserve intentional line breaks and the layout of front matter, code blocks, copyable prompts, tables and templates.
+
 ## Experimental Lab
 
 Use the [Lab](README.md#experimental-lab) for a promising idea whose benefit is uncertain. Each `lab/<name>/` contains a README with a short prompt and a self-contained `SKILL.md`. Link both from the README and catalog. Include a copyable example, the expected result, a case where the change should have no effect, evidence for and against, costs, limitations and the next test. Check installation separately from the recommended set.
