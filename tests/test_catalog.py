@@ -114,8 +114,10 @@ class Catalog(unittest.TestCase):
         def entries(folder):
             return set(os.listdir(folder))
 
-        guides = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "benchmarks/EVALUATION.md"]
-        for path in [*guides, ROOT / "PROMPTS.md", *(ROOT / "handbook").rglob("*.md"),
+        guides = [ROOT / name for name in (
+            "AGENTS.md", "README.md", "CONTRIBUTING.md", "benchmarks/EVALUATION.md")]
+        for path in [*guides, ROOT / "SECURITY.md", ROOT / "docs/PRODUCT.md", ROOT / "docs/DESIGN.md",
+                     ROOT / "PROMPTS.md", *(ROOT / "handbook").rglob("*.md"),
                      *SKILLS.rglob("*.md"), *(ROOT / "lab").rglob("*.md")]:
             text = path.read_text(encoding="utf8")
             if path in guides and (ROOT / "dev.py").is_file() and not (ROOT / "discovery").exists():

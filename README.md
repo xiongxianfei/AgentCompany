@@ -70,7 +70,7 @@ All eleven [recommended prompts](PROMPTS.md) work without installation. Four are
 
 **When the choice matters, name the skill.** For example, type `$express` before your editing request. Codex can select a skill automatically. Starting with [CLI 0.176.0](https://learn.chatgpt.com/docs/build-skills), the model’s initial list shows names and locations by default. A description visible in the picker may be absent from that list.
 
-For continuing projects, merge missing [portable instructions](native/AGENTS.md) into your [active project instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md) without weakening local restrictions. Check for `AGENTS.override.md` first. Even an empty one can hide `AGENTS.md` in the same project directory.
+For continuing projects, merge missing instructions from [`native/AGENTS.md`](native/AGENTS.md) into your [active project instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md) without weakening local restrictions. The [root `AGENTS.md`](AGENTS.md) is for maintaining AgentCompany. Check for `AGENTS.override.md` first. Even an empty one can hide `AGENTS.md` in the same project directory.
 
 If your CLI supports `codex debug prompt-input`, run it from your usual working directory. Keep the output private. Check that your own rules and the added guidance appear. Visibility alone cannot guarantee compliance.
 

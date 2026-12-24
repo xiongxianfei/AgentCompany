@@ -4,11 +4,9 @@ Start with a correction, a useful expert practice, a research finding or a resul
 
 ## What would improve for the user?
 
-- **Better results.** What did the user need to accomplish? Show where the current approach falls short and how someone could check a better result.
-- **Personal growth.** If a judgment is worth learning, identify what an expert noticed. Change one fact to show when a different choice makes sense.
-- **Better life.** What effort would the change save or add? Respect requests for just the result. Include a routine case that should stay quick.
+Use the [product principles](docs/PRODUCT.md) to weigh the result, the chance to learn and the user's time. Use the [design principles](docs/DESIGN.md) to decide which judgment to preserve and where the change belongs. Check [security boundaries](SECURITY.md#what-we-protect) for changes to data access or actions.
 
-Focus on the benefit you expect and the trade-offs that matter. A shorter correction can be valuable on its own. Credit the practice or study you drew from and explain why it might apply here. Separate what you observed from what you expect.
+Show the current problem and the result you expect. Credit any practice or study you drew from and explain why it fits. Distinguish what you observed from what you predict.
 
 Suppose an editor changes “review” to “approve” in a message to a colleague who can only advise. A useful fix preserves the reader’s role. Check that a genuine request for approval still asks for it, and that “just the revised text” gets no lesson.
 
@@ -21,8 +19,6 @@ Write for someone working without AI. In [Daily work on one sheet of paper](hand
 ## Skills and prompts
 
 Improve an existing example, [prompt](PROMPTS.md) or [skill](README.md#recommended-skills) when it covers the need. Give each catalog entry a recognizable situation, a standalone prompt in a `text` code block, an example and an observable check. Keep examples and installation instructions outside the block so the copied text works on its own. Mark prompt-only entries explicitly. Link an optional skill when it adds useful guidance beyond the prompt. Keep both forms consistent about user control, permissions and required reviews.
-
-Before a rewrite, pick an actual result users rely on and identify the judgment that made it work. Check which version they used. Try the same work with the candidate and verify that the judgment survives, even if the steps change. If the old behavior caused the problem, keep that example as a failure to correct.
 
 For a pull request, describe what changed, what you compared and what remains uncertain. Follow the [evaluation guide](benchmarks/EVALUATION.md) for claims about outcomes. With Python 3.11 or later, run `python -B -m unittest discover -s tests -p test_catalog.py` from the repository root. These offline checks cover structure, local links, basic metadata and temporary cue previews and append-only feedback on disposable notes. Match the case of each directory and filename, including on Windows. They do not run a model or measure learning.
 
