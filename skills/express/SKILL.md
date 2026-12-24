@@ -41,7 +41,7 @@ Decide the language of the finished text separately from that of the notes.
   source. Honor a language specified for the entire reply. “English only”
   limits language and still permits English notes. “Keep it short” calls
   for shorter notes. “No notes” omits coaching. “Just the revised text”
-  or “只要译文” gives only the requested text, without labels or extras.
+  or “Just the translation” gives only the requested text, without labels or extras.
 - For feedback alone, explain the issue with a local example and skip the
   full rewrite.
 
@@ -97,8 +97,8 @@ Give each paragraph a job. Connect familiar information to the new point,
 link claims to evidence and cut repetition. Then refine rhythm and diction.
 
 **Translate.** Establish the meaning once. Render it idiomatically for
-each audience, preserving register and force. “Please review” (请审阅)
-asks for examination. “Please approve” (请批准) asks for authorization.
+each audience, preserving register and force. “Please review”
+asks for examination. “Please approve” asks for authorization.
 
 **For speech**, mark unclear words when transcribing. Preserve deliberate
 dialect, conversational phrasing and code-switching unless a different
@@ -114,8 +114,8 @@ believe, do or think was promised? Compare each version directly with
 the passage and check agreement across languages.
 
 - Verify actors, names, numbers, units, dates, technical terms, conditions
-  and commitments. Check boundaries in both directions. “Before 10” (10 点前)
-  excludes 10 o'clock. “By 10” (最迟 10 点) includes it. Keep direct quotations
+  and commitments. Check boundaries in both directions. “Before 10”
+  excludes 10 o'clock. “By 10” includes it. Keep direct quotations
   exact when editing. Preserve who said what, the writer's voice and
   intentional emphasis.
 - Check negation, scope, degree and certainty separately. “Only Lee can

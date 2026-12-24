@@ -23,7 +23,8 @@ Check the cue against current conditions before trusting the prediction.
 
 Describe the outcome without naming a product. Try a neighboring field's
 term or the language used by its practitioners. For example, a search for
-“offline transcription” can miss a local demonstration called “离线语音识别”.
+“offline transcription” can miss a demonstration indexed under the
+local equivalent of “offline speech recognition”.
 Check whether “offline” covers installation, inference or both.
 
 If the tool's name is the obstacle, try the [supplier matching example](methods.md#when-you-lack-the-right-search-terms).
