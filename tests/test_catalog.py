@@ -156,6 +156,28 @@ class Catalog(unittest.TestCase):
                 self.assertEqual(headings[-2:], ["Verification", "Results"])
                 self.assertEqual(headings.count("Results"), 1)
 
+    def test_saved_lesson_and_feedback_are_separable(self):
+        capture = ROOT / "lab/capture"
+        guide = (capture / "README.md").read_text(encoding="utf8")
+        example = guide.split("## Saved note\n", 1)[1].split("```markdown\n", 1)[1].split("\n```", 1)[0]
+        _, header, body = example.split("---\n", 2)
+        note_id = self.metadata_field(header, "id")
+        self.assertIn(f"`{note_id}.md`", guide)
+        for key in ("title", "created", "source"):
+            self.assertTrue(self.metadata_field(header, key))
+        judgment, marker, log = body.partition("## Reuse Evidence")
+        self.assertTrue(marker and not log.strip())
+        for section in ("Summary", "Recognition", "Evidence", "Reasoning", "Application", "Boundaries"):
+            self.assertRegex(judgment, rf"(?m)^## {section}\n\s*[^#\s]")
+        append = runpy.run_path(str(capture / "scripts/append.py"))["append"]
+        with tempfile.TemporaryDirectory() as folder:
+            note = Path(folder).resolve() / f"{note_id}.md"
+            note.write_bytes(example.encode())
+            append(note, "abcdef123456", "Rejected", "Both school terms were complete.")
+            original, feedback = note.read_text(encoding="utf8").split(marker)
+            self.assertEqual(original, example.removesuffix(marker))
+            self.assertIn("Both school terms were complete.", feedback)
+
     def test_reuse_append(self):
         append = runpy.run_path(str(ROOT / "lab/capture/scripts/append.py"))["append"]
         with tempfile.TemporaryDirectory() as folder:
