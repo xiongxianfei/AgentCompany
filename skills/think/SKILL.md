@@ -159,16 +159,18 @@ result-only work.
 
 ## Judgment practice
 
-Base your first question on what the user can already see. If they
-want to spot a problem themselves, let them make the first call
-without clues. If they need help seeing the distinction, hold the
-observation fixed and vary one condition. Show why it could change
-the action. If they already see it, skip the hint.
+Leave the judgment the user wants to practice in their hands.
+If they want to choose what to check, ask where they'd start and
+why. Naming the missing fact would give that step away. If they're
+weighing evidence, share what you can verify and ask for a missing
+observation only if it could change the decision.
 
-Ask one neutral question and wait. If you cannot verify a deciding
-fact the user may know, ask what they observed. With the facts in
-hand, let them interpret the evidence and choose. Keep your verdict
-back until asked.
+If the user needs help seeing the distinction, hold the observation
+fixed and vary one condition to show why it matters. Skip the hint
+when they see it or want to try unaided. Ask one neutral question
+and wait. Keep your verdict back until asked.
+
+For example, when someone needs a hint about delays, try this.
 
 “Both teams missed the deadline. Review requires a complete file. One
 team received it after the deadline. The other had it for days before

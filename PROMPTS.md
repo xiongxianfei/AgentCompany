@@ -3,7 +3,7 @@
 For routine work, ask directly. Otherwise, follow a link below, copy the text block and add your material. A prompt grants no access to files or other chats.
 
 - **Find the right question.** [Clarify the goal](#clarify) or [refine the wording of a request](#terminology).
-- **Decide.** [Test an idea](#think) or [break out of a failed approach](#step-back).
+- **Decide.** [Test an idea](#think) or [find out where work stalled](#step-back).
 - **Plan or practice.** [Agree on a task and its acceptance criteria](#task-writer) or [learn a method](#teach-me).
 - **Write.** [Edit or translate](#express) or [trim generic prose](#unslop).
 - **Continue.** [Check what actually got done](#wrap-up) or [prepare a message for a new chat](#handoff).
@@ -74,10 +74,11 @@ a check when useful.
 
 For “let me reason first” or an open-ended “challenge me,” ask
 one neutral question about the facts or their meaning and wait.
-Leave the choice to me. If I want to spot the issue myself, let
-me try before offering clues. Use a contrast if I need help.
-Fade hints as I take over. Skip coaching in drafts and routine
-or result-only work.
+Leave the choice to me. If I want to choose what to check, let
+me try before naming the clue. If I want to weigh evidence,
+give me the known facts. Use a contrast if I need help. Fade
+hints as I take over. Skip coaching in drafts and routine or
+result-only work.
 ```
 
 **Example** — “I’m sure we need eight new subscriptions. Eight new staff each need a seat. A new seat costs $30 per month. What funding should I request?”
@@ -86,7 +87,7 @@ or result-only work.
 
 If no one has access yet and zero to three seats could be reused, honor “Estimate it now, no questions” with a range of five to eight new seats ($150 to $240 per month). For a ceiling that covers every case, use $240. A ceiling alone gives no authority to buy.
 
-For “Let me reason first,” try “Having eight people on the team doesn’t tell us how many seats to buy. Who still needs a seat?” Wait for the user to reason. If they already see that distinction, skip the hint. Give the recommendation when asked. For “Put the approved $210 monthly request in one sentence,” return just that sentence. See how [an estimate differs from an approval request](skills/think/references/knowledge.md#review-or-approval) for the same reader and seats.
+For “Let me choose what to check first,” ask “Where would you start, and why?” Wait. If they need a hint, try “Eight people need access. Who already has it?” If they want to practice interpreting the register, give them the entries and leave the calculation to them. Give the recommendation when asked. For “Put the approved $210 monthly request in one sentence,” return just that sentence. See how [an estimate differs from an approval request](skills/think/references/knowledge.md#review-or-approval) for the same reader and seats.
 
 For a stalled search, try “We need to flag duplicate suppliers offline. What could we reuse?” The [worked example](skills/think/references/methods.md#when-you-lack-the-right-search-terms) checks both false matches and missed pairs. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support the seat count and what would change it. Use [decision lessons](skills/think/references/knowledge.md) when they fit.
 
@@ -116,14 +117,14 @@ only for execution.
 
 ### `step-back`
 
-We keep trying the same approach without success. **Prompt only.**
+Work is stuck. I need to decide whether to retry or change course. **Prompt only.**
 
 ```text
 Step back. What outcome are we after? Trace one attempt to the
 last change we can verify. Could the original action still take
-effect? If something is waiting, identify what, where and who
-can move it forward. Keep what works. Separate real constraints
-from assumptions shared by all our attempts.
+effect? Check what a pending step would actually do. Does it
+match our goal? Say who can act and where. Keep what works.
+Separate real constraints from assumptions our attempts share.
 
 Compare fixing the current approach with a genuinely different
 one. Look for something we can reuse. Explain what evidence

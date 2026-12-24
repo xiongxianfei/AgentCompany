@@ -2,18 +2,22 @@
 
 **Better results today. Better judgment tomorrow. A better life along the way.**
 
-AgentCompany is a collection of prompts, Codex skills and a handbook for everyday work. Each draws on real decisions and expert practice to help you spot what matters next time.
+AgentCompany offers prompts, Codex skills and a handbook for everyday work. They draw on real decisions and expert practice to help you spot what matters next time.
 
 ## Try it on a decision
 
 Paste this into any chat. To test your own judgment, write your sentence first.
 
 ```text
-Eight new colleagues each need a software seat. None has one.
-Three seats are empty. Two are reserved for another team.
-We can use the third. Each new seat costs $30 a month.
-I think we'll need $150 more per month. Check my estimate.
-Write just one sentence for my manager forecasting the extra cost.
+Eight hires lack software seats.
+We have three empty seats. Two
+are reserved for another team.
+We can use the third. New seats
+cost $30 each per month.
+
+Check my $150 monthly estimate.
+Give my manager a one-sentence
+forecast of the extra cost.
 ```
 
 <details>
@@ -29,11 +33,11 @@ Try changing one fact in the chat. “The other team only needs one of the two s
 
 ## Use it on your work
 
-- **Get a better result.** For a difficult decision, add your proposal and the facts behind it to [think](PROMPTS.md#think). Check what the recipient could do with the answer alone.
+- **Get a better result.** Test a decision with [think](PROMPTS.md#think). Stuck after several attempts? Use [step-back](PROMPTS.md#step-back) to see what actually changed.
 - **Practice your judgment.** Say “Let me decide before you give me hints.” Afterward, ask “Which fact would change your recommendation?” Use [teach-me](PROMPTS.md#teach-me) to practice on a different problem.
 - **Protect your time.** Ask directly for routine work. Say “Just the result” to skip coaching. Prefer paper? [Start with a few keywords](handbook/daily-work.md) and keep the page to yourself.
 
-Choose a [prompt by goal](PROMPTS.md) and copy its text block. If you use it often, [install the matching skill](#optional-codex-setup) when available. For new ideas, visit the [experimental Lab](#experimental-lab).
+Choose a [prompt by goal](PROMPTS.md), copy its text block and add your request. Check what the recipient could do with the answer alone. If you use a prompt often, [install the matching skill](#optional-codex-setup) when available. For new ideas, visit the [experimental Lab](#experimental-lab).
 
 ## Recommended skills
 
