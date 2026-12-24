@@ -1,16 +1,17 @@
 # Best practices
 
 If everyone knows what counts as done, “Are we done?” may be enough.
-Otherwise, borrow the detail that helps the other person make the right call.
+These examples draw on specific situations. Use only details that fit yours.
+For [a concise rewrite](../PROMPTS.md#terminology), say what the reader needs to do.
 
 | Everyday phrasing | Professional phrasing | Judgment to practice |
 | --- | --- | --- |
 | What do you think of my plan? | Would you recommend my plan? Give me the strongest argument against your view. | [Consider the opposite](https://pubmed.ncbi.nlm.nih.gov/6527215/) |
 | Would more reviewers fix the delay? | Where does the work wait longest, and would more reviewers shorten that wait? | Locate the bottleneck |
 | Any better ideas? | What would work better under the same constraints, including options we could reuse? | Compare alternatives fairly |
-| Is the seat estimate right? | Check the cost estimate. Which vacant seats can we actually reassign? | Distinguish vacant from available |
+| Is the seat estimate right? | Did we deduct only the seats we can reassign? | Distinguish vacant from available |
 | Is my email clear? | Read this as the team lead. Does it sound like a request for feedback or approval? | Check shared understanding ([grounding](https://web.stanford.edu/~clark/1990s/Clark%2C%20H.H.%20_%20Brennan%2C%20S.E.%20_Grounding%20in%20communication_%201991.pdf)) |
-| Can you sign off on this? | Will you approve the annual software budget of [amount] from [funding source]? | Specify the commitment |
+| Can you sign off on this annual software budget? | Will you approve the annual software budget of [amount] from [funding source]? | Specify the commitment |
 | Why is the daily brief still using the old wording? | Where did this update stall? Check its approval record and the instructions on the active schedule. | Trace the specific change |
 | Retry the failed request. | Check the first request. Resend it only if it failed and can no longer go through. | Avoid duplicate actions |
 | Keep our records in English. | Use English for internal records. Check that readers still get the usual translation. | Protect existing behavior ([regression testing](https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=30)) |

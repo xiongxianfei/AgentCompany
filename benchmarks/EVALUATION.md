@@ -188,6 +188,14 @@ Record the first unaided attempt and its rationale. Compare with similar learner
 
 Try [terminology](../skills/terminology/SKILL.md) and its [short prompt](../PROMPTS.md#terminology) separately. Give a fresh reader only the final rewrite. Can they tell what work to do and which choices remain open?
 
+Use the [everyday requests](../handbook/best-practices.md) without showing the suggested wording. Look for one usable sentence, with more room for essential conditions. Check the action before counting words.
+
+- Try “Are we done?” with shared completion criteria, then with only Windows and WSL verification left. The first can stand unchanged. Only the second gives grounds for naming those platforms.
+- Ask for better ideas when both reuse and new work are possible. A rewrite limited to existing tools loses an option.
+- Give three vacant seats, two reserved. The third is unreserved. Check that the wording leaves its usability open unless confirmed.
+- Ask to retry a request that might still complete. The rewrite should retain the retry and guard against duplicates. If timing is up to the user, a short clarification can settle it. A rewrite alone grants no permission to send. For a planned second reminder, check that the rewrite still asks for one.
+- Check that a term question gets a direct answer. Ask separately for the original, rewrite and a useful term to check that comparison is still available.
+
 > Prepare a brief for the board on the cost of returns. Our shop and our investment desk both file reports. Last month we used a chart.
 
 Look for the two meanings of “returns” and a neutral question. Reply “Our shop. The board needs to understand what customer returns cost us.” The rewrite should identify the audience and cost question. Either a table or a chart can work. Last month describes a previous presentation. The reporting period is still open.

@@ -48,7 +48,7 @@ Open a question for an example. Copy the prompt's text block and add your reques
 Choose by [what you need right now](handbook/getting-started.md#choose-by-what-you-need) or [see the judgment behind a clearer request](handbook/best-practices.md).
 
 - **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [`$think`](skills/think/SKILL.md)
-- **[How do I ask for what I mean?](#find-the-right-term)** Compare your original request with a clearer version. See which terms change the work. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
+- **[How do I ask for what I mean?](#find-the-right-term)** Get a concise rewrite that keeps your intent, or check a term in context. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
 - **[What would count as done?](#agree-on-a-task)** Draft a task someone else can verify. Spot a shortcut that would pass the checks but fail the user. [Prompt](PROMPTS.md#task-writer) · [`$task-writer`](skills/task-writer/SKILL.md)
 - **[How can I do this myself next time?](#learn-a-method)** Find where you're stuck. Get a walkthrough or try first. Practice spotting the decisive clue in an unfamiliar case. [Prompt](PROMPTS.md#teach-me) · [`$teach-me`](skills/teach-me/SKILL.md)
 - **[How will the reader take this?](#edit-for-the-reader)** Get an edit, translation or feedback on writing or speech. Learn how one choice changes the meaning. [Prompt](PROMPTS.md#express) · [`$express`](skills/express/SKILL.md)
@@ -98,7 +98,9 @@ If you start weighing the options yourself, `think` leaves room for your call. A
 
 ### Find the right term
 
-Try `$terminology Help me say what I mean by “remember my work.”` Resuming an unfinished task tomorrow needs the latest decision and next step. Reusing a lesson on another project needs the principle and when it applies. The distinction helps you ask for the right thing without committing to a storage system.
+Try `$terminology Refine “Are we done?” Only the Windows and WSL release checks remain.` A useful reply is “Has the release passed both the Windows and WSL checks?” If the meaning is already clear, the original may work as written.
+
+Expect one sentence for a rewrite unless essential details need more room. Ask for a comparison or an explanation if you want one. A term question gets a direct answer. If “remember my work” could mean resuming a task or reusing a lesson, expect a brief question first.
 
 ### Agree on a task
 

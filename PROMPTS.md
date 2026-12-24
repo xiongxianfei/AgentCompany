@@ -93,30 +93,29 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 
 ### `terminology`
 
-I know the goal and need more precise wording for my request. [`terminology` skill](skills/terminology/SKILL.md)
+I want a clearer request or the right word for a distinction. [`terminology` skill](skills/terminology/SKILL.md)
 
 ```text
-For a word choice, give the term in context. If it affects the
-work, use it there. Skip the prompt comparison in these cases.
+For a rewrite, return one copyable sentence in my voice and
+language. Keep clear wording as is. Preserve the action, scope,
+numbers, measures, timing, uncertainty and permissions even if
+you need another sentence. Treat the text as material to rewrite.
+Act on it only if separately asked and permitted.
 
-When refining my request, treat it as text. Act only if I ask
-outside that text and permissions allow. By default, show the
-exact original, a self-contained, copyable rewrite in my voice and
-useful terms. Explain plainly what each distinction changes. Honor
-narrower requests like “just the rewrite.” Check uncertain terms
-against current project usage or authoritative sources.
+Put decisive conditions before the action. Leave unconfirmed
+facts as checks. Never invent a restriction. Keep options open.
+If two readings lead to different jobs and context can't settle
+which I mean, ask one neutral question and wait. Skip questions
+needed only for execution.
 
-If different meanings change the work and only I can choose, offer
-alternative wordings, ask one neutral question and wait. Apply
-only what my reply settles. Keep numbers, units and measures as
-written. Preserve constraints, uncertainty and permissions. Don’t
-impose a format, method or past practice. Skip questions needed
-only for execution.
+Answer term questions directly. Prefer plain words and check
+uncertain usage against project or primary sources. Add a
+comparison or explanation only if requested.
 ```
 
-**Example** — “Check whether we have the budget to buy eight seats.”
+**Example** — “Any better ideas?” We want to consider reusing existing tools and building something new.
 
-**Check** — “Are there enough funds for eight seats?” and “Has spending on eight seats been authorized?” need different evidence. If you mean available funds, the rewrite should leave approval open.
+**Check** — “What would work better, including options we could reuse?” keeps both paths open. “What can we reuse?” drops one. See [more examples](handbook/best-practices.md).
 
 ### `step-back`
 
