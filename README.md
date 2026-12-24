@@ -41,15 +41,15 @@ Choose a [prompt by goal](PROMPTS.md), copy its text block and add your request.
 
 ## Recommended skills
 
-| Skill and prompt | What you get | What you can practice |
-|---|---|---|
-| [think](skills/think/SKILL.md) · [prompt](PROMPTS.md#think) | A clearer goal, a way to test a cause or a [recommendation](#think-through-a-decision) | See why a fact supports one decision and what it leaves open |
-| [terminology](skills/terminology/SKILL.md) · [prompt](PROMPTS.md#terminology) | Your original request, a [clearer version](#find-the-right-term) and the terms that matter | Tell similar ideas apart by asking what each would change |
-| [task-writer](skills/task-writer/SKILL.md) · [prompt](PROMPTS.md#task-writer) | A [task brief](#agree-on-a-task) with acceptance criteria someone else can check | Spot a result that could pass the checks and still fail the user |
-| [teach-me](skills/teach-me/SKILL.md) · [prompt](PROMPTS.md#teach-me) | Help finding where you're stuck, a [walkthrough or a chance to try first](#learn-a-method) | Recognize which clues change the decision and test your reasoning on unfamiliar work |
-| [express](skills/express/SKILL.md) · [prompt](PROMPTS.md#express) | [Edited text](#edit-for-the-reader), a translation or feedback on writing or speech | See how an edit changes what a reader understands and when to use it again |
-| [wrap-up](skills/wrap-up/SKILL.md) · [prompt](PROMPTS.md#wrap-up) | A read-only [handover](#hand-over-a-project) covering acceptance, current status and where to resume | Spot when the evidence supports only part of a completion claim |
-| [capture](skills/capture/SKILL.md) · [prompt](PROMPTS.md#capture) | A [reusable lesson](#learn-from-a-decision) from a success, mistake or correction | Spot the condition that changes a decision and check whether reuse helped |
+Open a question for an example. Copy the prompt into any chat. In Codex, you can start with the skill name, such as `$think`, if you installed it.
+
+- **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [`$think`](skills/think/SKILL.md)
+- **[How do I ask for what I mean?](#find-the-right-term)** Compare your original request with a clearer version. See which terms change the work. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
+- **[What would count as done?](#agree-on-a-task)** Draft a task someone else can verify. Spot a shortcut that would pass the checks but fail the user. [Prompt](PROMPTS.md#task-writer) · [`$task-writer`](skills/task-writer/SKILL.md)
+- **[How can I do this myself next time?](#learn-a-method)** Find where you're stuck. Get a walkthrough or try first. Practice spotting the decisive clue in an unfamiliar case. [Prompt](PROMPTS.md#teach-me) · [`$teach-me`](skills/teach-me/SKILL.md)
+- **[How will the reader take this?](#edit-for-the-reader)** Get an edit, translation or feedback on writing or speech. Learn how one choice changes the meaning. [Prompt](PROMPTS.md#express) · [`$express`](skills/express/SKILL.md)
+- **[What can we rely on?](#hand-over-a-project)** Get a read-only handover. Check what was accepted, what works and where to resume. [Prompt](PROMPTS.md#wrap-up) · [`$wrap-up`](skills/wrap-up/SKILL.md)
+- **[What should I remember from this?](#learn-from-a-decision)** Turn a success, mistake or correction into a lesson with limits. Check whether reuse helped. [Prompt](PROMPTS.md#capture) · [`$capture`](skills/capture/SKILL.md)
 
 All eleven [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
 
