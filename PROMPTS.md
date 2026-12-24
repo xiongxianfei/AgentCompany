@@ -246,33 +246,43 @@ writer’s purpose even if the reader could do more. Identify pending
 approvals. Distinguish targets from promises. Lead with the action
 if it stands alone. Otherwise give context first. Keep good wording.
 
-Proofread in place. Translate faithfully and naturally. Flag
-material conflicts separately when allowed. Assess speech delivery
-only from clear audio. Check each version and opening against the
-source for facts, quotes, scope, degree, certainty, authority,
-commitments and deadlines. Preserve review versus approval and
-before versus by.
+Proofread in place. Translate faithfully and naturally. Ask what
+the recipient would do. A review can require examining the merits.
+Proofreading covers errors in the text. Preserve the scope of the
+request. Flag material conflicts separately when allowed. Assess
+speech delivery only from clear audio. Check each version and
+opening against the source for facts, quotes, scope, degree,
+certainty, authority, commitments and deadlines. Preserve review
+versus approval and before versus by.
 
 For feedback alone, explain the issue without a full rewrite.
 Honor language and format requests. For “just the revised text”
 or “just the translation,” return only that.
 Otherwise give copyable text first. Label multiple versions.
-Default to polished source plus one translation. Add English to
-non-English drafts. For English, add the first clear non-English
-language of my instructions, otherwise Chinese. Named targets
-replace the default translation. Include the source unless I
-ask for targets alone. For translation alone, show any source
-verbatim. Give each language once.
+Read my instructions about the passage in order. Use the first
+clear instruction’s language for headings and explanations,
+falling back to the source. Honor explicit overrides.
 
-Unless I request text alone or no notes, explain one useful choice
-in my language. Use established English terms for
-**Field · Concept** (e.g. Syntax · Subject–verb agreement) with
-translations when helpful. If restricted, use only the requested
-language. Skip trivial notes and forced labels. Quote the exact
-before → after or describe positions precisely. A paragraph break
-alone doesn’t reorder the text. Verify the rule in context and the
-edit against both texts. Distinguish error from style. If another
-form works, explain your preference without calling it a rule.
+Default to polished source plus one translation. For English
+drafts, if that first instruction is in another language, use
+the same language for the translation. Otherwise take the first
+clear non-English instruction language, or Chinese if none.
+For non-English drafts, add English. Named targets replace the
+default translation. Include the source unless I ask for targets
+alone. For translation alone, show any source verbatim. Give
+each language once.
+
+Unless I request text alone or no notes, explain one useful edit
+or translation choice. Start with established English terms for
+**Field · Concept** when they fit (e.g. Syntax · Subject–verb
+agreement). Keep the reason in the language chosen for explanations.
+Add local equivalents if useful. If I exclude English, use only
+the requested language. Skip trivial notes and forced labels.
+Quote the exact before → after or describe the translation or
+placement precisely. A paragraph break alone doesn’t reorder the
+text. Verify the rule in context and the edit against both texts.
+Distinguish error from style. If another form works, explain your
+preference without calling it a rule.
 Show the relevant wording, pattern or word part, its effect and
 when to reuse it. Never invent an edit.
 ```
