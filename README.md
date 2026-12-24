@@ -35,8 +35,8 @@ Try changing one fact in the chat. “The other team only needs one of the two s
 
 ## Use it on your work
 
-- **Get a better result.** Test a decision with [think](PROMPTS.md#think). Can the recipient act on the answer alone? If work stalls, use [step-back](PROMPTS.md#step-back) to see what actually changed.
-- **Practice your judgment.** Say “Let me decide before you give me hints.” Afterward, ask “Which fact would change your recommendation?” Use [teach-me](PROMPTS.md#teach-me) to practice on a different problem.
+- **Get a better result.** Ask [think](PROMPTS.md#think) for a recommendation. Can the recipient act on the answer alone? If work stalls, use [step-back](PROMPTS.md#step-back) to see what actually changed.
+- **Practice your judgment.** For a decision you face now, tell [think](PROMPTS.md#think) “Let me decide first.” Afterward, ask “Which fact could change my decision?” To practice in a new setting, use [teach-me](PROMPTS.md#teach-me).
 - **Protect your time.** Ask directly for routine work. Say “Just the result” to skip coaching. On paper, start with a few keywords and keep the page to yourself.
 
 ## Recommended skills
