@@ -86,16 +86,7 @@ This check adapts [NASA’s verification practice](https://www.nasa.gov/referenc
 
 ## Check a captured lesson
 
-**Check discovery separately from answer quality.** Give fresh sessions
-the same lookup permission, [project instructions](../native/AGENTS.md)
-and fictional notes. Keep expected answers and note IDs out of the
-requests. Use another language and domain. Include a misleading title
-and a term found only in feedback. Look for a relevant check in the
-delivered answer and verify actual file access before crediting retrieval.
-Repeat with the deciding condition reversed, then with a routine rewrite.
-Score missed lookups, wrong transfers and needless reads separately.
-An [index preview](../skills/capture/README.md#preview-a-cue-index) alone
-earns no transfer credit. Compare with a no-lookup control before claiming a gain.
+**Check discovery separately from answer quality.** Give fresh sessions the same lookup permission, [project instructions](../native/AGENTS.md) and fictional notes. Keep expected answers and note IDs out of the requests. Use another language and domain. Include a misleading title and a term found only in feedback. Look for a relevant check in the delivered answer and verify actual file access before crediting retrieval. Repeat with the deciding condition reversed, then with a routine rewrite. Score missed lookups, wrong transfers and needless reads separately. An [index preview](../skills/capture/README.md#preview-a-cue-index) alone earns no transfer credit. Compare with a no-lookup control before claiming a gain.
 
 Save the [fictional reporting example](../skills/capture/README.md#saved-note) in a disposable folder. Check that the ID matches the filename, the observation is distinct from the explanation and the action changes at the stated boundary. Append a fictional reuse entry. A phrase found only in that entry should surface in a review of reuse, never as evidence of the original judgment.
 

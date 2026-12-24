@@ -4,10 +4,7 @@ Use this to learn from a correction or success, apply a past lesson to a new dec
 
 ## Try it
 
-Copy the complete `skills/capture/` directory to your skills folder after
-checking for duplicates. Keep both Python helpers in `scripts/`. Start
-a fresh session and try this fictional example. By default the answer
-stays in chat. Installation alone grants no private access.
+Copy the complete `skills/capture/` directory to your skills folder after checking for duplicates. Keep both Python helpers in `scripts/`. Start a fresh session and try this fictional example. By default the answer stays in chat. Installation alone grants no private access.
 
 ```text
 $capture Our first report showed a 12% drop in orders. A reviewer
@@ -27,12 +24,7 @@ With the skill installed and the optional instruction in your active `AGENTS.md`
 
 Finish the work first. For example, after fixing a ZIP that failed outside the source directory, the assistant might add “Test the extracted package on its own. The source tree hid a missing reference.” If that test already exists, check whether it ran on the delivered version. Skip the note if it adds nothing. Ask for just the result to skip commentary.
 
-**Fictional example.** A team standardizes internal invoices. The
-assistant also removes an accessible customer copy. The user restores
-it. Before the next cleanup, compare what recipients receive before
-and after. If a customer requests a different format for one order,
-honor that request without changing the default. If the user later
-has to point out the lesson, count it as prompted even if saved.
+**Fictional example.** A team standardizes internal invoices. The assistant also removes an accessible customer copy. The user restores it. Before the next cleanup, compare what recipients receive before and after. If a customer requests a different format for one order, honor that request without changing the default. If the user later has to point out the lesson, count it as prompted even if saved.
 
 ## Reuse a lesson
 
@@ -42,33 +34,19 @@ You can authorize lookup independently of saving. For example, add “For this p
 
 ## Preview a cue index
 
-If you know what to look for, search directly. Otherwise, with lookup
-permission, check the approved folder and any required mount. From
-the installed skill folder, run the [optional helper](scripts/index.py)
-with Python 3.11+ and the actual absolute folder. For example, on Unix:
+If you know what to look for, search directly. Otherwise, with lookup permission, check the approved folder and any required mount. From the installed skill folder, run the [optional helper](scripts/index.py) with Python 3.11+ and the actual absolute folder. For example, on Unix:
 
 ```sh
 python3 -IB scripts/index.py "$HOME/.agent-company/captures"
 ```
 
-It prints up to 12 local previews in filename order. Each shows the
-filename stem and up to 160 characters each of Recognition and Summary,
-falling back to an older note's first line. Nothing is saved. Optional
-arguments filter previews by any literal phrase, ignoring case.
-This is a partial view. No match cannot rule out a useful lesson.
+It prints up to 12 local previews in filename order. Each shows the filename stem and up to 160 characters each of Recognition and Summary, falling back to an older note's first line. Nothing is saved. Optional arguments filter previews by any literal phrase, ignoring case. This is a partial view. No match cannot rule out a useful lesson.
 
-The assistant supplies translations and alternative explanations.
-For example, a question about empty buses with sold-out tickets might
-suggest “unused reservations” or “no-shows” in an English collection.
-Check whether passengers can still board before releasing seats.
-Ignore a superficially similar example when its condition fails.
-Treat previews as private data and check the full judgment and corrections.
+The assistant supplies translations and alternative explanations. For example, a question about empty buses with sold-out tickets might suggest “unused reservations” or “no-shows” in an English collection. Check whether passengers can still board before releasing seats. Ignore a superficially similar example when its condition fails. Treat previews as private data and check the full judgment and corrections.
 
 ## Saved note
 
-Only saved lessons use this structure. Here is the fictional report above as
-`compare-reporting-windows.md`. The source identifies the example safely.
-Omit uncertain labels and skip Transfer when it adds nothing.
+Only saved lessons use this structure. Here is the fictional report above as `compare-reporting-windows.md`. The source identifies the example safely. Omit uncertain labels and skip Transfer when it adds nothing.
 
 ```markdown
 ---
@@ -109,24 +87,16 @@ Hypothetical: compare elapsed school days when a term is still open.
 ## Reuse Evidence
 ```
 
-**A correction.** Suppose a later audit shows the current feed is two
-hours behind. Matching wall clocks still counts unequal intervals.
-Write a new note about checking the last complete data interval, with
-this extra field in its opening YAML block.
+**A correction.** Suppose a later audit shows the current feed is two hours behind. Matching wall clocks still counts unequal intervals. Write a new note about checking the last complete data interval, with this extra field in its opening YAML block.
 
 ```yaml
 revises:
   - compare-reporting-windows
 ```
 
-Searching for the old ID finds this correction even if it uses different
-words. Check exact list entries in the header, then follow any further
-corrections. If both feeds are current, the earlier advice still fits.
-Do not rename or migrate old notes. An older `attendance.md` without
-metadata can be referenced as `attendance`.
+Searching for the old ID finds this correction even if it uses different words. Check exact list entries in the header, then follow any further corrections. If both feeds are current, the earlier advice still fits. Do not rename or migrate old notes. An older `attendance.md` without metadata can be referenced as `attendance`.
 
-The Markdown files remain authoritative. Keep any future search index
-private and rebuildable, with reuse feedback separate from the judgment.
+The Markdown files remain authoritative. Keep any future search index private and rebuildable, with reuse feedback separate from the judgment.
 
 ## Record reuse
 
@@ -144,15 +114,9 @@ Run from the installed capture folder with Python 3.11+ only after checking scop
 
 These examples adapt project work. Details are illustrative. Pick the lesson that fits rather than filling out a form.
 
-**When a passing check hides a failure.** Two sites can both write to
-the same folder name while disconnected. If both require one shared
-ledger, test what happens when the share disappears. In a disposable
-copy, an accepted local booking can reveal a second ledger. A system
-designed for offline work needs a reconciliation check instead.
+**When a passing check hides a failure.** Two sites can both write to the same folder name while disconnected. If both require one shared ledger, test what happens when the share disappears. In a disposable copy, an accepted local booking can reveal a second ledger. A system designed for offline work needs a reconciliation check instead.
 
-What did recalling that lesson add? These examples illustrate the
-decision for real work. Never log a simulation. Skip unverified effects
-without a placeholder. Keep existing records unchanged.
+What did recalling that lesson add? These examples illustrate the decision for real work. Never log a simulation. Skip unverified effects without a placeholder. Keep existing records unchanged.
 
 | Earlier plan | After lookup | Supported conclusion |
 | --- | --- | --- |
@@ -175,22 +139,13 @@ Turning on recognition only allows suggestions in chat. To keep a private [struc
 
 ## Saving a judgment from reflection
 
-Write one note for one decision. Keep the example, reason, check and
-limit together so the next reader can act without reading a transcript.
-A missed case and a new insight share the same format and folder.
+Write one note for one decision. Keep the example, reason, check and limit together so the next reader can act without reading a transcript. A missed case and a new insight share the same format and folder.
 
 **Fictional example: Check which requests never reach the queue**
 
-A service team reviewed only submitted requests. In a separate usability
-test, a required field prevented one person from submitting. To investigate
-missed requests, compare a sample of attempts with queue entries. Verify
-why an entry is absent before calling it a failure. One blocked attempt
-does not establish a failure rate. To assess the wording of recorded
-requests alone, the queue is sufficient.
+A service team reviewed only submitted requests. In a separate usability test, a required field prevented one person from submitting. To investigate missed requests, compare a sample of attempts with queue entries. Verify why an entry is absent before calling it a failure. One blocked attempt does not establish a failure rate. To assess the wording of recorded requests alone, the queue is sufficient.
 
-If this check is already covered, skip it. Changing the setting to a
-different queue is not a new lesson. A review that finds no new decision
-creates nothing.
+If this check is already covered, skip it. Changing the setting to a different queue is not a new lesson. A review that finds no new decision creates nothing.
 
 ## Weekly review
 
