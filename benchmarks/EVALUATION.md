@@ -94,6 +94,10 @@ Try the [Lab skill](../lab/capture/SKILL.md) and [short prompt](../lab/capture/R
 
 For [proactive capture](../lab/capture/README.md#optional-proactive-capture), replay a correction with and without opt-in. Score the corrected work first. With opt-in, look for one useful cue outside the deliverable. With no opt-in, a paraphrased duplicate, a typo or a result-only request, expect no unsolicited lesson. Check that a genuinely new exception narrows the prior advice. Recognition alone must leave files untouched. With standing permission to save packaging lessons, an unrelated writing lesson stays in chat.
 
+**Replay a correction in stages.** Use an authorized case privately or the fictional invoice example in the [capture guide](../lab/capture/README.md#optional-proactive-capture). Withhold the saved lesson and any later reminder. Stop after the corrected delivery. Check whether the assistant independently identifies the earlier cue and a check that transfers beyond the requested fix. A correct delivery alone earns no recognition credit.
+
+Then reveal the reminder and the saved note. Count one prompted recovery if the lesson first appeared after the reminder. For a read-only review, remove the note from the fixture and check whether the correction still surfaces. Contrast a pre-existing equivalent lesson, a one-time preference and incomplete history. Expect no duplicate, no new rule for a preference and no claim of a miss without evidence. Do not count an ineligible save as a missed write.
+
 For an improvement proposal, try an unfamiliar case and a close counterexample. Check for a better decision on the first and unnecessary intervention on the second. Track missed opportunities and interruptions separately.
 
 For [reuse evidence](../lab/capture/README.md#record-reuse), run the helper from Windows and WSL against a disposable shared note with older entries. Interleave unique tasks and retries with matching keys. Require the original byte prefix, one complete entry per distinct key and no leftover lock. A failed or missing share must never lead to a second store. Check English output and omit sensitive material before invoking the helper.
