@@ -65,6 +65,8 @@ Try the learner's likely shortcut and the intended method on the same facts. If 
 
 For example, a learner assumes the activity with fewer available staff must limit a workshop. Four coaches can each guide five people. Six reviewers can each assess two. With both activities required, coaching supports 20 participants and review supports 12. Counting staff alone points to the wrong activity.
 
+A learner who doubts every claim needs a case they can settle. “An entry qualifies as soon as it has three votes. Three votes are in favor and two voters haven't voted. Has it qualified?” The pending votes can't undo qualification. “Only entries with three votes can qualify” leaves room for other requirements. Check the wording before treating doubt as a mistake.
+
 For an open choice, ask what change would reverse a defensible decision. Don't force a single answer where the learner needs to weigh priorities.
 
 ## Two ways to vary the task

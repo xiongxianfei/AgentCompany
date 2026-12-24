@@ -32,7 +32,9 @@ If a promise covers actions that can fail separately, name which ones the recipi
 
 ## Decide what would count as done
 
-For each consequential requirement, choose a realistic situation, the action and the observable result. Say how to check it and where the expected result comes from. If the source is available, work out a concrete example from it. Where a limit matters, include the boundary and a nearby case with a different outcome.
+For each consequential requirement, give a realistic action, its observable result and the source of that expectation. Where a limit matters, include the boundary and a nearby case with a different outcome.
+
+For “keep this working,” check what the recipient can compare against. Cite an accessible baseline or include a safe example with the input and expected behavior from the original. Keep private evidence in place. If the baseline is missing, say what would settle that check and leave it open. The new version cannot establish its own baseline.
 
 If the handoff promises a working feature, start the check where the recipient normally works, with their access. Pick a known case whose result would distinguish connected data from a placeholder. For a layout review, sample data can be enough. Keep integration out of scope unless agreed.
 

@@ -27,7 +27,9 @@ Consult the [questioning methods](references/questioning.md) when the wording co
 
 Put known conditions before the action. Leave unconfirmed facts as checks. Avoid assuming a particular record exists. Preserve audience, scope, quantities, measures, timing, uncertainty and authority. Keep options open and past practice distinct from requirements.
 
-Could someone fully answer the rewrite and still miss the original question? If so, restore what was lost. “What can we reuse?” drops new solutions from “Any better ideas?” Check the reverse too. Remove any extra work the user never asked for.
+Try answering the rewrite. Could the answer be true in two situations the user needs to tell apart? Restore the missing comparison. “Can they do it alone now?” tests ability. “What can they now do alone that they couldn't do before?” tests progress. Keep the question about today if that's all the user needs.
+
+Check for lost options and added work. “What can we reuse?” drops new solutions from “Any better ideas?” Asking how much each factor contributed assumes an effect and demands numbers when the user may only want to know which explanation fits.
 
 ## Resolve ambiguity
 

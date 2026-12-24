@@ -20,6 +20,12 @@ If the team has already chosen the form and wants feedback on its fields, stay w
 
 Check which change the approval covered. If the intended change was approved, it could still have been applied to a different schedule. “Why did approval fail?” assumes an answer.
 
+**Choosing a baseline.** A good result with help leaves open what the person could already do.
+
+> Did they learn or did the assistant do the work? → Compared with before, what can they now do unaided on a similar task?
+
+If the question also concerns the assistant's contribution, keep that comparison too. A gain after help alone cannot establish its cause.
+
 ## The question is about a change that never happened
 
 **Counterfactual reasoning.** Vary the proposed cause while keeping relevant constraints fixed.
