@@ -22,8 +22,9 @@ Ask directly for routine work. For extra help, [choose a prompt by what you want
 | [teach-me](skills/teach-me/SKILL.md) · [prompt](PROMPTS.md#teach-me) | Help finding where you're stuck, a [walkthrough or a chance to try first](#learn-a-method) | Recognize which clues change the decision and test your reasoning on unfamiliar work |
 | [express](skills/express/SKILL.md) · [prompt](PROMPTS.md#express) | [Edited text](#edit-for-the-reader), a translation or feedback on writing or speech | See how an edit changes what a reader understands and when to use it again |
 | [wrap-up](skills/wrap-up/SKILL.md) · [prompt](PROMPTS.md#wrap-up) | A read-only [handover](#hand-over-a-project) covering acceptance, current status and where to resume | Spot when the evidence supports only part of a completion claim |
+| [capture](skills/capture/SKILL.md) · [prompt](PROMPTS.md#capture) | A [reusable lesson](#learn-from-a-decision) from a success, mistake or correction | Spot the condition that changes a decision and check whether reuse helped |
 
-All ten [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
+All eleven [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested.
 
 ## Optional Codex setup
 
@@ -92,15 +93,15 @@ English edits can teach a pattern you can look up. For example, `enjoy to read` 
 
 Try `$wrap-up What can the next shift rely on?` A signed receipt may close a delivery milestone while a playback check still shows missing audio. The next person needs to know which issue to pursue and what evidence would settle it. Use the [handoff prompt](PROMPTS.md#handoff) when you want a starting message for another chat.
 
+### Learn from a decision
+
+Turn a success, mistake or correction into a judgment you can reuse. Try `$capture What could our usual check miss, what should change and how would we know it helped?` To try [proactive capture](skills/capture/README.md#optional-proactive-capture), install the skill, include the optional [project instruction](native/AGENTS.md#optional-proactive-capture) and opt in. Suggestions stay in chat unless you authorize saving [structured Markdown notes](skills/capture/README.md#saved-note). Corrections link to earlier judgments without changing them.
+
+Separately authorize [lookup across fields](skills/capture/README.md#reuse-a-lesson) with an optional [temporary cue index](skills/capture/README.md#preview-a-cue-index) or [append-only reuse evidence](skills/capture/README.md#record-reuse). A [weekly review](skills/capture/README.md#weekly-review) checks for missed lessons and actual effects. It only reports unless you opt into saving one [judgment from reflection](skills/capture/README.md#saving-a-judgment-from-reflection). Study 112 tested an earlier skill. The long-term effect on decisions is still unknown.
+
 ## Experimental Lab
 
 The Lab preserves ideas you can try, the reasoning behind them and what happened when we tested them. Try a prompt directly or install its skill separately. The recommended skills work without the Lab.
-
-**[Capture](lab/capture/README.md)** · [Short prompt](lab/capture/README.md#try-it) · [Installable skill](lab/capture/SKILL.md)
-
-Turn a success, mistake or correction into a judgment you can reuse. Try `$capture What could we have noticed at the time, and when would a different choice make sense?` To try [proactive capture](lab/capture/README.md#optional-proactive-capture), install the skill, include the optional [project instruction](native/AGENTS.md#optional-proactive-capture) and opt in. Suggestions stay in chat unless you authorize saving [structured Markdown notes](lab/capture/README.md#saved-note). Corrections link to earlier judgments without changing them.
-
-Separately authorize [lookup across fields](lab/capture/README.md#reuse-a-lesson) with an optional [temporary cue index](lab/capture/README.md#preview-a-cue-index) or [append-only reuse evidence](lab/capture/README.md#record-reuse). A [weekly review](lab/capture/README.md#weekly-review) checks for missed lessons and actual effects. It only reports unless you opt into saving one [judgment from reflection](lab/capture/README.md#saving-a-judgment-from-reflection). Study 112 tested an earlier skill. The current guidance and its effect on later decisions remain experimental.
 
 **[Expand My Horizons](lab/expand-my-horizons/README.md)** · [Short prompt](lab/expand-my-horizons/README.md#try-it) · [Installable skill](lab/expand-my-horizons/SKILL.md)
 
