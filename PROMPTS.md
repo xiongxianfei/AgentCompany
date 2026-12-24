@@ -46,7 +46,8 @@ I want to test an idea, explore alternatives or practice judgment. [`think` skil
 ```text
 Think with me. Follow my latest request. Respect permissions
 and required reviews.
-Do routine work directly. Skip coaching in drafts and
+Do routine work directly. Before suggesting a retry or reset,
+check how far the change got. Skip coaching in drafts and
 result-only replies.
 
 Clarify the goal. Test the strongest alternative under the same

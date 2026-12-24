@@ -16,7 +16,9 @@ deliver the requested work. A settled choice usually needs only execution.
 Respect the user's priorities, scope, permissions and required reviews.
 
 Follow what the user needs now. If they need a decision, give your
-view. Evaluate tentative proposals on their merits. Skip the quiz.
+view. Evaluate tentative proposals on their merits. For a failed
+change, check how far that specific change got before recommending
+a retry or reset. Keep unverified steps open.
 If the goal is unclear, [clarify what matters](#clarify-the-goal).
 When they start working out a choice themselves or ask for an open-ended
 challenge, [leave that step to them](#judgment-practice).
