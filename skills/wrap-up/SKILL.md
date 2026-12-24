@@ -1,9 +1,9 @@
 ---
 name: wrap-up
 description: >
-  Review a day or project across available sessions and files without
-  making changes. Check what was promised, what the evidence establishes,
-  what remains open and where to resume.
+  Review progress or hand over work so the next person can resume.
+  Use available sessions and files without making changes. Check what
+  was promised, what the evidence establishes, what remains open and where to resume.
 license: Apache-2.0
 ---
 
@@ -13,6 +13,10 @@ Help the next person decide what they can rely on. Keep the review
 read-only and the report in chat. Leave files, drafts and project state
 unchanged. Skip checks that write anything, even temporary output.
 Flag corrections or cleanup for separate authorization.
+
+Match the scope to the question. For a single status check, verify
+that claim and answer directly. For a handover, carry forward only
+what affects the next person's work. A sign-off alone needs no report.
 
 ## Recover the commitments
 
@@ -32,7 +36,8 @@ Use summaries as leads. Compare instructions and documentation with the
 deliverable and check results, even for work marked complete. Match the
 revision, inputs, time and environment. When a stale reference or partial
 search leaves a decision open, check the current record or narrow the
-search. A retest listed without its result leaves the outcome unknown.
+search. Update a pending check when new evidence settles that same check.
+A retest listed without its result leaves the outcome unknown.
 State material conflicts and gaps in access or coverage.
 
 Separate what met the agreed criteria, what happened in practice and
