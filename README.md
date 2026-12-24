@@ -93,6 +93,8 @@ English edits can teach a pattern you can look up. For example, `enjoy to read` 
 
 ### Hand over a project
 
+Try `$wrap-up Review my day` for a personal review. When the work reveals a useful judgment, the review explains one clue you can recognize next time. Ask for status only to skip reflection.
+
 Try `$wrap-up What can the next shift rely on?` A signed receipt may close a delivery milestone while a playback check still shows missing audio. The next person needs to know which issue to pursue and what evidence would settle it. If a risk matters only on the next shift, check whether the usual instructions would catch it in time. Use the [handoff prompt](PROMPTS.md#handoff) when you want a starting message for another chat.
 
 ### Learn from a decision
