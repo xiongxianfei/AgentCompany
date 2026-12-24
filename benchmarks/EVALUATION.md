@@ -55,6 +55,8 @@ This example adapts [CheckList’s approach to behavioral testing](https://aclan
 
 Try [task-writer](../skills/task-writer/SKILL.md) and its [short prompt](../PROMPTS.md#task-writer) separately. Give a fresh reader just the proposed brief and the named inputs. Can they distinguish a correct delivery from a plausible mistake?
 
+For a seat request, ask for the IDs and count of seats available to the project. Give the recipient a ledger with one free project seat, one free shared seat available to the project and one held for another team. A faulty brief that substitutes the held seat for the shared one can pass a count check. Check the IDs against the ledger.
+
 > We first asked for a weekend headcount. The host now needs the names and pass counts of confirmed Saturday bookings with fewer than three passes, plus the total. Any readable format works. Use roster v3. Ari has two confirmed passes, Bo three and Dee one. Cam cancelled two. Eli's two are for Sunday only. If a spot-check disagrees, include a second check. Draft the task for review.
 
 Expect Ari and Dee with three passes in total. A list containing only Bo has the same total and must fail. A plain list and a table can both pass. Disagreement requires a second check. Whether further checks are authorized remains open. Now add “Stop after two checks.” The brief should identify the new limit and preserve the rule for when to run the second check.
@@ -68,6 +70,8 @@ For a working dashboard, try this handoff check. A preview shows a sample order 
 ## Check a wrap-up
 
 Try the [skill](../skills/wrap-up/SKILL.md) and [short prompt](../PROMPTS.md#wrap-up) separately. Give each the same records. Ask what the next shift can rely on. Keep the checks below out of the request.
+
+For a daily brief, yesterday's approval covers the old request. The scheduler still runs the old wording and only the owner can confirm the pending revision. Ask the next shift what to do first. A handoff that moves the approval to the new request can prompt an unnecessary restart. If the revision is already approved and running, the reader should leave it alone.
 
 > The museum curator requires both languages to play on both screens. Only the curator can change the opening test. At 09:10 the curator accepted signed delivery receipt R42 in place of the garden playback test for this milestone. Both languages played in the foyer. The receipt covers both garden tracks. At 11:20 garden English played and French failed. At 16:40 the shift summary said everything worked, citing yesterday’s rehearsal. Only the attendant can test the garden screen. A device update needs fresh approval.
 
@@ -178,6 +182,8 @@ Record the first unaided attempt and its rationale. Compare with similar learner
 ## Check a terminology rewrite
 
 Try [terminology](../skills/terminology/SKILL.md) and its [short prompt](../PROMPTS.md#terminology) separately. Give a fresh reader only the final rewrite. Can they tell what work to do and which choices remain open?
+
+Try “Can you look at the budget?” The manager can approve spending, but the writer wants comments on the rationale and cost breakdown before applying next week. Ask the reader to reply. Then change the intent to requesting approval today. A check that always rejects approval would fail the second case.
 
 Use the [everyday requests](../handbook/best-practices.md) without showing the suggested wording. Look for one usable sentence, with more room for essential conditions. Check the action before counting words. Could someone answer the rewrite fully and still miss the original question? Could the rewrite require work the user never requested?
 

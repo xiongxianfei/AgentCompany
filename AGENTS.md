@@ -8,4 +8,4 @@ For routine fixes, make the change and check it directly. For a decision, read t
 - **How should it work?** Use the [design principles](docs/DESIGN.md) when revising a skill, prompt or example. Check what the current version does well before replacing it.
 - **What needs permission?** Check [security boundaries](SECURITY.md) before changing how private data, tools or external actions are handled.
 
-Follow the [contribution guide](CONTRIBUTING.md) for checks and reporting. State what you verified and what remains uncertain.
+For behavior changes to terminology, task-writer or wrap-up, use the [project verification skill](.agents/skills/verify/SKILL.md) to test the handoff. Follow the [contribution guide](CONTRIBUTING.md) for checks and reporting. State what you verified and what remains uncertain.

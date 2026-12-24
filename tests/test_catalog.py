@@ -10,6 +10,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
+VERIFY = ROOT / ".agents/skills/verify/SKILL.md"
 NAMES = {"capture", "terminology", "think", "task-writer", "teach-me", "wrap-up", "express"}
 LAB = {"expand-my-horizons"}
 PROMPT_ONLY = {"clarify", "step-back", "handoff", "unslop"}
@@ -97,7 +98,7 @@ class Catalog(unittest.TestCase):
 
     def test_skills(self):
         self.assertIn("Apache License", (ROOT / "LICENSE").read_text(encoding="utf8"))
-        for path in [*SKILLS.glob("*/SKILL.md"), *(ROOT / "lab").glob("*/SKILL.md")]:
+        for path in [VERIFY, *SKILLS.glob("*/SKILL.md"), *(ROOT / "lab").glob("*/SKILL.md")]:
             with self.subTest(skill=path.parent.name):
                 body = path.read_text(encoding="utf8")
                 self.assertTrue(body.startswith("---\n"))
@@ -116,7 +117,7 @@ class Catalog(unittest.TestCase):
 
         guides = [ROOT / name for name in (
             "AGENTS.md", "README.md", "CONTRIBUTING.md", "benchmarks/EVALUATION.md")]
-        for path in [*guides, ROOT / "SECURITY.md", ROOT / "docs/PRODUCT.md", ROOT / "docs/DESIGN.md",
+        for path in [VERIFY, *guides, ROOT / "SECURITY.md", ROOT / "docs/PRODUCT.md", ROOT / "docs/DESIGN.md",
                      ROOT / "PROMPTS.md", *(ROOT / "handbook").rglob("*.md"),
                      *SKILLS.rglob("*.md"), *(ROOT / "lab").rglob("*.md")]:
             text = path.read_text(encoding="utf8")
