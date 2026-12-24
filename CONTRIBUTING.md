@@ -14,6 +14,10 @@ Suppose an editor changes “review” to “approve” in a message to a collea
 
 Write repository content and internal records in English. Follow the requested language for user-facing work.
 
+## Handbook
+
+Write for someone working without AI. In [Daily work on one sheet of paper](handbook/daily-work.md), the reader can revise a decision and try a different case with fewer hints. Reconstruct examples without private details, distinguish what happened from what might happen and give readers a way to check their own judgment.
+
 ## Skills and prompts
 
 Improve an existing example, [prompt](PROMPTS.md) or [skill](README.md#recommended-skills) when it covers the need. Give each catalog entry a recognizable situation, a standalone prompt in a `text` code block, an example and an observable check. Keep examples and installation instructions outside the block so the copied text works on its own. Mark prompt-only entries explicitly. Link an optional skill when it adds useful guidance beyond the prompt. Keep both forms consistent about user control, permissions and required reviews.
