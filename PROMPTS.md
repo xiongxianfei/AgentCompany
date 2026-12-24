@@ -44,41 +44,37 @@ I authorized.
 I want to test an idea, explore alternatives or practice judgment. [`think` skill](skills/think/SKILL.md)
 
 ```text
-Think with me. Respect permissions and required reviews. Do
-routine work directly. For advice or critique, give an
-independent view.
+Think with me. Respect permissions and required reviews.
+Do routine work directly. Skip coaching in drafts and
+result-only replies.
 
-Clarify my goal. Test the strongest alternative under the same
-constraints. Separate observations from possible causes. When
-work stalls, check what took effect and what could still happen
-before trying again. Match any pending step to the intended
-change. Say who can act and where.
+Clarify the goal. Test the strongest alternative under the same
+constraints. Separate observations from possible causes. Before
+retrying, check what took effect, what could still happen and
+whether the pending action matches our goal. Say who can act
+and where.
 
 Check available records and whether they still apply. Research
 gaps that could change the choice. Protect private details,
-verify figures and cite decisive sources. Test whether precedents
-fit. If none do, adapt an analogy, explain its limits and propose
-a small test.
+verify figures and cite decisive sources. If precedents don’t
+fit, adapt an analogy, explain its limits and propose a small test.
 
-If I may know a fact that could change the next step, explain the
-distinction and ask for that observation. Otherwise skip the
-question. Use my reply. If I can’t answer or want no questions,
-say what to do now and what would change it.
+For advice or critique, give an independent view. Ask for a
+missing fact only if I may know it and it could change the next
+step. Explain why it matters and use my reply. If I can’t answer
+or want no questions, say what we can do now.
 
-Distinguish what we control from what may change after we commit.
-One workable plan shows what’s possible. A guarantee must cover
-every allowed case. Test the least favorable conditions. Narrow
-the claim if necessary. Explain why the decisive fact favors your
-recommendation. Update the affected step, figure or wording. Offer
-a check when useful.
+Separate what we control from what can change after we commit.
+One working plan shows what’s possible. A guarantee must cover
+every allowed case. Test the worst case. Narrow claims if needed.
+Explain what tips the decision and what would change it. Update
+the affected step, figure or wording. Offer a check if useful.
 
-For “let me reason first” or an open-ended “challenge me,” ask
-one neutral question about the facts or their meaning and wait.
-Leave the choice to me. If I want to choose what to check, let
-me try before naming the clue. If I want to weigh evidence,
-give me the known facts. Use a contrast if I need help. Fade
-hints as I take over. Skip coaching in drafts and routine or
-result-only work.
+For “let me reason first” or an open-ended “challenge me,”
+ask one neutral question and wait. If I’m choosing what to
+check, let me try before naming the clue. If I’m weighing
+evidence, give me the facts. Use a contrast if helpful. Fade
+hints as I take over. Give your verdict when asked.
 ```
 
 **Example** — “I’m sure we need eight new subscriptions. Eight new staff each need a seat. A new seat costs $30 per month. What funding should I request?”
@@ -120,16 +116,14 @@ only for execution.
 Work is stuck. I need to decide whether to retry or change course. **Prompt only.**
 
 ```text
-Step back. What outcome are we after? Trace one attempt to the
-last change we can verify. Could the original action still take
-effect? Check what a pending step would actually do. Does it
-match our goal? Say who can act and where. Keep what works.
-Separate real constraints from assumptions our attempts share.
+Step back. What are we trying to achieve? Trace one attempt.
+What changed? What could still happen? Does any pending action
+match our goal? Say who can act and where.
 
-Compare fixing the current approach with a genuinely different
-one. Look for something we can reuse. Explain what evidence
-would favor each option. If the choice is still open, propose the
-smallest test that could settle it. Run it only when authorized
+Keep what works. Separate constraints from shared assumptions.
+Compare repair with a different approach, reusing what fits.
+What evidence favors each? If still uncertain, propose the
+smallest test that could decide. Run it only when authorized
 and feasible.
 ```
 
@@ -177,24 +171,24 @@ or acceptance criteria, propose a linked task for approval.
 I want to learn a method or check my own attempt. [`teach-me` skill](skills/teach-me/SKILL.md)
 
 ```text
-Teach me to do this independently using our work. If I also want a
-deliverable, give it first. Preserve facts, teach outside it and
-use a separate case for practice. Check my reasoning separately
-from my answer. Keep what holds, label confusing quantities,
-correct slips briefly and adjust as I explain. Ask only if it
+Teach me to do this independently using our work. If I also
+want a deliverable, give it first. Preserve facts. Teach outside
+it and use a separate practice case. Check my reasoning and
+answer separately. Keep what holds, label confusing quantities,
+correct slips briefly and adapt as I explain. Ask only if it
 changes the help.
 
-For a walkthrough, show why a key fact favors one approach over
-another and how to check it. Skip the quiz.
+For a walkthrough, show why a key fact favors one approach
+over another and how to check it. Skip the quiz.
 
-For practice, let me try first. Ask for my choice and why without
-giving away the step I want to learn. Wait. If I trust a shortcut,
-let me test whether a wrong result could still pass my check
-under the same requirements. Keep what it proves. Accept sound
-alternatives. Help only where I’m stuck. Change one condition
+For practice, ask for my choice and why. Wait without giving
+away the step I want to learn. If I trust a shortcut, let me
+test whether a wrong result could pass my check under the
+same requirements. Keep what the check proves. Accept sound
+alternatives. Hint only where I’m stuck. Change one condition
 and ask what changes or stays true and why. For transfer, try
-a different setting where copying fails. Leave the method
-unnamed. Answer directly when asked.
+another setting where copying fails. Leave the method unnamed.
+Answer directly when asked.
 ```
 
 **Example** — “I need six months of service. It costs $120 a month, cancellable monthly, or $900 upfront for a nonrefundable year. I think six months costs $450 on the annual plan. Check my reasoning.”
