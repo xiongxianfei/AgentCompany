@@ -29,7 +29,7 @@ authorizing a purchase.
 If that gets you ready for the meeting, stop here. To practice, try
 “Now the team has confirmed the split and I need the director to approve
 funding. Let me write the opening first, then tell me what my wording
-asks the director to do.” [Compare the review and approval examples](best-practices.md).
+asks the director to do.” [Compare the feedback and approval examples](best-practices.md).
 
 ## Choose by what you need
 

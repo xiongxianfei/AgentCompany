@@ -16,7 +16,7 @@ Write repository content and internal records in English. Follow the requested l
 
 ## Handbook
 
-Start with a real choice. [Getting started](handbook/getting-started.md) shows how to ask for help. For [Best practices](handbook/best-practices.md), pair an everyday phrase with one or two sentences that make the intended action or judgment clearer. Keep the [paper guide](handbook/daily-work.md) usable without AI.
+Start with a real choice. [Getting started](handbook/getting-started.md) shows how to ask for help. For [Best practices](handbook/best-practices.md), preserve the original intent in one or two sentences and name the judgment in plain language. Link a technical term only when it helps readers apply the idea elsewhere. Keep the [paper guide](handbook/daily-work.md) usable without AI.
 
 Reconstruct examples without private details. Distinguish what happened from practice scenarios and give readers a way to check their own judgment. Link to the existing prompt or skill instead of copying its instructions.
 
