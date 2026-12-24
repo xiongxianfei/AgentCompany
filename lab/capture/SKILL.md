@@ -1,14 +1,20 @@
 ---
 name: capture
 description: >
-  Extract reusable judgment from a success, mistake, correction or
-  outside example. Use when asked to capture a lesson, compare attempts
-  for future reuse or propose an AgentCompany improvement.
-  Skip routine edits and status summaries. Experimental.
+  Extract a reusable lesson from a success, mistake, correction or
+  outside example. Use on request or, with proactive capture enabled,
+  when a result changes what to do next time. Experimental.
 license: Apache-2.0
 ---
 
 # Capture a lesson
+
+When the user has opted into proactive capture, finish the requested
+work first. What would you repeat or change next time, and why?
+Share at most one brief lesson outside the deliverable. Skip routine
+edits, status recaps and result-only replies.
+Stay silent for duplicates or weak signals. Don't interrupt to ask
+whether to save. An explicit request for a lesson can still be answered.
 
 Start with the example the user points to or the relevant work in this
 conversation. Ask for the example only if you cannot identify it. Treat
@@ -39,21 +45,30 @@ Describe what to notice next time, what to do and why. Change one
 condition that would make the advice unhelpful or wrong. Label invented
 contrasts as hypothetical. If a tool or reviewer supplied the answer,
 identify the judgment the user can reuse without assuming mastery.
-If nothing useful transfers, say why and stop.
+If nothing transfers, stop. Explain why only when asked.
 
 ## Recommend where it belongs
 
-Check relevant guidance, examples or tests available within scope. For an
-AgentCompany proposal, check the affected skill or prompt if accessible.
+Compare the cue and action, even if the wording differs. Check relevant
+notes, examples or tests already in scope. Avoid broad history searches.
+For an AgentCompany proposal, check the skill or prompt if accessible.
 Name any existing match or contradiction. If you cannot check, leave
-novelty open. For a duplicate, point to the existing lesson and explain
-only what the new example adds. Avoid a second copy.
+novelty open. Skip duplicates. If asked, point to the existing lesson
+and explain only what the new example adds. If new evidence
+changes the boundary, suggest how to narrow the advice.
 
 Keep project facts in project records. Suggest a test for a repeatable
 error, a worked example for a difficult judgment, or a Lab trial for an
 uncertain method. Propose a benchmark when a fresh case could distinguish
-competing approaches. Leave adoption and changes to existing skills for
-separate review.
+competing approaches.
+
+If guidance is missing, name the affected skill or prompt and propose
+the smallest change that would alter the decision. If the rule already
+exists, check whether it was available and used before adding more text.
+Propose a fresh case where it should help and a similar one where
+it should stay out of the way. A single success is a lead. Keep the
+proposal tentative until independently checked.
+Changing a skill takes separate approval.
 
 ## Give the user a short note
 
@@ -62,12 +77,13 @@ source and limit. Use a searchable title for a saved note. Skip the
 analysis steps and any extra sections the user doesn't need.
 
 **Default to chat.** A request to capture something alone authorizes no
-file or memory write. Respect read-only limits. When explicitly asked to
-save locally, use the requested location or a new Markdown note at
+file or memory write. Respect read-only limits. Save only under explicit
+one-time or standing permission covering the material and destination.
+For a local save, use the requested location or a new Markdown note at
 `~/.agent-company/captures/<topic>.md` in the current user's home. Use a
-short, non-sensitive filename. Save only the approved material. If the
-file exists, propose an update or a distinct name. Verify the saved text
-before reporting the path.
+short, non-sensitive filename. Never overwrite an existing note without
+permission. If a matching note exists, propose only the new evidence
+or limit. Verify the saved text before reporting the path.
 
 **When asked to contribute**, preview a GitHub issue for
 `xiongxianfei/AgentCompany` in chat. Give a title, a minimal example,

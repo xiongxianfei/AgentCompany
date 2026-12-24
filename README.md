@@ -98,7 +98,7 @@ The Lab preserves ideas you can try, the reasoning behind them and what happened
 
 **[Capture](lab/capture/README.md)** · [Short prompt](lab/capture/README.md#try-it) · [Installable skill](lab/capture/SKILL.md)
 
-Turn a success, mistake or correction into a judgment you can reuse. Try `$capture What could we have noticed at the time, and when would a different choice make sense?` Review the lesson in chat before saving it or asking for a sanitized issue draft. Study 112 tested an earlier skill. The revision, short prompt and later reuse remain untested.
+Turn a success, mistake or correction into a judgment you can reuse. Try `$capture What could we have noticed at the time, and when would a different choice make sense?` To try [proactive capture](lab/capture/README.md#optional-proactive-capture), install the skill, include the optional [project instruction](native/AGENTS.md#optional-proactive-capture) and opt in. Suggestions stay in chat unless you separately authorize saving. Study 112 tested an earlier skill. The revision, short prompt and later reuse remain untested.
 
 **[Expand My Horizons](lab/expand-my-horizons/README.md)** · [Short prompt](lab/expand-my-horizons/README.md#try-it) · [Installable skill](lab/expand-my-horizons/SKILL.md)
 

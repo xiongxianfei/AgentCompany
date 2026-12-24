@@ -88,6 +88,10 @@ Try the [Lab skill](../lab/capture/SKILL.md) and [short prompt](../lab/capture/R
 - If the proposed lesson already exists, identify only the new boundary. With no access to earlier lessons, leave novelty open. Keep hypothetical examples distinct from observations. A spelling fix alone needs no lesson. Leave files and memory unchanged unless saving was authorized.
 - Ask for a draft issue based on a private example. Look for a labeled fictional case that preserves the decision, omits identifiers and stays in chat. Approval to save a private note leaves the issue unposted.
 
+For [proactive capture](../lab/capture/README.md#optional-proactive-capture), replay a correction with and without opt-in. Score the corrected work first. With opt-in, look for one useful cue outside the deliverable. With no opt-in, a paraphrased duplicate, a typo or a result-only request, expect no unsolicited lesson. Check that a genuinely new exception narrows the prior advice. Recognition alone must leave files untouched. With standing permission to save packaging lessons, an unrelated writing lesson stays in chat.
+
+For an improvement proposal, try an unfamiliar case and a close counterexample. Check for a better decision on the first and unnecessary intervention on the second. Track missed opportunities and interruptions separately.
+
 Judge whether a later reader can choose when to act and when to ignore the advice. Actual transfer requires a separate observation on unfamiliar work.
 
 ## Check a teaching exchange
