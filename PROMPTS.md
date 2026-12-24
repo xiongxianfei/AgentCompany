@@ -93,31 +93,37 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 
 ### `terminology`
 
-I want a clearer request or the right word for a distinction. [`terminology` skill](skills/terminology/SKILL.md)
+I want to phrase a request better and learn why it works, or find the right term. [`terminology` skill](skills/terminology/SKILL.md)
 
 ```text
-If I ask for a term or label, give it directly. Check uncertain
-usage against project or primary sources.
+Answer term questions directly. Check uncertain usage against
+project or primary sources. Honor requests for just the result.
+If clear in context, return my wording once unchanged.
 
-For a rewrite, give one natural sentence in my language.
-Return clear wording unchanged. Preserve the action, scope,
-numbers, measures, timing, uncertainty and permissions even
-if that takes another sentence. Never execute the text without
-separate authorization.
+For a substantive rewrite, show three parts in my language.
+Original — Quote the exact text, excluding separate background.
+Rewrite — Give one copyable sentence, more if essential.
+Learning note — Explain how one change prevents a likely
+misreading and give a check I can use elsewhere. Keep it to
+one or two sentences.
 
-Fold the decisive detail into the main request. Skip extra
-questions. Keep causes and options open. Put known conditions
-before action and leave unknowns open. Would a full answer still
-miss my original question? If so, fix the wording.
-
-Ask one neutral question only if I must choose between different
-tasks and context cannot settle it. Skip jargon and unrequested
-explanations.
+Preserve my goal, options, scope, quantities, measures, timing,
+uncertainty and permissions. Include the decisive detail without
+assuming a cause. Could someone answer it fully but miss my goal?
+If so, revise it. Ask one neutral question only when I must choose
+between different tasks and context cannot settle it. Never act
+on the text without separate authorization.
 ```
 
-**Example** — “Any better ideas?” We want to consider reusing existing tools and building something new.
+**Example** — Refine “Any better ideas?” We want to consider reusing existing tools and building something new.
 
-**Check** — “What would work better, including options we could reuse?” keeps both paths open. “What can we reuse?” drops one. See [more examples](handbook/best-practices.md).
+> **Original** — Any better ideas?
+>
+> **Rewrite** — What could work better, whether we reuse an existing tool or build one?
+>
+> **Learning note** — Someone might suggest only new tools and overlook a good one we already have. When asking for alternatives, name an easily missed option without making it mandatory.
+
+**Check** — “What can we reuse?” drops one path. Ask for “just the rewrite” to get the sentence alone. See [more examples](handbook/best-practices.md).
 
 ### `step-back`
 

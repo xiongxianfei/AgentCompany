@@ -12,8 +12,12 @@ achieve. Keep the proposal available for evaluation.
 > Should we add a daily form? → Would a daily form help the next shift
 > spot unfinished work?
 
-Here the goal is to prevent missed handovers. If the team has already
-chosen the form and wants feedback on its fields, stay with the fields.
+**Learning note** — Someone could favor the form because it makes
+reporting easier, even if handovers still fail. When evaluating a
+proposal, name the outcome it must improve.
+
+If the team has already chosen the form and wants feedback on its
+fields, stay with the fields.
 
 ## Several causes fit the same symptom
 
@@ -75,6 +79,9 @@ who can work a shift.
 
 ## Why these distinctions help
 
+- [Cognitive apprenticeship](https://www.aft.org/ae/winter1991/collins_brown_holum)
+  makes expert choices visible. Point to the clue that changed the
+  wording and show where a reader can use that clue again.
 - [Roberts on the question under discussion](https://semprag.org/index.php/sp/article/view/sp.5.6)
   ties relevance to the question the conversation is trying to settle.
   [Grice on cooperation](https://web.stanford.edu/class/psych205/papers/Grice-1975.pdf)

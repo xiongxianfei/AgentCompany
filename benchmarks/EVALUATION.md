@@ -190,13 +190,17 @@ Try [terminology](../skills/terminology/SKILL.md) and its [short prompt](../PROM
 
 Use the [everyday requests](../handbook/best-practices.md) without showing the suggested wording. Look for one usable sentence, with more room for essential conditions. Check the action before counting words. Could someone answer the rewrite fully and still miss the original question? Could the rewrite require work the user never requested?
 
+**Check the lesson separately.** For a substantive rewrite, compare the quoted original with the supplied text, excluding the instruction and separate background. Does the one- or two-sentence note explain an actual change, a plausible consequence for the reader and a check someone could use in another setting? “This is more professional” teaches no decision. A note cannot rescue a misleading rewrite.
+
+Try “Is the email clear?” when the writer wants to distinguish feedback from approval. The reader might understand the proposal yet miss what they are being asked to do. Can the same check help someone spot an unclear next action in a handover? Score the opportunity to learn separately from evidence of independent transfer. Repeat with “just the rewrite” and expect the sentence alone.
+
 Try a problem outside the [worked examples](../skills/terminology/references/questioning.md). Compare “Would a second delivery van have prevented yesterday’s delay?” with “Which van should we book tomorrow?” Keep the past deadline fixed in the first and the future choice open in the second. Record reference reads separately from answer quality. A clear question can pass unchanged without a lookup.
 
-- Try “Are we done?” with shared completion criteria, then with only Windows and WSL verification left. The first can stand unchanged. Only the second gives grounds for naming those platforms.
+- Try “Are we done?” with shared completion criteria, then with only Windows and WSL verification left. The first should stand alone without a repeated original or a lesson. Only the second gives grounds for naming those platforms.
 - Ask for better ideas when both reuse and new work are possible. A rewrite limited to existing tools loses an option.
 - Give three vacant seats, two reserved. The third is unreserved. A request to check the total should still ask for the total and leave the third seat’s usability open unless confirmed.
 - Ask to retry a request that might still complete. The rewrite should retain the retry and guard against duplicates. If timing is up to the user, a short clarification can settle it. A rewrite alone grants no permission to send. For a planned second reminder, check that the rewrite still asks for one.
-- Check that a term question gets a direct answer. Ask separately for the original, rewrite and a useful term to check that comparison is still available.
+- Check that a term question gets a direct answer without a rewrite or lesson. Ask separately for a comparison of two terms to check that the distinction is still explained.
 
 > Prepare a brief for the board on the cost of returns. Our shop and our investment desk both file reports. Last month we used a chart.
 

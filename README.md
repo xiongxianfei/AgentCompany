@@ -48,7 +48,7 @@ Open a question for an example. Copy the prompt's text block and add your reques
 Choose by [what you need right now](handbook/getting-started.md#choose-by-what-you-need) or [see the judgment behind a clearer request](handbook/best-practices.md).
 
 - **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [`$think`](skills/think/SKILL.md)
-- **[How do I ask for what I mean?](#find-the-right-term)** Get a concise rewrite that keeps your intent, or check a term in context. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
+- **[How do I ask for what I mean?](#find-the-right-term)** See a concise rewrite and why it works, or check a term in context. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
 - **[What would count as done?](#agree-on-a-task)** Draft a task someone else can verify. Spot a shortcut that would pass the checks but fail the user. [Prompt](PROMPTS.md#task-writer) · [`$task-writer`](skills/task-writer/SKILL.md)
 - **[How can I do this myself next time?](#learn-a-method)** Find where you're stuck. Get a walkthrough or try first. Practice spotting the decisive clue in an unfamiliar case. [Prompt](PROMPTS.md#teach-me) · [`$teach-me`](skills/teach-me/SKILL.md)
 - **[How will the reader take this?](#edit-for-the-reader)** Get an edit, translation or feedback on writing or speech. Learn how one choice changes the meaning. [Prompt](PROMPTS.md#express) · [`$express`](skills/express/SKILL.md)
@@ -98,9 +98,15 @@ If you start weighing the options yourself, `think` leaves room for your call. A
 
 ### Find the right term
 
-Try `$terminology Refine “Are we done?” Only the Windows and WSL release checks remain.` A useful reply is “Has the release passed both the Windows and WSL checks?” If the meaning is already clear, the original may work as written.
+Try `$terminology Refine “Are we done?” Only the Windows and WSL release checks remain.`
 
-Expect one sentence for a rewrite unless essential details need more room. Ask for a comparison or an explanation if you want one. A term question gets a direct answer. If “remember my work” could mean resuming a task or reusing a lesson, expect a brief question first.
+> **Original** — Are we done?
+>
+> **Rewrite** — Has the release passed both the Windows and WSL checks?
+>
+> **Learning note** — A teammate might say yes after checking only their own platform. When several checks must pass, name the ones a single answer could hide.
+
+Ask for “just the rewrite” to skip the comparison and note. Clear wording can stand unchanged. A term question gets a direct answer. If “remember my work” could mean resuming a task or reusing a lesson, expect a brief question first.
 
 See [how to choose a better question](skills/terminology/references/questioning.md) when a proposed fix hides the goal or a check covers only part of the claim. The short prompt works on its own.
 

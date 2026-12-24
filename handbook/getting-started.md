@@ -41,7 +41,7 @@ example `$express`, and say what you want back.
 | When you're stuck | Try saying | Skill |
 | --- | --- | --- |
 | A proposal sounds right too quickly | “Which fact could change your recommendation?” | [think](../PROMPTS.md#think) |
-| A request could be read two ways | “Sharpen ‘Check the budget.’ I need to know whether we have permission to spend.” | [terminology](../PROMPTS.md#terminology) |
+| You want to see how to prevent a misunderstanding | “Sharpen ‘Check the budget.’ I need to know whether we have permission to spend.” | [terminology](../PROMPTS.md#terminology) |
 | You have a draft | “Will this sound like a request for approval? Feedback only.” | [express](../PROMPTS.md#express) |
 | Someone else will do the work | “Turn our decision into a task a colleague can deliver and I can check.” | [task-writer](../PROMPTS.md#task-writer) |
 | Someone else will resume the work | “What has passed, what's still open and where should they start?” | [wrap-up](../PROMPTS.md#wrap-up) |
@@ -54,6 +54,9 @@ offers a short article connected to your interests.
 
 ## Keep control of the work
 
+- **Only need the wording?** `terminology` normally shows what you wrote,
+  a rewrite and a short lesson you can use again. Say “Just the rewrite”
+  to get the sentence alone.
 - **Only need a small fix?** “Just correct the spelling.” A normal
   `express` edit includes a translation. “Just the revised text” keeps
   the answer to one version.
