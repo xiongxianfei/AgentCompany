@@ -1,13 +1,19 @@
 ---
 name: task-writer
 description: >
-  Turn a request or discussion into a task someone else can carry out
-  and review. Define scope, deliverables and acceptance criteria. Use
-  also to save an approved task or append results and evidence.
+  Turn a request or agreement into a task someone can carry out
+  and review when the user wants an actionable brief. Define scope,
+  deliverables and acceptance criteria. Use also to save an approved
+  task or append results and evidence.
 license: Apache-2.0
 ---
 
 # Write a task someone else can finish
+
+Look for a request to define future work and how to check it. Interest
+in an idea alone leaves it open. For advice, give a recommendation.
+When asked only to carry out authorized work, skip the new brief.
+Keep required reviews in place.
 
 Write in the user's language for a person who missed the conversation.
 They should know what to deliver, what they may do and how the recipient

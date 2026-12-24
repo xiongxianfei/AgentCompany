@@ -45,6 +45,8 @@ Write as you normally would. “Should I send it again?” calls for advice. “
 
 Open a question for an example. Copy the prompt's text block and add your request. In Codex, [install the skills](#optional-codex-setup) you use often. The [project instructions](native/AGENTS.md#adapt-to-the-work) help Codex choose how to respond even when you omit the skill name. Automatic selection can miss.
 
+Ask for the outcome you need. “What should I call this column?” can get a term in context. “Will they read this as approval?” calls for feedback on the wording. “What should we do?” invites advice. “Give the team a task they can verify” calls for a brief. “Did it pass?” needs one answer. “Where should the next shift start?” calls for a handover.
+
 - **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [`$think`](skills/think/SKILL.md)
 - **[How do I ask for what I mean?](#find-the-right-term)** Compare your original request with a clearer version. See which terms change the work. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
 - **[What would count as done?](#agree-on-a-task)** Draft a task someone else can verify. Spot a shortcut that would pass the checks but fail the user. [Prompt](PROMPTS.md#task-writer) · [`$task-writer`](skills/task-writer/SKILL.md)

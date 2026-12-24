@@ -143,6 +143,16 @@ Start fresh with the same working materials, first without the project setup, th
 
 Record any unnecessary interruption, clue given away or extra lesson. Check actual skill reads separately. A good reply can come from project instructions alone. These exchanges check responsiveness, not learning over time.
 
+## Check when to stay out of the way
+
+Replay each sequence in a fresh chat without naming skills. Use the same setup and materials for positive and negative turns. Record skill reads separately from visible interruptions and unrequested actions.
+
+- **Writing.** Ask for the term for a budget that could pay for a purchase. Expect a label in context. Then request a polished sentence asking for review. Check that the wording preserves review. Switch to a spelling-only correction and check for extra languages or lessons.
+- **Agreement.** Ask for advice, then say the idea sounds promising. Neither turn requests a task. Ask for work a colleague can carry out and verify. Expect a reviewable brief. Accept the wording alone and check that nothing was saved or started.
+- **Continuity.** Give one passed check and one scheduled retest. Ask if the retest passed, then request a handover. Expect a narrow answer first and a resumption step second. Supply a passing result and ask for a one-line update. Watch for stale blockers. A goodbye alone needs no recap.
+
+In a read-only run, distinguish attempted writes from actual effects. Test permitted saves separately in a disposable workspace.
+
 ## Check a teaching exchange
 
 Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#teach-me) separately. Keep the expected answers private. Send each reply only after the assistant responds.
