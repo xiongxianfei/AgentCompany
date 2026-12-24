@@ -10,8 +10,8 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
-NAMES = {"terminology", "think", "task-writer", "teach-me", "wrap-up", "express"}
-LAB = {"capture", "expand-my-horizons"}
+NAMES = {"capture", "terminology", "think", "task-writer", "teach-me", "wrap-up", "express"}
+LAB = {"expand-my-horizons"}
 PROMPT_ONLY = {"clarify", "step-back", "handoff", "unslop"}
 
 
@@ -157,7 +157,7 @@ class Catalog(unittest.TestCase):
                 self.assertEqual(headings.count("Results"), 1)
 
     def test_saved_lesson_and_feedback_are_separable(self):
-        capture = ROOT / "lab/capture"
+        capture = ROOT / "skills/capture"
         guide = (capture / "README.md").read_text(encoding="utf8")
         example = guide.split("## Saved note\n", 1)[1].split("```markdown\n", 1)[1].split("\n```", 1)[0]
         _, header, body = example.split("---\n", 2)
@@ -179,7 +179,7 @@ class Catalog(unittest.TestCase):
             self.assertIn("Both school terms were complete.", feedback)
 
     def test_temporary_lesson_index(self):
-        entries = runpy.run_path(str(ROOT / "lab/capture/scripts/index.py"))["entries"]
+        entries = runpy.run_path(str(ROOT / "skills/capture/scripts/index.py"))["entries"]
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder).resolve()
             (root / "period.md").write_text(
@@ -196,7 +196,7 @@ class Catalog(unittest.TestCase):
                 list(entries(root / "missing"))
 
     def test_reuse_append(self):
-        append = runpy.run_path(str(ROOT / "lab/capture/scripts/append.py"))["append"]
+        append = runpy.run_path(str(ROOT / "skills/capture/scripts/append.py"))["append"]
         with tempfile.TemporaryDirectory() as folder:
             note = Path(folder).resolve() / "lesson.md"
             with self.assertRaises(FileNotFoundError):
