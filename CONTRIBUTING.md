@@ -18,7 +18,7 @@ Improve an existing example, [prompt](PROMPTS.md) or [skill](README.md#recommend
 
 Before a rewrite, pick an actual result users rely on and identify the judgment that made it work. Check which version they used. Try the same work with the candidate and verify that the judgment survives, even if the steps change. If the old behavior caused the problem, keep that example as a failure to correct.
 
-For a pull request, describe what changed, what you compared and what remains uncertain. Follow the [evaluation guide](benchmarks/EVALUATION.md) for claims about outcomes. With Python 3.11 or later, run `python -B -m unittest discover -s tests -p test_catalog.py` from the repository root. These offline checks cover structure, local links and basic metadata. Match the case of each directory and filename, including on Windows. They do not run a model or measure learning.
+For a pull request, describe what changed, what you compared and what remains uncertain. Follow the [evaluation guide](benchmarks/EVALUATION.md) for claims about outcomes. With Python 3.11 or later, run `python -B -m unittest discover -s tests -p test_catalog.py` from the repository root. These offline checks cover structure, local links, basic metadata and the optional capture helper on disposable notes. Match the case of each directory and filename, including on Windows. They do not run a model or measure learning.
 
 When changing [skill metadata](https://agentskills.io/specification), check the skill in a fresh project too. Verify its name, description and location in Codex. A description can start in any language. An empty or repeated field can prevent loading. The catalog tests check common forms. Use the actual loader to check compatibility.
 

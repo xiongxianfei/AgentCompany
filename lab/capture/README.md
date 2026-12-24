@@ -23,19 +23,24 @@ If unsure, suggest a check. Show when the advice would fail.
 Label hypothetical examples.
 
 Check only permitted notes for the same cue and action. Leave novelty
-open if unsure. In a review, count each event
-once and seek counterexamples. Trace any reuse to a changed action
+open if unsure. In read-only reviews, include new feedback on old
+notes. Count each event once and seek counterexamples. Trace any reuse to a changed action
 and observed result. Flag harm or missing evidence. A match alone
 establishes no benefit. Offer a judgment to practice and,
 only for a gap, one improvement with fresh cases where it should
-and shouldn’t apply. Keep reviews read-only.
+and shouldn't apply.
 
 If asked, explain why nothing transfers. In proactive mode,
 skip weak signals, duplicates, routine work and result-only
 requests silently. Default to chat. Only with permission, create a
-new non-sensitive note in the approved private folder. Never replace
-notes or use a fallback folder. Respect read-only work. Skill edits
-and sharing need separate approval. Fictionalize private examples
+new private, non-sensitive note in English with an English filename.
+With separate append permission and the installed capture helper,
+append one non-sensitive English line to each original lesson
+considered, once per task. Reuse the same task key on retries.
+Include how lookup started, action or rejection, harm, no change
+and unknown outcomes as applicable. Skip mere hits and reviews.
+Never change prior text or use a fallback folder. Respect read-only
+work. Skill edits and sharing need separate approval. Fictionalize private examples
 in public drafts and label them.
 ```
 
@@ -65,6 +70,18 @@ You can authorize lookup independently of saving. For example, add “For this p
 
 **Fictional transfer.** A reporting lesson says to check for incomplete periods. A school reports fewer absences this term. Search for “partial period” or “same cutoff”. If the term is still open, compare equivalent school days and check whether the trend survives. If both terms are complete, keep the full periods. If the request is just to correct spelling, skip the search.
 
+## Record reuse
+
+Lookup and saving a new lesson grant no right to append. To opt in, add “After work, automatically append non-sensitive reuse evidence to the original notes in my authorized lesson folder using the installed capture helper.” Remove that permission to stop. Notes and feedback use English. Discuss them in the user's language.
+
+The optional [Python helper](scripts/append.py) takes the [arguments in the skill](SKILL.md#record-reuse-after-the-work). Example for a fictional note in a test folder:
+
+```sh
+python3 -I -B scripts/append.py "$PWD/attendance.md" a013ec209d47 "No change" "Proactive. Both terms were complete. Kept the full comparison. Outcome unknown."
+```
+
+Run from the installed capture folder with Python 3.11+ only after checking scope and privacy. Without the helper, skip automatic appends. Check the text for English and privacy before passing it in. The helper does not screen the content. A shared directory lock serializes cooperating writers. The helper verifies the original bytes and new entry. It cannot judge sensitivity, guarantee recovery after a crash or protect against other editors. If a lock persists, stop and inspect before any manual recovery.
+
 ## What was worth learning?
 
 These examples adapt project work. Details are illustrative. Pick the lesson that fits rather than filling out a form.
@@ -87,7 +104,7 @@ For Windows and WSL, point both environments at one private folder outside Git. 
 
 To review manually or with a local scheduled task, use this request with your approved folder.
 
-> Review new private lessons since the last successful review, or the past week on the first run. Use any reuse evidence already in scope, including when no new note was saved. What changed in the work, with what result? Check counterexamples and unnecessary work. Leave the benefit open without a fair comparison. Show one decision I can practice and, only if warranted, the smallest skill or test improvement with a positive and negative case. Do not save, edit or publish anything.
+> Review new lessons and dated reuse entries on older notes since the last successful review, or the past week on the first run. Allow a small overlap for clock skew and deduplicate by task key. Separate proactive, requested and in-context use. Missing records leave coverage unknown. Use any reuse evidence already in scope, including when no new note was saved. What changed in the work, with what result? Check counterexamples and unnecessary work. Leave the benefit open without a fair comparison. Show one decision I can practice and, only if warranted, the smallest skill or test improvement with a positive and negative case. Do not save, edit or publish anything.
 
 Schedule once on a machine with access to the folder. Installing the skill alone does not schedule reviews. If the same event appears twice, count it once. A missing folder needs attention. An empty week needs no proposal.
 

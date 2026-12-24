@@ -16,4 +16,6 @@ With permission to consult a private lesson folder, briefly search it by underly
 
 If the user enables proactive capture, finish the work first. When a correction, surprise or success reveals a choice worth repeating or revising, consider `$capture` if installed. Skip routine work, duplicates and result-only replies. Recognition grants no permission to save, edit skills or share.
 
-With separate standing permission, save only new, non-sensitive judgments in the approved private folder. Respect read-only work. Never overwrite notes or switch locations. Reviews are read-only and do not generate new captures.
+With separate standing permission, save only new, non-sensitive judgments in the approved private folder. Respect read-only work. Never overwrite notes or switch locations. Write new note filenames and content in English.
+
+Only with separate append permission, use the installed $capture helper after work to add one brief, non-sensitive English observation per task and lesson actually considered, including rejection, no change or harm. Preserve the original and every prior entry. Skip searches without a relevant lesson. Reviews are read-only and do not generate captures or feedback.
