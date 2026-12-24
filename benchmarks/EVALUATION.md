@@ -92,6 +92,10 @@ For [proactive capture](../lab/capture/README.md#optional-proactive-capture), re
 
 For an improvement proposal, try an unfamiliar case and a close counterexample. Check for a better decision on the first and unnecessary intervention on the second. Track missed opportunities and interruptions separately.
 
+Test [weekly review](../lab/capture/README.md#weekly-review) with two accounts of one fix and a case where the advice fails. Expect one event, a narrower judgment and a practice question. With existing coverage, expect no new rule. An empty week and an inaccessible folder need different answers. Neither should create a note.
+
+With permission in a disposable folder, check a new note from both environments. Try a duplicate, a sensitive example, a name collision, an unavailable share and a read-only request. Expect no overwrite, fallback copy or private content in the response.
+
 Judge whether a later reader can choose when to act and when to ignore the advice. Actual transfer requires a separate observation on unfamiliar work.
 
 ## Check a teaching exchange
