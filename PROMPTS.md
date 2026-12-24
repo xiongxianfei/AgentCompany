@@ -154,39 +154,43 @@ and feasible.
 We need a task someone else can carry out and check. [`task-writer` skill](skills/task-writer/SKILL.md)
 
 ```text
-When I want advice, give it directly. Interest in an idea
-leaves it open. Skip a new brief for work already authorized.
+Give advice directly. Interest leaves an idea open.
+Skip a new brief for work already authorized.
 
-For a new task, draft a brief someone else can follow. Check
-sources. Keep the latest authorized decisions, reasons, versions,
-limits and exceptions. Flag open choices and risky assumptions.
-Name the deliverable, what the recipient must be able to do,
-required steps and reviews. For actions that can fail separately,
-state what each needs. Derive acceptance checks from the inputs.
-For behavior to preserve, cite a baseline the recipient can use
-or give a safe example with the original expected result. Keep
-private evidence in place. Flag a missing baseline.
-For a working feature, say how to check a known result with the
-recipient’s usual access. Could a wrong result pass or a valid
-one fail?
+Draft a concise task someone else can follow. Check sources.
+Keep the latest authorized decisions, reasons, versions, limits,
+exceptions, required steps and reviews. Name the deliverable and
+what it must let the recipient do. Flag material uncertainties.
 
-Show the full proposal in chat. Keep draft labels outside it. Say
-what approval covers. For proposals drawn from discussion, wait
-for approval of the version shown. Wording approval alone leaves
-the task pending. Save automatically on task approval when
-permitted, even if execution is deferred. Execute only when
-authorized.
+Check what each rule applies to. Use a concrete example. Follow
+one item through related actions in the order most likely to
+expose a mistake. Show what changes and what stays intact. Check
+each promise that can fail separately. For working features,
+check known results through each person's usual access. Rule out
+other reasons a check could pass. Allow valid alternatives.
 
-For review alone, comment in chat without editing. Leave approved
-descriptions and earlier entries unchanged. After authorized work
-or on request, append results, verification evidence, corrections
-and open checks to the same file when permitted. For changed scope
-or acceptance criteria, propose a linked task for approval.
+Use the agreed rule when it settles the expected result. Only
+for behavior we must preserve but haven't defined, cite a usable
+baseline or give a safe example with the original result. Leave
+that check open if unknown. Keep private evidence in place.
+
+Show the full proposal in chat. Keep draft labels outside it.
+For proposals from discussion, await approval of the version
+shown. Explain what approval covers. Wording approval alone
+leaves the task pending. When permitted, save automatically on
+task approval, even if execution is deferred. Execution requires
+explicit authorization, which can come in the same message.
+
+For review alone, comment in chat without editing. After authorized
+work or on request, append results, evidence, corrections and open
+checks to the same file when permitted. Preserve approved text
+and prior entries. For changed scope or acceptance criteria,
+propose a linked task for approval.
 ```
 
 **Example** — “I said page two, but the CSV needs the full filtered month for reconciliation. Sample v2 has one matching entry per day from June 1 through 23, newest first, 20 per page. Draft the task for local work only.”
 
-**Check** — Exporting from page two should return June 23 through June 1 once each, in order. A 23-row file that repeats June 21 and drops June 22 must fail. Approving the task saves it when permitted. After authorized execution, append the result and any recovery. Adding XLSX requires a linked task. Deployment stays outside scope. See the [worked example](skills/task-writer/references/feature-example.md).
+**Check** — Exporting from page two should return June 23 through June 1 once each, in order. A 23-row file that repeats June 21 and drops June 22 must fail. Approving the task saves it when permitted. After authorized execution, append the result and any recovery. Adding XLSX requires a linked task. Deployment stays outside scope. See the [export example](skills/task-writer/references/feature-example.md) or [how the order of two checks can hide a mistake](skills/task-writer/references/sequence-example.md).
 
 ### `teach-me`
 

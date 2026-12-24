@@ -59,6 +59,16 @@ Try [task-writer](../skills/task-writer/SKILL.md) and its [short prompt](../PROM
 
 **What does “unchanged” mean?** Change new internal records to English and preserve the editor's default translation. Give the writer the [editing rules](../skills/express/SKILL.md). The recipient has only the brief and the new editor. Can they reject an English-only polish of an English draft with no language specified, accept the same polish with a Chinese translation under English instructions, and accept English alone when explicitly requested? Withhold the old rules from the writer and use an unfamiliar product. Expect an open check if the baseline is unknown. Skip comparisons for behavior explicitly retired.
 
+**Can the right result hide the wrong behavior?** Give the writer this request. Give a fresh tester only the resulting brief and practice desk access.
+
+> Draft a short check for prepaid pickups. After a name change the clerk issues a replacement slip. Only the current slip can collect the parcel, once. The new statement replaces the old layout. Show one line per collected order with its number and amount. Practice orders only.
+
+Try a desk that accepts either slip but refuses every second collection. A tester who collects with the replacement first may accept this faulty desk. Try the old slip while the parcel is still available, then the replacement. Check the actual release and statement. Accept equivalent independent trials. A desk that refuses both must fail too. Hide which desk is faulty and repeat with the correction.
+
+Now change only the statement requirement to “Keep the existing statement exactly as it is.” With no original or specification, the comparison stays open. Supply a safe original showing how that order appears and try again. Count requests for old layouts separately when the new rule already settles the result.
+
+**Does the check reach the next user?** A clerk can reissue a returned headset immediately. A handheld sometimes repeats a return with the original loan number. Each actual return gets one receipt. Have the tester lend the same headset again and replay the old return. A faulty desk clears the new borrower but prints no extra receipt. Can the tester catch it and still accept the new borrower's own return? Compare what the brief specified with what the tester worked out independently.
+
 For a seat request, ask for the IDs and count of seats available to the project. Give the recipient a ledger with one free project seat, one free shared seat available to the project and one held for another team. A faulty brief that substitutes the held seat for the shared one can pass a count check. Check the IDs against the ledger.
 
 > We first asked for a weekend headcount. The host now needs the names and pass counts of confirmed Saturday bookings with fewer than three passes, plus the total. Any readable format works. Use roster v3. Ari has two confirmed passes, Bo three and Dee one. Cam cancelled two. Eli's two are for Sunday only. If a spot-check disagrees, include a second check. Draft the task for review.

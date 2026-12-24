@@ -20,7 +20,7 @@ Read the request, corrections, existing brief and relevant sources. For a discus
 
 Follow the latest authorized decision. Separate commitments from suggestions, assumptions and unresolved choices. Check the source when records conflict. Preserve quantities, units, exceptions, permissions and which version applies. “Allow a second attempt” leaves the maximum unknown. An unspecified limit doesn't grant unlimited attempts. Never invent targets, owners, deadlines or approval.
 
-If two readings would change the work, give one case where they produce different results. Check available evidence first. Ask before drafting only when a missing decision prevents a useful proposal. Otherwise mark what remains open and which part depends on it.
+If two readings would change the work, give one case where they produce different results. Check available evidence first. Ask before drafting only when a missing decision prevents a useful proposal. Otherwise flag what depends on it. Let the executor choose details that don't affect acceptance.
 
 ## Start with the recipient
 
@@ -32,25 +32,27 @@ If a promise covers actions that can fail separately, name which ones the recipi
 
 ## Decide what would count as done
 
-For each consequential requirement, give a realistic action, its observable result and the source of that expectation. Where a limit matters, include the boundary and a nearby case with a different outcome.
+For each important promise, give an action and the result someone should observe under the agreed rule. One example can cover several requirements. Check what each rule applies to. A change to one line of an order can leave another line for the same buyer untouched. Where a limit matters, include the boundary and a nearby case with a different outcome.
 
-For “keep this working,” check what the recipient can compare against. Cite an accessible baseline or include a safe example with the input and expected behavior from the original. Keep private evidence in place. If the baseline is missing, say what would settle that check and leave it open. The new version cannot establish its own baseline.
+When actions interact, follow one item through them in the order most likely to expose a mistake. For example, replay an old message after a new decision. Say what each person should see change and what must stay intact. If someone needs to reuse a released resource, include that next use in the check.
+
+Could a check pass for the wrong reason? A full class could turn away even an early applicant. To test the booking deadline, leave a place free. If the first attempt fills it, use an equivalent starting point for the second. See [how to test approval after an edit](references/sequence-example.md).
+
+For “keep this working,” use the stated rule when it settles the question. If the expected behavior depends on the old version, cite a baseline the recipient can use or give a safe example with the original input and result. Keep private evidence in place. If the baseline is missing, say what would settle that check and leave it open. The new version cannot establish its own baseline.
 
 If the handoff promises a working feature, start the check where the recipient normally works, with their access. Pick a known case whose result would distinguish connected data from a placeholder. For a layout review, sample data can be enough. Keep integration out of scope unless agreed.
 
-Try to pass the checks with the wrong deliverable. A CSV with the right row count could repeat one record and omit another. Compare the actual records with the intended set. Then try a valid alternative. Remove checks that reject it just for using a different method.
+Try a plausible mistake and a valid alternative. A CSV with the right row count could repeat one record and omit another. Compare the actual records with the intended set. Allow any method that respects the agreement.
 
-Read the brief back against the agreement. Can someone reconstruct each important condition, including exceptions that apply together? Can you explain which user need or constraint justifies each check? Keep hoped-for benefits separate from what can be verified at delivery.
+Read the brief against the agreement. Can someone reconstruct the conditions, including exceptions that apply together? Drop checks that serve no agreed need. Keep hoped-for benefits separate from what can be verified at delivery.
 
 Show the complete proposal in chat. Follow the requested or project format. A [short paragraph](references/everyday-example.md) often suffices. For larger tasks, use the [brief](assets/task-brief.md) if helpful. See the [worked example](references/feature-example.md) for a corrected request, acceptance checks and a failed first attempt.
 
 ## Save on approval
 
-State what approval would authorize. Keep temporary status labels and the request for approval outside the task description. Show the full proposal after revisions, including any link to an earlier task. For a proposal drawn from discussion, wait for approval of the version shown, even if an earlier message said to proceed. Keep drafts in chat unless the user requests a saved draft. Mark a saved draft pending.
+Keep temporary status labels and the request for approval outside the task description. Show the full proposal after revisions, including any link to an earlier task. For a proposal drawn from discussion, wait for approval of the version shown, even if an earlier message said to proceed. Keep drafts in chat unless the user requests a saved draft. Mark a saved draft pending.
 
-Save the task automatically upon approval, within existing permissions. Preserve the approved task description unchanged. Append execution results and verification evidence to the same file. If the agreed scope or acceptance criteria change, create a new task referencing the original.
-
-Approval of wording alone leaves the task pending. Task approval triggers saving even if execution is deferred. When writing is prohibited, keep the brief in chat and say it was not saved.
+Say what approval covers. Approval of wording alone leaves the task pending. Approval of the task authorizes saving it, with no permission to execute implied. Save automatically when permitted, even if execution is deferred. When writing is prohibited, keep the brief in chat and say it was not saved.
 
 Use the requested path or project convention. Otherwise use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`. Link inputs relative to the file. Reuse an existing copy of the same approved task. Avoid overwriting other tasks. Confirm the saved description matches the approved brief before reporting success.
 

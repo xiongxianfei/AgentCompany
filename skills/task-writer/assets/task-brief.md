@@ -23,7 +23,7 @@ as options. Leave room to investigate an unknown cause.]
 
 ## Verification
 
-[For each important condition, what action should produce what observable result? Can the recipient check it against a trusted example or rule, including for behavior that must stay the same? Include a case that would expose a plausible mistake. Identify any benefit that can only be evaluated later.]
+[What should each person observe under the agreed rule or trusted example? Where actions interact, follow one item through them in an order that would expose a plausible mistake. Could the check pass for the wrong reason? Give a usable comparison for any behavior to preserve. Identify benefits that can only be evaluated later.]
 
 ## Results
 
