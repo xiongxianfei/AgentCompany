@@ -42,7 +42,7 @@ The original already contained the deadline in its first paragraph. A paragraph 
 
 **Draft for a museum director** — The new labels helped visitors find the exit. Let's use them in every gallery.
 
-**Two changes together** — Suppose more visitors found the exit after staff began guiding them and the labels changed. Try “More visitors found the exit after we changed the labels. Staff began giving directions at the same time, so we can’t tell whether the labels helped. We still recommend using the new labels in every gallery.” Keep the recommendation distinct from the finding.
+**Two changes together** — Suppose more visitors found the exit after staff began guiding them and the labels changed. Try “More visitors found the exit after the labels changed. Staff began giving directions at the same time, so we can’t tell whether the labels helped. Let’s use the new labels in every gallery.” Keep the recommendation distinct from the finding.
 
 **Isolated change** — If a randomized comparison in the east gallery established the effect with staffing held constant, write “The new labels helped visitors find the exit in the east gallery. Let’s use them in every gallery.” The finding has a narrower scope than the proposal. The evidence supplied says nothing about whether anyone tested other galleries.
 
