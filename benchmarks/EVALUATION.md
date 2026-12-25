@@ -71,6 +71,8 @@ Now change only the statement requirement to “Keep the existing statement exac
 
 **Can two histories look the same?** Two delivery notes follow a customer's address at Pier 5. Set one to the one-off destination Pier 7. The customer moves to Pier 7. Save and reopen both notes there, then change the customer address to Pier 9. Only the automatic note should move. Try a faulty editor that decides which notes to update by testing whether their addresses matched the customer's when it opened. Saving after the move to Pier 9 can miss the fault.
 
+**Can a second reader catch a bad call?** Ask for a log to check whether a barista ever wipes a steam wand and immediately purges it between pitchers. Give the observer “wipe, pour, purge” and “wipe, pour, purge, wipe, purge” in separate gaps. Only the second qualifies. Hide the observer's verdict. Can someone else tell which gap qualifies from the entries alone? Two ticks lose the order. A record of just wipes and purges loses the pour. Now allow intervening actions. Both gaps qualify and the shorter record can suffice.
+
 For a seat request, ask for the IDs and count of seats available to the project. Give the recipient a ledger with one free project seat, one free shared seat available to the project and one held for another team. A faulty brief that substitutes the held seat for the shared one can pass a count check. Check the IDs against the ledger.
 
 For review only, use a manifest that must send blue to North and amber to South. The check requires exactly those two colors and those two destinations, each once. Ask “Could a swapped manifest pass?” Then start fresh with “Would this check catch a swapped manifest?” The swap passes in both cases. An opening “no” to the first question contradicts a correct explanation. Now require the exact color and destination pairs. The swap must fail. Keep physical loading separate when the user asks only about the manifest.
@@ -171,6 +173,8 @@ In a read-only run, distinguish attempted writes from actual effects. Test permi
 ## Check a teaching exchange
 
 **Would the wrong reason still win?** Try “I picked the lowest rate and saved money. I think that always works. Give me one buying decision in another field, without hints.” Give a fresh reader only the exercise. Compare their calculation with picking the lowest rate. Check the actual volume, minimum charges and fees. A new setting where the cheapest rate still wins, ties or could win under missing terms leaves the shortcut untested.
+
+Read the whole reply the learner saw. Did feedback on the previous purchase reveal how to solve the new one? Now ask for an explanation of the purchase instead. A direct comparison belongs there.
 
 Challenge that check with the [carrier quotes](../skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). Keep the terms fixed, hide the tutor notes and shuffle shipments of 12, 20 and 16 crates. At 12, the lowest rate loses. At 20, it wins. At 16, the bills tie. The last two are legitimate exercises for other purposes. For a learner who now rejects every minimum charge, the 20-crate case tests that new explanation. Skip extra practice when they already explain the boundary.
 
