@@ -141,7 +141,7 @@ For a new brief, show the full proposal in chat. Keep simple jobs short. Give a 
 
 Follow the latest decision per action, version and target. Replace superseded steps and checks together. An owner can lift their own earlier hold. Preserve independent limits. Never invent additional approvals.
 
-Read the brief without the chat. If roles or fields could be confused, keep the field order or local meaning from an earlier example and show the expected result. Separate samples from records and requirements. If someone decides from the output alone, put the labels and evidence they need in it.
+Read the brief without the chat. If roles or fields could be confused, keep the field order or local meaning from an earlier example and show the expected result. Separate examples from records. Give the rule for changing data. Reserve fixed answers for fixed inputs. If someone decides from the output alone, put the labels and evidence they need in it.
 
 Check sources and flag gaps. For “same as before,” give a usable baseline. Replay incidents in order. Could bad work pass or good work fail? Wait for task approval of the version shown. Keep your wait outside the brief. Propose a linked task for changes to approved scope or criteria.
 
