@@ -38,7 +38,13 @@ If you know what to look for, search directly. Otherwise, with lookup permission
 python3 -IB scripts/index.py "$HOME/.agent-company/captures"
 ```
 
-It prints up to 12 local previews in filename order. Each shows the filename stem and up to 160 characters each of Recognition and Summary, falling back to an older note's first line. Nothing is saved. Optional arguments filter previews by any literal phrase, ignoring case. The helper skips notes it cannot decode as UTF-8 and warns once on standard error. A useful lesson may still exist even if the preview returns no matches.
+Each page shows up to 12 local previews in filename order. Nothing is saved. Add a phrase in quotes to search the filename stem and the full Recognition and Summary cues, ignoring case. For older notes the first line serves as the cue. Each excerpt shows up to 160 characters, moving to a match if needed. The helper skips notes it cannot decode as UTF-8 and warns once on standard error.
+
+Several phrases match **any** of them. To narrow a broad search, replace it with a more specific phrase. If the same clue fits many notes, repeat the search with `--page 2` when prompted. Put options before `--` and phrases after it, especially if they start with a dash. Results can move if the folder changes. An empty preview leaves other wording, the body and any corrections unchecked. Stop when you can decide.
+
+```sh
+python3 -IB scripts/index.py "$HOME/.agent-company/captures" --page 2 -- "same cutoff"
+```
 
 The assistant supplies translations and alternative explanations. For example, a question about empty buses with sold-out tickets might suggest “unused reservations” or “no-shows” in an English collection. Check whether passengers can still board before releasing seats. Ignore a superficially similar example when its condition fails. Treat previews as private data and check the full judgment and corrections.
 
@@ -89,7 +95,7 @@ revises:
   - compare-reporting-windows
 ```
 
-Searching for the old ID finds this correction even if it uses different words. Check exact list entries in the header, then follow any further corrections. If both feeds are current, the earlier advice still fits. Do not rename or migrate old notes. An older `attendance.md` without metadata can be referenced as `attendance`.
+Search the approved notes directly for the old ID. The preview skips the header, so it can miss this correction even if it finds the original note. Check exact list entries under `revises`, then follow any further corrections. If both feeds are current, the earlier advice still fits. Do not rename or migrate old notes. An older `attendance.md` without metadata can be referenced as `attendance`.
 
 The Markdown files remain authoritative. Keep any future search index private and rebuildable, with reuse feedback separate from the judgment.
 

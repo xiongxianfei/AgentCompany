@@ -16,6 +16,36 @@ Describe the outcome without naming a product. Try a neighboring field's term or
 
 If the tool's name is the obstacle, try the [supplier matching example](methods.md#when-you-lack-the-right-search-terms). If a source is inaccessible, say what you could inspect. If the evidence rules out an option, identify the constraint it failed.
 
+## A promising solution passes the wrong test
+
+What could break even if the demo succeeds? Search for that failure or the property you need to preserve. Check the limitations of a close match for terms, examples and alternatives. Keep the constraints for testing. Requiring every detail in the query can bury a useful lead.
+
+**Fictional brief.** A print shop wants fewer corners in two colored panels. The shared cut can move, but together the panels must cover the original sheet exactly once. A tool keeps each shape valid. Will it work?
+
+Mapmakers face the same problem along a border. Try “simplify shared edges” or [简化共享边](https://doc.esri.com/zh-cn/arcgis-pro/latest/tool-reference/cartography/simplify-shared-edges.html). The [Chinese PostGIS manual](https://postgis.net/docs/manual-3.6/zh_Hans/ST_SimplifyPreserveTopology.html) warns that simplifying shapes separately can lose shared boundaries. It names [`ST_CoverageSimplify`](https://postgis.net/docs/manual-3.6/en/ST_CoverageSimplify.html). Follow the name across languages and check [the Python equivalent](https://shapely.readthedocs.io/en/2.1.2/reference/shapely.coverage_simplify.html). It assumes valid polygons with matching edges and no overlap. The outer boundary can move by default.
+
+**Try the seam.** This optional Python example uses Shapely 2.1.2 with GEOS 3.13.1. Compare the achieved reduction and the fit. The two methods interpret tolerance differently.
+
+```python
+from shapely import Polygon, box, coverage_simplify, simplify
+
+sheet = box(0, 0, 4, 10)
+seam = [(0, 5), (1, 5), (2, 4), (3, 4), (4, 5)]
+panels = [Polygon([(0, 0), (4, 0)] + seam[::-1]),
+          Polygon([(4, 10), (0, 10)] + seam)]
+for result in (simplify(panels, 0.75, preserve_topology=True),
+               coverage_simplify(panels, 0.75, simplify_boundary=False)):
+    a, b = result
+    assert a.is_valid and b.is_valid
+    print(sum(len(p.exterior.coords) - 1 for p in result),
+          a.area + b.area, sheet.equals(a.union(b)),
+          sheet.difference(a.union(b)).area, a.intersection(b).area)
+```
+
+Both cut the corner count from 14 to 10 and preserve the area sum of 40. The first leaves a gap and an overlap of 0.4 square units each. Choose the second here. Its union equals the intended sheet and the interiors do not overlap. Even [valid coverage can have holes](https://shapely.readthedocs.io/en/2.1.2/reference/shapely.coverage_is_valid.html). For a single sticker whose outline may move, locking the boundary defeats the purpose.
+
+[Gilon and colleagues](https://arxiv.org/abs/1712.06880) studied searching for analogies by a specific design need. That can suggest candidates from other fields. Only the local test establishes what happened to these panels.
+
 ## A promising lead lacks proof
 
 If several accounts support a claim, trace them to their origins. Where they share one source, seek a different observation that could disprove it. If that is unavailable, limit the recommendation to what was verified.

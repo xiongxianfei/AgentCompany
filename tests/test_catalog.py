@@ -237,6 +237,64 @@ class Catalog(unittest.TestCase):
             self.assertEqual(len(result.stderr.splitlines()), 1)
             self.assertEqual(before, {p: p.read_bytes() for p in root.iterdir()})
 
+    def run_index(self, root, *args):
+        result = subprocess.run([sys.executable, "-IB", SKILLS / "capture/scripts/index.py", root, *args],
+                                text=True, encoding="utf-8", capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        return result.stdout.splitlines()
+
+    def test_match_outside_the_display_window(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder).resolve()
+            (root / "seams.md").write_text(
+                "---\nsource: private\n---\n## Recognition\n" + "Straße " * 90 +
+                "Shared\nedges move. " + "more " * 45 + "\n## Summary\n" +
+                "a" * 155 + "共同の境界線を確認。\n## Evidence\nprivate\n"
+                "## Reuse Evidence\n## Summary\nprivate\n", encoding="utf8")
+            (root / "other.md").write_text(
+                "# Earlier title\nprivate\n- Reuse private\n", encoding="utf8")
+            before = {p: p.read_bytes() for p in root.iterdir()}
+            self.assertEqual(self.run_index(root, "private"), [])
+            self.assertEqual(self.run_index(root, "shared.*edges"), [])
+            default = self.run_index(root)
+            self.assertEqual(self.run_index(root, "SEAMS"), default[1:])
+            self.assertNotIn("Shared edges", default[1])
+            for phrase, visible in [("SHARED EDGES", "Shared edges"), ("共同の境界線", "共同の境界線")]:
+                with self.subTest(phrase=phrase):
+                    lines = self.run_index(root, phrase)
+                    self.assertEqual(len(lines), 1)
+                    name, recognition, summary = lines[0].split(" | ")
+                    self.assertEqual(name, "seams")
+                    self.assertIn(visible, lines[0])
+                    self.assertLessEqual(max(len(recognition), len(summary)), 160)
+                    self.assertNotIn("private", lines[0])
+            self.assertEqual(before, {p: p.read_bytes() for p in root.iterdir()})
+
+    def test_reach_later_matches(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder).resolve()
+            expected = [f"note-{i:02} | Open period" for i in range(25)]
+            for line in reversed(expected):
+                (root / (line.split(" | ")[0] + ".md")).write_text("## Recognition\nOpen period", encoding="utf8")
+            (root / "middle.md").write_text("# Closed\n- Reuse open period", encoding="utf8")
+            for page in (1, 2, 3):
+                args = ["--page", str(page)] if page > 1 else []
+                lines = self.run_index(root, "open", *args)
+                if page < 3:
+                    self.assertIn(f"--page {page + 1}", lines.pop())
+                self.assertEqual(lines, expected[12 * (page - 1):12 * page])
+            self.assertEqual(self.run_index(root, "open", "--page", "4"), [])
+            self.assertEqual(self.run_index(root, "note-0", "note-10", "note-11"), expected[:12])
+            (root / "options.md").write_text("# Try --page=2", encoding="utf8")
+            self.assertEqual(self.run_index(root, "--page", "1", "--", "--page=2"),
+                             ["options | # Try --page=2"])
+            for page in ("0", "-1"):
+                result = subprocess.run([sys.executable, "-IB", SKILLS / "capture/scripts/index.py",
+                                         root, "--page", page], capture_output=True, encoding="utf-8")
+                self.assertNotEqual(result.returncode, 0)
+                self.assertIn("--page", result.stderr)
+                self.assertEqual(result.stdout, "")
+
     def test_reuse_append(self):
         append = runpy.run_path(str(ROOT / "skills/capture/scripts/append.py"))["append"]
         with tempfile.TemporaryDirectory() as folder:
