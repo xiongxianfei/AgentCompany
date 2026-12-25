@@ -1,7 +1,7 @@
 ---
 name: verify
 description: >
-  Check changes or regressions in AgentCompany's think, express, teach-me,
+  Check fixes to user-facing tools and changes to think, express, teach-me,
   capture, terminology, task-writer and wrap-up skills and short prompts.
   Skip ordinary use and formatting-only edits.
 license: Apache-2.0
@@ -9,7 +9,9 @@ license: Apache-2.0
 
 # Verify the intended outcome
 
-Start with a real failure or a decision worth preserving. Before seeing results, state what should happen and one plausible mistake that could look right. In a fresh session, use the working tree's `skills/<name>/SKILL.md` or the exact prompt from `PROMPTS.md`. Confirm which ran. Keep expected answers out of the request.
+Start with a real failure or a decision worth preserving. Before seeing results, state what should happen and one plausible mistake that could look right. For skill or prompt behavior, use a fresh session with the working tree's `skills/<name>/SKILL.md` or the exact prompt from `PROMPTS.md`. Confirm which ran. Keep expected answers out of the request.
+
+For a reported defect, reproduce it on the unchanged baseline through the entry point people use. Run the same regression test on both revisions with identical inputs and expectations. A deterministic fix needs a failure for the claimed reason before and a pass after. If both pass, check what reaches the component. Drop the proposed fix unless a supported use actually fails. For variable behavior, repeat matched trials and report mixed results. See [contrasting examples](../../../benchmarks/EVALUATION.md#reproduce-a-reported-defect).
 
 ## Choose the check that fits the change
 

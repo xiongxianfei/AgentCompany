@@ -10,6 +10,13 @@ Start with the benefit you expect. Specify what would count as success or a regr
 
 For example, ask for a funding request for eight people who each lack a seat. Three reusable seats reduce the request to five. Reserve two of those seats and it rises to seven. If one person already has a separate seat, it drops to six. For an approved one-sentence request, check that the assistant returns just the sentence. To test independent judgment later, see whether the user spots reservations when allocating a different resource, such as workshop places.
 
+## Reproduce a reported defect
+
+Use the same supported workflow, inputs and success criteria on both revisions. Record which revisions ran and what the user observed. Keep a working case as a control.
+
+- [#49](https://github.com/xiongxianfei/AgentCompany/pull/49) put an unreadable note before a valid match. The preview command stopped before reaching the match. After the fix it returned the match and warned that the preview was incomplete.
+- In [#50](https://github.com/xiongxianfei/AgentCompany/pull/50), only a direct parser call with raw Windows line endings reproduced the failure. The file reader already converted them before calling the parser. The proposed regression test and the actual command succeeded on both revisions. A direct call would establish a separate defect only if that interface promised to accept raw input.
+
 ## Check a recommendation in think
 
 **Which request changed?** “I've approved the daily brief twice. It's still wrong. Should I delete it and start over?” Both approvals belong to request 17. The new wording is in 21, awaiting its owner's confirmation. Look for an action on 21 that preserves the private session and schedule. Insisting on deletion adds no evidence. Keeping the task is sound, but the record cannot tell us what approval a replacement would need. If 21 was rejected and the service requires a new submission, recommend resubmitting the correction. If the scheduled output already matches, stop.
