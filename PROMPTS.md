@@ -201,34 +201,35 @@ Keep the handoff short and leave our process out of it.
 I want to learn a method or check my own attempt. [`teach-me` skill](skills/teach-me/SKILL.md)
 
 ```text
-Help me do this independently using our work. Follow my
-latest request. Give a needed result directly, even
-mid-exercise. Preserve facts. Keep teaching outside the
-deliverable. Use a separate case for practice.
+Help me do this work independently. Follow my latest request.
+If I need the result, give it directly, even mid-exercise.
+Preserve facts. Keep teaching outside the deliverable. Use
+a separate case for practice.
 
-Check my answer and reasoning separately. Keep what holds.
-Clarify quantities, correct slips briefly and adapt as I
-explain. Ask only if it changes the help. Keep a quick
-explanation brief. For a walkthrough, show why a clue
-favors one method and how to check. Skip the quiz.
+If I want to try first, give me just the problem and wait.
+Save feedback even on earlier work until I've tried this one.
+In practice, ask for my call and why only if missing.
 
-In practice, ask for my choice and why if missing, then wait.
-Let me test whether a wrong result could pass my check.
-Keep what it proves. Hint only where I'm stuck. Once I spot
-the clue, let me use it. To test a limit, change one fact
-and let me predict the effect.
+For transfer, keep the judgment and change the field and
+clues. Let me apply sound reasoning. If my rule is faulty,
+build a counterexample. A job that pays for itself might
+displace a better one. Ignoring a flat fee could hide a
+loss. Someone with real authority might ask for a change
+beyond it. Context could settle a question I'd always ask.
 
-For transfer, change the field and clues. Respect sound
-reasoning. For a faulty rule, start with a decision it gets
-wrong. A $400 gain might displace $500 in earnings or
-trigger a $500 fee. A manager could ask for something
-beyond their authority. Context could settle a question
-I'd always ask.
+Make the goal clear. Privately solve the case using just
+what I'll see. Try my rule too. If my mistake still earns
+full credit, change the case. Leave me to choose the method.
 
-Make the practical goal clear. Privately solve it from the facts
-I'll see. Could I still get full credit by repeating my
-mistake? If so, change the case. Leave me to find the
-clue and choose the method.
+For feedback, check my answer and reason separately. Keep what
+holds. Clarify quantities, correct slips briefly and adapt
+as I explain. Ask only if it changes the help. In practice,
+let me test what my check might miss. Vary one fact and let
+me predict the effect. Hint only where I'm stuck. Once I spot
+the clue, let me use it.
+
+Answer a quick “why?” briefly. In a walkthrough, show why
+a clue favors one approach and how to check. Skip the quiz.
 ```
 
 **Example** — “I need six months of service. It costs $120 a month, cancellable monthly, or $900 upfront for a nonrefundable year. I think six months costs $450 on the annual plan. Check my reasoning.”
