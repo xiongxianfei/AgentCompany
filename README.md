@@ -59,6 +59,18 @@ All eleven [recommended prompts](PROMPTS.md) work without installation. Four are
 
 ## Optional Codex setup
 
+**Install all seven in a fresh user directory.** From a clean AgentCompany checkout beside `PROMPTS.md`, run this in a Linux shell (including WSL or a Codex Cloud task). Check that the checkout contains the revision you want.
+
+```sh
+mkdir -p "$HOME/.agents/skills" && cp -Rn skills/. "$HOME/.agents/skills/"
+```
+
+This copies the seven complete folders in [skills/](skills/). It skips existing files, so use a fresh destination for a consistent version. The [Lab](lab/) stays separate. This repository tracks its own [verify](.agents/skills/verify/SKILL.md) skill and ignores other local installs under `.agents/skills/` and settings under `.codex/`.
+
+**Codex Cloud.** Each task has its own [workspace](https://learn.chatgpt.com/docs/environments/cloud-environments). A successful copy does not guarantee that the skill picker will list the skills. If a name is missing, ask directly, for example, “Read `~/.agents/skills/think/SKILL.md` and use it to evaluate my plan.” With a current checkout, you can also use `skills/think/SKILL.md` directly without installing anything.
+
+**Install one skill or check an existing copy**
+
 1. **Look first.** In your usual project, type `$` or run `/skills` in Codex CLI. Even a new project can see your personal skills. If the version you want is there, skip to step 4.
 2. **Choose one location.** For one project, use its `.agents/skills/` directory. For personal use, choose `%USERPROFILE%\.agents\skills` on Windows or `~/.agents/skills/` in WSL. Each environment has its own home.
 3. **Copy one complete folder.** On GitHub, choose [Code → Download ZIP](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives) and extract it. Beside `PROMPTS.md`, open [skills](skills/) or the [Lab](lab/). Copy one folder, such as [think](skills/think/), to your chosen location. Keep customized copies intact.
