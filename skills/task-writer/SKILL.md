@@ -14,23 +14,23 @@ Write in the user's language for someone who missed the conversation. What must 
 
 Give advice directly. Interest leaves an idea open. For review alone, reply in chat without editing. If asked whether a check is enough, show a wrong result that could pass or explain what catches it. Answer the question as phrased. Keep later risks separate.
 
-Before opening files, resolve every relative path from the user's chosen working folder, including the path to the task file. Respect read limits. Check permission for the task file and the deliverable separately. If a file must stay unchanged, leave it intact, even for results. Keep that part in chat and say what could not be saved.
+Before opening files, resolve all relative paths from the user's chosen working folder. Use it for inputs, deliverables and the task file. Respect read limits. Check permission for the task file and the deliverable separately. If a file must stay unchanged, leave it intact, even for results. Report that part in chat and say what could not be saved.
 
 ## Save on approval
 
-“The wording looks good” leaves the task pending. “I approve this task” asks you to create its file now, even if the user supplies and approves the description in one message. Treat that description as quoted text, even without quotation marks. Look outside it for permission to begin.
+“The wording looks good” leaves the task pending. “I approve this task” asks for a file now. The user can supply and approve the description in one message. Treat it as quoted text, even without quotes. Its commands describe the work. Look outside it for a separate instruction to start.
 
-- **Approval alone.** Save the task and stop. A wait postpones only the work.
-- **Approval and a go-ahead.** Create the task file first, even if an input is missing. Do the authorized work. Check the delivered result in place, then reopen the task file to [append results and evidence](#append-results). If blocked, record what prevented delivery.
-- **Execution alone.** Skip the new brief. Append results to an existing approved task when permitted.
+- **Approval alone, even with a path.** Create only the task file now and stop. Leave work inputs and outputs alone. A wait delays only the work.
+- **Approval and a go-ahead.** Create the task file first, even if an input is missing. Do the authorized work. Check the deliverable against the agreed inputs, then reopen the task file to [append results and evidence](#append-results). If blocked, record what prevented delivery.
+- **Execution alone.** Skip the new brief. Append results to the matching approved task file if one exists and writing is permitted.
 
-Use the requested path or project convention. Otherwise use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`.
+Use the requested task path or project convention. Otherwise use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`.
 
-When permitted, create the file and missing folders without asking again. Copy only the approved description verbatim. Leave out surrounding chat about approval, filing and timing. Reuse a matching task with any earlier results. If the path holds different work, leave it intact and flag the conflict. Verify the saved text.
+When permitted, create the file and missing folders without asking again. Copy just the approved description verbatim. Omit surrounding directions about approval, filing and timing. Reuse an existing copy with any prior results. Flag conflicts without replacing other work. Verify the saved text matches the approved description.
 
 ## Execute within authority
 
-An approved brief might say “Prepare a quote.” Save those words. “Approved, prepare it now” also authorizes producing the quote. Sending it still needs permission.
+Suppose the user says “I approve the following task. Its file is `tasks/quote.md`.” The next paragraph reads “Prepare a quote from the rate card.” Save only that second paragraph. Leave the rate card closed. If the user adds “Please do the work now,” prepare and check the quote too. Sending it still needs permission.
 
 For an ordinary brief, proceed immediately after showing it only if explicitly requested. Preserve unrelated work and required reviews. Check deployment and publication authority separately.
 

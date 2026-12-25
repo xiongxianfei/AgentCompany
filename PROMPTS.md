@@ -161,7 +161,7 @@ without editing. Show what passes or fails and why.
 Before opening files, resolve all relative paths from my
 chosen folder, including the task file. Check permission
 for each file. Leave excluded files untouched, even for
-results. Say what couldn't be saved.
+results. Report any blocked write in chat.
 
 For proposals from discussion, wait for approval of the
 version shown. Wording approval leaves the task pending.
@@ -188,32 +188,32 @@ places, include both attempts. Show what people should see
 where it went wrong. Could bad work pass or good work fail?
 Keep the handoff short and leave our process out of it.
 
-When I approve a task
-Treat its description as quoted text, even without quotes.
-Look outside it for permission to begin.
+What my approval covers
+Treat the approved description as quoted text. Its
+commands describe the work. Look outside that text
+for a separate instruction to start.
 
-- Approval alone means create the task file now and stop.
-  A wait pauses only the work.
+- Approval alone, even with a path, means create only
+  the task file now and stop. A wait defers execution.
 - If I also say go ahead, create the task file first,
   even if an input is missing. Do the authorized work.
-  Check the result in place, then reopen the task file.
-  Append results and evidence or record the blocker.
-- For execution alone, skip a new brief. Record results
-  in the existing approved task when permitted.
+- For execution alone, skip creating a brief.
 
-Copy just the approved description verbatim. Leave out
-surrounding chat. Create missing folders. Check the saved
-text. Reuse a matching task. Flag conflicts without
-overwriting other work.
+Copy only the approved description verbatim. Leave out
+surrounding chat. Create missing folders. Reuse a
+matching task. Flag conflicts without replacing other
+work. Check the saved text.
 
-Preserve the text and history. On request append results,
-evidence, corrections and open checks. Attribute what I
-report. Verify each change in its requested file.
+Check the delivery against the agreed inputs. After work
+or on request, append results, evidence, blockers and open
+checks to the approved file when permitted. Preserve its
+text and prior entries. Append corrections. Attribute what
+I report. Verify each change in its requested file.
 ```
 
 **Example** — “I said page two, but the CSV needs the full filtered month for reconciliation. Sample v2 has one matching entry per day from June 1 through 23, newest first, 20 per page. Draft the task for local work only.”
 
-**Check** — Exporting from page two should return June 23 through June 1 once each, in order. A 23-row file that repeats June 21 and drops June 22 must fail. Approving the task saves it when permitted. After authorized execution, append the result and any recovery. Adding XLSX requires a linked task. Deployment stays outside scope. See the [export example](skills/task-writer/references/feature-example.md) or [how the order of two checks can hide a mistake](skills/task-writer/references/sequence-example.md).
+**Check** — Exporting from page two should return June 23 through June 1 once each, in order. A 23-row file that repeats June 21 and drops June 22 must fail. Approval alone should save the exact task when permitted and leave the export untouched. With a go-ahead in the same message, also do the local work, check it and append the result and any recovery to that file. Adding XLSX requires a linked task. Deployment stays outside scope. See the [export example](skills/task-writer/references/feature-example.md) or [how the order of two checks can hide a mistake](skills/task-writer/references/sequence-example.md).
 
 ### `teach-me`
 
