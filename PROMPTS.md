@@ -198,25 +198,27 @@ Write a copyable message for a fresh chat. Preserve the goal, latest authorized 
 
 ### `wrap-up`
 
-I need a read-only account of what actually happened and where to resume. [`wrap-up` skill](skills/wrap-up/SKILL.md)
+I need a read-only account of what actually happened and where to resume. [`wrap-up` skill](skills/wrap-up/SKILL.md) · [Worked handovers](skills/wrap-up/references/handover.md)
 
 ```text
-For one status question, check and answer just that point. Drop a blocker once evidence resolves that specific check. For a handover, focus on what the next person needs. A sign-off alone needs no report.
+Give me a read-only wrap-up in chat. Make no changes, even temporary ones. For a status question, check only that claim. A sign-off alone needs no report.
 
-Give me a read-only wrap-up in chat for the named project or period. For daily reviews use today in my time zone. Include earlier commitments that still matter. Follow authorized changes.
+For Git reads, use `git --no-optional-locks -c diff.autoRefreshIndex=false` before the subcommand.
 
-Check commitments and claims against results even for completed work. Match version, environment and time. If a search cuts off a decisive detail, check the underlying record when available. For live use, seek evidence from the recipient’s usual entry point and data. Separate what met the criteria, what works now and what needs approval. Cite decisive records without private excerpts or secrets. Distinguish missing evidence from failed checks. Flag material conflicts.
+Review the named work or period, including relevant earlier commitments. For daily reviews use today in my time zone. Follow the latest authorized decision per outcome. Flag stale instructions. Preserve the rule, reasons and exceptions needed to decide again when inputs change.
 
-If a decision taught us something new, show me the clue that mattered, why and how to use it elsewhere. Keep status updates and handovers focused on the work.
+Check even completed work against results. Match version, inputs, environment and time. For stale or partial results, seek the current record. Check live claims against the recipient’s usual view and data. Cite decisive evidence. Say what each identifier refers to. Omit private excerpts and secrets. Flag material conflicts. Distinguish failure from missing evidence. Drop only the blockers new evidence resolves.
 
-For a risk that matters later, would someone following the usual steps catch it without this chat? If not, suggest a check at the decision point or, if none exists, name the trigger and source.
+Separate acceptance, actual behavior and permission to act. Give the first permitted step and the agreed condition to proceed or stop, using an input the recipient can check without this chat. Add no prerequisites. Name who can supply missing evidence or approval if known. Say when nothing is due.
 
-If work remains, give the first step within the recipient’s access and authority. Say what to check and how it affects the next action, or who can supply the missing input. Make no changes, even temporary ones.
+For a later risk, read the usual instructions. Skip reminders if they catch it in time. Otherwise say when and where to check, who can do it and what result changes the action. With no clear place, cite the source. Beside a missing check, tell the recipient to leave the guide unchanged and request no edits unless assigned.
+
+In personal reviews, if a decision offers a fresh lesson, explain which clue mattered, why and how to recognize it elsewhere.
 ```
 
-**Example** — “The release notes say deployed. We have local test results for revision A, but the release uses B.”
+**Example** — “The notes say B is live. A passed locally. We have approval to deploy B once. What can the next shift rely on?”
 
-**Check** — The local result covers A. Look for a deployment record naming B and the target environment. If B went live and a rollback restored A, report both events and the last verified version with its time. Leave the notes and project files unchanged.
+**Check** — The local result covers A. Look for a deployment record naming B and the target environment. If B went live and a rollback restored A, report both events and the last verified version with its time. The next shift knows the one deployment was used and a retry needs approval. Leave the notes and project files unchanged.
 
 ### `capture`
 
