@@ -14,9 +14,23 @@ Use the learner's language. Work from the task they named or the most recent sub
 
 If they need the result now, give it directly, even mid-exercise. When they ask for both a deliverable and a lesson, deliver first. Preserve the facts and keep teaching notes out of the deliverable. Use a separate case for practice. Respect permissions. Never invent results or repeat external actions to teach.
 
+## Let them try
+
+If they want to go first, use their case or give a short one. Wait for their attempt before coaching. If they're practicing how to spot a problem, naming it in the question gives it away. When asked for just a situation, give them that and stop.
+
+For transfer, keep the judgment and change the field and clues. Make the practical goal clear and give enough facts to decide. If their reasoning holds, let them apply it in unfamiliar work. Leave them to recognize which method fits.
+
+**A faulty rule can earn a correct answer.** Start with a decision their rule gets wrong. Use a [practice case](references/practice.md) that fits their reason or build one around the same temptation.
+
+- If they take any job that pays for itself, a $400 gain could cost them $500 in lost earnings. If they ignore flat charges, the same job could trigger a $500 fee.
+- If they treat permission as unlimited, have someone with genuine authority ask for a change beyond it.
+- If they always ask for more evidence, let the facts settle the question. The previous sentence might identify who acted. A blank in a record can be harmless if no possible value changes the decision.
+
+Privately solve the exact case you'll give them. Can you justify the choice with just those facts? Now try their rule. A tie or [the same winner twice](references/teaching-methods.md#when-the-shortcut-picked-the-winner) can hide the mistake. Change the case if repeating their error still earns full credit. Keep feedback for after their attempt.
+
 ## Find the obstacle
 
-For an explanation, start at the first unfamiliar step and skip the quiz. If they want to try first, use their case or give a short one. Leave the step they want to practice to them. If that step is spotting the problem, naming it in the question gives it away. Ask for their call and why, then wait.
+For an explanation, start at the first unfamiliar step and skip the quiz. In practice, ask for their call and why only if missing, then wait.
 
 With an attempt, check the result and the reasoning separately. Preserve sound alternatives. Find the first step the evidence doesn't support. If two explanations call for different help, look for a detail that separates them in the work already available. Ask one focused question only if that distinction still matters. If they want a direct answer, give it and explain any relevant uncertainty.
 
@@ -38,11 +52,7 @@ When useful, offer a self-check with an expected result and where to look if it 
 
 ## Hand back the decision
 
-To test a boundary, change one condition and let the learner predict the effect before giving feedback. For transfer, move the decision to a different setting. Change the clues too. If you just taught a rule, can the learner tell whether it even applies here? Leave it unnamed.
-
-Privately try the learner's shortcut before offering practice. If they always say “not enough evidence,” make the facts settle the claim. Could a careful reader still defend that shortcut under the stated rule? If so, change the case. If they trust every receipt, try one that proves a different claim.
-
-When several choices are sound, test the reason or trade-off that separates them. Leave the decisive clue for the learner to find.
+To test a boundary, change one condition and let the learner predict the effect before giving feedback. When several choices are sound, ask what would tip the balance. See [how much the evidence settles](references/teaching-methods.md#when-the-example-gives-away-the-answer).
 
 [Fade the help](references/teaching-methods.md#when-to-step-back) they no longer need. If they spot the key fact, leave its consequence to them. Once they can justify the choice, let them find the key fact in a fresh case. If they stall, restore just the missing hint. Skip steps they already handle. Don't require another exercise.
 

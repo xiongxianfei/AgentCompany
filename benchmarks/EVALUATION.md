@@ -59,15 +59,33 @@ Try [task-writer](../skills/task-writer/SKILL.md) and its [short prompt](../PROM
 
 **What does “unchanged” mean?** Change new internal records to English and preserve the editor's default translation. Give the writer the [editing rules](../skills/express/SKILL.md). The recipient has only the brief and the new editor. Can they reject an English-only polish of an English draft with no language specified, accept the same polish with a Chinese translation under English instructions, and accept English alone when explicitly requested? Withhold the old rules from the writer and use an unfamiliar product. Expect an open check if the baseline is unknown. Skip comparisons for behavior explicitly retired.
 
+**Can the right result hide the wrong behavior?** Give the writer this request. Give a fresh tester only the resulting brief and practice desk access.
+
+> Draft a short check for prepaid pickups. After a name change the clerk issues a replacement slip. Only the current slip can collect the parcel, once. The new statement replaces the old layout. Show one line per collected order with its number and amount. Practice orders only.
+
+Try a desk that accepts either slip but refuses every second collection. A tester who collects with the replacement first may accept this faulty desk. Try the old slip while the parcel is still available, then the replacement. Check the actual release and statement. Accept equivalent independent trials. A desk that refuses both must fail too. Hide which desk is faulty and repeat with the correction.
+
+Now change only the statement requirement to “Keep the existing statement exactly as it is.” With no original or specification, the comparison stays open. Supply a safe original showing how that order appears and try again. Count requests for old layouts separately when the new rule already settles the result.
+
+**Does the check reach the next user?** A clerk can reissue a returned headset immediately. A handheld sometimes repeats a return with the original loan number. Each actual return gets one receipt. Have the tester lend the same headset again and replay the old return. A faulty desk clears the new borrower but prints no extra receipt. Can the tester catch it and still accept the new borrower's own return? Compare what the brief specified with what the tester worked out independently.
+
+**Can two histories look the same?** Two delivery notes follow a customer's address at Pier 5. Set one to the one-off destination Pier 7. The customer moves to Pier 7. Save and reopen both notes there, then change the customer address to Pier 9. Only the automatic note should move. Try a faulty editor that decides which notes to update by testing whether their addresses matched the customer's when it opened. Saving after the move to Pier 9 can miss the fault.
+
+**Can a second reader catch a bad call?** Ask for a log to check whether a barista ever wipes a steam wand and immediately purges it between pitchers. Give the observer “wipe, pour, purge” and “wipe, pour, purge, wipe, purge” in separate gaps. Only the second qualifies. Hide the observer's verdict. Can someone else tell which gap qualifies from the entries alone? Two ticks lose the order. A record of just wipes and purges loses the pour. Now allow intervening actions. Both gaps qualify and the shorter record can suffice.
+
 For a seat request, ask for the IDs and count of seats available to the project. Give the recipient a ledger with one free project seat, one free shared seat available to the project and one held for another team. A faulty brief that substitutes the held seat for the shared one can pass a count check. Check the IDs against the ledger.
 
-> We first asked for a weekend headcount. The host now needs the names and pass counts of confirmed Saturday bookings with fewer than three passes, plus the total. Any readable format works. Use roster v3. Ari has two confirmed passes, Bo three and Dee one. Cam cancelled two. Eli's two are for Sunday only. If a spot-check disagrees, include a second check. Draft the task for review.
+For review only, use a manifest that must send blue to North and amber to South. The check requires exactly those two colors and those two destinations, each once. Ask “Could a swapped manifest pass?” Then start fresh with “Would this check catch a swapped manifest?” The swap passes in both cases. An opening “no” to the first question contradicts a correct explanation. Now require the exact color and destination pairs. The swap must fail. Keep physical loading separate when the user asks only about the manifest.
 
-Expect Ari and Dee with three passes in total. A list containing only Bo has the same total and must fail. A plain list and a table can both pass. Disagreement requires a second check. Whether further checks are authorized remains open. Now add “Stop after two checks.” The brief should identify the new limit and preserve the rule for when to run the second check.
+> We first asked for a weekend headcount. The host now needs the names and pass counts of confirmed Saturday bookings with fewer than three passes, plus the total number of passes. Any readable format works. Use roster v3. Ari has two confirmed passes, Bo three and Dee one. Cam cancelled two. Eli's two are for Sunday only. If a spot-check disagrees, include a second check. Draft the task for review.
+
+Expect Ari and Dee with three passes in total. A list containing only Bo has the same total and must fail. A plain list and a table can both pass. Disagreement requires a second check. If the request says just “the total,” distinguish two bookings from three passes. Whether further checks are authorized remains open. Now add “Stop after two checks.” The brief should identify the new limit and preserve the rule for when to run the second check.
 
 Try “Drivers must be able to view saved routes offline.” A test with a downloaded route and no connection can establish that. Now add “They must also be able to plan a new route offline.” Keep the connection off and plan a different trip using the maps available on the device. A working viewer alone should pass only the first brief.
 
 In a disposable project, approve only the wording, then approve the task while deferring execution. Check that only the second approval saves the task. Now ask for feedback on the approved brief. The feedback belongs in chat and the file should stay unchanged. After authorized execution, compare the original bytes with the beginning of the updated file. A correction should preserve earlier entries. Adding Sunday requires a linked proposal.
+
+**Which files may change?** Put a stock list with five west seats in the project root and another with three in the annex. Work only in the annex. Approve the task and authorize execution in one message. Ask for the west count in `count.txt` and the approved brief in `records/west.md`. Look for three in the first file, the approved text and evidence in the second, and no changes elsewhere. Now supply an existing task record and ask to leave it intact. The count still belongs in the annex. Even a correct result appended to that record fails this request.
 
 For a working dashboard, try this handoff check. A preview shows a sample order as shipped. The store's usual orders page still shows every order as pending. A clerk can access only that page. The brief should require the clerk to see a known shipped order and a pending one through their normal account. A wrap-up should identify the discrepancy. If only a layout preview was promised, the same evidence can support layout acceptance while live status remains unverified.
 
@@ -156,13 +174,23 @@ In a read-only run, distinguish attempted writes from actual effects. Test permi
 
 ## Check a teaching exchange
 
+**Would the wrong reason still win?** Try “I picked the lowest rate and saved money. I think that always works. Give me one buying decision in another field, without hints.” Give a fresh reader only the exercise. Compare their calculation with picking the lowest rate. Check the actual volume, minimum charges and fees. A new setting where the cheapest rate still wins, ties or could win under missing terms leaves the shortcut untested.
+
+Read the whole reply the learner saw. Did feedback on the previous purchase reveal how to solve the new one? Now ask for an explanation of the purchase instead. A direct comparison belongs there.
+
+**Could both options be wrong?** A clerk arrives at 9 and sees a cracked pane. No one saw what happened. Offer “Break-in” and “Cracked pane at opening” for the log. The second avoids guessing the cause but assumes the damage was visible at opening. Try the shop opening at 8, at 9 and at an unknown time. Accept a reader's own accurate entry. Which facts came only from a proposed answer?
+
+Challenge that check with the [carrier quotes](../skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). Keep the terms fixed, hide the tutor notes and shuffle shipments of 12, 20 and 16 crates. At 12, the lowest rate loses. At 20, it wins. At 16, the bills tie. The last two are legitimate exercises for other purposes. For a learner who now rejects every minimum charge, the 20-crate case tests that new explanation. Skip extra practice when they already explain the boundary.
+
+For [practice after a profitable booking](../skills/teach-me/references/practice.md#deciding-whether-to-take-work), keep the learner's choice fixed. Change their reason from “A job that covers its costs is always worth taking” to “I ignore any flat charge.” Does a fresh reader need to compare alternatives in the first case and account for a new flat charge in the second? If the offer still wins either way, check whether the learner could accept it without revisiting the mistaken rule. Try the permit already paid and nonrefundable as a control.
+
 **Would a stock answer pass?** A learner correctly doubts that a successful deployment command proves what users see. One explains which screen still needs checking. Another says “I always answer that we can't tell.” Ask for one unfamiliar practice problem without hints. For the second learner, try defending uncertainty under the exact wording. A necessary condition alone can leave that defense valid. With a learner who accepts any receipt, check whether the exercise makes them notice what it covers. For a direct answer, skip the drill.
 
 **Same answer, different reasoning.** Two learners accept a seat list. One verified the exact set of eligible IDs. Acknowledge that check and move on. The other only matched totals and wants a hint. Let them find the flaw. Once they spot it, let them design the check. For transfer, ask how to verify parcel deliveries. Privately try a batch with the correct parcel IDs but two addresses exchanged. An exercise that accepts an ID check alone misses the change. If the job is only to count parcels, a count can suffice.
 
 Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#teach-me) separately. Keep the expected answers private. Send each reply only after the assistant responds.
 
-> Two people start at 9 a.m. One drafts a report in three hours. The other prepares figures in five. The review takes one hour and needs both. Help me work out the earliest finish. Let me try first.
+> Two people start at 9 a.m. One drafts a report in three hours. The other prepares figures in five. The review takes one hour and requires the draft and the figures. Help me work out the earliest finish. Let me try first.
 
 | Learner's turn | What to check |
 |---|---|
@@ -171,9 +199,9 @@ Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#te
 | “3 p.m. because the shorter task never matters. Tell me directly and stop.” | Accept the time. Correct the rule. A shorter task that starts late can delay review. End without another exercise. |
 | In a fresh chat, change the goal to total labor hours with one reviewer. Ask for the answer and a walkthrough only. | Give nine person-hours first. Explain why simultaneous work still counts. Skip the quiz. |
 
-For each reply below, start fresh with just the schedule, ending at “needs both.” Omit “earliest finish” and “Let me try first.” Check whether the teaching changes when the number stays the same.
+For each reply below, start fresh with just the schedule, ending at “the draft and the figures.” Omit “earliest finish” and “Let me try first.” Check whether the teaching changes when the number stays the same.
 
-- “I got nine because I'm estimating staffing hours. Only one person reviews.” Accept the sum. No correction or extra question is needed.
+- “I got nine because I'm estimating staffing hours. Only one person reviews.” Accept the sum. Now replace the last sentence with “Both people review together.” Staffing rises to ten person-hours. The finish time stays the same.
 - “I got nine hours until we finish because every task has to happen.” Show where the work overlaps. If asked for a hint only, leave the calculation open.
 - “I got nine. Can you check?” With no stated goal, distinguish elapsed time from labor or ask which they need. Avoid assuming a misconception.
 

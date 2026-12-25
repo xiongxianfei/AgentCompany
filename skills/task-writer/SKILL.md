@@ -10,61 +10,59 @@ license: Apache-2.0
 
 # Write a task someone else can finish
 
-Look for a request to define future work and how to check it. Interest in an idea alone leaves it open. For advice, give a recommendation. When asked only to carry out authorized work, skip the new brief. Keep required reviews in place.
+Write in the user's language for someone who missed the conversation. What must they be able to do, and what prevents it today? Give them the smallest task that resolves it. Match the requested length and format or follow project conventions. For a small edit, the change and one check at that spot may suffice.
 
-Write in the user's language for a person who missed the conversation. They should know what to deliver, what they may do and how the recipient will judge the result. For a review alone, give feedback in chat and leave the task unchanged. After authorized execution or when asked to record work already done, go to [results](#append-results).
+Give advice directly. Interest leaves an idea open. For review alone, reply in chat without editing. If asked whether a check is enough, show a wrong result that could pass or explain what catches it. Answer the question as phrased. Keep later risks separate.
+
+When asked only to carry out authorized work, skip the new brief and preserve required reviews. After execution or when asked to record work, go to [results](#append-results).
 
 ## Recover the agreement
 
-Read the request, corrections, existing brief and relevant sources. For a discussion, lead with your recommendation and the main reason or trade-off. Preserve the rationale for decisions someone might reopen.
+Read the request, corrections, existing brief and relevant sources. In discussion, lead with your recommendation and the main reason or trade-off. Preserve the rationale for decisions someone might reopen.
 
-Follow the latest authorized decision. Separate commitments from suggestions, assumptions and unresolved choices. Check the source when records conflict. Preserve quantities, units, exceptions, permissions and which version applies. “Allow a second attempt” leaves the maximum unknown. An unspecified limit doesn't grant unlimited attempts. Never invent targets, owners, deadlines or approval.
+Follow the latest authorized decision. Check the source when records conflict. Preserve quantities and units, including what totals measure. Keep versions, permissions and exceptions straight. “Allow a second attempt” leaves the maximum unknown. An unspecified limit doesn't grant unlimited attempts. Never invent targets, owners, deadlines or approval.
 
-If two readings would change the work, give one case where they produce different results. Check available evidence first. Ask before drafting only when a missing decision prevents a useful proposal. Otherwise mark what remains open and which part depends on it.
+Separate commitments from suggestions, assumptions and open choices. If two readings would change the work, give one case where they produce different results. Check available evidence first. Ask before drafting only when a missing decision prevents a useful proposal. Otherwise flag the affected check.
 
-## Start with the recipient
+Name the deliverable and what the recipient can do with it. Keep related work together. Preserve required steps, affected components and reviews. Otherwise leave the method open. State exclusions when a reader might assume more. For an investigation, define the decision the findings should support and leave the cause open.
 
-What must the recipient be able to do, and what prevents it today? Define the smallest deliverable that lets them do it. Keep related work together. Name exclusions when a reasonable reader might assume more.
+Check promises that can fail separately. “Works offline” could mean reading saved replies or generating new ones. If generation requires a local model, verify it's available on the target device or flag that dependency. For reading alone, leave generation out.
 
-Separate the required outcome from a preferred method. Preserve mandatory steps, affected components and required reviews. For an investigation, define the decision the findings should support and leave the cause open.
+## Give the recipient a check they can run
 
-If a promise covers actions that can fail separately, name which ones the recipient needs and check what makes each feasible. “Works offline” could mean reading saved replies or generating new ones. If generation requires a local model, verify it’s available on the target device or flag that dependency as unresolved. For reading alone, leave generation out of scope.
+For each important promise, give an action, the expected result and the basis for it. Try exceptions together when one changes how another applies. Describe what each person should see through their usual access. For a working feature, use known results that distinguish connected data from a placeholder. Sample data can suffice for layout alone. Leave integration out unless agreed.
 
-## Decide what would count as done
+**Make the reported incident the test.** Fit events from the account and any log into one timeline. Follow the same item through every step. If someone tried twice from different places, include both attempts. Put a return visit where it happened. Show what should change and what must survive at the point of failure. Keep sample values separate from general requirements.
 
-For each consequential requirement, give a realistic action, its observable result and the source of that expectation. Where a limit matters, include the boundary and a nearby case with a different outcome.
+“I reopened the file between two rate changes. After the second, my locked quote moved.” The rate history shows $15, $20, $25. Keep one quote locked at $20 and another tracking the $15 rate. Raise the rate to $20. Save and reopen **while they match**. Then raise it to $25. Only the second quote should change. Reopening after both changes could miss a system that infers the choice from equal prices. For [a delayed approval](references/sequence-example.md), replay the old message after the design changes.
 
-For “keep this working,” check what the recipient can compare against. Cite an accessible baseline or include a safe example with the input and expected behavior from the original. Keep private evidence in place. If the baseline is missing, say what would settle that check and leave it open. The new version cannot establish its own baseline.
+Try a plausible mistake and a valid alternative. A CSV with the right row count can repeat one entry and omit another. Compare actual and expected records. Allow any method consistent with the agreement. For immediate reuse, have someone book the released place. An “available” label could hide a failed booking.
 
-If the handoff promises a working feature, start the check where the recipient normally works, with their access. Pick a known case whose result would distinguish connected data from a placeholder. For a layout review, sample data can be enough. Keep integration out of scope unless agreed.
+Test meaningful limits at the boundary and nearby where the outcome should change. Changing both product and region together could hide a missing regional rate. Vary one at a time. Could something else explain a refusal? Leave a place free to test an enrollment deadline. Start trials on equal terms if one attempt would block the next.
 
-Try to pass the checks with the wrong deliverable. A CSV with the right row count could repeat one record and omit another. Compare the actual records with the intended set. Then try a valid alternative. Remove checks that reject it just for using a different method.
+Use the agreed rule. If it replaces the old one, a correct result can disagree with the old records. For “keep this working,” cite a comparison the recipient can use or give a safe original input and result. The new version cannot set its own baseline. Keep private evidence in place. If the comparison is missing, say what would settle it and leave that check open.
 
-Read the brief back against the agreement. Can someone reconstruct each important condition, including exceptions that apply together? Can you explain which user need or constraint justifies each check? Keep hoped-for benefits separate from what can be verified at delivery.
-
-Show the complete proposal in chat. Follow the requested or project format. A [short paragraph](references/everyday-example.md) often suffices. For larger tasks, use the [brief](assets/task-brief.md) if helpful. See the [worked example](references/feature-example.md) for a corrected request, acceptance checks and a failed first attempt.
+Show the complete proposal in chat. Drop checks that serve no agreed need. Separate hoped-for benefits from what can be verified at delivery. Keep your own process notes outside copyable text. A [short paragraph](references/everyday-example.md) often suffices. If a larger task needs structure, see the [optional brief](assets/task-brief.md) and [worked example](references/feature-example.md).
 
 ## Save on approval
 
-State what approval would authorize. Keep temporary status labels and the request for approval outside the task description. Show the full proposal after revisions, including any link to an earlier task. For a proposal drawn from discussion, wait for approval of the version shown, even if an earlier message said to proceed. Keep drafts in chat unless the user requests a saved draft. Mark a saved draft pending.
+Keep temporary status labels and the request for approval outside the task description. Show revisions in full, including any link to an earlier task. For a proposal drawn from discussion, wait for approval of the version shown, even if an earlier message said to proceed. Keep drafts in chat unless the user requests a saved draft. Mark a saved draft pending.
 
-Save the task automatically upon approval, within existing permissions. Preserve the approved task description unchanged. Append execution results and verification evidence to the same file. If the agreed scope or acceptance criteria change, create a new task referencing the original.
-
-Approval of wording alone leaves the task pending. Task approval triggers saving even if execution is deferred. When writing is prohibited, keep the brief in chat and say it was not saved.
+Say what approval covers. “The wording looks good” leaves the task pending. “I approve this task” authorizes saving it. Save the approved description unchanged when permitted, without asking again, even if execution is deferred. “Approved, run the local check” also authorizes that check. When writing is prohibited, keep the brief in chat and say it was not saved.
 
 Use the requested path or project convention. Otherwise use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`. Link inputs relative to the file. Reuse an existing copy of the same approved task. Avoid overwriting other tasks. Confirm the saved description matches the approved brief before reporting success.
 
 ## Execute within authority
 
-Start only when authorized. One message can approve the task and authorize execution. For an ordinary brief, proceed immediately after showing it only if explicitly requested. Preserve unrelated work and required reviews. Check deployment and publication authority separately.
+Start only when authorized. One message can approve a task and authorize execution. For an ordinary brief, proceed immediately after showing it only if explicitly requested. Preserve unrelated work and required reviews. Check deployment and publication authority separately.
 
-Fix failures within scope. If a change would alter an approved commitment, pause the affected work. Explain what changed and why in the linked proposal. Apply the same review and save rules to the new task.
+Fix failures within scope. If a change would alter an approved commitment, pause the affected work. Link to the original task in the new proposal. Explain what changed and why. Apply the same review and save rules.
 
 ## Append results
 
-Check the approved description and prior results. Run the agreed checks within authorization. When permitted, append to the final `## Results` section or add it at the end. Ignore headings inside quotes and code examples. Preserve everything before Results and every earlier entry. Correct an error with a new entry identifying what it corrects.
+Check the approved description and prior results. Run the agreed checks within authorization. When permitted, append to the final `## Results` section in the same task file. Add the section at the end if missing. Ignore headings inside quotes and code examples. Preserve everything before Results and every earlier entry. Correct an error with a new entry identifying what it corrects.
 
-Compare what happened with what was expected. Record actual inputs and enough evidence to repeat the decisive check. Include meaningful failures, recovery, remaining checks, pending approvals and next actions when relevant. Distinguish what you verified from what someone reported. Passing checks alone cannot establish approval or a later benefit. Skip routine logs.
+Compare actual and expected results. Give the inputs and evidence needed to repeat the decisive check. Include meaningful failures, recovery, remaining checks, pending approvals and next actions when relevant. Distinguish what you verified from what someone reported. Passing checks alone cannot establish approval or a later benefit. Skip routine logs.
 
 For calculations, reproduce the result on the cited input. Check which input qualified under the rule at the time. If it differed, calculate and report both results.
 

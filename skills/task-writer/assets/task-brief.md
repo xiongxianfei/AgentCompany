@@ -1,3 +1,5 @@
+<!-- For larger tasks. Use only the parts that help the recipient. -->
+
 # [Action and intended outcome]
 
 ## Motivation
@@ -9,7 +11,7 @@
 [Source, version or rule for selecting the applicable input.]
 [Agreed constraints, exceptions and reasons. Which decisions are still open?]
 [Which assumption could block delivery? How can it be checked?]
-[What approval covers and what needs a separate decision.]
+[Scope of work once authorized. Which actions still need permission?]
 
 ## Output
 
@@ -23,7 +25,7 @@ as options. Leave room to investigate an unknown cause.]
 
 ## Verification
 
-[For each important condition, what action should produce what observable result? Can the recipient check it against a trusted example or rule, including for behavior that must stay the same? Include a case that would expose a plausible mistake. Identify any benefit that can only be evaluated later.]
+[What should each person observe under the agreed rule or trusted example? For a reported failure, replay it in order on the same item. What should happen where it failed? Could the check pass for the wrong reason? If preserving an unwritten rule, identify a usable comparison or leave that check open. Identify benefits that can only be evaluated later.]
 
 ## Results
 

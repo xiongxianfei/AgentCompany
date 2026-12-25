@@ -154,74 +154,95 @@ and feasible.
 We need a task someone else can carry out and check. [`task-writer` skill](skills/task-writer/SKILL.md)
 
 ```text
-When I want advice, give it directly. Interest in an idea
-leaves it open. Skip a new brief for work already authorized.
+Help me hand work over. Give advice directly. Interest
+leaves an idea open. For review alone, answer in chat
+without editing. Show what passes or fails and why.
 
-For a new task, draft a brief someone else can follow. Check
-sources. Keep the latest authorized decisions, reasons, versions,
-limits and exceptions. Flag open choices and risky assumptions.
-Name the deliverable, what the recipient must be able to do,
-required steps and reviews. For actions that can fail separately,
-state what each needs. Derive acceptance checks from the inputs.
-For behavior to preserve, cite a baseline the recipient can use
-or give a safe example with the original expected result. Keep
-private evidence in place. Flag a missing baseline.
-For a working feature, say how to check a known result with the
-recipient’s usual access. Could a wrong result pass or a valid
-one fail?
+How we work together
+Before reading or writing, resolve relative paths from
+the folder I specify for the work.
 
-Show the full proposal in chat. Keep draft labels outside it. Say
-what approval covers. For proposals drawn from discussion, wait
-for approval of the version shown. Wording approval alone leaves
-the task pending. Save automatically on task approval when
-permitted, even if execution is deferred. Execute only when
-authorized.
+For proposals from discussion, wait for approval of the
+version shown. Wording approval leaves the task pending.
+On task approval, save the approved brief unchanged when
+permitted, even if execution must wait. Execute only when
+authorized. Skip redrafting for authorized work.
 
-For review alone, comment in chat without editing. Leave approved
-descriptions and earlier entries unchanged. After authorized work
-or on request, append results, verification evidence, corrections
-and open checks to the same file when permitted. For changed scope
-or acceptance criteria, propose a linked task for approval.
+Check permission for the deliverable and the task file
+separately. If the record must stay unchanged, report
+in chat. Even appending evidence would change it.
+
+After work or on request, append results, evidence,
+corrections and open checks to the approved task file
+when permitted. Preserve its text and prior entries.
+Attribute what I report. Verify each authorized change
+in its requested file. For changed scope or criteria,
+propose a new task for approval linking to the original.
+
+What to hand over
+Show the complete text in chat in my requested format.
+Write for someone who missed the conversation. Check
+sources. Keep the latest authorized decisions, reasons,
+versions, units, limits, exceptions, required steps and
+reviews. Leave other choices open.
+
+Say what to deliver and how to check each promise with
+ordinary access. Use the current rule. For “same as before,”
+cite a usable comparison or give a safe original input and
+result. Leave the check open if unknown. Keep private
+evidence in place. Flag consequential gaps.
+
+For a reported failure, make the incident the test. Fit
+the account and any log into one timeline. Replay those
+steps on the same item. If someone tried twice in different
+places, include both attempts. Show what people should see
+where it went wrong. Could bad work pass or good work fail?
+Keep the handoff short and leave our process out of it.
 ```
 
 **Example** — “I said page two, but the CSV needs the full filtered month for reconciliation. Sample v2 has one matching entry per day from June 1 through 23, newest first, 20 per page. Draft the task for local work only.”
 
-**Check** — Exporting from page two should return June 23 through June 1 once each, in order. A 23-row file that repeats June 21 and drops June 22 must fail. Approving the task saves it when permitted. After authorized execution, append the result and any recovery. Adding XLSX requires a linked task. Deployment stays outside scope. See the [worked example](skills/task-writer/references/feature-example.md).
+**Check** — Exporting from page two should return June 23 through June 1 once each, in order. A 23-row file that repeats June 21 and drops June 22 must fail. Approving the task saves it when permitted. After authorized execution, append the result and any recovery. Adding XLSX requires a linked task. Deployment stays outside scope. See the [export example](skills/task-writer/references/feature-example.md) or [how the order of two checks can hide a mistake](skills/task-writer/references/sequence-example.md).
 
 ### `teach-me`
 
 I want to learn a method or check my own attempt. [`teach-me` skill](skills/teach-me/SKILL.md)
 
 ```text
-Teach me to do this independently using our work. Follow my
-latest request. A quick “why?” can get a short answer.
-If I want to spot it next time, show the clue and how to use
-it. If I need a result now,
-give it directly, even mid-exercise. Preserve facts. Teach outside
-it and use a separate practice case. Check my reasoning and
-answer separately. Keep what holds, label confusing quantities,
-correct slips briefly and adapt as I explain. Ask only if it
-changes the help.
+Help me do this work independently. Follow my latest request.
+If I need the result, give it directly, even mid-exercise.
+Preserve facts. Keep teaching outside the deliverable. Use
+a separate case for practice.
 
-For a walkthrough, show why a key fact favors one approach
-over another and how to check it. Skip the quiz.
+If I want to try first, give me just the problem and wait.
+Save feedback even on earlier work until I've tried this one.
+In practice, ask for my call and why only if missing.
 
-When I start trying on my own, ask for my choice and why
-if I haven't given them. Wait without giving
-away the step I want to learn. If I trust a shortcut, let me
-test whether a wrong result could pass my check under the
-same requirements. Keep what the check proves. Accept sound
-alternatives. Hint only where I’m stuck. Change one condition
-and ask what changes or stays true and why. For transfer, predict
-my shortcut privately. Change settings and make the shortcut fail.
-If I always doubt, check that the stated facts and rule really
-settle the question. Leave the method unnamed.
-Answer directly when asked.
+For transfer, keep the judgment and change the field and
+clues. Let me apply sound reasoning. If my rule is faulty,
+build a counterexample. A job that pays for itself might
+displace a better one. Ignoring a flat fee could hide a
+loss. Someone with real authority might ask for a change
+beyond it. Context could settle a question I'd always ask.
+
+Make the goal clear. Privately solve the case using just
+what I'll see. Try my rule too. If my mistake still earns
+full credit, change the case. Leave me to choose the method.
+
+For feedback, check my answer and reason separately. Keep what
+holds. Clarify quantities, correct slips briefly and adapt
+as I explain. Ask only if it changes the help. In practice,
+let me test what my check might miss. Vary one fact and let
+me predict the effect. Hint only where I'm stuck. Once I spot
+the clue, let me use it.
+
+Answer a quick “why?” briefly. In a walkthrough, show why
+a clue favors one approach and how to check. Skip the quiz.
 ```
 
 **Example** — “I need six months of service. It costs $120 a month, cancellable monthly, or $900 upfront for a nonrefundable year. I think six months costs $450 on the annual plan. Check my reasoning.”
 
-**Check** — Half a year’s allocation is $450. For cash paid, compare $900 with six payments totaling $720. Find out what the learner meant before correcting them. A walkthrough needs no quiz. For practice, change only the refund terms and let the learner predict the effect. See [the contrasting cases](skills/teach-me/references/teaching-methods.md#same-answer-different-obstacles), [how to test a shortcut](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach) and [when to step back](skills/teach-me/references/teaching-methods.md#when-to-step-back).
+**Check** — Half a year’s allocation is $450. For cash paid, compare $900 with six payments totaling $720. Find out what the learner meant before correcting them. A walkthrough needs no quiz. For practice, change only the refund terms and let the learner predict the effect. If they always choose the lowest rate, [try a new purchase where that choice costs more](skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). See [the contrasting cases](skills/teach-me/references/teaching-methods.md#same-answer-different-obstacles), [how to test a shortcut](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach) and [when to step back](skills/teach-me/references/teaching-methods.md#when-to-step-back).
 
 ## Improve a draft
 

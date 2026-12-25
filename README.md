@@ -114,6 +114,8 @@ See [how to choose a better question](skills/terminology/references/questioning.
 
 Try `$task-writer Turn our discussion into a task for review.` A [dinner plan](skills/task-writer/references/everyday-example.md) can fit in a paragraph. For a [monthly export](skills/task-writer/references/feature-example.md), a file can have the right row count and still omit a transaction. Check each expected entry exactly once.
 
+Try “The customer approved the poster. We changed the design and the same approval email arrived again. Draft a check for the print clerk.” If approval covers only the design the customer saw, [when the second copy arrives](skills/task-writer/references/sequence-example.md) matters. A check that simulates both emails before the edit could miss a late approval applied to the wrong design.
+
 Task approval saves the brief when writing is permitted. Execution needs authorization, which you can give in the same message. The [task file](skills/task-writer/assets/task-brief.md) keeps the approved description intact. Append evidence and corrections under Results. For changed scope or acceptance criteria, approve a new task referencing the original.
 
 ### Learn a method
@@ -121,6 +123,8 @@ Task approval saves the brief when writing is permitted. Execution needs authori
 Try `$teach-me I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. Try [changing just the start time](skills/teach-me/references/teaching-methods.md#when-to-step-back) to see when a shorter task delays the finish.
 
 Try `$teach-me I checked the page count before sending a guide. Let me test my own check.` Can you think of a printout that would fool it? [Compare your idea with a worked example](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach).
+
+Try `$teach-me We saved money by picking the lowest hourly rate. I think the lowest rate always wins. Give me one buying decision in another field. No hints.` After you decide, [see how the size of an order can change the answer](skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). For more examples, [choose a case by the learner’s reasoning](skills/teach-me/references/practice.md).
 
 ### Edit for the reader
 

@@ -67,7 +67,25 @@ For example, a learner assumes the activity with fewer available staff must limi
 
 A learner who doubts every claim needs a case they can settle. “An entry qualifies as soon as it has three votes. Three votes are in favor and two voters haven't voted. Has it qualified?” The pending votes can't undo qualification. “Only entries with three votes can qualify” leaves room for other requirements. Check the wording before treating doubt as a mistake.
 
+For a learner who trusts every receipt, try a receipt for submitting an application and ask whether the permit has been issued. If they now dismiss every receipt, change the claim. A dated receipt identifying the application can establish timely submission under a rule that uses the recorded submission date. Ask what the receipt proves this time.
+
 For an open choice, ask what change would reverse a defensible decision. Don't force a single answer where the learner needs to weigh priorities.
+
+## When the shortcut picked the winner
+
+“The lowest hourly rate saved us money. I think the lowest rate always wins. Give me one buying decision in another field and let me try.”
+
+**First reply**
+
+> You need to send 12 crates. Pine charges $4 per crate with an $80 minimum per shipment. Lake charges $5 per crate with no minimum. Both can deliver on time and those are the full terms. Which carrier costs less for this shipment, and why?
+
+**For the tutor.** At 20 crates Pine would cost $80 and Lake $100. That realistic question would reward the learner's shortcut. At 12 crates Pine still bills $80 while Lake bills $60. Even a learner who can multiply correctly needs to decide which amount is payable.
+
+If they choose Pine at $48 and ask for a hint, try “What amount would appear on Pine's invoice?” Leave the choice to them. If they choose Lake because “any minimum is bad,” keep the correct choice and let them try 20 crates. If they already explain when the minimum matters, skip the extra round.
+
+To check your own reasoning on another quote, ask what you'd owe for the actual order. A minimum sets a floor on the bill. A fixed fee is added to the charge for the crates. At 12 crates, $4 per crate **plus** $80 would cost $128. The same carrier wins either way, so listen for the reason.
+
+This applies [Dylan Wiliam's guidance on hinge questions](https://ascd.org/el/articles/designing-great-hinge-questions). Choose facts that let different explanations lead to different responses. The answer tells you which part of the reasoning to check next.
 
 ## Two ways to vary the task
 
