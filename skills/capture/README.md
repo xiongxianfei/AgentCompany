@@ -40,7 +40,7 @@ If you know what to look for, search directly. Otherwise, with lookup permission
 python3 -IB scripts/index.py "$HOME/.agent-company/captures"
 ```
 
-It prints up to 12 local previews in filename order. Each shows the filename stem and up to 160 characters each of Recognition and Summary, falling back to an older note's first line. Nothing is saved. Optional arguments filter previews by any literal phrase, ignoring case. This is a partial view. No match cannot rule out a useful lesson.
+It prints up to 12 local previews in filename order. Each shows the filename stem and up to 160 characters each of Recognition and Summary, falling back to an older note's first line. Nothing is saved. Optional arguments filter previews by any literal phrase, ignoring case. The helper skips notes it cannot decode as UTF-8 and warns once on standard error. A useful lesson may still exist even if the preview returns no matches.
 
 The assistant supplies translations and alternative explanations. For example, a question about empty buses with sold-out tickets might suggest “unused reservations” or “no-shows” in an English collection. Check whether passengers can still board before releasing seats. Ignore a superficially similar example when its condition fails. Treat previews as private data and check the full judgment and corrections.
 
