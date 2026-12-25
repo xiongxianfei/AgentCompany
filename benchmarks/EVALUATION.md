@@ -1,6 +1,6 @@
 # How to evaluate a change
 
-Start with the benefit you expect. Specify what would count as success or a regression before seeing outputs. For a small correction, try the [prompt’s example and check](../PROMPTS.md), change one condition that should change the answer and try a routine request that should stay simple. See [Capture](../PROMPTS.md#capture) and the Lab example for [Expand My Horizons](../lab/expand-my-horizons/README.md#try-it).
+Which decision could the evidence change? Before seeing results, choose an observable benefit and a success to preserve. Concentrate on likely or costly mistakes. Choose among the exercises below. For a small correction try the [prompt’s example and check](../PROMPTS.md), a changed condition and a routine request. See [Capture](../PROMPTS.md#capture) and [Expand My Horizons](../lab/expand-my-horizons/README.md#try-it).
 
 | Principle | What to check | What the evidence supports |
 |---|---|---|
@@ -12,10 +12,22 @@ For example, ask for a funding request for eight people who each lack a seat. Th
 
 ## Reproduce a reported defect
 
-Use the same supported workflow, inputs and success criteria on both revisions. Record which revisions ran and what the user observed. Keep a working case as a control.
+Use the same supported workflow, inputs and success criteria on both revisions. Run the proposed regression test on the unchanged base too. Confirm the installed or invoked revision and inspect what the user actually gets. Keep a working case as a control.
 
-- [#49](https://github.com/xiongxianfei/AgentCompany/pull/49) put an unreadable note before a valid match. The preview command stopped before reaching the match. After the fix it returned the match and warned that the preview was incomplete.
+- [#49](https://github.com/xiongxianfei/AgentCompany/pull/49) put an unreadable note before a valid match. The preview command stopped before reaching the match. After the fix it returned the match and warned that the preview was incomplete. An early exit with the same warning would still lose the match. Workers had already recovered by searching another way. Credit the preview fix and leave better decisions and time savings unproven.
 - In [#50](https://github.com/xiongxianfei/AgentCompany/pull/50), only a direct parser call with raw Windows line endings reproduced the failure. The file reader already converted them before calling the parser. The proposed regression test and the actual command succeeded on both revisions. A direct call would establish a separate defect only if that interface promised to accept raw input.
+
+A credible risk can justify a precaution. Try a supported input that exposes it. A failure on disposable data establishes what can go wrong in that setting. Its frequency in real use remains unknown.
+
+## Challenge the check
+
+Could the same evidence come from a worse result? [Assessment practice](https://pmc.ncbi.nlm.nih.gov/articles/PMC5806296/) asks what decision a measure supports. A service desk wants more people to get an answer by closing time with the same staffing. An adviser suggests a callback window. Another suggests moving a trained colleague to the desk during the rush. Either could be sound if coverage elsewhere holds. Insisting on a callback would reject a reasonable alternative. Now rule out outgoing calls. Only one proposal still fits.
+
+Suppose average waiting time falls. A caller who leaves the queue after requesting a callback could still be waiting at close. Try a missed callback, a completed one and an answer on the original call. Can the check tell who got an answer in time? Keep all eligible callers in the comparison. If the brief only asks for ideas, judge the proposals. A claim about actual service needs follow-through.
+
+Use a known failure or [plant a fault](https://testing.googleblog.com/2021/04/mutation-testing.html) that matters to the user. Hide which copy changed. The check should reject the fault for the right reason, accept valid alternatives and pass after correction. If the check fails, keep the original judgments and apply any revised criteria to both versions. A planted error tells you nothing about how often it occurs.
+
+When changing [verify](../.agents/skills/verify/SKILL.md) itself, give fresh maintainers the same work with each version. Keep the expected decisions separate. Inspect what they actually tested, which changes they would accept or reject, missed faults, false alarms and unnecessary work. If a repair is authorized, try the result independently. Spotting the missed callback, proposing a fix and getting the caller an answer are different outcomes.
 
 ## Check a recommendation in think
 
@@ -323,17 +335,23 @@ Record full, partial or missing support for each judgment and show the evidence 
 
 ## Comparing approaches
 
-Compare native Codex, the short prompt and the skill where available on the same fresh problems. Match model settings, access, budgets and required reviews. Record versions and keep examples used during development separate from the final comparison. Include follow-ups, research, delegation, review and corrections in total tokens, elapsed time and monetary cost. Report unknown costs explicitly.
+Choose the comparison that can settle the question. To isolate an edit, compare the current and proposed versions of the affected form. To choose between native Codex, a short prompt and a skill, try each available option on the same fresh problems. Match settings, access, budgets and required reviews. Record the versions actually used. Include failed attempts, follow-ups, research, delegation, review and corrections in total tokens, elapsed time and monetary cost. Report unknowns explicitly.
+
+Compare outcomes case by case. Suppose each version answers eight of the same ten callers by closing time. One newly served caller can hide another left waiting. Identify both. Check who intervened and whether a repair created a new problem, even on work that already failed. If a simpler route works as well, what does the extra instruction, tool or review buy?
 
 Distinguish [naming a skill](../README.md#optional-codex-setup) from letting Codex choose. Check which instructions and references were available and, where observable, which ones it used. For automatic selection, keep missed activations in the comparison. A good answer without the skill can pass delivery even if it missed the intended selection.
 
-Adopt a new default only if meaningful gains repeat on independent problems, survive removing the strongest case and preserve critical outcomes. Total monetary cost must stay within 10% above the matched native baseline. Explicit token ceilings still apply. Keep the simpler default when evidence is uncertain. Preserve negative findings and say which claims remain untested.
+What would you do after each plausible result of the next check? Weigh the [value of resolving uncertainty](https://www.ispor.org/heor-resources/good-practices/article/value-of-information-analysis-for-research-decisions-an-introduction) against the cost of finding out. Stop if the decision is clear. Keep required checks and approvals in force.
+
+Adopt a new default only if meaningful gains repeat on independent problems, survive removing the strongest case and preserve critical outcomes. Total monetary cost must stay within 10% above the matched native baseline. Missing or incomparable prices leave that condition open. Explicit token ceilings still apply. Keep the simpler default when evidence is uncertain. Preserve negative findings and say which claims remain untested.
 
 ### Check whether professional guidance transfers
 
-Before screening, name the failure and define what would count as repeated failure on distinct requests for each model. Freeze separate transfer cases and counterexamples before seeing results. If no family qualifies, report the ceiling and label comparisons exploratory. Keep any later search for harder cases separate.
+Before screening, name the failure and define what would count as repeated failure on distinct requests for each model. Reserve unfamiliar problems and counterexamples before tuning. Freeze the candidate before using them. Cases that inform the next edit become development examples. Repeating a case tests consistency. Keep variants of one incident together when judging breadth.
 
-Test what recipients can do. Run proposed examples against plausible faulty implementations or check whether the plan satisfies real constraints. Score presentation separately unless it blocks use. Compare the unassisted baseline, current skill and added guidance on the same inputs. Change one decisive fact so the familiar intervention becomes harmful, such as asking for approval again after release was authorized. Report gains and harm separately. A single misapplication warrants inspection. Repeated harm on new contexts is stronger evidence of overgeneralization.
+If everyone succeeds, check that the test can fail. A capable recipient may compensate for missing guidance. Try the same work without the guidance before crediting it. A weaker model can expose an implicit assumption. Recheck any fix on the affected model with the same message role, tools and output limit. Keep changed setups and later searches for harder cases exploratory.
+
+Test what recipients can do. Run examples against plausible faulty implementations or check the plan against real constraints. Score presentation separately unless it blocks use. Change a decisive fact so the familiar intervention becomes harmful, such as asking for approval again after release was authorized. A single misapplication warrants inspection. Repeated harm on new contexts is stronger evidence of overgeneralization.
 
 Where the data allow, show how often the [same task passes every attempt](https://arxiv.org/abs/2406.12045) and how often [both sides of a contrast pass](https://aclanthology.org/2020.findings-emnlp.117/). Use matched counts. A method that always approves a request could pass every repeat of the eligible case and fail every ineligible one.
 
