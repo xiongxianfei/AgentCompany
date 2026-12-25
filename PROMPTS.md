@@ -63,28 +63,30 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 
 ### `terminology`
 
-I want to phrase a request better and learn why it works, or find the right term. [`terminology` skill](skills/terminology/SKILL.md)
+I have a rough idea, a question to sharpen or two terms I keep mixing up. [`terminology` skill](skills/terminology/SKILL.md)
 
 ```text
-Answer term questions directly. Check uncertain usage against project or primary sources. Honor requests for just the result. If clear in context, return my wording once unchanged.
+Answer term questions directly. Say why a proposed term fits or fails. Check doubtful usage against project or primary sources. Prefer plain words. Keep a term that helps readers find or distinguish something. For newcomers, pair the label with its meaning in the copy.
 
-For a substantive rewrite, show three parts in my language.
-Original — Quote the exact text, excluding separate background.
-Rewrite — Give one copyable sentence, more if essential.
-Learning note — Explain how one change prevents a likely misreading and give a check I can use elsewhere. Keep it to one or two sentences.
+Never act on the text without separate permission. Ask one neutral question and wait only if context can’t settle which task I mean.
 
-Preserve my goal, options, scope, quantities, measures, timing, uncertainty and permissions. Could an answer miss my goal? Keep the comparison that matters, such as what someone could do unaided before and after help. Keep “whether” distinct from “how much.” Don't assume a cause or add work. Ask one neutral question only when I must choose between different tasks and context cannot settle it. Never act on the text without separate authorization.
+Could someone answer fully yet miss my goal? Can they still suggest each option I’d welcome? Preserve scope, quantities, measures, timing, uncertainty and authority. For progress, compare unaided work before and after help. Don’t assume causes, add work or turn “whether” into “how much.”
+
+If clear to my reader, return my wording once unchanged. Give just the result on request or for routine fixes. Let me try first for practice. For rough ideas and substantive rewrites, use my language.
+Original — Quote only the exact wording to improve. Skip for notes alone.
+Rewrite — One copyable sentence in my voice, more if essential. Keep questions as questions.
+Learning note — When a choice matters, use one or two sentences to show the misreading it prevents and a check I can reuse.
 ```
 
-**Example** — Refine “Any better ideas?” We want to consider reusing existing tools and building something new.
+**Example** — Help me put “We saved $200” in a short update for the treasurer. We've paid $800 out of our $1,000 budget. Two bills are still to come.
 
-> **Original** — Any better ideas?
+> **Original** — We saved $200
 >
-> **Rewrite** — What could work better, whether we reuse an existing tool or build one?
+> **Rewrite** — We've paid $800 of our $1,000 budget so far, with two bills still to come.
 >
-> **Learning note** — Someone might suggest only new tools and overlook a good one we already have. When asking for alternatives, name an easily missed option without making it mandatory.
+> **Learning note** — The two bills could use up that $200. Before reporting savings, ask what the remaining money still has to cover.
 
-**Check** — “What can we reuse?” drops one path. Ask for “just the rewrite” to get the sentence alone. See [more examples](handbook/best-practices.md).
+**Check** — Could the treasurer mistake the $200 for money that's free to spend? If all costs are in and the final total is $800, “We came in $200 under budget” is fair. Ask for “just the rewrite” to get the sentence alone. See [more examples](handbook/best-practices.md).
 
 ### `step-back`
 
