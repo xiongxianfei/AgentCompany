@@ -1,10 +1,16 @@
 # Choosing a better question
 
-Use these examples when the wording is plausible but the reader could answer the wrong question. Pick the distinction that serves the user. Keep the method names out of the rewrite unless requested.
+Try a reply that would satisfy the words but miss the point. What would rule that reply out? Use only the context the user supplied. Keep method names out of the rewrite unless requested.
+
+## Who can settle the ambiguity?
+
+“Make a plan for team review” could ask for a plan the team will review or a plan for evaluating the team. If the conversation doesn't settle it, ask “What will be reviewed, and by whom?” A reply of “The team will comment on the plan” settles the audience and role. It gives the team no power to approve it.
+
+“Ask the printer whether the paper will arrive in time for Monday's run” already tells us who should resolve the uncertainty. Asking the writer for the delivery date makes them do the printer's job.
 
 ## A proposed fix may hide the goal
 
-**Problem framing.** Find the outcome the proposal is supposed to achieve. Keep the proposal available for evaluation.
+**Problem framing.** The next shift keeps missing unfinished work. Find the outcome the proposal is supposed to achieve and keep the proposal available for evaluation.
 
 > Should we add a daily form? → Would a daily form help the next shift spot unfinished work?
 
@@ -14,23 +20,25 @@ If the team has already chosen the form and wants feedback on its fields, stay w
 
 ## Several causes fit the same symptom
 
-**Testing hypotheses.** Ask for an observation that would distinguish the explanations. Keep the cause open.
+**Testing hypotheses.** A team proposed new wording for a scheduled brief. Changing its instructions requires approval. Ask what would distinguish the possible explanations.
 
-> Why is the brief unchanged? → What do the approval record and active instructions reveal about why the brief still uses the old wording?
+> Why is the brief unchanged? → Why does the brief still use the old wording? Check whether this update was approved and which instructions are active.
 
-Check which change the approval covered. If the intended change was approved, it could still have been applied to a different schedule. “Why did approval fail?” assumes an answer.
+An approval might cover a different change or schedule. “Why did approval fail?” assumes an answer. Even “check the approval log” assumes such a log exists. [Reliability engineers](https://sre.google/sre-book/monitoring-distributed-systems/) distinguish the symptom from its possible causes.
 
 **Choosing a baseline.** A good result with help leaves open what the person could already do.
 
-> Did they learn or did the assistant do the work? → Compared with before, what can they now do unaided on a similar task?
+> They got good results with help. Did they learn? → Compared with before, what can they now do unaided on a similar task?
 
-If the question also concerns the assistant's contribution, keep that comparison too. A gain after help alone cannot establish its cause.
+If the question also concerns the assistant's contribution, keep that comparison too. A gain after help alone cannot establish its cause. For readiness today, “Can they handle a similar task on their own now?” is enough.
+
+For project progress, keep the milestone the user cares about. “How many branches have accepted the update?” asks about acceptance, even if installation is already complete.
 
 ## The question is about a change that never happened
 
-**Counterfactual reasoning.** Vary the proposed cause while keeping relevant constraints fixed.
+**Counterfactual reasoning.** A file arrived late and the team missed a fixed review deadline. Vary the proposed cause while keeping relevant constraints fixed.
 
-> Would more reviewers have helped? → With the same arrival time and deadline, could another reviewer have prevented the delay?
+> Would more reviewers have prevented the delay? → With the same arrival time and deadline, would more reviewers have prevented the delay?
 
 If the user wants next week's staffing plan, keep the question about next week. A past incident alone cannot settle future demand.
 
@@ -40,7 +48,7 @@ If the user wants next week's staffing plan, keep the question about next week. 
 
 > Should we reuse the component? → Under the same budget, would reuse or a new component reduce rework more?
 
-This comparison assumes both paths are available and rework matters. If reuse is required, ask which existing component fits.
+This comparison assumes both paths are available and rework matters. If reuse is required, ask which existing component fits. If the user wants ideas, “What could work better, whether we reuse an existing tool or build one?” invites suggestions. “What can we reuse?” closes off new designs.
 
 ## The evidence may cover only part of a claim
 
