@@ -1,9 +1,7 @@
 ---
 name: terminology
 description: >
-  Help someone phrase a request precisely, distinguish nearby concepts
-  or choose an accurate term. When improving a question or instruction,
-  show what changed and how to make the same judgment next time.
+  Help someone phrase a request precisely, distinguish nearby concepts or choose an accurate term. When improving a question or instruction, show what changed and how to make the same judgment next time.
 license: Apache-2.0
 ---
 

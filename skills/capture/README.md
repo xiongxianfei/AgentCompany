@@ -7,9 +7,7 @@ Use this to learn from a correction or success, apply a past lesson to a new dec
 Copy the complete `skills/capture/` directory to your skills folder after checking for duplicates. Include this guide for storage and review procedures and both Python helpers in `scripts/`. The short prompt works in chat without installation. Without the guide, leave any proposed record in chat. Start a fresh session and try this fictional example. By default the answer stays in chat. Installation alone grants no private access.
 
 ```text
-$capture Our first report showed a 12% drop in orders. A reviewer
-noticed that the last day was incomplete. Comparing the same hours
-in both weeks showed a 2% drop. What should we carry forward?
+$capture Our first report showed a 12% drop in orders. A reviewer noticed that the last day was incomplete. Comparing the same hours in both weeks showed a 2% drop. What should we carry forward?
 ```
 
 **Example response to this fictional case**
@@ -67,21 +65,16 @@ If a period is still open, compare equivalent elapsed intervals.
 Orders look unusually low and the latest day is still in progress.
 
 ## Evidence
-A reviewer spotted the partial day. Matching the hours changed the
-reported decline from 12% to 2%. This does not show that orders recovered.
+A reviewer spotted the partial day. Matching the hours changed the reported decline from 12% to 2%. This does not show that orders recovered.
 
 ## Reasoning
-The shorter period gave customers less time to order. Comparing raw
-totals could trigger an unnecessary response to a sales drop. The correction
-changes the estimate and leaves the cause of the remaining gap open.
+The shorter period gave customers less time to order. Comparing raw totals could trigger an unnecessary response to a sales drop. The correction changes the estimate and leaves the cause of the remaining gap open.
 
 ## Application
-Check the local cutoffs. If they differ, recompute through the same
-elapsed hours before deciding whether the decline warrants action.
+Check the local cutoffs. If they differ, recompute through the same elapsed hours before deciding whether the decline warrants action.
 
 ## Boundaries
-Keep complete periods intact. Matching hours alone cannot correct
-for holidays or missing transactions.
+Keep complete periods intact. Matching hours alone cannot correct for holidays or missing transactions.
 
 ## Transfer
 Hypothetical: compare elapsed school days when a term is still open.

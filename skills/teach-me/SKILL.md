@@ -1,10 +1,7 @@
 ---
 name: teach-me
 description: >
-  Help someone learn a method from real work, understand where their
-  attempt went wrong or practice choosing the method independently.
-  Use for walkthroughs, feedback and guided practice, including
-  when someone explains their own attempt and wants to improve it.
+  Help someone learn a method from real work, understand where their attempt went wrong or practice choosing the method independently. Use for walkthroughs, feedback and guided practice, including when someone explains their own attempt and wants to improve it.
 license: Apache-2.0
 ---
 

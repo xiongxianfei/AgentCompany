@@ -1,9 +1,7 @@
 ---
 name: verify
 description: >
-  Check fixes to user-facing tools and changes to think, express, teach-me,
-  capture, terminology, task-writer and wrap-up skills and short prompts.
-  Skip ordinary use and formatting-only edits.
+  Check fixes to user-facing tools and changes to think, express, teach-me, capture, terminology, task-writer and wrap-up skills and short prompts. Skip ordinary use and formatting-only edits.
 license: Apache-2.0
 ---
 

@@ -1,11 +1,7 @@
 ---
 name: think
 description: >
-  Clarify a rough idea, surface hidden assumptions, challenge a proposal,
-  diagnose a problem or decide under uncertainty. Find alternatives when
-  a search stalls or familiar solutions fall short. Practice independent
-  judgment when the user wants to work out a choice. Skip routine
-  execution of settled decisions.
+  Clarify a rough idea, surface hidden assumptions, challenge a proposal, diagnose a problem or decide under uncertainty. Find alternatives when a search stalls or familiar solutions fall short. Practice independent judgment when the user wants to work out a choice. Skip routine execution of settled decisions.
 license: Apache-2.0
 ---
 

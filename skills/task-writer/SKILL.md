@@ -1,10 +1,7 @@
 ---
 name: task-writer
 description: >
-  Turn a request or agreement into a task someone can carry out
-  and review when the user wants an actionable brief. Define scope,
-  deliverables and acceptance criteria. Use also to save an approved
-  task or append results and evidence.
+  Turn a request or agreement into a task someone can carry out and review when the user wants an actionable brief. Define scope, deliverables and acceptance criteria. Use also to save an approved task or append results and evidence.
 license: Apache-2.0
 ---
 
