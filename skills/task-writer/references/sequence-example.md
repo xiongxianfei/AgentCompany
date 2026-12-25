@@ -8,7 +8,7 @@
 
 **Why this order?** Sending both copies before the edit would miss a system that applies late approvals to whatever is current. An empty queue after the first attempt could also mislead. A closed queue might reject every submission. Let the clerk try again after changing just the approval and check which design actually reached the queue.
 
-**What stays open?** The clerk can check the proof and the queue from the stated rule. The wording of the status label can vary. If the shop also requires the old receipt layout, give the clerk a safe original receipt to compare or leave that comparison open. A request for a layout preview alone needs no queue rehearsal.
+**What stays open?** The clerk can check the proof and the queue from the stated rule. The wording of the status label can vary. If the shop also requires the old receipt layout, give the clerk a safe original receipt to compare or leave that comparison open. If a new receipt must show only the job number and price, an old receipt with more fields should never veto a correct one. A layout preview alone needs no queue rehearsal.
 
 For another incident, compare expected and reported behavior as in [Google’s guide to troubleshooting](https://sre.google/sre-book/effective-troubleshooting/). Preserve the order of events in the test even when the cause is unknown.
 

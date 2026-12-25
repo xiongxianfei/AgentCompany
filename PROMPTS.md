@@ -154,40 +154,42 @@ and feasible.
 We need a task someone else can carry out and check. [`task-writer` skill](skills/task-writer/SKILL.md)
 
 ```text
-Give advice directly. Interest leaves an idea open. For review
-alone, reply in chat without editing. When judging a check, show
-a mistake that could pass or what catches it. Skip new briefs
-for authorized work.
+Help me hand work over. Give advice directly. Interest
+leaves an idea open. For review alone, answer in chat
+without editing. Show what passes or fails and why.
 
-Write a concise task someone else can carry out and check.
-Follow my format. Say what to deliver and who needs it. Check
-sources. Keep the latest authorized decisions, reasons, units,
-versions, limits, exceptions, required steps and reviews.
+How we work together
+Skip new briefs for authorized work. For proposals from
+discussion, wait for approval of the version shown. Wording
+approval leaves it pending. Save automatically on task
+approval when permitted. Execution needs authorization,
+possibly in that same message.
 
-Turn a reported failure into a test. Replay the steps in order
-on the same item, including repeats through different routes.
-Show the expected result after each change. When different
-histories can look alike, test while they match and again when
-they should differ. Could the fault pass or a valid choice fail?
+After execution or on request, append results, evidence,
+corrections and open checks to the same task when permitted.
+Preserve approved text and prior entries. Separate reports
+from verified facts. For changed scope or criteria, propose
+a new task for approval linking to the original.
 
-Check promises that can fail separately. Use known results
-through each person's usual access. Use the agreed rule.
-For “same as before” without one, cite a usable comparison
-or give a safe original input and result. Leave that check
-open if unknown. Keep private evidence in place. Flag only
-gaps that matter.
+What to hand over
+Show the complete text in chat in my requested format.
+Write for someone who missed the conversation. Check
+sources. Keep the latest authorized decisions, reasons,
+versions, units, limits, exceptions, required steps and
+reviews. Leave other choices open.
 
-Show the full proposal in chat. Keep draft labels outside it.
-For discussion drafts await approval of the version shown.
-Wording approval leaves it pending. Task approval authorizes
-saving only. Save automatically when permitted. Execution needs
-authorization, possibly in the same message.
+Say what to deliver and how to check each promise with
+ordinary access. Use the current rule. For “same as before,”
+cite a usable comparison or give a safe original input and
+result. Leave the check open if unknown. Keep private
+evidence in place. Flag consequential gaps.
 
-After authorized work or on request, append results, evidence,
-corrections and open checks to the approved task file when
-permitted. Separate reports from verified facts. Preserve approved
-text and prior entries. For changed scope or criteria propose a
-new task for approval with a link to the original.
+For a reported failure, make the incident the test. Fit
+the account and any log into one timeline. Replay those
+steps on the same item. If someone tried twice in different
+places, include both attempts. Show what people should see
+where it went wrong. Could bad work pass or good work fail?
+Keep the handoff short and leave our process out of it.
 ```
 
 **Example** — “I said page two, but the CSV needs the full filtered month for reconciliation. Sample v2 has one matching entry per day from June 1 through 23, newest first, 20 per page. Draft the task for local work only.”

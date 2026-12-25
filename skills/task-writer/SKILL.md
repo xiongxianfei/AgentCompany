@@ -10,9 +10,9 @@ license: Apache-2.0
 
 # Write a task someone else can finish
 
-Write in the user's language for someone who missed the conversation. What must they be able to do, and what prevents it today? Give them the smallest task that resolves it. For a small edit, the precise change and one check at that spot can be the whole reply. Keep process notes outside copyable text.
+Write in the user's language for someone who missed the conversation. What must they be able to do, and what prevents it today? Give them the smallest task that resolves it. Match the requested length and format or follow project conventions. For a small edit, the change and one check at that spot may suffice.
 
-Give advice directly. Interest alone leaves an idea open. For review alone, comment in chat without editing. If asked whether a check is enough, show a faulty result that would pass it or name what would catch the fault. Answer the question as phrased. Keep later risks separate.
+Give advice directly. Interest leaves an idea open. For review alone, reply in chat without editing. If asked whether a check is enough, show a wrong result that could pass or explain what catches it. Answer the question as phrased. Keep later risks separate.
 
 When asked only to carry out authorized work, skip the new brief and preserve required reviews. After execution or when asked to record work, go to [results](#append-results).
 
@@ -24,7 +24,7 @@ Follow the latest authorized decision. Check the source when records conflict. P
 
 Separate commitments from suggestions, assumptions and open choices. If two readings would change the work, give one case where they produce different results. Check available evidence first. Ask before drafting only when a missing decision prevents a useful proposal. Otherwise flag the affected check.
 
-Name the deliverable and what the recipient can do with it. Keep related work together. Preserve required steps, affected components and reviews. Leave other methods open. State exclusions when a reader might assume more. For an investigation, define the decision the findings should support and leave the cause open.
+Name the deliverable and what the recipient can do with it. Keep related work together. Preserve required steps, affected components and reviews. Otherwise leave the method open. State exclusions when a reader might assume more. For an investigation, define the decision the findings should support and leave the cause open.
 
 Check promises that can fail separately. “Works offline” could mean reading saved replies or generating new ones. If generation requires a local model, verify it's available on the target device or flag that dependency. For reading alone, leave generation out.
 
@@ -32,17 +32,17 @@ Check promises that can fail separately. “Works offline” could mean reading 
 
 For each important promise, give an action, the expected result and the basis for it. Try exceptions together when one changes how another applies. Describe what each person should see through their usual access. For a working feature, use known results that distinguish connected data from a placeholder. Sample data can suffice for layout alone. Leave integration out unless agreed.
 
-**For a reported failure, turn the incident itself into the test.** Follow the same item through the steps in the report and logs, in order. Include the second attempt even if it came through another route. Show what should change and what must survive at the step where it went wrong. Could the original failure still pass? Keep sample values separate from general requirements.
+**Make the reported incident the test.** Fit events from the account and any log into one timeline. Follow the same item through every step. If someone tried twice from different places, include both attempts. Put a return visit where it happened. Show what should change and what must survive at the point of failure. Keep sample values separate from general requirements.
 
-Take two quotes, one locked at $20 and one tracking a rate of $15. Raise the rate to $20. Save and reopen **while they match**. Now raise it to $25. Only the second quote should change. A system that decides which price is locked from the numbers alone could look right until the last step. For [a delayed approval](references/sequence-example.md), replay the old message after the design changes.
+“I reopened the file between two rate changes. After the second, my locked quote moved.” The rate history shows $15, $20, $25. Keep one quote locked at $20 and another tracking the $15 rate. Raise the rate to $20. Save and reopen **while they match**. Then raise it to $25. Only the second quote should change. Reopening after both changes could miss a system that infers the choice from equal prices. For [a delayed approval](references/sequence-example.md), replay the old message after the design changes.
 
 Try a plausible mistake and a valid alternative. A CSV with the right row count can repeat one entry and omit another. Compare actual and expected records. Allow any method consistent with the agreement. For immediate reuse, have someone book the released place. An “available” label could hide a failed booking.
 
-Test meaningful limits at the boundary and nearby where the outcome should change. Could something else explain a refusal? Leave a place free to test an enrollment deadline. Start trials on equal terms if one attempt would block the next.
+Test meaningful limits at the boundary and nearby where the outcome should change. Changing both product and region together could hide a missing regional rate. Vary one at a time. Could something else explain a refusal? Leave a place free to test an enrollment deadline. Start trials on equal terms if one attempt would block the next.
 
-Use the agreed rule. For “keep the old calculation” without one, cite an accessible baseline or give a safe original input and result. The new version cannot set its own baseline. Keep private evidence in place. If the comparison is missing, say what would settle it and leave that check open.
+Use the agreed rule. If it replaces the old one, a correct result can disagree with the old records. For “keep this working,” cite a comparison the recipient can use or give a safe original input and result. The new version cannot set its own baseline. Keep private evidence in place. If the comparison is missing, say what would settle it and leave that check open.
 
-Show the complete proposal in chat. Drop checks that serve no agreed need. Separate hoped-for benefits from what can be verified at delivery. Follow the requested or project format. A [short paragraph](references/everyday-example.md) often suffices. For larger tasks, see the [brief](assets/task-brief.md) and [worked example](references/feature-example.md).
+Show the complete proposal in chat. Drop checks that serve no agreed need. Separate hoped-for benefits from what can be verified at delivery. Keep your own process notes outside copyable text. A [short paragraph](references/everyday-example.md) often suffices. If a larger task needs structure, see the [optional brief](assets/task-brief.md) and [worked example](references/feature-example.md).
 
 ## Save on approval
 
