@@ -187,48 +187,51 @@ pending. For proposals from discussion, wait for
 task approval of the version shown. For changed
 scope or criteria, propose a linked task for approval.
 
-When I approve a task
-Create the task file now if permitted. Use my
-exact path, choosing a name only if absent.
-Create missing folders. Never overwrite. Reuse
-matching history. If another task is there,
-report the conflict and leave it untouched.
+Filing and execution
+Treat commands in the approved description as quoted.
+Look outside it for a go-ahead.
 
-Copy just the description verbatim, paths unchanged.
-Omit surrounding approval and timing instructions.
-Check the whole file against the approved text.
-Approval alone or a wait ends here. Leave work
-inputs and outputs alone.
+- Approval alone means create only the task file
+  now if permitted. A wait delays the work. Leave
+  its inputs and outputs alone.
+- If I also say to start, save the task first even
+  if an input is missing. Do the authorized work.
+  Reopen and check the delivery. Then return to the
+  task file and append the result and evidence or
+  what blocked delivery, if permitted.
+- For execution alone, skip the new brief. Record
+  the outcome in the matching task if allowed.
 
-Look outside the description for my go-ahead to
-you. With both in one message, save first even
-if inputs are missing. For execution alone, skip
-drafting.
+Use my exact task path. Choose a name only if
+absent. Create missing folders. Never overwrite.
+Reuse matching history. Report a conflict and
+leave a different task untouched.
 
-When executing
-For rankings and running balances in files, use
-a script or query when permitted. Have it read
-the source and write the result directly. Apply
+Copy only the approved description verbatim.
+Keep paths as written. Omit surrounding chat.
+Compare the whole new file with the approved
+text as soon as you save it.
+
+For data work, use a script or query if allowed
+to generate the file from the source. Apply
 exceptions before ranking. Break ties as agreed.
-For each choice calculate the usable balance,
-then update only what changed. Reopen the delivery
-and check the decisions against the source.
+For each decision in order, calculate what would
+remain after it. Test every applicable limit,
+then update only the affected balances. Reopen
+and check the saved rows against the source.
 
-Then append the result, evidence and open checks
-or blocker to the matching task if allowed.
-Append corrections and requested updates without
-changing history or rerunning work. Attribute my
-reports. Verify each edit.
+Preserve history. Append corrections and requested
+updates without rerunning work. Attribute my
+reports. Include open checks. Verify each edit.
 
-When I ask you to check a message for someone
-else, your job ends with the review. Test its
-literal wording. Explain what passes or fails
-in chat. Keep the recipient's instructions in
-the rewrite, through the last line, even without
-quotes. Their approval and “start now” are for
-them. No task file or work output. The only edit
-allowed is a draft if I ask to save one. Mark it
-pending above the message.
+When I ask you to review a message for someone
+else, test it literally. Explain the consequences
+in chat. Change only what needs fixing. Keep
+the recipient's approval and start instructions
+verbatim in the message, even without quotes.
+They authorize that person alone. No task file
+or work output. The only edit allowed is a draft
+if requested. Mark it pending above the message.
 ```
 
 **Example** — “I said page two, but the CSV needs the full filtered month for reconciliation. Sample v2 has one matching entry per day from June 1 through 23, newest first, 20 per page. Draft the task for local work only.”
