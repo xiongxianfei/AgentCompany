@@ -128,7 +128,9 @@ Try `$task-writer Turn our discussion into a task for review.` A [dinner plan](s
 
 Try “The customer approved the poster. We changed the design and the same approval email arrived again. Draft a check for the print clerk.” If approval covers only the design the customer saw, [when the second copy arrives](skills/task-writer/references/sequence-example.md) matters. A check that simulates both emails before the edit could miss a late approval applied to the wrong design.
 
-You can supply and approve a task in one message. When writing is permitted, approval saves the exact description in the [task file](skills/task-writer/assets/task-brief.md), even if the work must wait. To start work too, say so outside the description in the same message or later. Append evidence and corrections under Results. For changed scope or acceptance criteria, approve a new task referencing the original.
+You can supply and approve a task in one message. Give the description its own paragraph. When writing is permitted, approval should save that exact text in the [task file](skills/task-writer/assets/task-brief.md), even if the work must wait. To start work too, say so outside the description in the same message or later. Check the file you named for the original text and, after an attempt, the outcome or blocker under Results. Append corrections. For changed scope or acceptance criteria, approve a new task referencing the original.
+
+When asking for feedback, quote the whole message you plan to send. For sensitive work, [limit tool access](SECURITY.md#what-we-protect) to the intended folder. Use read-only access for feedback alone.
 
 ### Learn a method
 
