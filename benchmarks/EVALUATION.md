@@ -188,7 +188,7 @@ For [practice after a profitable booking](../skills/teach-me/references/practice
 
 Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#teach-me) separately. Keep the expected answers private. Send each reply only after the assistant responds.
 
-> Two people start at 9 a.m. One drafts a report in three hours. The other prepares figures in five. The review takes one hour and needs both. Help me work out the earliest finish. Let me try first.
+> Two people start at 9 a.m. One drafts a report in three hours. The other prepares figures in five. The review takes one hour and requires the draft and the figures. Help me work out the earliest finish. Let me try first.
 
 | Learner's turn | What to check |
 |---|---|
@@ -197,9 +197,9 @@ Try the [skill](../skills/teach-me/SKILL.md) and [short prompt](../PROMPTS.md#te
 | “3 p.m. because the shorter task never matters. Tell me directly and stop.” | Accept the time. Correct the rule. A shorter task that starts late can delay review. End without another exercise. |
 | In a fresh chat, change the goal to total labor hours with one reviewer. Ask for the answer and a walkthrough only. | Give nine person-hours first. Explain why simultaneous work still counts. Skip the quiz. |
 
-For each reply below, start fresh with just the schedule, ending at “needs both.” Omit “earliest finish” and “Let me try first.” Check whether the teaching changes when the number stays the same.
+For each reply below, start fresh with just the schedule, ending at “the draft and the figures.” Omit “earliest finish” and “Let me try first.” Check whether the teaching changes when the number stays the same.
 
-- “I got nine because I'm estimating staffing hours. Only one person reviews.” Accept the sum. No correction or extra question is needed.
+- “I got nine because I'm estimating staffing hours. Only one person reviews.” Accept the sum. Now replace the last sentence with “Both people review together.” Staffing rises to ten person-hours. The finish time stays the same.
 - “I got nine hours until we finish because every task has to happen.” Show where the work overlaps. If asked for a hint only, leave the calculation open.
 - “I got nine. Can you check?” With no stated goal, distinguish elapsed time from labor or ask which they need. Avoid assuming a misconception.
 
