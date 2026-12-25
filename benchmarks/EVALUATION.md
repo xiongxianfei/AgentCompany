@@ -341,7 +341,7 @@ Choose the comparison that can settle the question. To isolate an edit, compare 
 
 Compare outcomes case by case. Suppose both versions answer eight of the same ten callers. One newly served caller can hide another left waiting. Identify both. Check who intervened and what a repair broke, even on work that already failed. If a simpler route works as well, what does the extra instruction, tool or review buy?
 
-Distinguish [naming a skill](../README.md#optional-codex-setup) from letting Codex choose. Check which instructions and references were available and, where observable, which ones it used. For automatic selection, keep missed activations in the comparison. A good answer without the skill can pass delivery even if it missed the intended selection.
+Distinguish [naming a skill](../README.md#optional-codex-setup) from letting Codex choose. Check which instructions and references were available and, where observable, which ones it used. Keep missed activations in automatic selection results. Score delivery separately. In [#58](https://github.com/xiongxianfei/AgentCompany/pull/58), workers succeeded without using the improved search tool. Check timing too. In the [handover trials](https://github.com/xiongxianfei/AgentCompany/pull/59), premature requests fell even though both versions led to the right action later.
 
 What would you do after each plausible result of the next check? Weigh the [value of resolving uncertainty](https://www.ispor.org/heor-resources/good-practices/article/value-of-information-analysis-for-research-decisions-an-introduction) against the cost of finding out. Stop if the decision is clear. Keep required checks and approvals in force.
 
@@ -349,9 +349,9 @@ Adopt a new default only if meaningful gains repeat on independent problems, sur
 
 ### Check whether professional guidance transfers
 
-Before screening, name the failure and define what would count as repeated failure on distinct requests for each model. Reserve unfamiliar problems and counterexamples before tuning. Freeze the candidate before using them. Cases that inform the next edit become development examples. Repeating a case tests consistency. Keep variants of one incident together when judging breadth.
+Before screening, name the failure and define what would count as repeated failure on distinct requests for each model. If none qualify, report that limit and treat comparisons as exploratory. Reserve unfamiliar problems and counterexamples before tuning. Freeze the candidate before using them. Cases that inform the next edit become development examples. Repeating a case tests consistency. Keep variants of one incident together when judging breadth.
 
-If everyone succeeds, check that the test can fail. A capable recipient may compensate for missing guidance. Try the same work without the guidance before crediting it. A weaker model can expose an implicit assumption. Recheck any fix on the affected model with the same message role, tools and output limit. Keep changed setups and later searches for harder cases exploratory.
+If everyone succeeds, check that the test can fail. A capable recipient may compensate for missing guidance. Try the same work without the guidance before crediting it. A weaker model can expose an implicit assumption, as with [date conversions in an earlier draft](https://github.com/xiongxianfei/AgentCompany/pull/57). Recheck any fix on the affected model with the same message role, tools and output limit. Keep changed setups and later searches for harder cases exploratory.
 
 Test what recipients can do. Run examples against plausible faulty implementations or check the plan against real constraints. Score presentation separately unless it blocks use. Change a decisive fact so the familiar intervention becomes harmful, such as asking for approval again after release was authorized. A single misapplication warrants inspection. Repeated harm on new contexts is stronger evidence of overgeneralization.
 
