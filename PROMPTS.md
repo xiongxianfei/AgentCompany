@@ -4,6 +4,7 @@ For routine work, ask directly. Otherwise, follow a link below, copy the text bl
 
 - **Find the right question.** [Clarify the goal](#clarify) or [refine the wording of a request](#terminology).
 - **Decide.** [Test an idea](#think) or [find out where work stalled](#step-back).
+- **Start a project.** [Turn an idea into a first result you can check](#start-project).
 - **Plan or practice.** [Agree on a task and its acceptance criteria](#task-writer) or [learn a method](#teach-me).
 - **Write.** [Edit or translate](#express) or [trim generic prose](#unslop).
 - **Continue.** [Check what actually got done](#wrap-up) or [prepare a message for a new chat](#handoff).
@@ -14,6 +15,8 @@ Unsure where to start? [Try a conversation](handbook/getting-started.md#try-one-
 Ask for “just the result” to skip coaching. To try a case without sharing your own work, read an **Example**, make your call and compare it with the **Check**. For repeated work, see the [seven optional skills](README.md#recommended-skills).
 
 The experimental Lab offers [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
+
+Try [Project Kickoff](lab/project-kickoff/README.md#try-it) ([experimental skill](lab/project-kickoff/SKILL.md)) to compare a first deliverable with what already works.
 
 ## Think through a decision
 
@@ -100,6 +103,26 @@ Keep what works. Separate constraints from shared assumptions. Compare repair wi
 **Example** — “Three reminders failed to improve attendance. Suggest a way to find out why.”
 
 **Check** — Did the reminders [reach the intended people](skills/think/references/knowledge.md#what-changed-for-the-user)? If they bounced, check the mailing list before judging the wording. If people saw the invitation but couldn’t attend, compare available times. Send nothing. When a change is still pending, see [what to check before trying again](skills/think/references/methods.md#before-trying-again).
+
+## Start a project
+
+### `start-project`
+
+I have an idea or a folder of existing work. I want to know what to build first and how to tell whether it works. **Prompt only.**
+
+```text
+Help me start this project. Use the context I provide and what you can inspect within the agreed scope. Find out who needs the result, what should become possible and what already works. Ask only about gaps that would change the first useful step.
+
+Recommend a starting point. Check whether the current tools can already do the job. When an outside practice could change the choice, check what problem it solved and whether that problem still exists here.
+
+Identify the product trade-off, the design choice it leads to and what needs protecting. Reuse existing guidance. Save project-specific decisions only where authorized. If you turn source material into a record, make the copyable record stand on its own. Include the supplied decisions, open options and commitments with their original timing. Leave unsupported fields empty. Put any suggestions or assumptions outside the record.
+
+For advice alone, stay in chat. When I ask you to build, deliver the requested result within my permissions. If scope is open, choose a first result someone can use. Respect exclusions and required reviews. Check the work against a realistic case that could expose a plausible mistake. Unless I ask for the result alone, say what you verified, what remains uncertain and where to resume.
+```
+
+**Example** — “Start a paper-to-Markdown journal. My page has Target, Inbox and Resume. Today I sketched two ideas for the same workshop, a live demo and a take-home exercise. I haven't chosen either. Show me a first entry here using just this example.”
+
+**Check** — Can a reader recover both ideas and tell that the choice is open? A checklist assigning both to next week invents a commitment. Now suppose the team chose the demo and deferred the exercise. The entry should distinguish the two. Keep new suggestions outside the record. See [how 20261225-notes started](handbook/starting-a-project.md).
 
 ## Agree on work or learn a method
 

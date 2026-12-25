@@ -14,8 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 VERIFY = ROOT / ".agents/skills/verify/SKILL.md"
 NAMES = {"capture", "terminology", "think", "task-writer", "teach-me", "wrap-up", "express"}
-LAB = {"expand-my-horizons"}
-PROMPT_ONLY = {"clarify", "step-back", "handoff", "unslop"}
+LAB = {"expand-my-horizons", "project-kickoff"}
+PROMPT_ONLY = {"clarify", "step-back", "start-project", "handoff", "unslop"}
 
 
 def heading_anchor(heading):

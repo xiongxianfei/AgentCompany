@@ -4,7 +4,7 @@
 
 AgentCompany draws on real work and expert practice to help you make decisions and learn from them.
 
-[Getting started](handbook/getting-started.md) · [Best practices](handbook/best-practices.md) · [Prompts](PROMPTS.md) · [Codex skills](#recommended-skills) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
+[Getting started](handbook/getting-started.md) · [Start a project](handbook/starting-a-project.md) · [Best practices](handbook/best-practices.md) · [Prompts](PROMPTS.md) · [Codex skills](#recommended-skills) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
 
 ## Try it on a decision
 
@@ -49,7 +49,7 @@ Choose by [what you need right now](handbook/getting-started.md#choose-by-what-y
 - **[What can we rely on?](#hand-over-a-project)** Get a read-only handover. Check what was accepted, what works and where to resume. [Prompt](PROMPTS.md#wrap-up) · [`$wrap-up`](skills/wrap-up/SKILL.md)
 - **[What should I remember from this?](#learn-from-a-decision)** Turn a success, mistake or correction into a lesson with limits. Check whether reuse helped. [Prompt](PROMPTS.md#capture) · [`$capture`](skills/capture/SKILL.md)
 
-All eleven [recommended prompts](PROMPTS.md) work without installation. Four are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested. Try new ideas in the [experimental Lab](#experimental-lab).
+All twelve [recommended prompts](PROMPTS.md) work without installation. Five are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [start-project](PROMPTS.md#start-project), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested. Try new ideas in the [experimental Lab](#experimental-lab).
 
 ## Optional Codex setup
 
@@ -161,6 +161,10 @@ Separately authorize [lookup across fields](skills/capture/README.md#reuse-a-les
 ## Experimental Lab
 
 The Lab preserves ideas you can try, the reasoning behind them and what happened when we tested them. Try a prompt directly or install its skill separately. The recommended skills work without the Lab.
+
+**[Project Kickoff](lab/project-kickoff/README.md)** · [Short prompt](lab/project-kickoff/README.md#try-it) · [Installable skill](lab/project-kickoff/SKILL.md)
+
+Find the first place a real use breaks down and check whether someone can act on the result alone. Compare it with the existing [start-project prompt](PROMPTS.md#start-project).
 
 **[Expand My Horizons](lab/expand-my-horizons/README.md)** · [Short prompt](lab/expand-my-horizons/README.md#try-it) · [Installable skill](lab/expand-my-horizons/SKILL.md)
 
