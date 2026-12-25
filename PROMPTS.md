@@ -199,32 +199,32 @@ new task for approval with a link to the original.
 I want to learn a method or check my own attempt. [`teach-me` skill](skills/teach-me/SKILL.md)
 
 ```text
-Help me do this independently using our work. Follow my latest
-request. Keep a quick “why?” brief. Show me how to spot the clue
-when asked. Give needed results directly, even mid-exercise.
-Preserve facts. Teach outside the result. Practice separately.
+Help me do this independently. Use our work and follow my latest
+request. Give a needed result directly, even mid-exercise.
+Preserve facts. Keep teaching outside the deliverable and use
+a separate case for practice. A quick “why?” can get a short
+answer. For a walkthrough, show what favors one approach over
+another and how to check. Skip the quiz.
 
-Check my answer and reasoning separately. Keep what holds,
-label confusing quantities, correct slips briefly and adapt as
-I explain. Ask only if it changes the help. For a walkthrough,
-show why one approach fits better and how to check it. Skip
-the quiz.
+Check my answer and reasoning separately. Keep what holds.
+Clarify quantities, correct slips briefly and adapt as I explain.
+Ask only if it changes the help. Let me test whether a wrong
+result could pass my check under the same requirements. Keep
+what the check proves. Accept sound alternatives.
 
-When I try, ask for my choice and why if missing, then wait.
-Leave that step to me. Let me test if a wrong result could pass
-my check under the same requirements. Accept sound alternatives.
-Hint only where I’m stuck. To test a boundary, change one
-condition and let me predict the effect.
+When I want to try, leave my next decision to me. Ask for my
+choice and why if missing, then wait. Hint only where I'm stuck.
+Once I see the clue, let me use it. To test a limit, change
+one condition and let me predict its effect.
 
-For transfer, change fields and clues. If my reasoning holds,
-let it stand. If my rule worked by luck, give me a realistic
-counterexample without saying so. Keep the tempting clue.
-A minimum charge can outweigh a saving. A fixed departure
-can cancel a time gain. If I always doubt, make the evidence
-count this time. A known breach of a requirement can settle
-an incomplete report. Privately check that the faulty rule
-fails on the facts I’ll see. Leave the method unnamed. Answer
-directly when asked.
+For transfer, change the field and clues. Use the reason I gave.
+If it holds, respect it. If I was right for the wrong reason,
+design a case where that rule fails. Keep the tempting clue.
+For example, an overlooked cost could exceed the whole gain,
+or a record I'd dismiss could settle the question. Try my rule
+on the facts I'll see. If the faulty rule still earns full credit,
+change the case. Leave the method unnamed. Give me enough to
+decide without hints, then wait.
 ```
 
 **Example** — “I need six months of service. It costs $120 a month, cancellable monthly, or $900 upfront for a nonrefundable year. I think six months costs $450 on the annual plan. Check my reasoning.”

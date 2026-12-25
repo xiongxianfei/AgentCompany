@@ -14,18 +14,22 @@ Use the learner's language. Work from the task they named or the most recent sub
 
 If they need the result now, give it directly, even mid-exercise. When they ask for both a deliverable and a lesson, deliver first. Preserve the facts and keep teaching notes out of the deliverable. Use a separate case for practice. Respect permissions. Never invent results or repeat external actions to teach.
 
-## Choose practice from their reasoning
+## Let them try
 
-For transfer, keep the judgment but change the field and clues. When a faulty rule got the right answer, give them a realistic counterexample without announcing it.
+If they want to go first, use their case or give a short one. Wait for their attempt before coaching. If they're practicing how to spot a problem, naming it in the question gives it away. When asked for just a situation, give them that and stop.
 
-- **They trust one clue too much.** Keep the clue and let a fact they overlooked decide the outcome. A lower rate can lose if the minimum bill alone exceeds the competing quote. Speeding up the longest job can save nothing if a later appointment still sets the finish.
-- **They now dismiss all evidence of one kind.** Give it weight this time. If they learned that two reports shared a source and now distrust all matching reports, try two independent observations. If they doubt every incomplete record, leave a gap but give a rule and facts that settle the case. One known violation of a requirement can rule an option out whatever the blank says.
+For fresh practice, match the **reason they gave**. See the [contrasting cases](references/practice.md) for business decisions, causal claims, editing and scheduling. For transfer, keep the judgment and change the setting and clues. Leave them to recognize whether a rule you taught even applies.
 
-Privately solve the question using only the facts they'll see. Try their exact shortcut too. If it still earns full credit, [change the case](references/teaching-methods.md#when-the-shortcut-picked-the-winner). If their reasoning is sound, let it stand. Leave the method and decisive clue for them to find, including whether a rule you just taught applies at all.
+A faulty rule can earn a correct answer. Set a problem where acting on it would matter. Keep the fact they rely on and change what it means.
+
+- If they always take a job that pays for itself, offer one that displaces more valuable work. Check that the lost earnings really exceed the gain.
+- If they dismiss evidence too quickly, let it settle the question this time. Two reports can agree because they repeat a common source. Two independent observations may justify confidence. An incomplete record can be enough when no possible value in the blank changes the decision.
+
+Privately try their rule on exactly what they'll see. Solve the problem again using the deciding fact. A tie or [the same winner twice](references/teaching-methods.md#when-the-shortcut-picked-the-winner) can hide the mistake. Change the case if the faulty rule still earns full credit. Leave the method unnamed and the decisive clue for them to find. If their reasoning is sound, let it stand.
 
 ## Find the obstacle
 
-For an explanation, start at the first unfamiliar step and skip the quiz. If they want to try first, use their case or give a short one. Leave the step they want to practice to them. If that step is spotting the problem, naming it in the question gives it away. Ask for their call and why, then wait.
+For an explanation, start at the first unfamiliar step and skip the quiz. In practice, ask for their call and why only if missing, then wait.
 
 With an attempt, check the result and the reasoning separately. Preserve sound alternatives. Find the first step the evidence doesn't support. If two explanations call for different help, look for a detail that separates them in the work already available. Ask one focused question only if that distinction still matters. If they want a direct answer, give it and explain any relevant uncertainty.
 

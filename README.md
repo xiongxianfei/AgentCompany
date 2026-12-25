@@ -124,7 +124,7 @@ Try `$teach-me I added the hours for every task. Can you check my estimate?` The
 
 Try `$teach-me I checked the page count before sending a guide. Let me test my own check.` Can you think of a printout that would fool it? [Compare your idea with a worked example](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach).
 
-Try `$teach-me We saved money by picking the lowest hourly rate. I think the lowest rate always wins. Give me one buying decision in another field. No hints.` After you decide, [see how the size of an order can change the answer](skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner).
+Try `$teach-me We saved money by picking the lowest hourly rate. I think the lowest rate always wins. Give me one buying decision in another field. No hints.` After you decide, [see how the size of an order can change the answer](skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). For more examples, [choose a case by the learner’s reasoning](skills/teach-me/references/practice.md).
 
 ### Edit for the reader
 
