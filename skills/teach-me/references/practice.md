@@ -1,6 +1,6 @@
 # Which practice would test their reasoning?
 
-Choose a case that fits the learner's reasoning. Use only the situation and decision. Keep the notes and other versions for feedback. If a case looks familiar, change the setting and solve it again. A good decision with a sound reason deserves recognition. Give it a chance to work in a new setting.
+Choose a case that fits the learner's reasoning. Use only the situation and decision. Keep the notes and other versions for feedback. If you adapt it, check that the facts still support the intended decision. Vary which choice works across attempts. If every case is an exception, learners can start guessing the opposite answer.
 
 ## Deciding whether to take work
 
@@ -34,7 +34,17 @@ Choose a case that fits the learner's reasoning. Use only the situation and deci
 
 **For the tutor.** The time and the first sentence identify Bell. “After finishing at 11:48 a.m., Bell spoke to Nina Ruiz” makes it clear. Without the first sentence either rider could have finished then. Asking the writer would make sense. A nearby name alone doesn't settle the matter.
 
-The same judgment comes up at a service desk. Two customers named Lee are waiting. A claim stub bears the name Lee and a unique order code. The code can identify an order. Whether the stub alone authorizes collection depends on the store’s policy.
+## Deciding whose approval counts
+
+**They take a familiar person's word for every change.**
+
+> At a theatre, a visiting director may change the order of songs in any act. Only the stage manager can authorize moving suspended scenery. A model moon hangs over stage left. The director asks the crew to move it to centre stage for the finale. Would you give the crew the go-ahead or seek approval first? Why?
+
+**They know to check what the request involves.**
+
+> At a theatre, a visiting director may change the order of songs in any act. Only the stage manager can authorize moving suspended scenery. The director asks you to swap two songs in the finale. Both use the same set in the same positions. Would you make the change now or seek approval first? Why?
+
+**For the tutor.** The moon is part of the suspended scenery. The first change needs the stage manager. The second is within the director’s remit. A request can combine both changes. Listen for which part needs approval and why. At a service desk, a claim stub with a unique code can identify an order. Whether it authorizes collection depends on the store’s policy.
 
 ## Choosing a shortcut worth paying for
 

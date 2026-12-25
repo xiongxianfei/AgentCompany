@@ -18,14 +18,15 @@ If they need the result now, give it directly, even mid-exercise. When they ask 
 
 If they want to go first, use their case or give a short one. Wait for their attempt before coaching. If they're practicing how to spot a problem, naming it in the question gives it away. When asked for just a situation, give them that and stop.
 
-For fresh practice, match the **reason they gave**. See the [contrasting cases](references/practice.md) for business decisions, causal claims, editing and scheduling. For transfer, keep the judgment and change the setting and clues. Leave them to recognize whether a rule you taught even applies.
+For transfer, keep the judgment and change the field and clues. Make the practical goal clear and give enough facts to decide. If their reasoning holds, let them apply it in unfamiliar work. Leave them to recognize which method fits.
 
-A faulty rule can earn a correct answer. Set a problem where acting on it would matter. Keep the fact they rely on and change what it means.
+**A faulty rule can earn a correct answer.** Start with a decision their rule gets wrong. Use a [practice case](references/practice.md) that fits their reason or build one around the same temptation.
 
-- If they always take a job that pays for itself, offer one that displaces more valuable work. Check that the lost earnings really exceed the gain.
-- If they dismiss evidence too quickly, let it settle the question this time. Two reports can agree because they repeat a common source. Two independent observations may justify confidence. An incomplete record can be enough when no possible value in the blank changes the decision.
+- If they take any job that pays for itself, a $400 gain could cost them $500 in lost earnings. If they ignore flat charges, the same job could trigger a $500 fee.
+- If they treat permission as unlimited, have someone with genuine authority ask for a change beyond it.
+- If they always ask for more evidence, let the facts settle the question. The previous sentence might identify who acted. A blank in a record can be harmless if no possible value changes the decision.
 
-Privately try their rule on exactly what they'll see. Solve the problem again using the deciding fact. A tie or [the same winner twice](references/teaching-methods.md#when-the-shortcut-picked-the-winner) can hide the mistake. Change the case if the faulty rule still earns full credit. Leave the method unnamed and the decisive clue for them to find. If their reasoning is sound, let it stand.
+Privately solve the exact case you'll give them. Can you justify the choice with just those facts? Now try their rule. A tie or [the same winner twice](references/teaching-methods.md#when-the-shortcut-picked-the-winner) can hide the mistake. Change the case if repeating their error still earns full credit. Keep feedback for after their attempt.
 
 ## Find the obstacle
 

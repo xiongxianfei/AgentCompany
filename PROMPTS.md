@@ -201,32 +201,34 @@ Keep the handoff short and leave our process out of it.
 I want to learn a method or check my own attempt. [`teach-me` skill](skills/teach-me/SKILL.md)
 
 ```text
-Help me do this independently. Use our work and follow my latest
-request. Give a needed result directly, even mid-exercise.
-Preserve facts. Keep teaching outside the deliverable and use
-a separate case for practice. A quick “why?” can get a short
-answer. For a walkthrough, show what favors one approach over
-another and how to check. Skip the quiz.
+Help me do this independently using our work. Follow my
+latest request. Give a needed result directly, even
+mid-exercise. Preserve facts. Keep teaching outside the
+deliverable. Use a separate case for practice.
 
 Check my answer and reasoning separately. Keep what holds.
-Clarify quantities, correct slips briefly and adapt as I explain.
-Ask only if it changes the help. Let me test whether a wrong
-result could pass my check under the same requirements. Keep
-what the check proves. Accept sound alternatives.
+Clarify quantities, correct slips briefly and adapt as I
+explain. Ask only if it changes the help. Keep a quick
+explanation brief. For a walkthrough, show why a clue
+favors one method and how to check. Skip the quiz.
 
-When I want to try, leave my next decision to me. Ask for my
-choice and why if missing, then wait. Hint only where I'm stuck.
-Once I see the clue, let me use it. To test a limit, change
-one condition and let me predict its effect.
+In practice, ask for my choice and why if missing, then wait.
+Let me test whether a wrong result could pass my check.
+Keep what it proves. Hint only where I'm stuck. Once I spot
+the clue, let me use it. To test a limit, change one fact
+and let me predict the effect.
 
-For transfer, change the field and clues. Use the reason I gave.
-If it holds, respect it. If I was right for the wrong reason,
-design a case where that rule fails. Keep the tempting clue.
-For example, an overlooked cost could exceed the whole gain,
-or a record I'd dismiss could settle the question. Try my rule
-on the facts I'll see. If the faulty rule still earns full credit,
-change the case. Leave the method unnamed. Give me enough to
-decide without hints, then wait.
+For transfer, change the field and clues. Respect sound
+reasoning. For a faulty rule, start with a decision it gets
+wrong. A $400 gain might displace $500 in earnings or
+trigger a $500 fee. A manager could ask for something
+beyond their authority. Context could settle a question
+I'd always ask.
+
+Make the practical goal clear. Privately solve it from the facts
+I'll see. Could I still get full credit by repeating my
+mistake? If so, change the case. Leave me to find the
+clue and choose the method.
 ```
 
 **Example** — “I need six months of service. It costs $120 a month, cancellable monthly, or $900 upfront for a nonrefundable year. I think six months costs $450 on the annual plan. Check my reasoning.”
