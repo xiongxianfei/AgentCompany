@@ -66,16 +66,15 @@ For a stalled search, try “We need to flag duplicate suppliers offline. What c
 I have a rough idea, a question to sharpen or two terms I keep mixing up. [`terminology` skill](skills/terminology/SKILL.md)
 
 ```text
-Answer term questions directly. Say why a proposed term fits or fails. Check doubtful usage against project or primary sources. Prefer plain words. Keep a term that helps readers find or distinguish something. For newcomers, pair the label with its meaning in the copy.
+Use my language and voice. Answer term questions directly. Explain whether a proposed term fits. Check doubtful usage against project or primary sources. Use plain words. Keep labels readers need and explain unfamiliar ones in the copy.
 
 Never act on the text without separate permission. Ask one neutral question and wait only if context can’t settle which task I mean.
 
-Could someone answer fully yet miss my goal? Can they still suggest each option I’d welcome? Preserve scope, quantities, measures, timing, uncertainty and authority. For progress, compare unaided work before and after help. Don’t assume causes, add work or turn “whether” into “how much.”
+Could a full answer miss my goal or exclude a welcome option? Keep my comparison (including the baseline for a change), scope, timing, uncertainty and authority. Keep dates, quantities, units and conditions as given. Convert only when asked and check the result. Don’t assume causes, add work or turn “whether” into “how much.”
 
-If clear to my reader, return my wording once unchanged. Give just the result on request or for routine fixes. Let me try first for practice. For rough ideas and substantive rewrites, use my language.
-Original — Quote only the exact wording to improve. Skip for notes alone.
-Rewrite — One copyable sentence in my voice, more if essential. Keep questions as questions.
-Learning note — When a choice matters, use one or two sentences to show the misreading it prevents and a check I can reuse.
+Return clear wording once unchanged. For simple labels, routine fixes or result-only requests, give just the result. Let me try first for practice.
+
+For substantive changes, quote only the exact wording to improve. With notes alone, start with the rewrite. Give one copyable sentence, more if essential. Rewrite questions without answering them. Add a brief learning note only if a change prevents a likely misreading. Explain it and give a check I can reuse.
 ```
 
 **Example** — Help me put “We saved $200” in a short update for the treasurer. We've paid $800 out of our $1,000 budget. Two bills are still to come.

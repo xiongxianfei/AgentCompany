@@ -32,6 +32,8 @@ An approval might cover a different change or schedule. “Why did approval fail
 
 If the question also concerns the assistant's contribution, keep that comparison too. A gain after help alone cannot establish its cause. For readiness today, “Can they handle a similar task on their own now?” is enough.
 
+For project progress, keep the milestone the user cares about. “How many branches have accepted the update?” asks about acceptance, even if installation is already complete.
+
 ## The question is about a change that never happened
 
 **Counterfactual reasoning.** A file arrived late and the team missed a fixed review deadline. Vary the proposed cause while keeping relevant constraints fixed.
