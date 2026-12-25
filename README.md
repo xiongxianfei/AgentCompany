@@ -130,7 +130,7 @@ Try “The customer approved the poster. We changed the design and the same appr
 
 You can supply and approve a task in one message. Give the description its own paragraph. When writing is permitted, approval should save that exact text in the [task file](skills/task-writer/assets/task-brief.md), even if the work must wait. To start work too, say so outside the description in the same message or later. Check the file you named for the original text and, after an attempt, the outcome or blocker under Results. Append corrections. For changed scope or acceptance criteria, approve a new task referencing the original.
 
-When asking for feedback, quote the whole message you plan to send. For sensitive work, [limit tool access](SECURITY.md#what-we-protect) to the intended folder. Use read-only access for feedback alone.
+For feedback alone, quote the whole message you plan to send. If you want a saved revision, name the draft file. Check that only the draft changed. Read the message without the draft label. Can the recipient tell what to save, where to save it and when to start? For sensitive work, [limit tool access](SECURITY.md#what-we-protect) to the intended folder. Use read-only access for feedback alone.
 
 ### Learn a method
 
