@@ -10,4 +10,6 @@
 
 **What stays open?** The clerk can check the proof and the queue from the stated rule. The wording of the status label can vary. If the shop also requires the old receipt layout, give the clerk a safe original receipt to compare or leave that comparison open. A request for a layout preview alone needs no queue rehearsal.
 
+For another incident, compare expected and reported behavior as in [Google’s guide to troubleshooting](https://sre.google/sre-book/effective-troubleshooting/). Preserve the order of events in the test even when the cause is unknown.
+
 This example borrows [state transition testing](https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=41) and the practice of [chaining actions in Hypothesis](https://hypothesis.readthedocs.io/en/latest/stateful.html). [Amazon's discussion of late requests](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) illustrates why an old message can matter after the original work has changed. The example leaves the implementation to the shop.
