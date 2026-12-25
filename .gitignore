@@ -1,0 +1,6 @@
+# Keep local Codex settings and installed skills out of this repository.
+/.codex/
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/verify/
