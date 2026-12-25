@@ -121,16 +121,19 @@ class Catalog(unittest.TestCase):
         sections = {}
         for section in re.split(r"^## ", guide, flags=re.M)[1:]:
             title, _, body = section.partition("\n")
-            sections[heading_anchor(title)] = body
+            sections[heading_anchor(title)] = re.findall(r"\]\(([^)]+)\)", body)
 
-        # A working anchor can still lead to the wrong skill's exercise.
+        # The task handoff mentions express as background. Look for both forms of the skill.
         links = re.findall(r"\[([^\]]+)\]\([^)]+/EVALUATION\.md#([^)]+)\)", VERIFY.read_text(encoding="utf8"))
         for name in NAMES:
             with self.subTest(skill=name):
                 targets = [anchor for label, anchor in links if label == name]
                 self.assertTrue(targets, "Missing verification case")
                 for anchor in targets:
-                    self.assertIn(f"../skills/{name}/SKILL.md", sections.get(anchor, ""), anchor)
+                    references = sections.get(anchor, [])
+                    files = [ref.partition("#")[0] for ref in references]
+                    self.assertIn(f"../skills/{name}/SKILL.md", files, anchor)
+                    self.assertIn(f"../PROMPTS.md#{name}", references, anchor)
 
     def test_local_references(self):
         @cache
