@@ -4,17 +4,25 @@ Use the contrast that matches the problem. Keep the user's facts and constraints
 
 ## A fluent sentence can ask for the wrong decision
 
-For example, if a colleague can advise but Finance must authorize the purchase, the draft “Please approve the proposal before Friday” conflicts with the brief. Flag that conflict and offer the following wording.
+**Draft** — Please approve the proposal before Friday.
 
-Please review the proposal before Friday.
+**Brief** — The director can approve the budget. The writer needs comments on the staffing estimate before submitting the proposal next week.
 
-In the default Chinese translation, preserve the request for review and the deadline before Friday.
+**Revision** — Could you send me your comments on the staffing estimate before Friday? I’ll submit the proposal next week.
 
-**Pragmatics · Requests**
+**Pragmatics · Requests** — I replaced `approve the proposal` with `send me your comments on the staffing estimate`. Even *review* could mean reading the figures silently. When you need feedback, name what should come back and which part to examine.
 
-`approve` → `review`. Both ask for action. Only the second fits a colleague who can advise but cannot authorize the purchase. Preserve that distinction in any requested translation.
+If the director’s authorization is the point, keep *approve*. A colleague who can only advise needs a different request. Flag any conflict with the brief. Without evidence of a conflict, preserve the stated request.
 
-If the message goes to Finance for a binding decision, keep *approve*. If the brief gives no reason to doubt the request, preserve it.
+## What will happen after a reply?
+
+**Draft from a repair shop** — We’ll replace the seat and repaint the frame if you’d like us to. Shall we?
+
+**Revision for two independent choices** — Would you like us to replace the seat? Would you like us to repaint the frame? We’ll do each job you choose.
+
+Try “Yes to the seat, no to the paint.” The customer can count on a new seat. “We’ll only do work you approve” rules out unwanted work but leaves open whether the shop will do the work the customer wants. If both jobs come as a package, ask one question.
+
+**Semantics · Modality** — I carried `We’ll` from the opening into the final sentence. Here *we can* would offer an option. After splitting a request, check what you still owe the reader if they say yes.
 
 ## A request can come first only if the reader can identify it
 
@@ -34,17 +42,29 @@ The original already contained the deadline in its first paragraph. A paragraph 
 
 **Draft for a museum director** — The new labels helped visitors find the exit. Let's use them in every gallery.
 
-**Two changes together** — If more visitors found the exit after the labels changed and staff began guiding visitors at the same time, write “More visitors found the exit after we changed the labels and added guides. We can't tell how much the labels helped on their own.” The director needs that limit before deciding whether to buy labels alone.
+**Two changes together** — Suppose more visitors found the exit after staff began guiding them and the labels changed. Try “More visitors found the exit after we changed the labels. Staff began giving directions at the same time, so we can’t tell whether the labels helped. We still recommend using the new labels in every gallery.” Keep the recommendation distinct from the finding.
 
-**Isolated change** — If a randomized comparison in the east gallery established the effect with staffing held constant, write “The new labels helped visitors find the exit in the east gallery.” Keep the proposal for other galleries separate from the finding.
+**Isolated change** — If a randomized comparison in the east gallery established the effect with staffing held constant, write “The new labels helped visitors find the exit in the east gallery. Let’s use them in every gallery.” The finding has a narrower scope than the proposal. The evidence supplied says nothing about whether anyone tested other galleries.
 
-**Translation only** — Translate the writer's original claim and proposal faithfully. Neither hypothetical background belongs in the translation.
+**Translation only** — Translate the writer’s original claim and proposal faithfully. Neither hypothetical background belongs in the translation.
+
+## When the headline assumes the answer
+
+“Why deliveries went missing” assumes a loss. If the tracking feed went quiet, the packages could still have arrived. Use “Gaps in delivery tracking” and say what remains to be checked. If the loss is confirmed and the cause is being investigated, “Missing deliveries under investigation” fits.
+
+**Pragmatics · Presupposition** — I changed the headline to name the gap in tracking. Before asking *why* something happened, check whether it happened. A reader who sees only the heading could otherwise assume the parcels were lost.
 
 ## Fluent translations can reverse a time constraint
 
 **Semantics · Temporal boundaries**
 
-A source meaning “no earlier than Friday” can be rendered as “The results won’t be announced until Friday.” This rules out an earlier announcement. “The results will be announced by Friday” allows one. Use *by* for a deadline, as in “Please reply by noon.” The original leaves open who will make the announcement. So does the translation.
+“Friday is the earliest the results could be announced” allows a later announcement. “The results will be announced by Friday” allows an earlier announcement and promises one by the deadline. Both leave open who will make it.
+
+## When two versions give different instructions
+
+“Rui will send Chen the proof by 4 pm” and “陈会在下午四点前把校样发给瑞” reverse the sender and recipient. The second can also make 4 pm itself too late. A note below two polished drafts won’t protect recipients who each see just one.
+
+If these are meant to agree, ask “Who sends the proof to whom, and does sending at 4 pm count?” If the writer has already confirmed the English terms, use “瑞最迟会在下午四点把校样发给陈” without asking. For a faithful translation of one version, follow that source. For different audiences, check whether different instructions are intentional.
 
 ## Check what the reader can infer
 
