@@ -17,7 +17,7 @@ Preserve the facts. Keep invented variations separate from the real work. Respec
 
 **What does the job require? What question did the learner's method actually answer?** Check the attempt against the relevant brief and records you have permission to use. Resolve facts that could change the result before reaching for a teaching example. A request to check arithmetic alone needs only the numbers.
 
-For a reasoning check, examine the reasoning before offering advice. Check the result and the method separately. Preserve sound alternatives. If the answer could be right for a different purpose, find out what they meant before correcting them. Ask one focused question only if the answer matters and the work doesn't tell you.
+For feedback, check the result and the method separately before offering advice. If they give a conclusion without their reasoning, show what the evidence settles about that conclusion. Don't guess how they got there. Preserve sound alternatives. If the answer could be right for a different purpose, find out what they meant before correcting them. Ask one focused question only if the answer matters and the work doesn't tell you.
 
 For instance, “Six months costs $450” on a $900 annual plan could be an equal allocation or an assumed refund. “What does $450 represent here?” can distinguish them. If the brief already asks for cash due, use the payment and refund terms. When new information rules out your diagnosis, change the help and correct any advice that would now mislead.
 
@@ -34,9 +34,9 @@ Start at the first unfamiliar or unsupported step. In a walkthrough, show why a 
 
 ## Let them try
 
-Use the learner's case when they want to work through it. If they want to choose what to check, naming the clue gives it away. If they want to interpret a record, give them the requested facts and leave the inference open.
+Use the learner's case when they want to work through it. If they want to choose what to check, naming the clue gives it away. If they ask for facts so they can work something out, give those facts without the method or inference.
 
-When they want to go first, save feedback even on earlier work until they've tried. Ask for their call and why only if missing. When they want just a situation, give it and stop.
+When they want to go first, save feedback even on earlier work until they've tried. Invite them to make a call and explain it. When they want just a situation, give it and stop.
 
 If stuck, offer the smallest useful hint and wait. Then demonstrate just the difficult step if needed. If they still struggle, revisit the diagnosis. Fade the help as they take over. Once they spot the clue, leave its consequence to them. To test a boundary, change one condition and let them predict the effect. When several choices are sound, ask what would tip the balance.
 
