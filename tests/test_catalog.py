@@ -237,6 +237,23 @@ class Catalog(unittest.TestCase):
             self.assertEqual(len(result.stderr.splitlines()), 1)
             self.assertEqual(before, {p: p.read_bytes() for p in root.iterdir()})
 
+    def test_temporary_lesson_index_handles_windows_line_endings(self):
+        entries = runpy.run_path(str(ROOT / "skills/capture/scripts/index.py"))["entries"]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder).resolve()
+            note = root / "queue-capacity.md"
+            note.write_bytes(
+                b"---\r\nid: queue-capacity\r\ntitle: Check usable capacity\r\n---\r\n"
+                b"## Recognition\r\nA full queue with reserved slots.\r\n"
+                b"## Summary\r\nCheck usable capacity before adding staff.\r\n"
+                b"## Reuse Evidence\r\nPrivate feedback must stay out.\r\n")
+            original = note.read_bytes()
+            self.assertEqual(
+                list(entries(root, ["reserved"])),
+                ["queue-capacity | A full queue with reserved slots. | "
+                 "Check usable capacity before adding staff."])
+            self.assertEqual(note.read_bytes(), original)
+
     def test_reuse_append(self):
         append = runpy.run_path(str(ROOT / "skills/capture/scripts/append.py"))["append"]
         with tempfile.TemporaryDirectory() as folder:

@@ -7,6 +7,9 @@ import sys
 
 
 def preview(text):
+    # Notes created or edited on Windows can retain CRLF line endings. Normalize
+    # only the in-memory copy so the Markdown parser sees the same boundaries.
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
     body = re.split(r"(?m)^(?:## Reuse Evidence\s*$|- Reuse )", text, maxsplit=1)[0]
     if body.startswith("---\n"):
         _, end, body = body[4:].partition("\n---\n")
