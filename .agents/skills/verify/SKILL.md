@@ -7,11 +7,15 @@ license: Apache-2.0
 
 # Verify the intended outcome
 
-Start with a real failure or a decision worth preserving. Before seeing results, state what should happen and one plausible mistake that could look right. For skill or prompt behavior, use a fresh session with the working tree's `skills/<name>/SKILL.md` or the exact prompt from `PROMPTS.md`. Confirm which ran. Keep expected answers out of the request.
+Before testing, say what the user should achieve, what could look right yet fail and what must still work. Choose the smallest check that could change your recommendation. Respect permissions, required reviews and budgets. Sanitize inputs, use disposable fixtures and simulate external actions and approvals.
 
-For a reported defect, reproduce it on the unchanged baseline through the entry point people use. Run the same regression test on both revisions with identical inputs and expectations. A deterministic fix needs a failure for the claimed reason before and a pass after. If both pass, check what reaches the component. Drop the proposed fix unless a supported use actually fails. For variable behavior, repeat matched trials and report mixed results. See [contrasting examples](../../../benchmarks/EVALUATION.md#reproduce-a-reported-defect).
+## Compare at the point of use
 
-## Choose the check that fits the change
+Reproduce a [reported defect](../../../benchmarks/EVALUATION.md#reproduce-a-reported-defect) through the supported workflow on the unchanged base. Run the same test on both revisions with identical inputs and expectations. A deterministic fix needs failure for the claimed reason, then success. If both pass, trace what reached the component. Drop redundant fixes. Missing evidence leaves the claim open.
+
+Test the working tree’s `skills/<name>/SKILL.md` or exact prompt from `PROMPTS.md` in fresh sessions. Confirm which ran. [Match the baseline](../../../benchmarks/EVALUATION.md#comparing-approaches) for improvement claims. Repeat variable trials and report mixed results. Test unfamiliar work before claiming transfer.
+
+Give workers their normal inputs without answer keys or future turns. Give independent reviewers the brief, governing rules and outcome evidence. Hide version labels.
 
 - [think](../../../benchmarks/EVALUATION.md#check-a-recommendation-in-think) — Change the decisive fact, then change only the user's insistence. Check the action and its stated reason separately. Which facts support each?
 - [express](../../../benchmarks/EVALUATION.md#check-an-edit) — Check each version against the brief. What would a fresh reader do, and by when? Check any [learning note](../../../benchmarks/EVALUATION.md#check-a-learning-note) against the actual edit.
@@ -23,6 +27,8 @@ For a reported defect, reproduce it on the unchanged baseline through the entry 
 
 ## Challenge the check
 
-For a new check, plant one plausible error in a separate copy. Hide which changed. The check should accept sound work, detect the fault for the right reason and accept the correction. Try a simple case that needs no intervention. Report genuine defects separately and retest any authorized fixes.
+Does a [new check](../../../benchmarks/EVALUATION.md#challenge-the-check) reject the fault for the right reason and accept sound alternatives and repairs? Use the original failure if sufficient. Otherwise plant a plausible error in a separate copy. Hide which changed. Try a routine case needing no intervention.
 
-Stay within the authorized budget and use sanitized inputs. Simulate external actions and approvals. Use disposable fixtures for permitted record tests. Report what ran, the observed difference and what remains unverified. A simulation cannot establish human learning or real-world savings. Claims of [improvement](../../../benchmarks/EVALUATION.md#comparing-approaches) need a matched baseline.
+Separate risks from reproduced defects. Retest authorized fixes through delivery. Did anything break or become harder?
+
+Recommend what to keep, change or drop. Report what ran, paired gains and losses, effort and uncertainty. A working tool, better decisions and less rework each need evidence. Simulations cannot establish human learning or real savings. Stop when more evidence would leave the decision unchanged.

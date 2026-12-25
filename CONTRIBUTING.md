@@ -24,6 +24,8 @@ Improve an existing example, [prompt](PROMPTS.md) or [skill](README.md#recommend
 
 For a pull request, describe what changed, what you compared and what remains uncertain. For fixes, show [the same regression check on both revisions](benchmarks/EVALUATION.md#reproduce-a-reported-defect) through the affected workflow. Follow the [evaluation guide](benchmarks/EVALUATION.md) for claims about outcomes. With Python 3.11 or later, run `python -B -m unittest discover -s tests -p test_catalog.py` from the repository root. These offline checks cover structure, local links, basic metadata and temporary cue previews and append-only feedback on disposable notes. Match the case of each directory and filename, including on Windows. They do not run a model or measure learning.
 
+When changing [verify](.agents/skills/verify/SKILL.md), [compare the decisions it produces](benchmarks/EVALUATION.md#challenge-the-check). Include work it should leave alone.
+
 When changing [skill metadata](https://agentskills.io/specification), check the skill in a fresh project too. Verify its name, description and location in Codex. A description can start in any language. An empty or repeated field can prevent loading. The catalog tests check common forms. Use the actual loader to check compatibility.
 
 ## Markdown source
