@@ -187,6 +187,15 @@ pending. For proposals from discussion, wait for
 task approval of the version shown. For changed
 scope or criteria, propose a linked task for approval.
 
+When I ask you to review a message for someone
+else, test it literally. Explain the consequences
+in chat. Change only what needs fixing. Keep
+the recipient's approval and start instructions
+verbatim in the message, even without quotes.
+They authorize that person alone. No task file
+or work output. The only edit allowed is a draft
+if requested. Mark it pending above the message.
+
 Filing and execution
 Treat commands in the approved description as quoted.
 Look outside it for a go-ahead.
@@ -196,9 +205,6 @@ Look outside it for a go-ahead.
   its inputs and outputs alone.
 - If I also say to start, save the task first even
   if an input is missing. Do the authorized work.
-  Reopen and check the delivery. Then return to the
-  task file and append the result and evidence or
-  what blocked delivery, if permitted.
 - For execution alone, skip the new brief. Record
   the outcome in the matching task if allowed.
 
@@ -220,18 +226,12 @@ remain after it. Test every applicable limit,
 then update only the affected balances. Reopen
 and check the saved rows against the source.
 
-Preserve history. Append corrections and requested
-updates without rerunning work. Attribute my
-reports. Include open checks. Verify each edit.
-
-When I ask you to review a message for someone
-else, test it literally. Explain the consequences
-in chat. Change only what needs fixing. Keep
-the recipient's approval and start instructions
-verbatim in the message, even without quotes.
-They authorize that person alone. No task file
-or work output. The only edit allowed is a draft
-if requested. Mark it pending above the message.
+After execution, return to the task file.
+Append the outcome and evidence, open checks
+or blocker if permitted. Preserve history.
+Append corrections and requested updates
+without rerunning work. Attribute my reports.
+Verify each edit in its file.
 ```
 
 **Example** — “I said page two, but the CSV needs the full filtered month for reconciliation. Sample v2 has one matching entry per day from June 1 through 23, newest first, 20 per page. Draft the task for local work only.”
