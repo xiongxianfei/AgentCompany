@@ -24,11 +24,19 @@ def preview(text):
 def entries(folder, terms=()):
     if not folder.is_absolute() or folder.resolve(strict=True) != folder or not folder.is_dir():
         raise ValueError("Expected a direct absolute lesson directory")
+    warned = False
     for note in sorted(folder.glob("*.md")):
         info = note.lstat()
         if not stat.S_ISREG(info.st_mode) or info.st_nlink != 1 or note.resolve() != note:
             continue
-        cue = preview(note.read_text(encoding="utf-8-sig"))
+        try:
+            text = note.read_text(encoding="utf-8-sig")
+        except UnicodeDecodeError:
+            if not warned:
+                print("Preview incomplete. Skipping notes that cannot be decoded as UTF-8.", file=sys.stderr)
+                warned = True
+            continue
+        cue = preview(text)
         line = f"{note.stem} | {cue}"
         if cue and (not terms or any(t.casefold() in line.casefold() for t in terms)):
             yield line

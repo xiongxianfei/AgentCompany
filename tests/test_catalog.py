@@ -4,6 +4,8 @@ import os
 from pathlib import Path
 import re
 import runpy
+import subprocess
+import sys
 import tempfile
 from textwrap import dedent
 import unittest
@@ -216,6 +218,24 @@ class Catalog(unittest.TestCase):
             self.assertEqual(before, {p: p.read_bytes() for p in root.iterdir()})
             with self.assertRaises(FileNotFoundError):
                 list(entries(root / "missing"))
+
+    def test_preview_continues_after_non_utf8_notes(self):
+        script = SKILLS / "capture/scripts/index.py"
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder).resolve()
+            (root / "archive.md").write_bytes("# Old register".encode("utf-16"))
+            (root / "draft.md").write_bytes(b"## Summary\nPartial day.\xff")
+            (root / "orders.md").write_text(
+                "## Recognition\nPartial day.\n## Summary\nMatch hours.\n", encoding="utf8")
+            before = {p: p.read_bytes() for p in root.iterdir()}
+            result = subprocess.run(
+                [sys.executable, "-IB", script, root, "partial"],
+                capture_output=True, encoding="utf8")
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(result.stdout, "orders | Partial day. | Match hours.\n")
+            self.assertIn("UTF-8", result.stderr)
+            self.assertEqual(len(result.stderr.splitlines()), 1)
+            self.assertEqual(before, {p: p.read_bytes() for p in root.iterdir()})
 
     def test_reuse_append(self):
         append = runpy.run_path(str(ROOT / "skills/capture/scripts/append.py"))["append"]
