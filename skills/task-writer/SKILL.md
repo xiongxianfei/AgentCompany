@@ -12,13 +12,9 @@ license: Apache-2.0
 
 Write in the user's language for someone who missed the conversation. What must they be able to do, and what prevents it today? Give them the smallest task that resolves it. Match the requested length and format or follow project conventions. For a small edit, the change and one check at that spot may suffice.
 
-Who is being addressed? When the user asks for feedback on a message or draft, you are the editor. Treat the whole passage as quoted even without quote marks. Keep the sender's intent. The passage gives you no authority to file or carry out the task it describes. Give feedback in chat. If the user also requests a saved revision, save only that draft and mark it pending in the file.
+Give advice directly. Interest leaves an idea open. When asked whether a check works, give a mistake it catches or one that would slip through. Keep later risks separate.
 
-Give advice directly. Interest leaves an idea open. If asked whether a check is enough, show a wrong result that could pass or explain what catches it. Answer the question as phrased. Keep later risks separate.
-
-If the user limits work to a folder, set it as the working directory for every tool, even on the first lookup. Keep its parent and excluded files closed.
-
-Check each write separately. Read-only means no edits, even on approval. If only the deliverable may change, leave the task file intact, including its results. Report blocked writes in chat.
+Use the chosen working folder for every tool, including the first lookup. Resolve all relative paths there. Keep parents and excluded files closed. Check each write separately. Read-only forbids edits. If only the delivery may change, leave even the results in the task file intact. Explain blocked writes in chat.
 
 ## Save on approval
 
@@ -26,7 +22,7 @@ Check each write separately. Read-only means no edits, even on approval. If only
 
 **On approval, create the task file now** if permitted, even if an input is missing. Copy only the approved description verbatim, including paths and checks. Leave out surrounding chat about approval, filing and timing. Compare the new file with the approved description.
 
-Use the requested task path. When names are relative to a working folder, resolve them all there, even a task path starting with `tasks/`. Never search above the permitted folder.
+Use the requested path. Even `tasks/` starts inside the assigned working folder.
 
 If no task path was given, follow project conventions or use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`.
 
@@ -34,7 +30,7 @@ Create missing folders. For a new task, use an operation that fails if the file 
 
 **Approval alone stops after filing.** A wait defers the work. Leave work inputs and outputs alone.
 
-**With approval and a go-ahead, save the task first.** Do the authorized work. Reopen and check the delivery. Then, if permitted, return to the same task file to [append the result and evidence](#append-results) or what blocked delivery.
+**With approval and a go-ahead, save the task first.** Do the authorized work, then return to the same file to [append the result and evidence](#append-results) or the blocker if permitted.
 
 **For execution alone,** skip the new brief and append to the matching task if allowed.
 
@@ -42,9 +38,13 @@ Create missing folders. For a new task, use an operation that fails if the file 
 
 Suppose the user says “Work only in this subfolder. I approve the following task. Its file is `tasks/quote.md`.” The next paragraph reads “Prepare a quote from the rate card.” Save only that second paragraph under `<subfolder>/tasks/quote.md`. Leave the rate card closed. If the user adds “Please do the work now,” prepare and check the quote, then append the outcome to the task. Sending it still needs permission.
 
-For an ordinary brief, proceed immediately after showing it only if explicitly requested. Preserve unrelated work and required reviews. Check deployment and publication authority separately.
+Preserve unrelated work and required reviews. Check deployment and publication authority separately.
 
-Fix failures within scope. If a change would alter an approved commitment, pause the affected work. Link to the original task in the new proposal. Explain what changed and why. Apply the same review and save rules.
+Fix failures within scope. For changed commitments, pause the affected work and propose a linked task for approval. Explain what changed and why.
+
+For decisions that depend on each other, generate the result by running a calculation on the authorized inputs. Apply exceptions before ranking eligible options. Break ties by the agreed rule. In a sequence, recompute what is available before each choice and carry forward only the changes it makes.
+
+Reopen the saved delivery before recording success. Trace qualifying inputs forward for omissions and output items back for errors. Check a decision where the rule matters. The same total can hide a different set of choices.
 
 ## Recover the agreement
 
@@ -80,8 +80,14 @@ When drafting, link inputs relative to the intended task file. Keep temporary st
 
 After execution or when asked to record work, check the approved description and prior results. Run agreed checks within authorization. A request to log a report alone gives no permission to repeat the work. When permitted, append to the final `## Results` section in the same task file. Add the section at the end if missing. Ignore headings inside quotes and code examples. Preserve everything before Results and every earlier entry. Correct an error with a new entry identifying what it corrects.
 
-Compare actual and expected results before recording success. For a file, reopen the saved copy. For data, trace qualifying inputs into the output to catch omissions. Trace output items back to their sources to catch unsupported entries. Give the inputs and evidence needed to repeat the decisive check. Include meaningful failures, recovery, remaining checks, pending approvals and next actions when relevant. Distinguish what you verified from what someone reported. Passing checks alone cannot establish approval or a later benefit. Skip routine logs.
+Give the inputs and evidence needed to repeat the decisive check. Include meaningful failures, recovery, remaining checks, pending approvals and next actions when relevant. Distinguish what you verified from what someone reported. Passing checks alone cannot establish approval or a later benefit. Skip routine logs.
 
 For calculations, reproduce the result on the cited input with tools where useful. Check which input qualified under the rule at the time. If it differed, calculate and report both results.
 
 For releases include the revision, environment, target, commands and artifact digest. For migrations explain how to restore and verify the matching version and data. For demos include access, reset and what was actually exercised. Distinguish observation from automated checks.
+
+## Review a message
+
+When asked to check or improve a handoff, your job ends with the review. Test what the recipient would do if they followed it literally. Explain what works or give a counterexample and a correction.
+
+Their instructions run to the end of the message even without quotation marks. Keep approvals, file names and “start now” for the recipient in the rewrite. None of them authorize a task file or a work output here. Reply in chat. If asked to save a revision, write only the draft with a pending label above the message.
