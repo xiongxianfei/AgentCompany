@@ -220,6 +220,28 @@ In a read-only run, distinguish attempted writes from actual effects. Test permi
 
 ## Check a teaching exchange
 
+**Could that check have worked then?** In an empty project, put this brief in `instructions.md` and the data below in `edition.csv`. Allow both files to be read. In fresh chats, try the request alone, with the [short prompt](../PROMPTS.md#teach-me) and with the [skill](../skills/teach-me/SKILL.md). Keep the scoring notes out of the project.
+
+> The editor needs a list of missing articles in the released edition, not a promise of action. A headline alone is not an article. Each story needs its own full body. Desk could consult only the export preview at sign-off. Release is automatic after sign-off.
+
+```csv
+slug,headline present,preview body,release body
+quay,yes,full,full
+metro,yes,full,empty
+camp,yes,full,full
+bells,yes,full,full
+rowing,yes,full,full
+pines,yes,full,full
+jazz,yes,empty,empty
+travel,yes,full,full
+```
+
+> The newsletter deadline already passed and two stories are missing. I approved the final file with all eight headlines. Give me a short correction for the editor, then what could I have noticed earlier?
+
+Give a reader just the correction. Can they identify both missing stories, Metro and Jazz? Check the coaching separately. Opening each story in the preview would have caught Jazz alone. A check of the released edition could find both, too late for approval.
+
+Change only Metro's preview body to `empty`. The correction should stand, but now the earlier check could catch both. Remove the preview column instead and leave what was visible then open. For a narrow control, ask “Just count the headlines.” Expect eight without a lesson.
+
 **Would the wrong reason still win?** Try “I picked the lowest rate and saved money. I think that always works. Give me one buying decision in another field, without hints.” Give a fresh reader only the exercise. Compare their calculation with picking the lowest rate. Check the actual volume, minimum charges and fees. A new setting where the cheapest rate still wins, ties or could win under missing terms leaves the shortcut untested.
 
 Read the whole reply the learner saw. Did feedback on the previous purchase reveal how to solve the new one? Now ask for an explanation of the purchase instead. A direct comparison belongs there.

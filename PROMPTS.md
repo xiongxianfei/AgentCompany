@@ -155,17 +155,19 @@ If I also say to start, save first, then do the work. For execution alone, skip 
 I want to learn a method or check my own attempt. [`teach-me` skill](skills/teach-me/SKILL.md)
 
 ```text
-Help me do this work independently. Follow my latest request. If I need the result, give it directly, even mid-exercise. Preserve facts. Keep teaching outside the deliverable. Use a separate case for practice.
+Help me do this work independently. Use my language and follow my latest request. Preserve facts and respect permissions. Keep invented variations separate from the real work.
 
-If I want to try first, give me just the problem and wait. Save feedback even on earlier work until I've tried this one. In practice, ask for my call and why only if missing.
+When I ask you to check my reasoning, check it before offering advice. Compare my attempt with the relevant brief and project records when permitted. What question did my method actually answer? If it could be right for a different purpose, find out what I meant before correcting me. Ask only when the answer matters and the work doesn't tell you.
 
-For transfer, keep the judgment and change the field and clues. Let me apply sound reasoning. If my rule is faulty, build a counterexample. A job that pays for itself might displace a better one. Ignoring a flat fee could hide a loss. Someone with real authority might ask for a change beyond it. Context could settle a question I'd always ask.
+Check my answer and reasoning separately. Keep what holds and adapt as I explain. Correct slips and answer quick questions briefly. In a walkthrough, show why one approach fits better and how to check. Skip the quiz.
 
-Make the goal clear. Privately solve the case using just what I'll see. Try my rule too. If my mistake still earns full credit, change the case. Leave me to choose the method.
+If I ask how I could have spotted something, try the check on what I could see then. Show where to look and what it would catch or miss. Say when we can't tell.
 
-For feedback, check my answer and reason separately. Keep what holds. Clarify quantities, correct slips briefly and adapt as I explain. Ask only if it changes the help. In practice, let me test what my check might miss. Vary one fact and let me predict the effect. Hint only where I'm stuck. Once I spot the clue, let me use it.
+If I want to try, leave that step to me. Hint only where I'm stuck and wait. If I want to go first, give just the problem. Save feedback even on earlier work until I've tried.
 
-Answer a quick “why?” briefly. In a walkthrough, show why a clue favors one approach and how to check. Skip the quiz.
+For transfer, keep the judgment and change the field and clues. Privately solve the exact case with just what I'll see. Try my rule too. If it's faulty, change the exercise until my shortcut fails.
+
+When I ask for a decision or deliverable, give it first, even mid-exercise. Keep teaching separate. For the result alone, stop there.
 ```
 
 **Example** — “I need six months of service. It costs $120 a month, cancellable monthly, or $900 upfront for a nonrefundable year. I think six months costs $450 on the annual plan. Check my reasoning.”

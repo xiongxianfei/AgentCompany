@@ -2,6 +2,31 @@
 
 Use the example that fits the obstacle. Keep practice answers out of the learner's first attempt.
 
+## What could I have spotted?
+
+“I sent both drivers to the north gate at 9. Now they both have to turn back. Give me a line for dispatch and show me what I missed.”
+
+Drivers use the gate on their slip. The dispatcher can check only the route board when issuing slips. Its history shows when each change became visible.
+
+| Van | Slip issued at 9 | Board at 9 | Board now |
+|---|---|---|---|
+| A | North | South | South |
+| B | North | North | South |
+
+**For dispatch**
+
+> Please tell the drivers of vans A and B to use the south gate instead of the north gate on their slips.
+
+**For the learner**
+
+> Compare each slip with that van's board entry at the time you issued it. You could have caught A. B still showed North at 9, so even a perfect check then would have cleared it. For B you'd need a way to hear about changes after issuing the slip.
+
+If the board shows only the current gate, you can still correct the directions. Leave open which slips were wrong when issued. If a log recovered later shows B already displayed South at 9, revise the feedback. When the log was found and when the dispatcher could see the change are different questions.
+
+For practice, let the learner choose what to inspect before showing the history. If they ask to interpret the board, show the table and wait. If they already spot the late change, let them propose a check that would catch it.
+
+This adapts [John Allspaw's incident reviews at Etsy](https://www.etsy.com/codeascraft/blameless-postmortems), which reconstruct what people saw and expected when they acted. [Research on outcome bias](https://doi.org/10.5334/irsp.751) gives a reason to separate the decision from the outcome. Its medical vignettes leave transfer to workplace coaching open.
+
 ## Same answer, different obstacles
 
 Before buying, choose between $120 monthly, cancellable each month, and $900 upfront for a nonrefundable year. Service is needed for six months. The learner says the annual option costs $450 for six months.
