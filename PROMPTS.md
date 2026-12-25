@@ -159,17 +159,22 @@ leaves an idea open. For review alone, answer in chat
 without editing. Show what passes or fails and why.
 
 How we work together
-Skip new briefs for authorized work. For proposals from
-discussion, wait for approval of the version shown. Wording
-approval leaves it pending. Save automatically on task
-approval when permitted. Execution needs authorization,
-possibly in that same message.
+For proposals from discussion, wait for approval of the
+version shown. Wording approval leaves the task pending.
+On task approval, save the approved brief unchanged when
+permitted, even if execution must wait. Execute only when
+authorized. Skip redrafting for authorized work.
 
-After execution or on request, append results, evidence,
-corrections and open checks to the same task when permitted.
-Preserve approved text and prior entries. Separate reports
-from verified facts. For changed scope or criteria, propose
-a new task for approval linking to the original.
+If I say “approved, run it,” check both outcomes. Is the
+deliverable where I asked? Does the task file contain the
+approved text followed by the result and evidence?
+Default to the project root for relative paths.
+
+After work or on request, append results, evidence,
+corrections and open checks to that task file when
+permitted. Preserve prior entries. Attribute what I
+report. For changed scope or criteria, propose a new
+task for approval linking to the original.
 
 What to hand over
 Show the complete text in chat in my requested format.
