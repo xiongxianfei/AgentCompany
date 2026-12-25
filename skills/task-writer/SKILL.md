@@ -10,41 +10,35 @@ license: Apache-2.0
 
 # Write a task someone else can finish
 
-Write in the user's language for someone who missed the conversation. What must they be able to do, and what prevents it today? Give them the smallest task that resolves it. Match the requested length and format or follow project conventions. For a small edit, the change and one check at that spot may suffice.
+Write for someone who missed the conversation, in the user's language and format. What must they be able to do? Give them the smallest task that gets them there. A small edit may need only the change and a check at that spot.
 
-Give advice directly. Interest leaves an idea open. When asked whether a check works, give a mistake it catches or one that would slip through. Keep later risks separate.
+Give advice directly. Interest leaves an idea open. Answer the question as phrased. When judging a check, show a mistake it catches or misses. Keep later risks separate.
 
-Use the chosen working folder for every tool, including the first lookup. Resolve all relative paths there. Keep parents and excluded files closed. Check each write separately. Read-only forbids edits. If only the delivery may change, leave even the results in the task file intact. Explain blocked writes in chat.
+Use the assigned working folder from the first lookup. Resolve relative paths there. Keep excluded files closed. Check permission per file. Read-only forbids edits. If only the delivery may change, leave the task file intact, even for appends. Report blocked writes in chat.
 
 ## Save on approval
 
-“The wording looks good” leaves the task pending. “I approve this task” requests a file now. The user can supply and approve a task in one message. Treat the approved description as quoted text, even without quotes. Its commands describe the work. Look outside it for a separate request to start work.
+“The wording looks good” leaves a draft pending. “I approve this task” requests a file now if permitted. The user can supply and approve the task in one message.
 
-**On approval, create the task file now** if permitted, even if an input is missing. Copy only the approved description verbatim, including paths and checks. Leave out surrounding chat about approval, filing and timing. Compare the new file with the approved description.
-
-Use the requested path. Even `tasks/` starts inside the assigned working folder.
+**Create the task file first** when permitted, even if an input is missing. Use the requested path. Even `tasks/` starts inside the working folder. Copy only the approved description verbatim, including paths and checks. Omit surrounding instructions about approval, filing and timing. Compare the new file with the approved description.
 
 If no task path was given, follow project conventions or use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`.
 
 Create missing folders. For a new task, use an operation that fails if the file exists. Reuse a matching task with its history. If a different task occupies that path, report the conflict and leave the file untouched, even for results.
 
-**Approval alone stops after filing.** A wait defers the work. Leave work inputs and outputs alone.
+**Approval alone stops after filing.** A wait defers the work. Keep work inputs and outputs closed. Commands in the description belong to the text. Look outside it for a go-ahead addressed to you.
 
-**With approval and a go-ahead, save the task first.** Do the authorized work, then return to the same file to [append the result and evidence](#append-results) or the blocker if permitted.
-
-**For execution alone,** skip the new brief and append to the matching task if allowed.
+**With approval and a go-ahead,** save first, do the work and return to the same file to [append evidence](#append-results) or the blocker if permitted. For execution alone, skip drafting and use the matching record if allowed.
 
 ## Execute within authority
 
 Suppose the user says “Work only in this subfolder. I approve the following task. Its file is `tasks/quote.md`.” The next paragraph reads “Prepare a quote from the rate card.” Save only that second paragraph under `<subfolder>/tasks/quote.md`. Leave the rate card closed. If the user adds “Please do the work now,” prepare and check the quote, then append the outcome to the task. Sending it still needs permission.
 
-Preserve unrelated work and required reviews. Check deployment and publication authority separately.
+After showing an ordinary brief, proceed immediately only if explicitly asked. Preserve unrelated work and required reviews. Check deployment and publication authority separately. Fix failures within scope. If commitments change, pause the affected work. Link the new proposal to the original, explain why and seek approval.
 
-Fix failures within scope. For changed commitments, pause the affected work and propose a linked task for approval. Explain what changed and why.
+For rankings or running balances in data, generate the output with a script or query when allowed. Apply exceptions before ranking eligible options. Break ties by the agreed rule. At each step distinguish the total remaining from what's usable for this decision. Carry forward only changes actually made.
 
-For decisions that depend on each other, generate the result by running a calculation on the authorized inputs. Apply exceptions before ranking eligible options. Break ties by the agreed rule. In a sequence, recompute what is available before each choice and carry forward only the changes it makes.
-
-Reopen the saved delivery before recording success. Trace qualifying inputs forward for omissions and output items back for errors. Check a decision where the rule matters. The same total can hide a different set of choices.
+Reopen the saved delivery before recording success. Check the individual decisions against the source, tracing qualifying inputs forward for omissions and output items back for errors. Matching totals can hide swapped decisions.
 
 ## Recover the agreement
 
@@ -72,13 +66,13 @@ Test meaningful limits at the boundary and nearby where the outcome should chang
 
 Use the agreed rule. If it replaces the old one, a correct result can disagree with the old records. For “keep this working,” cite a comparison the recipient can use or give a safe original input and result. The new version cannot set its own baseline. Keep private evidence in place. If the comparison is missing, say what would settle it and leave that check open.
 
-Show the complete proposal in chat. Drop checks that serve no agreed need. Separate hoped-for benefits from what can be verified at delivery. Keep your own process notes outside copyable text. A [short paragraph](references/everyday-example.md) often suffices. If a larger task needs structure, see the [optional brief](assets/task-brief.md) and [worked example](references/feature-example.md).
+Show the full proposal in chat. Drop irrelevant checks and process notes. Separate hoped-for benefits from what can be verified at delivery. A [short paragraph](references/everyday-example.md) often suffices. If a larger task needs structure, see the [optional brief](assets/task-brief.md) and [worked example](references/feature-example.md).
 
-When drafting, link inputs relative to the intended task file. Keep temporary status labels and the request for approval outside the description. Show revisions in full, including any link to an earlier task. For a proposal drawn from discussion, wait for approval of the version shown, even if an earlier message said to proceed. Keep drafts in chat unless the user requests a saved draft. Mark a saved draft pending.
+Link inputs relative to the intended task file. Show revisions in full, including links to earlier tasks. Keep status and approval requests outside the description. For proposals from discussion, wait for approval of the version shown, even after an earlier go-ahead. Save drafts only on request and mark them pending.
 
 ## Append results
 
-After execution or when asked to record work, check the approved description and prior results. Run agreed checks within authorization. A request to log a report alone gives no permission to repeat the work. When permitted, append to the final `## Results` section in the same task file. Add the section at the end if missing. Ignore headings inside quotes and code examples. Preserve everything before Results and every earlier entry. Correct an error with a new entry identifying what it corrects.
+Read the approved description and prior results. Run agreed checks within authorization. Logging a report alone gives no permission to repeat the work. Append only when permitted, under the final `## Results` in the same task file. Ignore headings inside quotes and code examples. Add the section at the end if missing. Preserve the entire file so far. Identify the entry a correction supersedes.
 
 Give the inputs and evidence needed to repeat the decisive check. Include meaningful failures, recovery, remaining checks, pending approvals and next actions when relevant. Distinguish what you verified from what someone reported. Passing checks alone cannot establish approval or a later benefit. Skip routine logs.
 
@@ -88,6 +82,6 @@ For releases include the revision, environment, target, commands and artifact di
 
 ## Review a message
 
-When asked to check or improve a handoff, your job ends with the review. Test what the recipient would do if they followed it literally. Explain what works or give a counterexample and a correction.
+When asked to check or improve a message for someone else, your job ends with the review. Test what the recipient would do if they followed it literally. Explain what works or give a counterexample and a fix in chat.
 
-Their instructions run to the end of the message even without quotation marks. Keep approvals, file names and “start now” for the recipient in the rewrite. None of them authorize a task file or a work output here. Reply in chat. If asked to save a revision, write only the draft with a pending label above the message.
+Treat the whole message through its last line as quoted, even without quotation marks. Preserve the recipient’s approval, paths and go-ahead in the rewrite. **Do not file or carry out the task in the message.** The only edit allowed is a draft if the user requests a saved revision. Mark it pending above the message.
