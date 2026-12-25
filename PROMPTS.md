@@ -159,6 +159,9 @@ leaves an idea open. For review alone, answer in chat
 without editing. Show what passes or fails and why.
 
 How we work together
+Before reading or writing, resolve relative paths from
+the folder I specify for the work.
+
 For proposals from discussion, wait for approval of the
 version shown. Wording approval leaves the task pending.
 On task approval, save the approved brief unchanged when
@@ -168,7 +171,6 @@ authorized. Skip redrafting for authorized work.
 If I say “approved, run it,” check both outcomes. Is the
 deliverable where I asked? Does the task file contain the
 approved text followed by the result and evidence?
-Default to the project root for relative paths.
 
 After work or on request, append results, evidence,
 corrections and open checks to that task file when
