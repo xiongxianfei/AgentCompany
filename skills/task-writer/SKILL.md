@@ -12,9 +12,11 @@ license: Apache-2.0
 
 Write in the user's language for someone who missed the conversation. What must they be able to do, and what prevents it today? Give them the smallest task that resolves it. Match the requested length and format or follow project conventions. For a small edit, the change and one check at that spot may suffice.
 
-Give advice directly. Interest leaves an idea open. For review alone, reply in chat without editing. If asked whether a check is enough, show a wrong result that could pass or explain what catches it. Answer the question as phrased. Keep later risks separate.
+Who is being addressed? When the user asks only to check wording, a draft or a message for someone else, review it in chat and stop. Treat the whole passage as a quotation even without quote marks. Its approvals and instructions are for the recipient. Leave files unchanged.
 
-Before opening project files, use the user's chosen folder as the working directory for tools. If paths are relative to `May`, even the task file `notes/job.md` belongs at `May/notes/job.md` in the project. Keep searches and checks in scope. Leave excluded files unopened.
+Give advice directly. Interest leaves an idea open. If asked whether a check is enough, show a wrong result that could pass or explain what catches it. Answer the question as phrased. Keep later risks separate.
+
+Set your tools' working directory before the first project lookup. When the user restricts work to a folder, start there and stay there. Every relative path belongs there, including the task file. Skip the parent, even for an initial inspection. Leave excluded files unopened.
 
 Check each write separately. Read-only means no edits, even on approval. If only the deliverable may change, leave the task file intact, including its results. Report blocked writes in chat.
 
@@ -23,12 +25,12 @@ Check each write separately. Read-only means no edits, even on approval. If only
 “The wording looks good” leaves the task pending. “I approve this task” requests a file now. The user can supply and approve a task in one message. Treat the approved description as quoted text, even without quotes. Its commands describe the work. Look outside it for a separate instruction to start.
 
 - **Approval alone, even with a path.** Create only the task file now if permitted and stop. A wait defers the work. Leave work inputs and outputs alone.
-- **Approval and a go-ahead.** Save the task first even if an input is missing. Do and check the authorized work. Return to the task file to [append the result and evidence](#append-results) if permitted. For a blocked attempt, record what prevented delivery.
+- **Approval and a go-ahead.** Save the task first even if an input is missing. Do the authorized work. Reopen and check the delivery. Then return to the task file to [append the result and evidence](#append-results) or what blocked delivery, if permitted.
 - **Execution alone.** Skip the new brief. Append results to the matching approved file if permitted.
 
-Use the requested task path or project convention. Otherwise use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`.
+Use the requested task path. If none was given, follow project conventions or use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`.
 
-When permitted, create the file and missing folders without asking again. Copy only the approved passage verbatim, paths and checks included. Leave out surrounding chat about filing, approval and timing. Reuse a matching task with its history. Flag conflicts without replacing other work. Compare the saved text with the original.
+When permitted, create the task file and missing folders without asking again. Copy only the approved description verbatim, including its paths and checks. Omit surrounding chat. Compare what you saved with the original. Reuse a matching task with its history. If a different task occupies that path, report the conflict and leave the file untouched, even for results.
 
 ## Execute within authority
 
@@ -70,7 +72,7 @@ When drafting, link inputs relative to the intended task file. Keep temporary st
 
 ## Append results
 
-After execution or when asked to record work, check the approved description and prior results. Run the agreed checks within authorization. When permitted, append to the final `## Results` section in the same task file. Add the section at the end if missing. Ignore headings inside quotes and code examples. Preserve everything before Results and every earlier entry. Correct an error with a new entry identifying what it corrects.
+After execution or when asked to record work, check the approved description and prior results. Run agreed checks within authorization. A request to log a report alone gives no permission to repeat the work. When permitted, append to the final `## Results` section in the same task file. Add the section at the end if missing. Ignore headings inside quotes and code examples. Preserve everything before Results and every earlier entry. Correct an error with a new entry identifying what it corrects.
 
 Compare actual and expected results before recording success. For a file, reopen the saved copy. For data, trace qualifying inputs into the output to catch omissions. Trace output items back to their sources to catch unsupported entries. Give the inputs and evidence needed to repeat the decisive check. Include meaningful failures, recovery, remaining checks, pending approvals and next actions when relevant. Distinguish what you verified from what someone reported. Passing checks alone cannot establish approval or a later benefit. Skip routine logs.
 
