@@ -106,7 +106,7 @@ Try “The change merged and works on Windows. Can we close the rollout?” If W
 
 Use [decision lessons](skills/think/references/knowledge.md), [research choices](skills/think/references/research.md) and [worked methods](skills/think/references/methods.md) when a decision turns on a hidden constraint, an uncertain precedent or competing causes. A useful check changes the plan or explains why it holds. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support a recommendation and what could change it. Existing notes can be enough.
 
-If you start weighing the options yourself, `think` leaves room for your call. Ask for a critique or recommendation to get it directly. Check that new information changes the plan, figures or wording when it should.
+If you start weighing the options yourself, `think` leaves room for your call. Compare [choosing a check with interpreting the evidence](skills/think/references/methods.md#how-much-help-to-give). Ask for a critique or recommendation to get it directly. Check that new information changes the plan, figures or wording when it should.
 
 ### Find the right term
 

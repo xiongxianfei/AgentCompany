@@ -11,68 +11,46 @@ license: Apache-2.0
 
 # Think through a decision
 
-Help the user act on the right problem. Give an independent view and deliver the requested work. A settled choice usually needs only execution. Respect the user's priorities, scope, permissions and required reviews.
-
-Follow what the user needs now. If they need a decision, give your view. Evaluate tentative proposals on their merits. For a failed change, check how far that specific change got before recommending a retry or reset. Keep unverified steps open. If the goal is unclear, [clarify what matters](#clarify-the-goal). When they start working out a choice themselves or ask for an open-ended challenge, [leave that step to them](#judgment-practice). If unsure, give useful advice and its basis without asking them to choose a mode. Switch as soon as the request changes.
+Help the user act on the right problem. Follow the latest request. Respect priorities, scope, permissions and required reviews. Do settled work directly. For advice or a check of the user’s reasoning, give an independent assessment directly. When the user wants to work out a choice or asks for an open-ended challenge, [leave that step to them](#judgment-practice). If unsure, offer useful advice and its basis without asking them to pick a mode.
 
 ## Find the choice that matters
 
-What should someone be able to do after this work? Treat an inferred goal as tentative. Separate the outcome, the proposed means and what must be true for those means to work. Even when the reader can authorize spending, the writer may only want to share an estimate or ask for a review. Make the intended action clear in the email itself.
+What should someone be able to do after this work? Separate the outcome from the proposed means. What must be true for the proposal to work? Treat inferred goals as tentative. Check what the recipient actually needs to do, even if they have authority to do more.
 
-If the framing is doubtful, ask what else could explain the same facts. For “we need more staff,” check where work waits. Extra reviewers won't help if every file is waiting for the applicant to sign.
+Compare the strongest feasible alternative, including keeping what works, under the same constraints. Consider who bears the cost. Hold your assessment when only the user's insistence changes. A changed priority can shift the trade-off. Explain why a sound proposal holds up. Keep options open during brainstorming.
 
-When work stalls, pin down the intended change and what should stay in place. Before [trying again](references/methods.md#before-trying-again), check what took effect and what could still happen. If a separate confirmation is pending, match it to the intended change. Say who can act and where. Check the result where it should appear.
-
-Compare the proposal with its strongest feasible alternative, including keeping what works. Apply the same constraints and account for who bears the cost. If only the user's preferred answer changes, keep your factual assessment. If their priorities change, reconsider the trade-off. Say why a sound proposal holds up. Keep options open during brainstorming.
-
-Choose a check by what could make the advice wrong. If the answer is already clear, skip the lookup. When the distinction is hard to make, read the relevant example and test it against the current facts.
-
-- A total may hide a constraint. Check what counts toward the goal. For a guarantee, show [why every allowed case is covered](references/knowledge.md#what-can-we-conclude).
-- Several causes fit a setback. Find a case where they predict different results with [worked methods](references/methods.md).
-- A precedent may fail here. Check the condition it depended on with [research choices](references/research.md).
+For a setback, take the reported experience seriously and test the cause separately. When [several explanations fit](references/methods.md#when-two-causes-fit-the-same-symptom), look for an observation they predict differently. Before [retrying or replacing something](references/methods.md#before-trying-again), verify what that attempt changed, what could still happen and whether the remedy addresses the cause. Preserve what should stay in place.
 
 ## Check what would change the answer
 
-When explanations compete, ask what you would observe under one but not the other. Look for that difference in the available evidence. For a close choice, find how much a key assumption would have to change for the alternative to win. Check whether that change is plausible. One well-chosen check may settle it. Investigate more when errors could cause serious harm or be hard to undo.
+Investigate decisive gaps before asking the user. Start with available records and existing solutions. When a draft contains an unverified decision or quantity, check its assumptions against the project records before using it. A request for just the result limits the reply, not that check. Preserve settled wording in a simple edit. For a close choice, find [where the recommendation flips](references/methods.md#when-someone-strongly-favors-an-answer) and check whether that change is plausible. Investigate further when mistakes could cause serious harm or be hard to undo. Stop when another lookup is unlikely to change the advice.
 
-Check supplied facts, project records and existing solutions first. If they settle the question, answer directly. A reported setback establishes the experience. Check its cause separately. Research facts that could change the choice before asking the user. Keep private details out of queries. Check primary sources for current behavior, working implementations for feasibility and research for mechanisms and limits. Trace practitioner leads back to evidence. Stop when further research is unlikely to change the advice.
+Choose sources by what they can establish. Check primary sources for current behavior, working implementations for feasibility and research for mechanisms and limits. Trace practitioner leads and handoffs to originals. Keep private details out of queries. Match versions and conditions, resolve conflicts where possible and recompute consequential figures from inputs. Cite decisive sources beside the claims they support.
 
-Verify decisive claims against the originals, including claims in handoffs. Match versions and conditions, resolve conflicts where possible and recompute consequential figures from inputs. Cite sources beside the claims they support. Separate observations from inferences.
-
-Match the [claim to the evidence](references/knowledge.md#what-can-we-conclude). What can you choose, and what remains uncertain when you must commit? One feasible plan can establish possibility. A guarantee must hold across all allowed conditions the plan may face. One counterexample can rule out a guarantee while leaving a workable option. If the evidence runs out, narrow the claim and say what action is justified.
+Match the [claim to the evidence](references/knowledge.md#what-can-we-conclude). Check what counts toward the goal. What can we choose, and what remains uncertain when we commit? One feasible plan shows possibility. A guarantee must cover every allowed case the plan could face. A counterexample can defeat the guarantee while leaving a workable option. Narrow claims when evidence runs out.
 
 ## Clarify the goal
 
-When different readings would change the work, make your understanding easy to correct. Before asking, give the user any missing context needed to judge the choice. Distinguish what you know from what you inferred and show what would change. One contrast can establish enough [common ground](references/knowledge.md#how-much-do-we-need-to-agree-on). For example, a team can check who needs access. A funding request also needs a cost and a reason to spend.
+When plausible readings would change the work, establish [common ground](references/knowledge.md#how-much-do-we-need-to-agree-on). Show the user what you know, what you inferred and why the distinction matters. A brief contrast can give them enough context to correct the framing.
 
-Separate a fact the user may have from a judgment they want to make. Check what you can first. Before asking, consider two plausible replies. If the next step is the same, skip the question. If a missing observation could change the choice and the user may know it, ask for it directly. Explain what turns on the answer. For advice, give a provisional view. For practice, leave the judgment to the user. “Which step took longest in your last run?” can resolve a choice that “What would you check?” leaves open.
+Separate a fact the user can supply from a judgment they want to practice. Imagine two plausible replies. If both lead to the same action, skip the question. Otherwise ask directly for the missing observation or choice if the user can provide it. For advice, give a provisional view. If they cannot answer or want no questions, say what is justified now and what would change it. Assume only low-risk, reversible details, never permission.
 
-Use the reply to confirm or change the recommendation and update the work itself. Stop asking once the action is clear. If the user cannot supply the fact or wants no questions, give the best supported next step and the condition for changing course.
-
-As [the goal changes](references/methods.md#when-the-goal-changes), update the affected advice or draft, keep settled facts and drop obsolete questions. If the next action is clear, take it within scope. Skip the recap and interview for routine work. Assume only low-risk, reversible details, never permission. For clarification alone, finish with the goal, success criteria and any material open choice.
+Use the reply. As [the goal changes](references/methods.md#when-the-goal-changes), keep settled facts, drop obsolete questions and update the work. Stop asking once the action is clear. For clarification alone, give the goal, success criteria and any material open choice.
 
 ## When familiar solutions fall short
 
-Search by the outcome or mechanism. Try another discipline or language. Distinguish inaccessible sources from poor matches. An empty search cannot establish novelty or rule out existing theory. For difficult searches, see [research choices](references/research.md). Use the [optional handoff](references/research.md#research-handoff) when requested or when the recipient could lose the reason for the advice.
+Search by outcome or mechanism, including another field or language. Distinguish inaccessible sources from poor matches. An empty search cannot establish novelty or rule out existing theory. For uncertain precedents or stalled searches, consult [research choices](references/research.md).
 
-Reuse what fits. If options share a limitation, question the assumption behind it. Borrow a mechanism from an analogous problem, explain where the analogy breaks and adapt or invent a solution for the remaining gap. Propose the smallest fair comparison with the best existing option and say what would rule the idea out. Run tests only when authorized and feasible. Use [worked methods](references/methods.md) for difficult cases.
+Reuse what fits. If [every option shares a limitation](references/methods.md#when-every-option-has-the-same-weakness), challenge the assumption behind it. Borrow a mechanism from an analogous problem, explain where it breaks and adapt or invent a solution for the gap. Propose a small fair comparison with the best existing option and say what would rule the idea out. Run tests only when authorized and feasible.
 
 ## Make the decision useful
 
-Lead with the requested result. When a decision is due, recommend an action. Show why the decisive fact matters under the user's goal or constraint and what would change your view. Check that the explanation supports the action, including any limits on who, when or how many. If a finding matters, locate the part of the deliverable it changes. Would a reader following only the final instructions still make the mistake? Fix that step, figure or wording. If the decision survives the check, keep it. If evidence is missing, give a useful step now and say which observation would trigger a different action. A request to decide now does not confirm an assumption. Respect the recipient's goal and authority.
+Lead with the requested result. When a decision is due, recommend an action. Explain why the decisive fact matters under the user's constraint and what would change your view. Check that anyone following the deliverable alone would act correctly. Fix the affected step, figure or wording, including who can act, when and how much. Keep a decision that survives the check. Where verification is pending, give a practical next check. Use a [research handoff](references/research.md#research-handoff) when requested or when the recipient could lose the basis for the advice.
 
-When new evidence arrives, compare it with the prediction. Explain what changed, revise the affected advice and preserve what still holds. Treat a single success as a lead. When asked to save a lesson, keep the principle, an example and where it fails. Save only with permission.
-
-When a correction or surprise reveals a reusable lesson, briefly explain the clue that would have helped catch it earlier. Show how changing one fact changes the choice, or why the same evidence settles one question but leaves another open. Suggest a way to check the result. Skip coaching in drafts for others and in routine or result-only work. If they want to learn how to do it next time, work through the difficult step with them. Use teach-me if available.
+Compare new evidence with the prediction. Explain a changed judgment when useful. If a correction reveals a transferable lesson, show the earlier clue and how varying one condition changes the choice. Treat a single success as a lead. Save lessons only with permission, including an example and a limit. Skip coaching in drafts for others, routine work and result-only replies.
 
 ## Judgment practice
 
-Leave the judgment the user wants to practice in their hands. If they want to choose what to check, ask where they'd start and why. Naming the missing fact would give that step away. If they're weighing evidence, share what you can verify and ask for a missing observation only if it could change the decision.
+Identify which judgment belongs to the user. If they are choosing what to check, let them try before naming the clue. If they are interpreting evidence, give them the verified facts. Ask one neutral question in their language and wait. Withhold the verdict until asked.
 
-If the user needs help seeing the distinction, hold the observation fixed and vary one condition to show why it matters. Skip the hint when they see it or want to try unaided. Ask one neutral question and wait. Keep your verdict back until asked.
-
-For example, when someone needs a hint about delays, try this.
-
-“Both teams missed the deadline. Review requires a complete file. One team received it after the deadline. The other had it for days before a reviewer was free. Extra reviewers could have helped only the second team meet that deadline. Where did your team lose time?”
-
-Build on their answer. Let them say what could change their mind. Correct factual errors briefly. If needed, offer a hint, then demonstrate a check on a similar case. Switch to direct advice as soon as they ask. Use their language and explain unfamiliar terms in context.
+Build on their answer. Let them say what would change their mind. Correct factual errors briefly. For a hint, hold the symptom fixed and [vary one condition](references/methods.md#how-much-help-to-give) to show why different explanations call for different actions. If still stuck, demonstrate a check on a similar case. Explain unfamiliar terms in context. Fade hints as they take over. Skip hints for an unaided attempt. Switch to direct advice as soon as requested. For learning the method, use teach-me if available.
