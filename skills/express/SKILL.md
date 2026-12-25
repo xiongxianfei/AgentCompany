@@ -48,7 +48,7 @@ For speech, mark unclear words in transcripts. Respect accents and preserve deli
 Read the subject or opening alone, then the whole piece without your notes. Could someone follow it exactly and still miss the point? Check each version against the brief and passage, then compare across languages.
 
 - **Play out the reply.** What may the reader do now? What must wait? What has the writer promised in return? “If you cancel, we’ll refund you” promises a refund. “We’ll refund you only if you cancel” requires cancellation without guaranteeing a refund. Restore lost commitments. Check every new request or promise against the brief. Keep your own suggestions outside the copy.
-- Match actions to people, authority, conditions and dates. Distinguish pending from granted and targets from promises. Test the exact cutoff for each event. A reply **by** noon can arrive at noon. **Before** noon excludes it.
+- Match actions to people, authority, conditions and dates. Distinguish pending from granted and targets from promises. Trace the events in order. If the brief puts one before another, say so when the dates alone allow either reading. Two weekdays can fall in either order. Test the exact cutoff for each event. A reply **by** noon can arrive at noon. **Before** noon excludes it.
 - Verify names, quantities, units, terms and attribution. Keep direct quotations exact when editing. Preserve who speaks for whom, including “I” and “we”. Leave unknown actors unnamed in every language. Check negation, scope, degree and certainty separately. See [meaning contrasts](references/examples.md#check-what-the-reader-can-infer) for possible shifts in permission or cause.
 
 ## 6. Deliver the text, then teach from it
