@@ -148,7 +148,7 @@ If a decision depends on what caused a result, [compare two rewrites](skills/exp
 
 By default you get a polished original, a translation and brief learning notes drawn from your words. Each substantive note names a [field and concept](skills/express/references/knowledge.md#choose-a-field-and-a-concept) when one fits. For example, **Semantics · Scope** explains how moving *only* can change who may approve a refund. The note shows when to apply the same idea again.
 
-An English draft with English instructions gives you English and Chinese. Ask for “just the revised English text” for a single copyable version without notes.
+An English draft with English instructions gives you English and Chinese. Ask for “just the revised English text” for a single copyable version without notes. See [how language requests interact](skills/express/references/examples.md#when-language-requests-overlap) when the draft, instructions and translation use different languages.
 
 English edits can teach a pattern you can look up. For example, `enjoy to read` → `enjoy reading` illustrates a **verb pattern**. When a verb follows *enjoy*, use its *-ing* form.
 

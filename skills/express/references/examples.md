@@ -46,6 +46,28 @@ The original already contained the deadline in its first paragraph. A paragraph 
 
 A source meaning “no earlier than Friday” can be rendered as “The results won’t be announced until Friday.” This rules out an earlier announcement. “The results will be announced by Friday” allows one. Use *by* for a deadline, as in “Please reply by noon.” The original leaves open who will make the announcement. So does the translation.
 
+## Check what the reader can infer
+
+Try a reader who acts on the wording literally. Change only the words in question.
+
+| Draft | Alternative | What changes? |
+|---|---|---|
+| Reply by 10. | Reply before 10. | A reply at 10 is on time only in the first version. In Chinese, *最迟十点* includes the endpoint. |
+| Highly effective | Can help | The benefit loses its stated strength. *Always works* would add certainty. |
+| After the change, waits fell. | The change cut waits. | Timing becomes a claim about cause. |
+| A later start may improve attendance. | We can start later. | A possible benefit disappears and the reader may infer permission or ability. |
+| Please review the proposal. | Please proofread the proposal. | The reader may correct the text without examining its merits. |
+
+Keep an extra suggestion outside the copy. If the writer recommends wider use, an editor can question the evidence without adding a second proposal in the writer's name.
+
+## When language requests overlap
+
+For an English draft, an English editing request normally produces English and Chinese. If the first clear instruction is English and a later one is in French, use English explanations and French translation. A later switch to Spanish alone changes neither. An explicit target takes precedence.
+
+- “Proofread in English” gives one English version. “English only” still allows English notes. “Just the revised text” omits notes and labels.
+- “Translate into French” gives the unchanged source and French. “French translation only” gives just the French text.
+- “Keep it short” calls for shorter notes. “No notes” omits them without dropping a requested version.
+
 ## Teach the underlying pattern
 
 **Semantics · Scope** — If the restriction concerns the approver, change `Lee can approve only refunds.` to `Only Lee can approve refunds.` Before moving *only*, ask who or what is excluded. If the restriction concerns the transactions Lee can approve, keep the original.
