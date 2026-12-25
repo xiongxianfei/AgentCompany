@@ -29,27 +29,31 @@ Copy only the approved description verbatim, including paths and checks. Omit su
 
 ## Draft the agreement
 
-Recover the latest authorized decisions and corrections from the request and relevant sources. Lead with the recommendation and its main trade-off. Separate commitments from suggestions and open choices. If two readings change the work, show where their results differ. Check available evidence first. Ask only if the gap prevents a useful proposal. Never invent targets, owners, deadlines or approval.
+What will the next person do with the result? Name the smallest deliverable that lets them do it. If they’ll decide from the output alone, put the labels and evidence they need in that output. Could they tell what a filtered list includes? For investigations, identify the decision to support and leave the cause open. In discussion, lead with your recommendation and main trade-off. Separate commitments from suggestions and open choices.
 
-Name the deliverable and what it enables. Preserve reasons, versions, units, exceptions, required steps, affected components and reviews. Leave other methods open. For investigations, define the decision the findings should support and leave the cause open.
+Follow the latest authorized decision for each action, version and destination. Revise the work and checks together. Drop superseded directions and keep unaffected limits. Permission to deploy one build can lift a deployment hold while leaving a merge ban intact. Preserve reasons, units, exceptions, required steps, affected components and reviews. Leave other methods open.
 
-Show the full proposal or revision in chat. Link inputs relative to the intended task file. Keep status and approval requests outside the description. Wait for approval of the version shown, even after an earlier go-ahead. If scope or acceptance criteria change, pause the affected work and propose a new task linking to the original. See the [short example](references/everyday-example.md), [optional brief](assets/task-brief.md) and [worked example](references/feature-example.md).
+**Read the final brief without the chat.** Can the recipient make the right choice with just their inputs? If codes, roles or fields could be confused, carry the [key from an earlier example](references/handoff-example.md) into the check, even in a short revision. Show the field order or local meaning and the expected result for one safe input. Keep examples distinct from real records and general requirements.
+
+If two readings change the result, show where they differ. Check permitted sources first. Ask only if the gap prevents a useful proposal. Otherwise flag the affected step and what would settle it. Never invent targets, owners, deadlines or approval.
+
+Show the full proposal or revision in chat. Link inputs relative to the intended task file. Keep your draft status and approval request outside the description. Include only holds the user placed on the recipient. Wait for approval of the version shown, even after an earlier go-ahead. If an approved task’s scope or acceptance criteria change, pause the affected work and propose a new task linking to the original. See the [short example](references/everyday-example.md), [optional brief](assets/task-brief.md) and [worked example](references/feature-example.md).
 
 ## Give the recipient a check they can run
 
 For each important promise, give an action, expected result and basis the recipient can use with ordinary access. Separate outcomes that can fail independently. “Works offline” might mean reading saved replies or generating new ones. Only the latter needs a way to generate them offline. A sample can prove a layout but cannot establish a live connection.
 
-**Make the reported incident the test.** Fit the account and logs into one timeline. Follow the same item through retries, locations and return visits in order. Check what should change and what must survive at the failure. Keep sample values separate from general requirements.
+**Make the reported incident the test.** Fit the account and logs into one timeline. Follow the same item through retries, locations and return visits in order. Check what should change and what must survive at the failure.
 
 “After reopening, my locked quote moved.” Keep one quote locked at $20 and another tracking a $15 rate. Raise the rate to $20. Save and reopen **while they match**. Raise it to $25. Only the second quote should change. Reopening later could miss a system that infers the choice from equal prices. For [delayed approval](references/sequence-example.md), replay an old message after a design change.
 
-Try a plausible mistake and a valid alternative. Test meaningful limits at and near the boundary. Vary one fact at a time, then combine interacting exceptions. Rule out competing causes. Leave a place free to test an enrollment deadline. Start from equal conditions if one attempt could block another.
+Try a plausible mistake and a valid alternative. If a swap would change the decision but preserve the totals, check the actual pairings against the agreed rule. Test meaningful limits at and near the boundary. Vary one fact at a time, then combine interacting exceptions. Rule out competing causes. Leave a place free to test an enrollment deadline. Start from equal conditions if one attempt could block another.
 
 Use the agreed rule. For “same as before,” cite a usable comparison or a safe original input and result. Keep private evidence in place. If the original is missing, leave the check open and say what would settle it. A replacement rule can legitimately give a different result.
 
 ## Execute and verify
 
-Start only when authorized. Check deployment and publication separately. Fix failures within scope. Reopen the saved delivery. Check what each decision should have been against the authorized source, including omissions and unsupported entries. Matching totals can hide swapped decisions. For dependent rows see [a worked allocation](references/allocation-example.md).
+Start only when authorized. Check deployment and publication separately. Fix failures within scope. Reopen the saved delivery. Check what each decision should have been against the authorized source, including omissions and unsupported entries. For dependent rows see [a worked allocation](references/allocation-example.md).
 
 ## Append results
 

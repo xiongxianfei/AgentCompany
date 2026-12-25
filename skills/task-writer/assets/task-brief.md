@@ -8,14 +8,14 @@
 
 ## Inputs
 
-[Source, version or rule for selecting the applicable input.]
+[Accessible source, applicable version or selection rule. What would the recipient need from the conversation to interpret it?]
 [Agreed constraints, exceptions and reasons. Which decisions are still open?]
 [Which assumption could block delivery? How can it be checked?]
-[Scope of work once authorized. Which actions still need permission?]
+[Which actions are authorized, for which version and destination? What must stay unchanged?]
 
 ## Output
 
-[What will the recipient receive and be able to do? Clarify any likely misunderstanding about scope.]
+[What will the next person do with the result? What must be clear from the delivery alone?]
 
 ## Approach
 
