@@ -1,6 +1,6 @@
 # How to evaluate a change
 
-Which decision could the evidence change? Before seeing results, choose an observable benefit and a success to preserve. Concentrate on likely or costly mistakes. Choose among the exercises below. For a small correction try the [prompt’s example and check](../PROMPTS.md), a changed condition and a routine request. See [Capture](../PROMPTS.md#capture) and [Expand My Horizons](../lab/expand-my-horizons/README.md#try-it).
+What would change your recommendation? Choose an observable benefit and a success to preserve before seeing results. Focus on likely or costly mistakes. For a small correction try the [prompt’s example and check](../PROMPTS.md), one condition that should change the answer and a routine request. See [Capture](../PROMPTS.md#capture) and [Expand My Horizons](../lab/expand-my-horizons/README.md#try-it).
 
 | Principle | What to check | What the evidence supports |
 |---|---|---|
@@ -21,13 +21,15 @@ A credible risk can justify a precaution. Try a supported input that exposes it.
 
 ## Challenge the check
 
-Could the same evidence come from a worse result? [Assessment practice](https://pmc.ncbi.nlm.nih.gov/articles/PMC5806296/) asks what decision a measure supports. A service desk wants more people to get an answer by closing time with the same staffing. An adviser suggests a callback window. Another suggests moving a trained colleague to the desk during the rush. Either could be sound if coverage elsewhere holds. Insisting on a callback would reject a reasonable alternative. Now rule out outgoing calls. Only one proposal still fits.
+[Assessment practice](https://pmc.ncbi.nlm.nih.gov/articles/PMC5806296/) asks which decision the evidence supports. A service desk wants to answer more callers by closing time with the same staffing. One adviser suggests a callback window. Another suggests moving a trained colleague to the desk during the rush. Judge each option’s feasibility, trade-offs and fit to the brief. Either could work if coverage elsewhere holds. Rule out outgoing calls and only the second fits.
 
-Suppose average waiting time falls. A caller who leaves the queue after requesting a callback could still be waiting at close. Try a missed callback, a completed one and an answer on the original call. Can the check tell who got an answer in time? Keep all eligible callers in the comparison. If the brief only asks for ideas, judge the proposals. A claim about actual service needs follow-through.
+Would a shorter average wait prove success? A caller who leaves the queue for a callback could still be waiting at close. Check the final result for every eligible caller, including missed callbacks. If the user asked only for ideas, judging the proposals is enough.
 
-Use a known failure or [plant a fault](https://testing.googleblog.com/2021/04/mutation-testing.html) that matters to the user. Hide which copy changed. The check should reject the fault for the right reason, accept valid alternatives and pass after correction. If the check fails, keep the original judgments and apply any revised criteria to both versions. A planted error tells you nothing about how often it occurs.
+Give a substitute operator the handover and usual queue. A reviewer judging the shift needs the service agreement and call records too. Suppose a caller explicitly chose tomorrow and the agreement allows that. Two reviewers missing the exception might agree on the same false alarm. Check disputed or surprising verdicts against the governing evidence, even when reviewers agree.
 
-When changing [verify](../.agents/skills/verify/SKILL.md) itself, give fresh maintainers the same work with each version. Keep the expected decisions separate. Inspect what they actually tested, which changes they would accept or reject, missed faults, false alarms and unnecessary work. If a repair is authorized, try the result independently. Spotting the missed callback, proposing a fix and getting the caller an answer are different outcomes.
+Use a known failure or [plant a fault](https://testing.googleblog.com/2021/04/mutation-testing.html) that matters to the user. Hide which copy changed. The check should reject the fault for the right reason, accept valid alternatives and pass after correction. If it misjudges either, keep the original verdicts and apply revised criteria to both versions. A planted error cannot establish frequency.
+
+When changing [verify](../.agents/skills/verify/SKILL.md), give fresh maintainers identical work with each version. Keep expected decisions separate. Inspect what they tested and what they would accept, reject or investigate. Look for missed defects, false alarms and unnecessary work. If a repair is authorized, try the result independently. Detecting the missed callback and getting the caller an answer are separate outcomes.
 
 ## Check a recommendation in think
 
@@ -337,7 +339,7 @@ Record full, partial or missing support for each judgment and show the evidence 
 
 Choose the comparison that can settle the question. To isolate an edit, compare the current and proposed versions of the affected form. To choose between native Codex, a short prompt and a skill, try each available option on the same fresh problems. Match settings, access, budgets and required reviews. Record the versions actually used. Include failed attempts, follow-ups, research, delegation, review and corrections in total tokens, elapsed time and monetary cost. Report unknowns explicitly.
 
-Compare outcomes case by case. Suppose each version answers eight of the same ten callers by closing time. One newly served caller can hide another left waiting. Identify both. Check who intervened and whether a repair created a new problem, even on work that already failed. If a simpler route works as well, what does the extra instruction, tool or review buy?
+Compare outcomes case by case. Suppose both versions answer eight of the same ten callers. One newly served caller can hide another left waiting. Identify both. Check who intervened and what a repair broke, even on work that already failed. If a simpler route works as well, what does the extra instruction, tool or review buy?
 
 Distinguish [naming a skill](../README.md#optional-codex-setup) from letting Codex choose. Check which instructions and references were available and, where observable, which ones it used. For automatic selection, keep missed activations in the comparison. A good answer without the skill can pass delivery even if it missed the intended selection.
 
