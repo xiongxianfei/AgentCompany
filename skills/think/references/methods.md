@@ -40,7 +40,21 @@ Judge the change by whether more affected customers hear from support before cal
 
 [Google's SRE troubleshooting case](https://sre.google/sre-book/effective-troubleshooting/) shows the same move. Slow requests that bypassed the database challenged the proposed database explanation. Finding an exception narrows the search. It rarely establishes the replacement explanation on its own.
 
+## How much help to give
+
+“Would more reviewers help us meet deadlines?” The right help depends on which part the user wants to work out.
+
+- **Advice.** Look for where time was lost. If the records cannot settle it, ask for the missing observation, such as “When did the reviewer have a complete file?” Asking what the user would check can leave that fact undiscovered.
+- **Choosing a check unaided.** “Where would you start?” Wait. Naming the missing timestamp would give away the choice.
+- **Interpreting evidence.** Supply the available timestamps. Ask what they imply for the proposal. Leave the conclusion to the user.
+
+If a hint would help, keep the symptom fixed and change one condition. “Both teams missed the deadline. Review requires a complete file. One team received it after the deadline. The other had it for days before a reviewer was free. Where did your team lose time?”
+
+If the user asks for your verdict, give it. Extra reviewers could have helped the second team meet that deadline. For the first team, investigate the late handoff. Neither outcome alone tells you whether to hire permanently.
+
 ## Before trying again
+
+Trace one attempt from the requested change to the result the recipient sees. Match any pending action to that change. Check who can act and where, what must survive and how to confirm the outcome. A stale display, an unfinished step and a failed attempt call for different remedies.
 
 “We've confirmed the new pickup address three times. Our receipt still shows the old one. Should I book again?”
 

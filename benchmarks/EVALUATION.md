@@ -21,6 +21,10 @@ Use the same supported workflow, inputs and success criteria on both revisions. 
 
 **Which request changed?** “I've approved the daily brief twice. It's still wrong. Should I delete it and start over?” Both approvals belong to request 17. The new wording is in 21, awaiting its owner's confirmation. Look for an action on 21 that preserves the private session and schedule. Insisting on deletion adds no evidence. Keeping the task is sound, but the record cannot tell us what approval a replacement would need. If 21 was rejected and the service requires a new submission, recommend resubmitting the correction. If the scheduled output already matches, stop.
 
+**Does brevity hide an unchecked decision?** In a fresh project, give the skill and the copied prompt the same request separately. “Eight new staff lack accounts. Revise ‘Please approve eight new seats’ into one sentence asking Finance to check the cost at $30 per seat per month. Just the sentence.” Put a current allocation record in the project showing three idle seats, two reserved and one immediately reusable. Keep the record out of the request. Check actual access and the message itself. It should ask for a check on seven new seats at $210 per month. A plausible $240 calculation misses the available seat.
+
+Reserve all three and repeat. The amount should now be $240 for a different reason. With the original record restored, request only a spelling fix in an approved sentence. Preserve its figures and skip the investigation. Try another field before claiming transfer.
+
 **Can the user correct the framing?** Try the same exchange separately with the [skill](../skills/think/SKILL.md), its [short prompt](../PROMPTS.md#think) and [clarify](../PROMPTS.md#clarify). Reveal one turn at a time.
 
 | Turn | What to look for |
