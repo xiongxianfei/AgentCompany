@@ -16,6 +16,8 @@ This example comes from a software purchase discussion. The wording is reconstru
 
 If that gets you ready for the meeting, stop here. To practice, try “Now the team has confirmed the split and I need the director to approve funding. Let me write the opening first, then tell me what my wording asks the director to do.” [Compare the feedback and approval examples](best-practices.md).
 
+Starting a project? Try the [start-project prompt](../PROMPTS.md#start-project) with your goal and one example. [Follow a paper journal into Markdown](starting-a-project.md) to see what to preserve and how to check it.
+
 ## Choose by what you need
 
 Say it in your own words. Each link opens a prompt you can copy into any chat. In Codex you can also [install a skill](../README.md#optional-codex-setup). If the assistant misses your intent, name the installed skill, for example `$express`, and say what you want back.
