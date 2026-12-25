@@ -4,7 +4,7 @@ Use this to learn from a correction or success, apply a past lesson to a new dec
 
 ## Try it
 
-Copy the complete `skills/capture/` directory to your skills folder after checking for duplicates. Keep both Python helpers in `scripts/`. Start a fresh session and try this fictional example. By default the answer stays in chat. Installation alone grants no private access.
+Copy the complete `skills/capture/` directory to your skills folder after checking for duplicates. Include this guide for storage and review procedures and both Python helpers in `scripts/`. The short prompt works in chat without installation. Without the guide, leave any proposed record in chat. Start a fresh session and try this fictional example. By default the answer stays in chat. Installation alone grants no private access.
 
 ```text
 $capture Our first report showed a 12% drop in orders. A reviewer
@@ -45,6 +45,8 @@ It prints up to 12 local previews in filename order. Each shows the filename ste
 The assistant supplies translations and alternative explanations. For example, a question about empty buses with sold-out tickets might suggest “unused reservations” or “no-shows” in an English collection. Check whether passengers can still board before releasing seats. Ignore a superficially similar example when its condition fails. Treat previews as private data and check the full judgment and corrections.
 
 ## Saved note
+
+For an authorized save, use the [chosen private location](#keep-it-or-contribute-it). Verify the folder and any required mount first. Skip missing or redirected storage. Create a new file exclusively. Use a lowercase English filename stem with hyphens as the stable YAML `id`. Include `title`, `created` (YYYY-MM-DD) and a non-sensitive `source`. Add `domain` and `concept` only when accurate. Keep the headings below. Include the event date in Evidence when known and different from creation. Credit any reminder. Label uncertain explanations. Leave Reuse Evidence empty for later authorized appends. Read back the note and verify its ID and correction links.
 
 Only saved lessons use this structure. Here is the fictional report above as `compare-reporting-windows.md`. The source identifies the example safely. Omit uncertain labels and skip Transfer when it adds nothing.
 
@@ -102,13 +104,20 @@ The Markdown files remain authoritative. Keep any future search index private an
 
 Lookup and saving a new lesson grant no right to append. To opt in, add “After work, append only non-sensitive evidence of verified improvements or harm from reuse to the original notes in my authorized lesson folder using the installed capture helper.” Remove that permission to stop. Notes and feedback use English. Discuss them in the user's language.
 
-The optional [Python helper](scripts/append.py) takes the [arguments in the skill](SKILL.md#record-reuse-after-the-work). Example for a fictional note in a test folder:
+After applying the [evidence test](SKILL.md#record-reuse-after-the-work), verify the approved folder and any required mount. Pass four separate arguments to [append.py](scripts/append.py).
+
+1. The absolute path to the existing note in that folder.
+2. A random task key of 12 to 32 lowercase hexadecimal digits. Use one key across lessons and retries for this task. Never use a session ID.
+3. `Improved` or `Harmful`.
+4. One non-sensitive English line of at most 500 characters comparing the earlier plan, change and verified effect. Omit names, paths, queries, transcripts and raw logs.
+
+Example for a fictional note in a test folder:
 
 ```sh
 python3 -I -B scripts/append.py "$PWD/attendance.md" a013ec209d47 "Improved" "The draft compared unequal periods. Matching elapsed days corrected the reported decline from 12% to 2%."
 ```
 
-Run from the installed capture folder with Python 3.11+ only after checking scope and privacy. Without the helper, skip automatic appends. Check the text for English and privacy before passing it in. The helper accepts only `Improved` and `Harmful`. The caller must verify the effect and privacy before writing. A shared directory lock serializes cooperating writers. The helper verifies the original bytes and new entry. It cannot judge sensitivity, guarantee recovery after a crash or protect against other editors. If a lock persists, stop and inspect before any manual recovery.
+Run from the installed capture folder with Python 3.11+ only after checking scope and privacy. If the helper or share is unavailable, skip the append. Inspect for partial entries before retrying. Never bypass a lock, rewrite a note or use a fallback log. Check the text for English and privacy before passing it in. The helper accepts only `Improved` and `Harmful`. The caller must verify the effect and privacy before writing. A shared directory lock serializes cooperating writers. The helper verifies the original bytes and new entry. It cannot judge sensitivity, guarantee recovery after a crash or protect against other editors. If a lock persists, stop and inspect before any manual recovery.
 
 ## What was worth learning?
 
@@ -139,7 +148,7 @@ Turning on recognition only allows suggestions in chat. To keep a private [struc
 
 ## Saving a judgment from reflection
 
-Write one note for one decision. Keep the example, reason, check and limit together so the next reader can act without reading a transcript. A missed case and a new insight share the same format and folder.
+Check original evidence, a second setting and a counterexample. Keep single-event claims local. Compare the cue, action and boundary with prior notes, including reflections. A paraphrase or new setting alone adds no evidence. Write one note for one decision. Keep the example, reason, check and limit together so the next reader can act without reading a transcript. A missed case and a new insight share the same format and folder.
 
 **Fictional example: Check which requests never reach the queue**
 
@@ -168,6 +177,8 @@ This permission is independent of ordinary capture. An explicit read-only reques
 Schedule once on a machine with access to the folder. Installing the skill alone does not schedule reviews. If the same event appears twice, count it once. A missing folder needs attention. An empty week needs no proposal.
 
 ## Contribute
+
+For a requested issue preview, give a title, a labeled fictional example, the smallest proposed change to a specific skill, prompt or test and how to check it. Credit public sources. Omit identifiers, private links and logs. Withhold a preview that would still reveal sensitive information. Posting requires separate approval of the content and destination.
 
 To propose an improvement, ask “Draft an AgentCompany issue using a fictional example.” Review the exact text before deciding whether to share it through [GitHub Issues](https://github.com/xiongxianfei/AgentCompany/issues). Saving locally does not authorize posting. Keep sensitive reports out of public issues.
 
