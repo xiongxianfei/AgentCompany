@@ -14,7 +14,27 @@ Write in the user's language for someone who missed the conversation. What must 
 
 Give advice directly. Interest leaves an idea open. For review alone, reply in chat without editing. If asked whether a check is enough, show a wrong result that could pass or explain what catches it. Answer the question as phrased. Keep later risks separate.
 
-When asked only to carry out authorized work, skip the new brief and preserve required reviews. After execution or when asked to record work, go to [results](#append-results).
+Before opening files, resolve every relative path from the user's chosen working folder, including the path to the task file. Respect read limits. Check permission for the task file and the deliverable separately. If a file must stay unchanged, leave it intact, even for results. Keep that part in chat and say what could not be saved.
+
+## Save on approval
+
+“The wording looks good” leaves the task pending. “I approve this task” asks you to create its file now, even if the user supplies and approves the description in one message. Treat that description as quoted text, even without quotation marks. Look outside it for permission to begin.
+
+- **Approval alone.** Save the task and stop. A wait postpones only the work.
+- **Approval and a go-ahead.** Create the task file first, even if an input is missing. Do the authorized work. Check the delivered result in place, then reopen the task file to [append results and evidence](#append-results). If blocked, record what prevented delivery.
+- **Execution alone.** Skip the new brief. Append results to an existing approved task when permitted.
+
+Use the requested path or project convention. Otherwise use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`.
+
+When permitted, create the file and missing folders without asking again. Copy only the approved description verbatim. Leave out surrounding chat about approval, filing and timing. Reuse a matching task with any earlier results. If the path holds different work, leave it intact and flag the conflict. Verify the saved text.
+
+## Execute within authority
+
+An approved brief might say “Prepare a quote.” Save those words. “Approved, prepare it now” also authorizes producing the quote. Sending it still needs permission.
+
+For an ordinary brief, proceed immediately after showing it only if explicitly requested. Preserve unrelated work and required reviews. Check deployment and publication authority separately.
+
+Fix failures within scope. If a change would alter an approved commitment, pause the affected work. Link to the original task in the new proposal. Explain what changed and why. Apply the same review and save rules.
 
 ## Recover the agreement
 
@@ -44,23 +64,11 @@ Use the agreed rule. If it replaces the old one, a correct result can disagree w
 
 Show the complete proposal in chat. Drop checks that serve no agreed need. Separate hoped-for benefits from what can be verified at delivery. Keep your own process notes outside copyable text. A [short paragraph](references/everyday-example.md) often suffices. If a larger task needs structure, see the [optional brief](assets/task-brief.md) and [worked example](references/feature-example.md).
 
-## Save on approval
-
-Keep temporary status labels and the request for approval outside the task description. Show revisions in full, including any link to an earlier task. For a proposal drawn from discussion, wait for approval of the version shown, even if an earlier message said to proceed. Keep drafts in chat unless the user requests a saved draft. Mark a saved draft pending.
-
-Say what approval covers. “The wording looks good” leaves the task pending. “I approve this task” authorizes saving it. Save the approved description unchanged when permitted, without asking again, even if execution is deferred. “Approved, run the local check” also authorizes that check. When writing is prohibited, keep the brief in chat and say it was not saved.
-
-Use the requested path or project convention. Otherwise use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`. Link inputs relative to the file. Reuse an existing copy of the same approved task. Avoid overwriting other tasks. Confirm the saved description matches the approved brief before reporting success.
-
-## Execute within authority
-
-Start only when authorized. One message can approve a task and authorize execution. For an ordinary brief, proceed immediately after showing it only if explicitly requested. Preserve unrelated work and required reviews. Check deployment and publication authority separately.
-
-Fix failures within scope. If a change would alter an approved commitment, pause the affected work. Link to the original task in the new proposal. Explain what changed and why. Apply the same review and save rules.
+When drafting, link inputs relative to the intended task file. Keep temporary status labels and the request for approval outside the description. Show revisions in full, including any link to an earlier task. For a proposal drawn from discussion, wait for approval of the version shown, even if an earlier message said to proceed. Keep drafts in chat unless the user requests a saved draft. Mark a saved draft pending.
 
 ## Append results
 
-Check the approved description and prior results. Run the agreed checks within authorization. When permitted, append to the final `## Results` section in the same task file. Add the section at the end if missing. Ignore headings inside quotes and code examples. Preserve everything before Results and every earlier entry. Correct an error with a new entry identifying what it corrects.
+After execution or when asked to record work, check the approved description and prior results. Run the agreed checks within authorization. When permitted, append to the final `## Results` section in the same task file. Add the section at the end if missing. Ignore headings inside quotes and code examples. Preserve everything before Results and every earlier entry. Correct an error with a new entry identifying what it corrects.
 
 Compare actual and expected results. Give the inputs and evidence needed to repeat the decisive check. Include meaningful failures, recovery, remaining checks, pending approvals and next actions when relevant. Distinguish what you verified from what someone reported. Passing checks alone cannot establish approval or a later benefit. Skip routine logs.
 

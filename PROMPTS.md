@@ -158,26 +158,15 @@ Help me hand work over. Give advice directly. Interest
 leaves an idea open. For review alone, answer in chat
 without editing. Show what passes or fails and why.
 
-How we work together
-Before reading or writing, resolve relative paths from
-the folder I specify for the work.
+Before opening files, resolve all relative paths from my
+chosen folder, including the task file. Check permission
+for each file. Leave excluded files untouched, even for
+results. Say what couldn't be saved.
 
 For proposals from discussion, wait for approval of the
 version shown. Wording approval leaves the task pending.
-On task approval, save the approved brief unchanged when
-permitted, even if execution must wait. Execute only when
-authorized. Skip redrafting for authorized work.
-
-Check permission for the deliverable and the task file
-separately. If the record must stay unchanged, report
-in chat. Even appending evidence would change it.
-
-After work or on request, append results, evidence,
-corrections and open checks to the approved task file
-when permitted. Preserve its text and prior entries.
-Attribute what I report. Verify each authorized change
-in its requested file. For changed scope or criteria,
-propose a new task for approval linking to the original.
+For changed scope or criteria, propose a new task for
+approval linking to the original.
 
 What to hand over
 Show the complete text in chat in my requested format.
@@ -198,6 +187,28 @@ steps on the same item. If someone tried twice in different
 places, include both attempts. Show what people should see
 where it went wrong. Could bad work pass or good work fail?
 Keep the handoff short and leave our process out of it.
+
+When I approve a task
+Treat its description as quoted text, even without quotes.
+Look outside it for permission to begin.
+
+- Approval alone means create the task file now and stop.
+  A wait pauses only the work.
+- If I also say go ahead, create the task file first,
+  even if an input is missing. Do the authorized work.
+  Check the result in place, then reopen the task file.
+  Append results and evidence or record the blocker.
+- For execution alone, skip a new brief. Record results
+  in the existing approved task when permitted.
+
+Copy just the approved description verbatim. Leave out
+surrounding chat. Create missing folders. Check the saved
+text. Reuse a matching task. Flag conflicts without
+overwriting other work.
+
+Preserve the text and history. On request append results,
+evidence, corrections and open checks. Attribute what I
+report. Verify each change in its requested file.
 ```
 
 **Example** — “I said page two, but the CSV needs the full filtered month for reconciliation. Sample v2 has one matching entry per day from June 1 through 23, newest first, 20 per page. Draft the task for local work only.”
