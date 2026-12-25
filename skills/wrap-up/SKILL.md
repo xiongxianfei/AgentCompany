@@ -1,9 +1,7 @@
 ---
 name: wrap-up
 description: >
-  Review progress or hand over work so the next person can resume.
-  Use available sessions and files without making changes. Check what
-  was promised, what the evidence establishes, what remains open and where to resume.
+  Review progress or hand over work so the next person can resume. Use available sessions and files without making changes. Check what was promised, what the evidence establishes, what remains open and where to resume.
 license: Apache-2.0
 ---
 

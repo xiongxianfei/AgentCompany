@@ -15,13 +15,11 @@
 
 ## Output
 
-[What will the recipient receive and be able to do? Clarify any likely
-misunderstanding about scope.]
+[What will the recipient receive and be able to do? Clarify any likely misunderstanding about scope.]
 
 ## Approach
 
-[Required steps, reviews and affected components. Label suggested methods
-as options. Leave room to investigate an unknown cause.]
+[Required steps, reviews and affected components. Label suggested methods as options. Leave room to investigate an unknown cause.]
 
 ## Verification
 
@@ -29,6 +27,4 @@ as options. Leave room to investigate an unknown cause.]
 
 ## Results
 
-<!-- Append only after approval. Preserve the approved description and every
-earlier entry. Compare expected and observed results on the actual inputs.
-Include decisive evidence, meaningful failures or recovery and open checks. -->
+<!-- Append only after approval. Preserve the approved description and every earlier entry. Compare expected and observed results on the actual inputs. Include decisive evidence, meaningful failures or recovery and open checks. -->

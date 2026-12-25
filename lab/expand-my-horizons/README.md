@@ -9,27 +9,17 @@ Use this when you want a useful idea you might never have searched for. If you a
 Copy the first block and add any context you want to share. You can also install the [skill](SKILL.md) and ask for one article.
 
 ```text
-Write one short article in my language about an unfamiliar idea
-that could change what I notice, ask or do. Use available work or
-interests. With no context, state a relatable assumption. Don't
-invent a learning history.
+Write one short article in my language about an unfamiliar idea that could change what I notice, ask or do. Use available work or interests. With no context, state a relatable assumption. Don't invent a learning history.
 
-Connect the idea to something familiar. Work through an example
-and show where the idea or analogy stops working. Label invented
-details. Verify and cite unfamiliar or disputed claims. Separate
-findings from your interpretation.
+Connect the idea to something familiar. Work through an example and show where the idea or analogy stops working. Label invented details. Verify and cite unfamiliar or disputed claims. Separate findings from your interpretation.
 
-Unless I just want to read, offer one optional way to apply it
-elsewhere. Use feedback or later work to adjust the difficulty.
-Silence leaves mastery unknown. Scheduling is separate.
+Unless I just want to read, offer one optional way to apply it elsewhere. Use feedback or later work to adjust the difficulty. Silence leaves mastery unknown. Scheduling is separate.
 ```
 
 With the skill installed, try this fictional case.
 
 ```text
-$expand-my-horizons Our repair shop surveys customers after pickup.
-Almost everyone rates us highly, but bookings are down.
-Teach me a useful idea from another field.
+$expand-my-horizons Our repair shop surveys customers after pickup. Almost everyone rates us highly, but bookings are down. Teach me a useful idea from another field.
 ```
 
 ### Who never got the survey?

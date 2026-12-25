@@ -1,10 +1,7 @@
 ---
 name: express
 description: >
-  Edit or translate existing writing, transcripts and speech. Use for
-  proofreading, polishing, substantial rewrites, idiomatic translation
-  or feedback on wording, structure and reader interpretation. Covers human
-  language, including prose about software. Skip code and server setup.
+  Edit or translate existing writing, transcripts and speech. Use for proofreading, polishing, substantial rewrites, idiomatic translation or feedback on wording, structure and reader interpretation. Covers human language, including prose about software. Skip code and server setup.
 license: Apache-2.0
 ---
 

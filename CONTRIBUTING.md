@@ -28,7 +28,7 @@ When changing [skill metadata](https://agentskills.io/specification), check the 
 
 ## Markdown source
 
-Keep each prose paragraph on one source line and let your editor wrap it. This applies to paragraphs in list items and block quotes too. Preserve intentional line breaks and the layout of front matter, code blocks, copyable prompts, tables and templates.
+Keep each prose paragraph on one source line and let the editor wrap it. Apply this to list items, block quotes, copyable prompts, examples, template fields and folded skill descriptions. Keep blank lines between paragraphs. Preserve meaningful breaks such as separate fields, aligned notes, tables, executable code and YAML structure.
 
 ## Experimental Lab
 

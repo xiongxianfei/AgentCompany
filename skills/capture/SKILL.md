@@ -1,11 +1,7 @@
 ---
 name: capture
 description: >
-  Extract a reusable lesson from a success, mistake, correction or
-  outside example. Use on request or, with proactive capture enabled,
-  when a user reverses a decision, restores a lost capability or
-  reveals a better check. Also use to consult authorized
-  lessons for a decision or review their later use.
+  Extract a reusable lesson from a success, mistake, correction or outside example. Use on request or, with proactive capture enabled, when a user reverses a decision, restores a lost capability or reveals a better check. Also use to consult authorized lessons for a decision or review their later use.
 license: Apache-2.0
 ---
 

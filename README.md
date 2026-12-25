@@ -11,15 +11,9 @@ AgentCompany draws on real work and expert practice to help you make decisions a
 Paste this into any chat. To test your own judgment, write your sentence first.
 
 ```text
-Eight hires lack software seats.
-We have three empty seats. Two
-are reserved for another team.
-We can use the third. New seats
-cost $30 each per month.
+Eight hires lack software seats. We have three empty seats. Two are reserved for another team. We can use the third. New seats cost $30 each per month.
 
-Check my $150 monthly estimate.
-Give my manager a one-sentence
-forecast of the extra cost.
+Check my $150 monthly estimate. Give my manager a one-sentence forecast of the extra cost.
 ```
 
 <details>
