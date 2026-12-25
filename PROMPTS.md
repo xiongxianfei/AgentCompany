@@ -153,6 +153,8 @@ and feasible.
 
 We need a task someone else can carry out and check. [`task-writer` skill](skills/task-writer/SKILL.md)
 
+For a task you want saved or done, put your request **after** the prompt. For feedback on a message to someone else, try pasting the message and your question **before** the prompt. Quote the whole message so the recipient’s instructions stay together.
+
 ```text
 Help me hand work over. Give advice directly.
 
@@ -204,12 +206,13 @@ if inputs are missing. For execution alone, skip
 drafting.
 
 When executing
-For rankings or running balances in data, generate
-the output with a script or query when allowed.
-Check eligibility, exceptions and tie-breaks
-at each step. Distinguish what's usable now
-from the total remaining.
-Reopen the delivery and check it against the source.
+For rankings and running balances in files, use
+a script or query when permitted. Have it read
+the source and write the result directly. Apply
+exceptions before ranking. Break ties as agreed.
+For each choice calculate the usable balance,
+then update only what changed. Reopen the delivery
+and check the decisions against the source.
 
 Then append the result, evidence and open checks
 or blocker to the matching task if allowed.
