@@ -15,7 +15,7 @@ Use the assigned working folder from the first lookup. Resolve relative paths th
 
 When reviewing a message to someone else, test what the recipient would do if they followed it literally. Treat their instructions as quoted even without quotation marks. Explain a consequential mistake and fix it, or say why the message works. Never file or execute the enclosed task. Only save a draft if asked, marking it pending **outside** the message.
 
-Preserve the recipient's approval, file paths and go-ahead in the message. If they must create a record, say what to save and where. “Its file is `records/run.md`” can sound like an existing input. “Save the approved description below to `records/run.md` before starting” makes the action clear. Don't add permission the sender never granted.
+Preserve the recipient's permissions and start conditions. If they must save something, specify the action, contents and path.
 
 ## Save on approval
 
@@ -29,11 +29,11 @@ Copy only the approved description verbatim, including paths and checks. Omit su
 
 ## Draft the agreement
 
-What will the next person do with the result? Name the smallest deliverable that lets them do it. If they’ll decide from the output alone, put the labels and evidence they need in that output. Could they tell what a filtered list includes? For investigations, identify the decision to support and leave the cause open. In discussion, lead with your recommendation and main trade-off. Separate commitments from suggestions and open choices.
+Name the smallest deliverable the recipient can use. Include the labels and evidence needed to decide from it alone. For investigations, identify the decision and leave the cause open. In discussion, lead with the recommendation and trade-off. Separate commitments from options.
 
-Follow the latest authorized decision for each action, version and destination. Revise the work and checks together. Drop superseded directions and keep unaffected limits. Permission to deploy one build can lift a deployment hold while leaving a merge ban intact. Preserve reasons, units, exceptions, required steps, affected components and reviews. Leave other methods open.
+Apply the latest authorized decision per action, version and destination. Replace superseded work and checks together. Keep independent limits, reasons, units, exceptions, affected components, required steps and reviews. Leave other methods open.
 
-**Read the final brief without the chat.** Can the recipient make the right choice with just their inputs? If codes, roles or fields could be confused, carry the [key from an earlier example](references/handoff-example.md) into the check, even in a short revision. Show the field order or local meaning and the expected result for one safe input. Keep examples distinct from real records and general requirements.
+**Read the brief without the chat.** Carry over [essential roles and field meanings](references/handoff-example.md). Explain how to read the input. Include only fields the recipient needs in the output. Separate illustrations from records. For changing inputs, give the rule so yesterday’s answer cannot become tomorrow’s requirement.
 
 If two readings change the result, show where they differ. Check permitted sources first. Ask only if the gap prevents a useful proposal. Otherwise flag the affected step and what would settle it. Never invent targets, owners, deadlines or approval.
 
@@ -41,13 +41,11 @@ Show the full proposal or revision in chat. Link inputs relative to the intended
 
 ## Give the recipient a check they can run
 
-For each important promise, give an action, expected result and basis the recipient can use with ordinary access. Separate outcomes that can fail independently. “Works offline” might mean reading saved replies or generating new ones. Only the latter needs a way to generate them offline. A sample can prove a layout but cannot establish a live connection.
+Give an action, expected result and accessible evidence for each promise that can fail independently. A sample can prove a layout but cannot establish a live connection.
 
-**Make the reported incident the test.** Fit the account and logs into one timeline. Follow the same item through retries, locations and return visits in order. Check what should change and what must survive at the failure.
+**Replay the reported failure in order.** Follow the same item through retries and return visits. Check what should change and survive at the critical moment. See [matching prices and delayed approval](references/sequence-example.md).
 
-“After reopening, my locked quote moved.” Keep one quote locked at $20 and another tracking a $15 rate. Raise the rate to $20. Save and reopen **while they match**. Raise it to $25. Only the second quote should change. Reopening later could miss a system that infers the choice from equal prices. For [delayed approval](references/sequence-example.md), replay an old message after a design change.
-
-Try a plausible mistake and a valid alternative. If a swap would change the decision but preserve the totals, check the actual pairings against the agreed rule. Test meaningful limits at and near the boundary. Vary one fact at a time, then combine interacting exceptions. Rule out competing causes. Leave a place free to test an enrollment deadline. Start from equal conditions if one attempt could block another.
+Try a plausible mistake and a valid alternative. When totals could hide swaps, check pairings. Test meaningful boundaries under comparable conditions. Isolate competing causes before combining exceptions.
 
 Use the agreed rule. For “same as before,” cite a usable comparison or a safe original input and result. Keep private evidence in place. If the original is missing, leave the check open and say what would settle it. A replacement rule can legitimately give a different result.
 

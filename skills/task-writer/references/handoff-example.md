@@ -13,6 +13,7 @@
 Give the helper two more slips, `K2 / Greek / Italian` and `R5 / Italian / French`. A list grouped by the first language puts one person at each table and seats everyone incorrectly. The host needs M7 at Greek, K2 at Italian and R5 at French. Either a table or three short lists can work.
 
 - **The slips change.** If the organizer confirms a new order, update the reading rule and the check together. If the order is unknown, ask which field means “wanted” before assigning people. Keep names private.
+- **The records change.** If tomorrow’s M7 slip ends in Italian, place M7 at Italian. The example teaches the field order. It never reserves a seat.
 - **The goal changes.** For a headcount to order chairs, count the volunteers. No table assignments or language key needed.
 - **Only the authority changes.** “You can now send this list to the host” lets the recipient send that version. A later draft or a public posting needs its own authority. Reviewing the message gives the writer no permission to send it.
 
