@@ -2,13 +2,13 @@
 
 **Better results today. Better judgment tomorrow. A better life along the way.**
 
-AgentCompany draws on real work and expert practice to help you make decisions and learn from them.
+AgentCompany helps you use AI to finish real work, build your own judgment and spend less time repeating work. Try an example, copy a prompt into any chat or use a Codex skill. You can start without installing anything.
 
 [Getting started](handbook/getting-started.md) · [Start a project](handbook/starting-a-project.md) · [Best practices](handbook/best-practices.md) · [Prompts](PROMPTS.md) · [Codex skills](#recommended-skills) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
 
 ## Try it on a decision
 
-Paste this into any chat. To test your own judgment, write your sentence first.
+Try this on paper or in your usual chat. To practice, write your sentence before looking at the answer.
 
 ```text
 Eight hires lack software seats. We have three empty seats. Two are reserved for another team. We can use the third. New seats cost $30 each per month.
@@ -21,25 +21,28 @@ Check my $150 monthly estimate. Give my manager a one-sentence forecast of the e
 
 “We can reassign one seat, so seven new seats will cost an extra $210 a month.”
 
-The manager needs a forecast, so the sentence makes no request for approval. Next time a plan depends on spare capacity, ask “How much of it can we actually use?”
+The manager needs a forecast, so leave approval out. How much spare capacity can we actually use? If the other team releases one more seat to us, the sentence should say six new seats at $180 a month.
 
-Try changing one fact in the chat. “The other team only needs one of the two seats. We can use the other.” Look for a revised sentence with six new seats at $180 a month. Did the purpose of the message stay the same?
+**When can you stop checking?** Suppose one seat is available and two are uncertain. At $30 per seat, sold individually, the extra cost is $150 to $210 a month. “Will $210 cover it?” Yes. “Exactly how much will we pay?” Check the reservations first.
 
 </details>
 
 ## Use it on your work
 
-Write as you normally would. “Should I send it again?” calls for advice. “How could I have spotted this?” calls for a clue you can reuse. “Let me check my idea first” leaves the next step to you. You can switch mid-conversation without memorizing commands.
+Bring a draft you can share or describe what happened last time. Use your own words. Switch from practice to advice at any time.
 
-- **Get a better result.** Ask [think](PROMPTS.md#think) for a recommendation. Can the recipient act on the answer alone? If work stalls, use [step-back](PROMPTS.md#step-back) to see what actually changed.
-- **Practice your judgment.** For a decision you face now, tell [think](PROMPTS.md#think) “Let me decide first.” Afterward, ask “Which fact could change my decision?” To practice in a new setting, use [teach-me](PROMPTS.md#teach-me).
-- **Protect your time.** Ask directly for routine work. Say “Just the result” to skip coaching. On paper, start with a few keywords and keep the page to yourself.
+- **I need an answer.** Say who needs to do what. Ask [think](PROMPTS.md#think) for advice. For routine work, ask directly. “Just the result” skips coaching.
+- **Something feels wrong.** Describe what happened. [Trace a failed attempt](PROMPTS.md#step-back) or [find what a report leaves out](handbook/best-practices.md#did-we-cancel-fewer-lessons).
+- **I need a better idea.** Start with the last attempt. [What could a choir try tonight](handbook/starting-a-project.md#would-a-perfect-solution-help) before building an app?
+- **I want to try first.** “Let me decide what to check. Wait for my answer.” Try [teach-me](PROMPTS.md#teach-me) for practice in another setting.
+
+If your usual tools work, keep the check and stop there. You can [work on paper](handbook/daily-work.md) without sharing your notes.
 
 ## Recommended skills
 
 Open a question for an example. Copy the prompt's text block and add your request. In Codex, [install the skills](#optional-codex-setup) you use often. The [project instructions](native/AGENTS.md#adapt-to-the-work) help Codex choose how to respond even when you omit the skill name. Automatic selection can miss.
 
-Choose by [what you need right now](handbook/getting-started.md#choose-by-what-you-need) or [see the judgment behind a clearer request](handbook/best-practices.md).
+For help with wording, [start with what the reader should understand or do](handbook/getting-started.md#help-with-wording). Otherwise choose by [what you need right now](handbook/getting-started.md#choose-by-what-you-need) or [see the judgment behind a clearer request](handbook/best-practices.md).
 
 - **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [`$think`](skills/think/SKILL.md)
 - **[How do I ask for what I mean?](#find-the-right-term)** See a concise rewrite and why it works, or check a term in context. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
@@ -79,6 +82,8 @@ This copies the seven complete folders in [skills/](skills/). It skips existing 
 For continuing projects, merge missing instructions from [`native/AGENTS.md`](native/AGENTS.md) into your [active project instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md) without weakening local restrictions. The [root `AGENTS.md`](AGENTS.md) is for maintaining AgentCompany. Check for `AGENTS.override.md` first. Even an empty one can hide `AGENTS.md` in the same project directory.
 
 If your CLI supports `codex debug prompt-input`, run it from your usual working directory. Keep the output private. Check that your own rules and the added guidance appear. Visibility alone cannot guarantee compliance.
+
+**Moving from Project Kickoff?** Use the [start-project prompt](PROMPTS.md#start-project) without installing anything. Try the [pickup example](handbook/starting-a-project.md#what-happened-last-time). Before updating a checkout linked to your skill directory, back up the actual `project-kickoff` folder outside that checkout and all skill directories. Keep a custom copy or point its link at the backup. To retire it, move the copy or remove just the link. To roll back, restore the folder or relink to the backup and check in a new session.
 
 **Upgrading** — Replace saved calls to `editor` with `$express`. `think` now includes Search and Innovation. Replace calls to `search-and-innovation`, `thought-partner`, `think-with-me` and `challenge-me` with `$think`. Move unmodified copies you intend to replace or retire to a backup outside all skill directories. Record their original locations. Keep personal variants in place. Check that a fresh session lists each selected skill once. To roll back, set the new copies aside, restore the originals and check again.
 
@@ -161,10 +166,6 @@ Separately authorize [lookup across fields](skills/capture/README.md#reuse-a-les
 ## Experimental Lab
 
 The Lab preserves ideas you can try, the reasoning behind them and what happened when we tested them. Try a prompt directly or install its skill separately. The recommended skills work without the Lab.
-
-**[Project Kickoff](lab/project-kickoff/README.md)** · [Short prompt](lab/project-kickoff/README.md#try-it) · [Installable skill](lab/project-kickoff/SKILL.md)
-
-See whether an existing solution will do. Try one real task before deciding what to build. Compare it with the [start-project prompt](PROMPTS.md#start-project).
 
 **[Expand My Horizons](lab/expand-my-horizons/README.md)** · [Short prompt](lab/expand-my-horizons/README.md#try-it) · [Installable skill](lab/expand-my-horizons/SKILL.md)
 

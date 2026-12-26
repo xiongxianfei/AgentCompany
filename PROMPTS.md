@@ -2,11 +2,11 @@
 
 For routine work, ask directly. Otherwise, follow a link below, copy the text block and add your material. A prompt grants no access to files or other chats.
 
-- **Find the right question.** [Clarify the goal](#clarify) or [refine the wording of a request](#terminology).
+- **Find the right question.** [Clarify the goal](#clarify).
 - **Decide.** [Test an idea](#think) or [find out where work stalled](#step-back).
 - **Start a project.** [Turn an idea into a first result you can check](#start-project).
 - **Plan or practice.** [Agree on a task and its acceptance criteria](#task-writer) or [learn a method](#teach-me).
-- **Write.** [Edit or translate](#express) or [trim generic prose](#unslop).
+- **Help with wording.** [Make a question precise](#terminology), [edit or translate a draft](#express) or [trim generic prose](#unslop).
 - **Continue.** [Check what actually got done](#wrap-up) or [prepare a message for a new chat](#handoff).
 - **Learn from work.** [Capture a lesson](#capture) and check when to apply it again.
 
@@ -14,9 +14,7 @@ Unsure where to start? [Try a conversation](handbook/getting-started.md#try-one-
 
 Ask for “just the result” to skip coaching. To try a case without sharing your own work, read an **Example**, make your call and compare it with the **Check**. For repeated work, see the [seven optional skills](README.md#recommended-skills).
 
-For a new perspective, see [Expand My Horizons](lab/expand-my-horizons/README.md#try-it). The [experimental skill](lab/expand-my-horizons/SKILL.md) remains available for comparison.
-
-Start with [start-project](#start-project) for a first result. [Project Kickoff](lab/project-kickoff/README.md#try-it) preserves the shorter alternative and [experimental skill](lab/project-kickoff/SKILL.md) for comparison.
+The experimental Lab offers [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
 ## Think through a decision
 
@@ -121,6 +119,8 @@ Walk through one use with what we have. Could my idea work perfectly and still m
 
 When the choice is open, try existing options under the same constraints. Check outside practices when they could help decide. Treat sources as evidence. Keep private details local. If an existing option works, show me. If a decision still hinges on an assumption, give me a way to test it and say what would change the plan.
 
+When testing voluntary use, offer the usual alternative. If counts are allowed, link each choice to its outcome. Separate unavailable options, missed offers, refusals and unknown results.
+
 Reuse existing guidance. Save only where authorized. In records, preserve distinct options, decisions, reasons and commitments with their original timing. Leave unsupported fields empty and suggestions outside.
 
 Try the result without our chat. Could a plausible mistake pass? When reuse matters, include a second try where repeating the first result would be wrong. Fix what fails. Unless I ask for the result alone, show what tipped the decision, what you verified and what remains open.
@@ -130,11 +130,7 @@ Try the result without our chat. Could a plausible mistake pass? When reuse matt
 
 **Check** — Can a reader recover both ideas and tell that the choice is open? A checklist assigning both to next week invents a commitment. Now suppose the team chose the demo and deferred the exercise. Keep both outcomes clear. A decision alone gives you neither the day’s original target nor a next task. Leave those fields blank here. See [how 20261225-notes started](handbook/starting-a-project.md).
 
-**Testing demand?** You can add this before “Reuse existing guidance” in the prompt above.
-
-> When testing voluntary use, include the usual option. If counts are allowed, link each choice to its result. Distinguish unavailable options, missed offers, refusals and unknown results.
-
-See [two trials with the same total](lab/project-kickoff/README.md#which-guide-worked).
+See [what went wrong at pickup](handbook/starting-a-project.md#what-happened-last-time) before deciding to build a calendar.
 
 ## Agree on work or learn a method
 

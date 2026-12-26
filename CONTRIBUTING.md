@@ -34,16 +34,8 @@ Keep each prose paragraph on one source line and let the editor wrap it. Apply t
 
 ## Experimental Lab
 
-Use the [Lab](README.md#experimental-lab) for a promising idea whose value is uncertain. Try a prompt or example first. Each `lab/<name>/` needs a README with a short prompt, a copyable example, an observable check and a case to leave alone. Keep `SKILL.md` self-contained. Link both forms from the root README and catalog. Check installation separately.
+Use the [Lab](README.md#experimental-lab) for a promising idea whose benefit is uncertain. Each `lab/<name>/` contains a README with a short prompt and a self-contained `SKILL.md`. Link both from the README and catalog. Include a copyable example, the expected result, a case where the change should have no effect, evidence for and against, costs, limitations and the next test. Check installation separately from the recommended set.
 
-In the Lab page or pull request, name the reviewer, the result worth testing and the next check. Set a decision date within 14 days of first merge. Decide sooner if the evidence is clear. A revision keeps the same deadline.
+In the trial PR, name the benefit, the simpler alternative, who will review it and when. At review, keep, simplify or retire the experiment. Distinguish a lack of opportunity from repeated failure.
 
-Compare ordinary help, the prompt and the skill on the same work. Can someone use the result when a decisive fact changes? Separate the method’s value from ease of installation. Report tested versions, gains, failures, effort and limits. Label later revisions separately. Distinguish no opportunity, an unseen offer, a declined offer and a trial with an unknown outcome. A safe rehearsal of a rare failure can test protection while demand stays unknown.
-
-- **Promote** only when the extra form repeatedly improves outcomes or saves meaningful effort on different problems compared with simpler options. Weigh the gain against the cost, preserve safeguards and meet the [evaluation requirements](benchmarks/EVALUATION.md#comparing-approaches) before changing a default.
-- **Simplify** if a prompt, example or existing skill delivers the value.
-- **Close** if costs outweigh benefits or evidence is insufficient. Stop immediately for a permission breach.
-
-Allow one extension of up to 14 days only for a specific missing observation with a credible opportunity and final date. A missed deadline closes the trial.
-
-Record the decision in the same place. Keep useful guidance and contrary results. Remove the invitation to experiment and update files, links and checks in the same review. Reopen only for new evidence or a materially different test. The Lab may be empty.
+Recommend an idea when repeated experience or independent tests show a useful outcome worth the cost. Evaluate the method separately from the convenience of installing it. Identify the forms and versions actually tested. Preserve negative findings and label revised wording separately.

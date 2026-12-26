@@ -1,6 +1,8 @@
 # Expand My Horizons
 
-**Experimental · Simplification proposed on 26 December 2026.** Ask for a new perspective when you want one. The [skill](SKILL.md) remains available for comparison while the catalog links to it. If you know which method you want to practice, try [teach-me](https://github.com/xiongxianfei/AgentCompany/blob/main/PROMPTS.md#teach-me).
+**Experimental · Skill and short prompt awaiting evaluation**
+
+Use this when you want a useful idea you might never have searched for. If you already know which method you want to practice, try `$teach-me` if installed.
 
 ## Try it
 
@@ -10,7 +12,7 @@ For a new way to look at something, add your question to this request.
 
 You can ask for a moment of curiosity too. “I'm going for a walk. Give me one thing to notice, no quiz.” Try lining up a nearby branch with a distant roof. Take three steps sideways. Notice how the branch seems to shift farther than the roof. Two branches at about the same distance make a weaker comparison.
 
-For a short article with sources, add only the context you want to share to the prompt below.
+For a short article with sources, use the prompt below or install the [skill](SKILL.md). Share only the context you want to use. Daily delivery requires a separate schedule.
 
 ```text
 Write one short article in my language about an unfamiliar idea that could change what I notice, ask or do. Use available work or interests. With no context, state a relatable assumption. Don't invent a learning history.
@@ -62,6 +64,8 @@ Every roof meets every wall. Both floors appear in every row and every column. I
 [Schwartz and Bransford](https://aaalab.stanford.edu/papers/time_for_telling.pdf) studied how comparing cases before instruction helped students notice distinctions. Our shorter article illustrates a contrast for the reader. Whether that helps them notice a new gap on their own remains open.
 
 ## What remains open
+
+Study 100A found that correcting mistakes with assistance did not consistently predict independent judgment across datasets.
 
 Can you still use the idea when the situation changes? An interesting article can take time and teach little. In the toy house example, swapping only one floor to cover the suspected jam leaves wall 1 untested with floor B. Check each pair before you trust the plan.
 
