@@ -14,9 +14,9 @@ Unsure where to start? [Try a conversation](handbook/getting-started.md#try-one-
 
 Ask for “just the result” to skip coaching. To try a case without sharing your own work, read an **Example**, make your call and compare it with the **Check**. For repeated work, see the [seven optional skills](README.md#recommended-skills).
 
-The experimental Lab offers [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
+For a new perspective, see [Expand My Horizons](lab/expand-my-horizons/README.md#try-it). The [experimental skill](lab/expand-my-horizons/SKILL.md) remains available for comparison.
 
-Try [Project Kickoff](lab/project-kickoff/README.md#try-it) ([experimental skill](lab/project-kickoff/SKILL.md)) to compare a first deliverable with what already works.
+Start with [start-project](#start-project) for a first result. [Project Kickoff](lab/project-kickoff/README.md#try-it) preserves the shorter alternative and [experimental skill](lab/project-kickoff/SKILL.md) for comparison.
 
 ## Think through a decision
 
@@ -129,6 +129,12 @@ Try the result without our chat. Could a plausible mistake pass? When reuse matt
 **Example** — “Start a paper-to-Markdown journal. My page has Target, Inbox and Resume. Today I sketched two ideas for the same workshop, a live demo and a take-home exercise. I haven't chosen either. Show me a first entry here using just this example.”
 
 **Check** — Can a reader recover both ideas and tell that the choice is open? A checklist assigning both to next week invents a commitment. Now suppose the team chose the demo and deferred the exercise. Keep both outcomes clear. A decision alone gives you neither the day’s original target nor a next task. Leave those fields blank here. See [how 20261225-notes started](handbook/starting-a-project.md).
+
+**Testing demand?** You can add this before “Reuse existing guidance” in the prompt above.
+
+> When testing voluntary use, include the usual option. If counts are allowed, link each choice to its result. Distinguish unavailable options, missed offers, refusals and unknown results.
+
+See [two trials with the same total](lab/project-kickoff/README.md#which-guide-worked).
 
 ## Agree on work or learn a method
 

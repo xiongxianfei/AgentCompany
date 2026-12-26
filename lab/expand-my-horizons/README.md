@@ -1,12 +1,16 @@
 # Expand My Horizons
 
-**Experimental · Skill and short prompt awaiting evaluation**
-
-Use this when you want a useful idea you might never have searched for. If you already know which method you want to practice, try `$teach-me` if installed.
+**Experimental · Simplification proposed on 26 December 2026.** Ask for a new perspective when you want one. The [skill](SKILL.md) remains available for comparison while the catalog links to it. If you know which method you want to practice, try [teach-me](https://github.com/xiongxianfei/AgentCompany/blob/main/PROMPTS.md#teach-me).
 
 ## Try it
 
-Copy the first block and add any context you want to share. You can also install the [skill](SKILL.md) and ask for one article.
+For a new way to look at something, add your question to this request.
+
+> Find one idea I might be missing. Start from what I shared. Look outside my usual approach for a way to change what I notice, ask or try. Show it with one small example and one change that would make it a poor fit. Give me a way to check for myself. If I already use it, go further or skip it. Keep facts and guesses apart. Respect my requested format, privacy and time. For a direct task, give just the result.
+
+You can ask for a moment of curiosity too. “I'm going for a walk. Give me one thing to notice, no quiz.” Try lining up a nearby branch with a distant roof. Take three steps sideways. Notice how the branch seems to shift farther than the roof. Two branches at about the same distance make a weaker comparison.
+
+For a short article with sources, add only the context you want to share to the prompt below.
 
 ```text
 Write one short article in my language about an unfamiliar idea that could change what I notice, ask or do. Use available work or interests. With no context, state a relatable assumption. Don't invent a learning history.
@@ -16,7 +20,7 @@ Connect the idea to something familiar. Work through an example and show where t
 Unless I just want to read, offer one optional way to apply it elsewhere. Use feedback or later work to adjust the difficulty. Silence leaves mastery unknown. Scheduling is separate.
 ```
 
-With the skill installed, try this fictional case.
+For this fictional case, omit the skill name in ordinary chat or when using a prompt.
 
 ```text
 $expand-my-horizons Our repair shop surveys customers after pickup. Almost everyone rates us highly, but bookings are down. Teach me a useful idea from another field.
@@ -39,7 +43,17 @@ Compare the share of starters who finished in each group. The difference tells y
 
 **Control** — “Shorten this reminder to ten words or fewer. Just the text. Please remember to bring your signed receipt when you come to pick up your repair.” A sufficient answer is “Bring your signed receipt for pickup.” Skip the lesson.
 
-For a daily article, arrange recurring delivery separately. Each run needs access to the context you want it to use. Without previous work or feedback, the article can stand alone.
+## When would the idea change the work?
+
+Imagine testing toy houses with three roof options, four wall options and two floor options. You can make twelve houses. How can you check every possible joint? A [software testing practice](https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software/faqs) suggests trying every pair of parts. Each cell gives the floor to use for that roof and wall.
+
+| | Wall 1 | Wall 2 | Wall 3 | Wall 4 |
+|---|---|---|---|---|
+| Roof 1 | A | B | A | B |
+| Roof 2 | B | A | B | A |
+| Roof 3 | A | B | A | B |
+
+Every roof meets every wall. Both floors appear in every row and every column. If a jam requires roof 2, wall 1 **and** floor A, this plan misses it. If you suspect that jam, swap A and B throughout the table before building. You still cover every pair in twelve houses. You still miss half the three-part combinations. If a workshop already approved the build list and just needs labels, print the labels.
 
 ## Why try it?
 
@@ -49,6 +63,8 @@ For a daily article, arrange recurring delivery separately. Each run needs acces
 
 ## What remains open
 
-Study 100A found that correcting mistakes with assistance did not consistently predict independent judgment across datasets. Neither version here has been benchmarked. A surprising article may feel useful yet take time and teach little.
+Can you still use the idea when the situation changes? An interesting article can take time and teach little. In the toy house example, swapping only one floor to cover the suspected jam leaves wall 1 untested with floor B. Check each pair before you trust the plan.
 
-Compare ordinary article requests, the prompt and the skill on the same work. Record irrelevant or familiar topics, useful changes to a later decision, reading effort and token cost. Can the reader apply the idea unaided to a different problem later? Without such evidence, leave learning gains unclaimed.
+Use feedback the reader chooses to give. Without it, leave familiarity open. A single request needs no access to past conversations and grants no permission to save interests, schedule articles or interrupt later work.
+
+Consider another trial if a reader faces a different decision later. Can they recognize when to use an idea and when to leave it alone? Compare with ordinary help and a brief example. For pleasure reading, let the reader decide whether it was worth their time.
