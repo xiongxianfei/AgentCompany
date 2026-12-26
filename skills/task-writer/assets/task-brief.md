@@ -1,30 +1,33 @@
-<!-- For larger tasks. Use only the parts that help the recipient. -->
+<!-- For substantial work. Use headings that fit the decision. Combine or drop sections as needed. For a small fix, put the action and check in one line. -->
 
-# [Action and intended outcome]
+# [Outcome or decision]
 
-## Motivation
+[Who should be able to do what, and why?]
 
-[Who is trying to do what? What prevents it today?]
+## Background and inputs
 
-## Inputs
+[What happened? Where can the recipient find the relevant version, and how should they read it?]
 
-[Accessible source, applicable version or selection rule. What would the recipient need from the conversation to interpret it?]
-[Agreed constraints, exceptions and reasons. Which decisions are still open?]
-[Which assumption could block delivery? How can it be checked?]
-[Which actions are authorized, for which version and destination? What must stay unchanged?]
+## Current understanding
 
-## Output
+[What does the evidence establish? Which explanations are guesses? Which trade-offs does the owner prefer?]
 
-[What will the next person do with the result? What must be clear from the delivery alone?]
+## Open questions
 
-## Approach
+[What remains undecided? What finding would change the recommendation or justify no change?]
 
-[Required steps, reviews and affected components. What may the recipient decide? Which methods are suggestions? For an investigation, what evidence could change the recommendation? For autonomous work, when should the recipient stop and what should they return if the decision is still open?]
+## Deliverables
+
+[What will the recipient use, where will they get it and what must it contain?]
+
+## Authority and limits
+
+[What is settled, required or out of scope? What can the worker decide, and what needs review? Include agreed timing, stopping conditions and fallback if blocked.]
 
 ## Verification
 
-[What should each person observe under the agreed rule or trusted example? For a reported failure, replay it in order on the same item. What should happen where it failed? Could the check pass for the wrong reason? If preserving an unwritten rule, identify a usable comparison or leave that check open. Identify benefits that can only be evaluated later.]
+[For each acceptance criterion, what action should produce which observable result? Where can the reviewer check it? What plausible mistake should fail?]
 
 ## Results
 
-<!-- Append only after approval. Preserve the approved description and every earlier entry. Compare expected and observed results on the actual inputs. Include decisive evidence, meaningful failures or recovery and open checks. -->
+<!-- Append only when authorized. Preserve the approved text and earlier entries. Record the outcome, evidence, remaining uncertainty and any next action. -->

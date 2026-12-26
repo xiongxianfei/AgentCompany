@@ -18,6 +18,36 @@ We wanted to know whether an assistant could notice an overlooked problem. “Fi
 
 For example, ask for a signup summary. In one version, the morning list omits earlier withdrawals. In another, the requester only needs the people due this morning. A warning that helps explain total demand can distract the person laying out chairs. Check what the recipient would actually do. Do not assume an unmentioned issue was unknown to them.
 
+## An independent investigation
+
+A team liked the explanations in an editing tool and suggested a course. The owner needs to decide where to invest. Here is a fictional brief a researcher can take away.
+
+> **Decide whether to invest in teaching during editing**
+>
+> Help the team decide whether to change how writers prepare requests for approval. We want clearer decisions today and fewer revisions next time.
+>
+> **What we know**
+>
+> A writer asked for a clearer purchase email. The purchase was still pending. The revised draft explained why funds were needed and asked for a decision. The writer liked seeing the request first. We have no later unaided sample.
+>
+> **Open question**
+>
+> We suspect the explanation helped the writer learn. Could a reusable example or a better draft alone meet the need? We prefer less recurring work and are open to leaving the tool alone.
+>
+> **Delivery**
+>
+> Return a private recommendation here with a worked example and the strongest evidence against your choice. Say what would change your advice.
+>
+> **What would count**
+>
+> Show whether a reviewer can identify the pending decision and its basis without the original chat. A polished email that implies approval fails. Distinguish what a writer can send today from what they can do independently later. If you cannot establish transfer, say what later evidence would test it.
+>
+> **Authority**
+>
+> Choose your approach. Use public sources and fictional drafts only. No recruitment, sending or product changes. Take up to eight hours. Stop when more evidence is unlikely to change the choice. If blocked, return what you know and the next check.
+
+The pending purchase is a fact within the example. The writer’s praise supports a claim about preference. Neither establishes learning. If the team has already chosen a course, change the decision and the check together. Ask whether a writer can use the lesson on a new request without hints. A comparison of course vendors would leave that question open.
+
 ## When can the worker stop?
 
 An eight-hour allowance permits an early finish once another check is unlikely to affect the choice. “Observe every handover during the eight-hour shift” requires the whole window. If access ends halfway, report the observed handovers, the gap and how to check the remaining ones. Never infer that the unseen handovers succeeded.
