@@ -106,6 +106,19 @@ class Practice(unittest.TestCase):
         self.page.reload()
         self.assertNotIn("只做 5 期", self.text)
 
+    def test_active_step_survives_forced_colors(self):
+        page = self.page
+        page.emulate_media(forced_colors="active", reduced_motion="reduce")
+        current = page.locator("nav [aria-pressed=true]")
+        self.assertIn("underline", current.evaluate("e => getComputedStyle(e).textDecorationLine"))
+        for i in range(2):
+            steps = page.locator(".steps span")
+            self.assertEqual(steps.nth(i).get_attribute("aria-current"), "step")
+            self.assertIsNone(steps.nth(1 - i).get_attribute("aria-current"))
+            widths = steps.evaluate_all("els => els.map(e => parseFloat(getComputedStyle(e).borderBottomWidth))")
+            self.assertGreater(widths[i], widths[1 - i])
+            self.pick("选松果")
+
     def test_bookmarks_switch_views_in_the_same_open_file(self):
         # A browser can navigate between these addresses without reloading.
         self.page.locator("#note").fill("依据留在这里")

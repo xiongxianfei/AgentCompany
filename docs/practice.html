@@ -93,10 +93,10 @@ dt {font-weight:670}
 .brief>small {display:block;margin-top:9px}
 fieldset {border:none;min-inline-size:0}
 .steps {
-  font-size:13px;font-weight:600;color:var(--sub);margin-bottom:28px;line-height:1.6;gap:16px;
+  align-items:flex-start;font-size:13px;font-weight:600;color:var(--sub);margin-bottom:28px;line-height:1.6;gap:16px;
 }
-.steps span {padding:0 0 10px;border-bottom:3px solid var(--rule);flex:1}
-.steps .active {color:var(--accent);border-color:var(--accent)}
+.steps span {padding:0 0 10px;border-bottom:1px solid var(--rule);flex:1}
+.steps [aria-current=step] {font-weight:740;color:var(--accent);border-bottom:3px solid var(--accent)}
 legend {font-weight:680;font-size:22px;margin-bottom:18px}
 .options {display:grid;gap:10px}
 .choice {
@@ -291,6 +291,14 @@ hr {border:0;border-top:1px solid var(--rule);margin:22px 0}
   .start-trial span {display:block;margin-top:6px}
 }
 
+
+/* Forced colors can make a transparent border look selected. */
+@media(forced-colors:active) {
+  nav button {border-bottom:none}
+  button[aria-pressed=true] {text-decoration:underline;text-decoration-thickness:2px}
+  button.primary {border:2px solid ButtonText}
+  button:disabled {color:GrayText;border-color:GrayText;opacity:1}
+}
 
 #worksheet {display:none}
 @page {margin:13mm 15mm}
@@ -1288,9 +1296,10 @@ function confirmAction(title, text, action, button) {
 
 const arrow = '<span aria-hidden="true">→</span>'
 function step(n) {
-  return `<div class="steps" aria-label="第 ${n+1} 步，共 2 步">
-    <span class="${n ? '' : 'active'}">01　先做判断</span>
-    <span class="${n ? 'active' : ''}">02　只改一处</span></div>`
+  const steps = ['01　先做判断', '02　只改一处']
+  return `<div class="steps" role="group" aria-label="第 ${n+1} 步，共 2 步">
+    ${steps.map((name,i) => `<span${n === i ? ' aria-current="step"' : ''}>${name}</span>`).join('')}
+  </div>`
 }
 function clearInput() {
   selected = null
