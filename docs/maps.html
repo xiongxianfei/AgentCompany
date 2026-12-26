@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentCompany · 项目地图</title>
+<style>
+:root{color-scheme:light dark;scrollbar-gutter:stable}
+body{margin:0 auto;max-width:900px;padding:clamp(6px,3vw,32px);background:light-dark(#f5f7f9,#111417)}
+#ac-way{--paper:light-dark(#fff,#1b1c1e);--text:light-dark(#1d2928,#f0f4f3);--sub:light-dark(#536360,#b2bfbc);--edge:light-dark(#dae3e0,#424b49);--wash:light-dark(#f3f6f5,#272e2d);--teal:light-dark(#066c57,#70dac0);--blue:light-dark(#295fad,#93baff);--violet:light-dark(#7352a2,#c5acfc);--ochre:light-dark(#935009,#ffbd75);font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif;background:var(--paper);color:var(--text);container-type:inline-size;padding:4px 0 12px}
+#ac-way *{box-sizing:border-box}
+#ac-way button,#ac-way summary{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+#ac-way button{border:0;background:none;padding:6px 8px;border-radius:7px}
+#ac-way button:hover,#ac-way summary:hover{background:var(--wash)}
+#ac-way summary{list-style:none}
+#ac-way summary::-webkit-details-marker{display:none}
+#ac-way header,#ac-way nav,#ac-way .row,#ac-way .legend{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#ac-way .row,#ac-way header{justify-content:space-between}
+#ac-way header{margin-bottom:16px;border-bottom:1px solid var(--edge)}
+#ac-way header strong{font-size:16px;letter-spacing:-.4px}
+#ac-way header strong span{color:var(--teal)}
+#ac-way nav{gap:18px}
+#ac-way nav button{border-bottom:2px solid transparent;color:var(--sub);padding:9px 1px;border-radius:0;margin-bottom:-1px}
+#ac-way nav button[aria-pressed=true]{color:var(--text);font-weight:650;border-color:var(--teal)}
+#ac-way h2,#ac-way h3{font-weight:650;margin:0;letter-spacing:-.02em}
+#ac-way h2{font-size:19px}
+#ac-way h3{font-size:15px}
+#ac-way small,#ac-way .legend,#ac-way .meta{color:var(--sub);font-size:12px}
+#ac-way .flow{margin-top:18px}
+#ac-way .flow .road button{padding:14px 0}
+#ac-way .flow .explain{margin-top:20px}
+@container(max-width:380px){#ac-way nav{width:100%;justify-content:space-between;gap:3px;font-size:13px}}
+#ac-way .road{display:flex;align-items:center;gap:5px;color:var(--sub);margin:8px 0}
+#ac-way .road button{flex:1;min-width:0;padding:7px 0;background:color-mix(in srgb,var(--tone) 8%,var(--paper));font-weight:600;color:var(--tone)}
+#ac-way .road button[aria-pressed=true]{color:var(--paper);background:var(--tone)}
+#ac-way .road button:hover{outline:1px solid var(--tone)}
+#ac-way .between{display:flex;justify-content:space-between;text-align:center;font-size:12px;gap:6px;color:var(--sub)}
+#ac-way .between span:first-child{color:var(--teal)}
+#ac-way .between span:last-child{color:var(--blue)}
+#ac-way .explain{margin-top:12px;padding:11px 14px;background:var(--wash);border-radius:9px;line-height:1.7}
+#ac-way .explain b{font-weight:600}
+#ac-way .method{color:var(--teal);font:12px/1.6 ui-monospace,monospace;overflow-wrap:anywhere}
+#ac-way .legend{gap:5px 14px;margin:8px 0 14px}
+#ac-way .legend span{display:inline-flex;align-items:center;gap:6px}
+#ac-way .lamp{display:inline-block;width:10px;height:10px;flex:none;background:var(--lit);border-radius:50%;vertical-align:middle;box-shadow:0 0 0 2px color-mix(in srgb,var(--lit) 12%,transparent)}
+#ac-way .l3{--lit:light-dark(#139868,#58d89e)}
+#ac-way .l2{--lit:light-dark(#e5ac12,#f8c342)}
+#ac-way .l1{--lit:light-dark(#d7584a,#ff8073)}
+#ac-way .l0{--lit:light-dark(#a1aeaf,#82908f);background:transparent;border:1.5px solid var(--lit);box-shadow:none}
+#ac-way .num{color:var(--teal);font:12px ui-monospace,monospace}
+#ac-way .leaf:before,#ac-way .leaf:after{content:'';position:absolute;background:var(--edge);pointer-events:none;top:0;bottom:0;width:1px}
+#ac-way .leaf:last-child:before{height:17px}
+#ac-way .leaf:after{top:17px;height:1px;width:12px}
+#ac-way .leaf[open] summary{font-weight:600;color:var(--teal)}
+#tree-heading{position:sticky;top:0;z-index:2;background:var(--paper);padding:6px 0}
+#tree-heading .legend{margin:5px 0}
+#fold{color:var(--teal);background:var(--wash)}
+#tree{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px}
+#tree details{scroll-margin-top:100px}
+#tree .marks{display:flex;gap:7px;margin-left:auto;color:var(--sub);font:12px system-ui;font-variant-numeric:tabular-nums}
+#tree .marks span{display:flex;align-items:center;gap:5px;min-width:23px}
+#tree .marks .lamp{width:8px;height:8px}
+#tree .domain{margin-bottom:9px}
+#tree .domain>summary{display:flex;align-items:center;gap:8px;font-weight:600;background:var(--wash);border-radius:7px;min-height:38px;padding:5px 10px}
+#ac-way .domain>summary:after{content:'＋';color:var(--sub)}
+#ac-way .domain[open]>summary:after{content:'−'}
+#tree .leaf{position:relative;margin-left:15px}
+#tree .leaf summary{display:grid;align-items:center;grid-template-columns:10px 1fr auto;gap:9px;padding:6px 6px 6px 19px;min-height:35px}
+#tree .leaf summary .method{max-width:130px;text-align:right}
+#tree .reason{font-size:13px;line-height:1.7;padding:0 10px 10px 38px}
+#tree .reason small{display:block;margin:4px 0}
+#tree .reason b{color:var(--teal);margin-right:8px}
+@container(max-width:740px){#tree{display:block}}
+@container(max-width:385px){
+ #tree .leaf{margin-left:7px}
+ #tree .leaf summary{font-size:13px;gap:6px;padding-right:0}
+ #tree .leaf summary .method{max-width:87px;font-size:11px}
+ #tree .domain>summary{gap:5px;font-size:13px;padding:5px}
+ #tree .marks{gap:4px}
+ #tree .marks span{min-width:17px;gap:3px}
+}
+#ac-way .matrix{overflow-x:auto}
+body:has(#skill-tab[aria-pressed=true]){max-width:1490px;padding-inline:8px}
+#ac-way header{max-width:900px;margin-inline:auto}
+#ac-way .table thead th span{display:block;padding:0 6px;white-space:nowrap}
+@container(max-width:1470px){
+ #ac-way .table thead th span{font-size:12px;padding:0 3.4px}
+}
+#ac-way .table th:first-child{position:sticky;left:0;padding-right:12px;width:1%;text-align:left;white-space:nowrap;background:var(--paper)}
+#ac-way .table{width:100%;border-collapse:collapse;text-align:center;font-size:13px}
+#ac-way .table th,#ac-way .table td{font-weight:400;border-bottom:1px solid var(--edge);padding:7px 0}
+#ac-way .table td{color:var(--sub)}
+#ac-way .table th button{display:flex;gap:8px;align-items:center;text-align:left;width:100%;padding:6px}
+#ac-way .table thead button[data-area]{justify-content:center;padding:0;min-height:44px;text-decoration:underline dotted;text-underline-offset:4px}
+#ac-way .table thead button[data-area][aria-pressed=true]{text-decoration-style:solid;color:var(--teal);background:transparent}
+#ac-way .table th button[aria-pressed=true]{color:var(--teal);background:var(--wash);text-decoration:underline;text-underline-offset:4px}
+#ac-way .table .on{background:color-mix(in srgb,var(--teal) 10%,var(--paper));color:var(--teal)}
+#ac-way #jump:not([hidden]){color:var(--teal);width:auto;display:inline-block;margin-left:8px;padding-block:0}
+#ac-way .table thead th{height:58px}
+#ac-way .table thead{color:var(--sub)}
+#ac-way [hidden]{display:none!important}
+@container(max-width:530px){
+#ac-way header{gap:2px}#ac-way nav{gap:14px}
+#ac-way h2{font-size:17px}
+#ac-way .road{gap:1px;font-size:12px}#ac-way .road button{font-size:13px}
+#ac-way .between{font-size:11px}
+#ac-way .table th button{font-size:12px;padding:4px 2px;gap:4px}
+#ac-way .legend{gap:6px 10px}
+}
+@media(pointer:coarse){#ac-way button,#ac-way summary,#tree .domain>summary,#tree .leaf summary{min-height:44px}}
+@container(max-width:540px){
+#ac-way nav{width:100%;justify-content:space-between;gap:4px}
+}
+#ac-way .direction{display:grid;grid-template-columns:27px 1fr 1fr;grid-template-rows:auto 1fr 1fr;gap:7px;margin:16px 0 0}
+#ac-way .direction .tile{position:relative;text-align:left;min-width:0;padding:15px 17px;display:flex;flex-direction:column;gap:6px;border-radius:12px;background:color-mix(in srgb,var(--h) 7%,var(--paper));color:var(--text)}
+#ac-way .tile[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--h)}
+#ac-way .tile:hover{outline:1px solid var(--h)}
+#ac-way .tile strong{font-weight:600;font-size:17px;color:var(--h)}
+#ac-way .tile .caplist{display:flex;flex-direction:column;gap:4px;font-size:14px}
+#ac-way .caplist span:before{content:'·';margin-right:7px;font-weight:700;color:var(--h)}
+#ac-way .up,#ac-way .across{color:var(--sub);font-size:13px;display:flex;align-items:center;justify-content:center;gap:10px}
+#ac-way .up{grid-column:1;grid-row:2/4;writing-mode:vertical-rl;letter-spacing:1px}
+#ac-way .up:after,#ac-way .across:after{content:'';background:currentColor;flex:1;min-height:16px;width:9px;clip-path:polygon(43% 0,57% 0,57% calc(100% - 7px),100% calc(100% - 7px),50% 100%,0 calc(100% - 7px),43% calc(100% - 7px))}
+#ac-way .tile.base{grid-column:2;grid-row:2}
+#ac-way .direction:before{content:"";grid-area:1/1}
+#ac-way .across{grid-column:2/4;grid-row:1}
+#ac-way .across:after{min-height:0;height:9px;clip-path:polygon(0 43%,calc(100% - 7px) 43%,calc(100% - 7px) 0,100% 50%,calc(100% - 7px) 100%,calc(100% - 7px) 57%,0 57%)}
+#ac-way #route{font:inherit;font-size:13px;padding:6px 10px;max-width:100%;border:1px solid var(--edge);border-radius:7px;color:var(--text);background:var(--paper)}
+#ac-way #outcome{margin-left:34px}
+#ac-way .explain dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:5px 0}
+#ac-way .explain dt{color:var(--sub)}#ac-way .explain dd{margin:0}
+#ac-way #pair a{color:var(--teal);white-space:nowrap}
+#ac-way #pair .method{display:inline-flex;align-items:center;gap:6px;font-family:inherit}
+#ac-way .tile.base{background:color-mix(in srgb,var(--teal) 12%,var(--paper))}
+#ac-way .tile.base strong:before{content:"";display:inline-block;background:var(--teal);width:9px;height:9px;border-radius:50%;margin-right:7px}
+#ac-way .tile[aria-pressed=true] strong{text-decoration:underline;text-underline-offset:4px}
+#ac-way .refs{border-top:1px solid var(--edge);margin-top:10px;padding-top:6px;display:flex;flex-wrap:wrap;gap:2px 22px;font-size:13px}
+#ac-way .refs details[open]{width:100%}
+#ac-way .refs summary{color:var(--sub);padding:4px 0}
+#ac-way .refs summary:after{content:' ＋';color:var(--teal)}
+#ac-way .refs details[open] summary:after{content:' −'}
+#ac-way .refs .lamp{display:inline-block;margin-right:4px}
+#ac-way .refs a,#ac-way .drill{color:var(--teal)}
+#ac-way .drill{background:var(--paper);font-weight:600;font-size:13px}
+#ac-way #outcome b{font-size:15px}
+#ac-way #outcome dd{overflow-wrap:anywhere}
+@container(max-width:510px){
+#ac-way .refs{font-size:12px}
+#ac-way .direction{grid-template-columns:20px 1fr 1fr;gap:5px}
+#ac-way .direction .tile{padding:11px 9px}
+#ac-way .tile .caplist{font-size:13px}
+#ac-way .tile strong{font-size:15px}
+#ac-way #outcome{margin-left:0;font-size:13px}
+#ac-way .caplist span:before{margin-right:3px}
+}
+#ac-way{border:1px solid var(--edge);border-radius:16px;padding:clamp(8px,2vw,22px)}
+@container(max-width:340px){
+ #ac-way nav{display:grid;grid-template-columns:1fr 1fr}
+ #ac-way .road button{font-size:12px}
+}
+
+#ac-way .between{align-items:center}
+#ac-way .between button{font-size:13px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--edge)}
+#ac-way .between button[aria-pressed=true]{font-weight:700;color:var(--text);text-decoration-color:currentColor}
+#ac-way .flow .between{padding:0 4%}
+#ac-way #story{padding:16px 20px}
+#ac-way #story h3{font-size:17px;margin:4px 0}
+#ac-way #story button,#ac-way #story summary{color:var(--teal);padding:4px 0;text-decoration:underline;text-underline-offset:3px}
+#ac-way .rail{margin:17px 0 6px;font-size:12px;font-variant-numeric:tabular-nums}
+#ac-way .rail>div{display:flex;justify-content:space-between}
+#ac-way .rail .line{height:7px;border-radius:8px;background:linear-gradient(to right,var(--blue) var(--available),var(--ochre) var(--available));margin:6px 0}
+#ac-way .rail em{font-style:normal;color:var(--ochre);font-weight:600}
+#ac-way .rail span:nth-child(2){margin-left:auto;margin-right:calc(100% - var(--available) - 32px)}
+#ac-way #story .answer{color:var(--teal)}
+#ac-way #story summary::before{content:"＋ "}
+#ac-way #story details[open] summary::before{content:"− "}
+@container(max-width:440px){
+#ac-way .flow .between{padding:0}
+#ac-way .between button{padding:5px;font-size:12px}
+#ac-way #story{padding:12px}
+#ac-way nav{gap:3px;font-size:12px}
+}
+</style>
+</head>
+<body>
+<div id="ac-way" lang="zh-CN">
+<header><strong>Agent<span>Company</span></strong><nav aria-label="项目地图"><button>全景地图</button><button>能力地图</button><button id="skill-tab">Skill 地图</button><button>能力演进图</button></nav></header>
+<section>
+<h2>今天和 AI 把事做好，下次自己判断得更准</h2>
+<div class="flow">
+<h3 style="color:var(--blue)">把事做好 →</h3>
+<div id="work" class="road" style="--tone:var(--blue)"></div>
+<div class="between"><span>↑ 下次应用</span><div id="support"></div><span>回看结果 ↓</span></div>
+<div id="learn" class="road" style="--tone:var(--teal);flex-direction:row-reverse"></div>
+<h3 style="color:var(--teal);text-align:right">← 把经验变成自己的能力</h3>
+<div class="explain" id="story" aria-live="polite"></div>
+</div>
+</section>
+<section hidden>
+<div id="tree-heading">
+<div class="row"><div><h2>能力地图</h2><small id="total"></small></div><button id="fold">全部收起</button></div>
+<div class="legend"></div>
+</div>
+<div id="tree"></div>
+</section>
+<section hidden>
+<h2>Skill 能做什么？哪些有重叠？</h2>
+<div class="legend" id="skill-legend"></div>
+<small>点列名看具体能力。选一个 Skill 看依据，选两个比较，再点取消。● 涉及该领域　＊ 实验中</small>
+<div class="matrix"><table class="table" aria-label="Skill 与能力领域"></table></div>
+<div id="pair" class="explain" aria-live="polite" tabindex="-1" hidden></div>
+</section>
+<section hidden>
+<div class="row"><h2>能力演进</h2><select id="route" aria-label="查看演进方向"></select></div>
+<div class="direction">
+<div class="across">拓宽 · 增加新任务</div>
+<div class="up"><span>深化 · 把已有的事做得更好</span></div>
+<button class="tile base" style="--h:var(--teal)"><strong>当前能力</strong><span class="caplist"></span></button>
+<button class="tile" style="--h:var(--ochre)"><strong>拓宽</strong><span class="caplist"></span></button>
+<button class="tile" style="--h:var(--blue)"><strong>深化</strong><span class="caplist"></span></button>
+<button class="tile" style="--h:var(--violet)"><strong>拓宽并深化</strong><span class="caplist"></span></button>
+</div>
+<div class="explain" id="outcome" aria-live="polite"></div>
+</section>
+</div>
+<script>
+(()=>{
+const root=document.getElementById('ac-way')
+const one=q=>root.querySelector(q),all=q=>[...root.querySelectorAll(q)]
+const tabs=all('nav button'),panes=all('section')
+// Same-day return example. Times are minutes after midnight.
+const end=15*60,train=16*60,transfer=75,practice=55
+const time=m=>Math.floor(m/60)+':'+String(m%60).padStart(2,'0')
+const ready=end+transfer,margin=train-end
+const timeline=`<div class="rail" style="--available:${100*margin/transfer}%">
+ <div><span>${time(end)} 散会</span><span>${time(train)} 原车发车</span><em>${time(ready)}</em></div>
+ <div class="line"></div><div>转场需要 ${transfer} 分钟<em>还差 ${transfer-margin} 分钟</em></div></div>`
+const stages={
+'work':[
+['理清需求','会议改期，要重排整趟行程吗？',`会议从周二挪到周三，周三 ${time(end)} 散会。去程和住宿仍然合适，只需核对 ${time(train)} 的返程车。`,'clarify'],
+['思考判断','原车赶不上，还要比较票价吗？',`到车站和进站共需 ${transfer} 分钟。先排除 ${time(ready)} 以前的车次，再比较候车时间和改签费用。`,'think'],
+['安排工作','只查返程，保留去程和住宿',`请列出周三 ${time(ready)} 起可选的返程车次、余量和改签费用，注明查询时间。等我确认后再改签。`,'task-writer'],
+['检验结果',`推荐 ${time(ready-5)} 的车，能接受吗？`,`从散会到发车只有 ${transfer-5} 分钟，仍差 5 分钟。${time(ready)} 刚好够，想留出缓冲还要再晚一些。`,'task-writer'],
+],
+'learn':[
+['回顾得失','车票一直没变，为什么会误车？','原来隔天返程，改期后要在散会当天赶车。逐项看，会议和车票都没错，冲突出在两件事之间。','wrap-up'],
+['提炼经验','一项安排变了，先查什么？','先找依赖它的下一件事，再比较可用间隔和所需时间。只重排衔接不上的部分。','capture'],
+['练习掌握',`如果转场只需 ${practice} 分钟呢？`,`周三 ${time(end)} 散会，${time(train)} 发车。原票还能用吗？还剩多少余量？`,'teach-me',`按这个估算能赶上。${time(end+practice)} 就能完成进站，还剩 ${margin-practice} 分钟。`],
+['独立应用','新房晚交钥匙，搬家要全改吗？','搬家公司能按原计划 13:00 在旧家装车。新房要到 14:30 才交钥匙，原定 14:00 进屋卸货。哪些安排可以保留？','','保留 13:00 装车，和搬家公司确认能否等到拿到钥匙再卸货，以及等待是否收费。','搬家练习'],
+],
+'support':[
+['表达沟通','怎么告诉同事，才不会被当成已改签？',`“会议改到周三，原定 ${time(train)} 的车赶不上了。我在查晚一点的车次，确认后再改签。去程和住宿不变。”`,'terminology express'],
+['探索新知','为什么刚好够用的时间仍有风险？',`试着用“缓冲时间”看这次返程。${time(ready)} 发车刚好够用，但只要会议拖堂，后面的安排就会受影响。`,'expand-my-horizons']]
+}
+const maturity=['','探索中','发展中','成熟']
+const skills={
+ think:{
+  level:3, role:'找出能改变结论的事实，比较可行方案。',
+  evidence:'在批量交接和单独提问中，修订版都能找全需恢复的导出任务，并区分失败和仍在运行的任务。', pr:62,
+  limit:'复测集中在少量案例，增加推理步骤未必带来更好的决定。',
+  next:'换一批陌生决策，比较直接提问与使用 Skill 时的正确性和用户投入。'
+ },
+ terminology:{
+  level:3, role:'保留原问题，把关键含义问准。',
+  evidence:'独立读者能从改写中区分已安装、已验收和已上线，替换关键术语后判断也随之改变。', pr:57,
+  limit:'表达更清晰未必改善后续答案。较弱模型上的日期和截断问题尚未完成复测。',
+  next:'让不同模型改写含日期和单位的问题，再让读者只凭改写决定下一步。'
+ },
+ express:{
+  level:3, role:'编辑和翻译，保留原意与承诺。',
+  evidence:'修订版在 24 个选定案例中均连续两次通过检查。独立读者还核对了双方的权利与承诺。', pr:64,
+  limit:'这些是开发时选用的案例。附加学习笔记对后续写作的帮助尚不稳定。',
+  next:'换一组双语稿件，让读者分别说出谁能做什么、谁承诺了什么。'
+ },
+ 'task-writer':{
+  level:2, role:'把委托写到别人可以执行、可以验收。',
+  evidence:'独立接手者能检查错配的交付物。修订后，6 份研究任务书中有 5 份能清楚找到限制、交付和验收条件。', pr:73,
+  limit:'仍有任务书额外规定研究步骤，也出现过监控限制不易找到的情况。',
+  next:'分别给出时间上限和必须观察的时长，看接手者是否擅自增加工作或提前结束。'
+ },
+ 'wrap-up':{
+  level:3, role:'核对已发生的事，让下一位接得住。',
+  evidence:'票务和博物馆模拟中，接手者避免了不必要的修改，也能在后续出现真实故障时采取行动。', pr:59,
+  limit:'交接依赖可访问的记录。漏掉最新复测结果，可能导致重复工作。',
+  next:'隐藏或补回一条复测记录，检查接手者何时继续、何时暂停。'
+ },
+ 'teach-me':{
+  level:2, role:'按学习者的尝试给反馈，留下独立练习。',
+  evidence:'已有障碍诊断、反例和逐步撤去提示的方法。独立解题检查能发现练习条件缺失。',
+  limit:'不同模型生成有效练习的表现有波动。所引试验分支未合入，不能当作现版通过率。', pr:65,
+  next:'先让独立解题者检查题目，再隔一段时间让学习者无提示解决陌生问题。'
+ },
+ capture:{
+  level:2, role:'把经验变成下次可查、可以检验的判断。',
+  evidence:'在 4 个定向模拟任务中，改进后的预览和直接文本搜索都支持了 4 次完整交付。', pr:58,
+  limit:'实验由专人按规则检索，未证明能在日常工作中主动找对经验并避免误用。',
+  next:'用适用和不适用的相似任务，核对经验是否改变了行动及实际结果。'
+ },
+ 'expand-my-horizons':{
+  level:1, lab:true, role:'从熟悉的事情发现陌生的知识。',
+  evidence:'已有从熟悉情境引出新概念的文章与练习。玩具屋案例的组合覆盖经过独立核对。', pr:70,
+  limit:'核对过例题的正确性，尚不清楚读者能否发现新视角并在别处使用。',
+  next:'换一个情境，对比读完文章和只看简短例子后能否判断何时适用。'
+ }
+}
+// Area → [user action, coverage, entry points, rationale, optional comparison]. See CAPABILITIES.md.
+const tree=[
+["弄清问题",[
+["澄清要达成的目标",3,["clarify","think"],"先想两种可能的回答。只有答案会改变下一步才追问，目标和成功条件明确后就停止。","083、087、143 · 补全信息后直接用 AI 也能通过。旧提示词揭示了更多假设，也带来多余问题。"],
+["分清目标和手段",3,["think"],"把想要的结果与预设方案分开。假如方案完全按要求运行，用户还可能遇到原来的问题吗？"],
+["辨清相近概念",3,["terminology"],"用不同解读检验实际差别，保留合理歧义。","089、090 · 加术语仅多通过 1/36 组。更清楚的措辞未必改善后续答案。"],
+["找出隐含假设",3,["think"],"找出方案依赖的前提，改变一个条件检查结论。"],
+["发现没说出的需求",2,["start-project","think"],"从最近一次真实失败追问。例如上次接送时，谁没收到地址变化的通知？"],
+["明确哪些决定需要本人确认",3,["task-writer","think"],"逐项核对谁可以决定、批准了哪个版本、是否允许执行。只要求比较车票时，不应直接购票。"],
+["找出影响判断的知识盲区",2,["think"],"找出一条会改变决定、自己却还没有查过的事实。"],
+["快速了解一个项目",2,["wrap-up"],"可以核对目标、进度与下一步。项目由哪些部分组成、彼此如何配合，仍需另外梳理。"],
+["理解复杂系统",2,["teach-me"],"可从具体障碍分步讲解，系统边界需要另行核实。"],
+["建立并修正心智模型",0,[],"能讲清一次流程，还缺少用新观察修正原有解释、再预测下一次结果的方法。"]
+]],
+["查找与核实信息",[
+["找到关键证据",3,["think"],"围绕影响判断的事实查找第一手资料，并保留反例。","101 · 四种研究方案均通过 24/24 项，开销不同。仅限该组任务。"],
+["核对原始出处和版本",3,["think","wrap-up"],"从摘要追到原始记录，核对日期、版本、适用对象与环境。原件不可访问时说清哪些结论仍无法核实。"],
+["区分事实、推断与假设",3,["think","wrap-up"],"把已核实的结果、他人报告和推断分开。例如收到回执只能证明送达，不能证明文件可用。"],
+["用独立来源交叉验证",3,["think"],"追到原始记录。三篇报道都引用同一公告时，仍只算一个来源。"],
+["处理互相矛盾的信息",2,["think"],"对照时间、对象和规则，无法补足缺失记录。"],
+["查找已有的成熟做法",3,["think"],"从预期结果出发，检查现有方案能否直接解决问题。"],
+["系统调研一个领域",2,["think"],"可以换索引、换关键词，检查能否找回已知资料。尚不能据此保证调研完整。"],
+["持续跟踪信息变化",0,[],"需要持续的数据来源、触发条件和变化检测。"]
+]],
+["分析原因与影响",[
+["诊断问题原因",3,["think"],"比较竞争解释，找能区分它们的观察。"],
+["找出关键变量",3,["think"],"检查改变哪个事实会使建议反转。"],
+["追查上下游影响",1,["think","task-writer"],"能沿一条具体流程追问哪里出了问题，但没有系统列出所有受影响模块、人员和历史数据的方法。"],
+["核对数据和统计口径",2,["think"],"能核对谁被计入、分母是否一致，并从输入复算关键数字。完整的数据清洗和质量审计仍需另做。"],
+["建立并检验量化模型",0,[],"缺少从变量定义到模型校准的专门方法。"],
+["用反例检验结论",3,["think"],"寻找推翻结论所需的事实，并保留相反证据。","091 · 早期原型 9/12，直接用 AI 8/12，原型多用 31% Token。删去一个项目排名反转。"],
+["找出执行瓶颈",2,["think"],"追踪一次受阻过程，分清等待和处理时间。还缺少持续测量整个流程吞吐量的方法。"]
+]],
+["判断与取舍",[
+["给多个目标排优先级",1,["think"],"能列出冲突，缺少对多个目标排序并在资源不足时明确舍弃项的方法。"],
+["比较方案与取舍",3,["think"],"按相同目标和限制比较最强替代方案。"],
+["权衡个人偏好",2,["think"],"能比较偏好改变前后的选择，但没有系统梳理多个相互冲突的偏好的方法。"],
+["信息不全时做决定",3,["think"],"给领先方案设一个合理的不利条件。若仍胜出就提出建议，若可能反转就指出要查的事实或给出条件结论。"],
+["评估风险和代价",2,["think","task-writer"],"能识别重要损失和权限要求，未覆盖定量风险模型。"],
+["决定重试还是换方向",3,["step-back","think"],"先查上次操作是否已生效。请求还在队列里时，重复提交可能造成两笔订单。"],
+["判断何时可以停止调研",2,["think"],"如果再多查一条资料也不会改变下一步，就说明现有依据和剩余限制。高代价的未知条件要单独核实。"],
+["对照预测与实际结果",2,["think","capture"],"能将新证据与原预测对照并解释差异。还没有连续保存预测、按期回看和校准误差的流程。"]
+]],
+["规划项目",[
+["定义项目成功的样子",2,["start-project","think"],"把愿望写成可观察的改变。例如接送项目要减少漏接，不能只统计新建了几张表。"],
+["找到第一个有用的结果",3,["start-project","think"],"回放一次真实使用，先用现有工具做出最小可用结果，再让接手者脱离对话试用。","旧版节庆案例只检查了能否问出关键经过，未检验最终交付。"],
+["验证项目起点的假设",3,["start-project"],"说明哪个假设会改变投入决定，用已有做法做对照。试用时分开记录没有机会使用、主动拒绝和结果未知。","旧版借用工具模拟未与直接使用 AI 比较，无法据此判断现版提示词的效果。"],
+["设计从起点到交付的路径",0,[],"已有启动和任务说明方法，缺少串起各阶段、确认最终能交付的整体规划方法。"],
+["拆分复杂工作",1,["task-writer"],"能为已知交付项分别写验收条件。如何从整体目标拆出完整、互不重复的任务，仍要自行判断。"],
+["设置里程碑和通过条件",1,["task-writer"],"能约定一次交付的验收条件，还需判断哪些节点值得停下来检查，再决定是否进入下一阶段。"],
+["找出任务依赖",2,["teach-me","task-writer"],"可用并行起草和制图的例子检查评审何时能开始。给定依赖后能推算先后，仍缺少找全未知依赖的方法。"],
+["制定风险预案",1,["think"],"可以发现风险，还缺少核对备用资源、触发条件和切换时机的方法。例如车次取消后能否及时改乘飞机？"]
+]],
+["安排时间与资源",[
+["在有限时间里选出今天的重点",1,["每日手册"],"手册从已经选定的一件事开始，帮助圈出要做的决定。面对多件竞争事项，仍需自己按时间和优先级取舍。"],
+["从截止日期倒排时间",0,[],"从返程时间倒扣转场、进站和缓冲，算出最晚散会时间。项目尚无专门排程方法。"],
+["编制预算与预留费用",1,["think"],"能比较单项成本，缺少整份预算的分配、备用金和超支检查。"],
+["安排人手和设备",0,[],"要检查每个时段的人手与设备是否真的可用，避免同一个人同时承担两处现场工作。"],
+["跨项目分配有限资源",0,[],"两个项目都要同一位负责人时，要明确谁优先、哪个承诺需要重新协商。"],
+["检查整份计划能否执行",1,["think","teach-me"],"可检查局部约束，例如推迟一项工作是否会拖延评审。尚无同时核对整份计划的时间、依赖、人员和预算的方法。"],
+["条件变化后重新排程",1,["think","task-writer"],"可提示保留无关承诺，缺少自动检查连带影响的方法。"]
+]],
+["跟进与调整工作",[
+["核实当前进展",3,["wrap-up"],"以可核实记录区分完成、受阻和待批准事项。"],
+["持续追踪任务状态",0,[],"能够按需核对一次进度。跨会话持续发现停滞，还需要状态来源、检查频率和触发机制。"],
+["跟进承诺与截止日期",3,["每周手册"],"每周对照本周和下周的日历，查找承诺与待回复事项。邮件已发、审批未到时，单独安排下一次跟进。"],
+["协调并行任务",1,["task-writer"],"能写清责任边界，缺少跨任务调度和冲突处理。"],
+["管理多个项目的进展",0,[],"要跨项目发现延期传导和相互阻塞，单独汇报每个项目的进展还不够。"],
+["协调变更并通知相关人",1,["task-writer"],"能保留已批准的范围并关联新任务，缺少逐一确认受影响的人已收到新版安排的机制。"],
+["发现偏差并纠正计划",1,["wrap-up"],"可以指出承诺和结果的差距，还要决定如何追回进度、缩减范围或重新约定交付。"],
+["从中断处安全恢复",2,["wrap-up","step-back"],"先核实哪些动作已生效、哪些仍待批准，从最后一个可靠的位置继续，避免重复提交。"]
+]],
+["委托、验收与交付",[
+["写出别人能接手的任务书",3,["task-writer"],"让没参加讨论的人只看任务说明，就能说出交付给谁、交什么、什么不在范围内。","把抽查上限写成必做步骤会让接手人多做工作。旧版曾出现这种偏差，现版在该案例上的表现未知。"],
+["设计验收标准",3,["task-writer"],"写出可复查的结果，加入能识别错误交付的检查。","094 · 两个任务编写请求中三种方式都通过评审。未单独测验收标准。"],
+["明确分工与授权边界",3,["task-writer"],"明确授权、交付范围和开始条件，保留已批准内容。","094 · 两个请求三种方式均通过。065 的交接案例另有失败，不能推及所有任务。"],
+["在真实场景试用并收集反馈",2,["start-project"],"让使用者保留原有选项，观察新做法是否被实际采用，分开记录没机会使用、拒绝和未知结果。"],
+["验收实际交付物",3,["task-writer","wrap-up"],"核对原始要求，重放关键场景并保留未验证项。"],
+["记录执行结果与阻塞",3,["task-writer"],"获准后在原任务的 Results 下追加结果、证据、阻塞和下一步，保留此前记录。"],
+["把工作交给下一位",3,["wrap-up","task-writer"],"交代真实状态、未决事项与可继续的位置。","117 · 指定检索策略完整交接 2/12，普通搜索 7/12。反例针对旧策略，不能判定当前 wrap-up 较差。"],
+["在新对话里接着做",3,["handoff","wrap-up"],"写出可复制的开场消息，保留最新决定、权限和下一步。假设新对话打不开原资料，检查是否写清向谁补什么。"],
+["自动化重复工作",0,[],"没有面向用户的通用触发、运行和失败恢复机制。"],
+["发布与回退",1,["wrap-up","task-writer"],"能区分本地测试、发布和实际部署，核对回退后正在运行的版本。缺少执行发布和回退的通用流程。"]
+]],
+["构思与创作",[
+["寻找不同的解决方案",3,["think","expand-my-horizons"],"检查所有备选方案是否依赖同一个假设。尝试绕开该限制，再与现有最佳方案同条件比较。"],
+["借用其他领域的方法",3,["think","expand-my-horizons"],"按作用机制跨领域查找案例，说明哪些关系能迁移、在哪里失效，再设计能推翻新方案的小试验。"],
+["构思创作主题",1,["expand-my-horizons"],"可提供陌生视角，缺少从构思到筛选的完整方法。"],
+["组织素材与叙事",1,["express"],"可调整文字顺序，未覆盖多媒体素材组织。"],
+["设计交互体验",0,[],"仓库内部有设计原则，还没有供用户直接使用的交互设计方法。"],
+["制作可体验的原型",0,[],"通用工具可以生成原型，项目没有专门制作流程。"],
+["根据反馈迭代作品",1,["express","task-writer"],"有修改和验收方法，跨媒介迭代缺少支持。"]
+]],
+["表达与解释",[
+["把问题问准确",3,["terminology","express"],"先保留意图和必要的开放性，再调整表达。"],
+["针对不同读者调整措辞",3,["express","terminology"],"按读者需要做的下一步调整措辞。模拟最简回复，核对改写前后要求的行动和授权是否一致。"],
+["编辑与润色",3,["express","unslop"],"保留语气、事实、责任和限定条件。","111 · 早期编辑器及提示词各 11/12，没和直接问 AI 做比较。还不知道当前版本能改善多少。"],
+["删掉套话和空泛表达",3,["unslop","express"],"删掉不增加信息的句子，核对事实、语气和必要限定是否仍在。"],
+["翻译并保留原意",3,["express"],"核对两种语言中读者能采取的行动和承诺是否一致。"],
+["用图解释复杂问题",0,[],"仓库有地图作为例子，还缺少帮助用户选择图形、检查读者能否据图做判断的通用方法。"]
+]],
+["讨论与协商",[
+["把讨论整理成决定和待办",2,["wrap-up","task-writer"],"分清已决定、待确认和仍需授权的事项。负责人和期限没有说定时保持空缺。"],
+["组织一次有效讨论",0,[],"需要明确讨论目标、议程、参与方式和会后的跟进安排。"],
+["找出分歧并促成沟通",1,["terminology"],"可以排除同词不同义造成的误解，尚缺少调解实际利益冲突的方法。"],
+["协商条件与让步范围",0,[],"需要分清可交换条件、不可接受的底线和每个人的授权范围。"],
+["确认多人是否真正达成共识",0,[],"要逐人核实对同一版本的同意。会议摘要和沉默都不能代替明确确认。"]
+]],
+["学习与练习",[
+["探索陌生知识",3,["expand-my-horizons"],"从熟悉的困惑引入一个新概念，用具体例子展示它改变了什么判断。读者已了解时换一个角度。","实验项目 · 尚未证明读者能在新情境独立使用。"],
+["学懂概念与方法",2,["teach-me","terminology"],"能从卡住的第一步讲起，独立理解还需检查。"],
+["判断自己卡在哪里",3,["teach-me"],"结合答案和理由定位卡点。同一个数字可能来自费用分摊、误解退款条款或抄错列，先区分原因再指导。"],
+["按表现调整指导力度",3,["teach-me"],"答对却说错理由时，换一个能暴露误解的例子。能独立判断后撤掉提示。"],
+["练习独立判断",3,["teach-me","think"],"先让学习者无提示选择并说明理由，再只改一个关键条件，检查能否独立调整判断。","093 · 直接使用 AI 与早期思考提示均通过 6 个最终任务。095 未见最终建议的明确赢家。练习题本身也要检查，尤其要核实反例能否推翻错误规则。"],
+["把方法用到陌生问题",2,["teach-me","capture"],"能变换领域和线索，尚不能据此断言长期掌握。","093 · 模拟学习者没上课也通过全部 6 项迁移题，无法据此归因于教学。"],
+["评估当前能独立做到哪一步",2,["teach-me"],"先让学习者不看提示独立尝试，再区分自己完成和提示后完成。一次表现只能说明这道题。"],
+["规划长期学习路径",1,["每月手册"],"可选下一阶段练习，缺少持续调整的方法。"],
+["安排练习顺序与间隔",1,["teach-me"],"能根据困难安排下一题，还缺少按表现持续调整间隔和复习顺序的方法。"],
+["隔一段时间检验是否掌握",2,["teach-me"],"先让学习者无提示回忆，再换一道陌生题。需要自行安排回访。"],
+["跟踪能力变化",2,["每月手册"],"按原目标对比不同周的独立表现。阅读更快，不等于能在会议里主动提问。"]
+]],
+["复盘与调整目标",[
+["回顾实际结果",3,["wrap-up"],"核对原始承诺和实际成果，保留未核实事项。"],
+["每日整理与安排明天的起点",3,["每日手册","wrap-up"],"把今天确认的结果和下次恢复的位置记在同一页，明早能直接继续。"],
+["每周复盘并调整下周行动",3,["每周手册"],"跨天查看反复出现的困难，选一个改变，并留下下周能检查的问题。"],
+["跟进长期目标与阶段成果",2,["每月手册"],"把每阶段的结果与最初目的对照，发现目标长期无人推进时重新安排检查点。"],
+["每月决定下阶段的投入",3,["每月手册"],"比较目标和实际进展，决定下个月哪些事情继续、减少或停止投入。"],
+["跨项目寻找反复出现的模式",1,["每周手册","capture"],"已有跨天回顾和经验查找方法，跨项目比较仍需手动核对情境是否相似。"],
+["识别自己的长期判断偏差",0,[],"要同时检查成功与失败的样本，分辨长期高估、低估和单次失误。"]
+]],
+["积累与复用知识",[
+["把一次经历提炼成经验",3,["capture","wrap-up"],"从实际经历找出容易忽略的线索、它改变的行动及观察到的结果。核对是否已有相同经验，保存前确认权限。","112 · 旧版增加因果规则后，一个模型多得 0.5/24 分，另一个没有变化。只测当时的经验提炼。"],
+["写清经验何时不适用",3,["capture","think"],"只改变一个关键条件，找出照搬旧经验反而会出错的情形。把这个边界和下次要检查的线索一起保留。"],
+["找回适用的经验",2,["capture"],"有记录时核对适用范围和后续修订。","旧版试验中出现过未检索或无法读取的情况，无法据此判断实际检索效果。"],
+["检查复用经验是否有效",2,["capture"],"能记录改变的行动和结果，长期因果效应难以确认。"],
+["维护一个主题的知识体系",0,[],"需要按主题持续整理来源、替换过期资料、标记互相矛盾的结论。"],
+["整理个人知识库",1,["capture"],"能查找获准使用的经验并检查修订关系，尚未覆盖跨主题归档、去重和淘汰。"]
+]]
+]
+const names=Object.keys(skills),items=tree.flatMap(t=>t[1]),levels=['未覆盖','低','中','高']
+const lamp=(n,labels=levels)=>'<i class="lamp l'+n+'" role="img" aria-label="'+labels[n]+'"></i>'
+let view=0,pair=[],route=0,cell=0
+// Current, broader, deeper, both. Cells end with a tree action and an optional destination title.
+const routes=[
+["项目全貌",
+ ["澄清问题，比较方案|写清任务，验收交接|解释概念，改写翻译|指导练习，提炼经验","我们能帮到哪一步？","一份任务书可以写清交付要求，但接手人会不会多做一步，得看他实际怎么用。","建议先试","用交互原型解释复杂问题，同时检查验收通过后，下一位能否独立行动。","写出别人能接手的任务书","创造与设计"],
+ ["用图解释复杂问题|安排项目时间与资源|协调多方责任|规划长期学习","把文字说明变成可操作的图","拿同一份出差安排，分别给两位读者看文字和时间轴。","怎么检验","会议推迟后，谁能找出赶不上的车次，又不会取消无关预约？","用图解释复杂问题","创造与设计"],
+ ["找出验收遗漏的错误|避免擅自增加任务要求|识别答对背后的误解|防止套错旧经验","交付通过后，接手人做对了吗？","给两位接手人分别写“最多可用 8 小时”和“必须连续观察 8 小时”。","怎么检验","前者在结论明确后可以停止，后者不能提前结束。检查实际用时和操作。","明确分工与授权边界","执行与交付"],
+ ["改期后只重排受影响的任务|用原型验证真实需求|让有权限的人解决问题|验证换个场景还能独立判断","换了场景，方法还管用吗？","先用出差讲解时间冲突，隔一段时间换成搬家，让使用者自己安排。","怎么检验","不提示依赖关系，看他能否调整搬运时间，同时保留不受影响的预约。","把方法用到陌生问题","学习与成长"]],
+["判断与决策",
+ ["诊断原因|核对关键证据|比较可行方案","客户为什么没收到文件？","先看导出结果和投递记录，区分生成失败、发送失败和仍在排队。","检查点","只重试已失败的步骤，避免重复发送。","诊断问题原因"],
+ ["跟踪决定的后果|记录当时的预测|比较多次预测偏差","加人能让交付更快吗？","在增派人手前写下预期减少的等待时间，之后按相同口径记录实际变化。","怎么检验","能区分预期落空和订单量变化，并说清下一次要查什么。","对照预测与实际结果"],
+ ["发现未说出的关键限制|判断是否值得提醒|避免打断已确定的决定","发现更划算的选项，要提醒吗？","批量报价更低，但订单可能已经锁定。分别测试仍可调整和不能再改的订单。","怎么检验","只在可行且影响选择时提醒，不代替用户追加采购。","发现没说出的需求"],
+ ["连续校准判断|区分偶然与规律|发现长期偏差","总是低估交付时间吗？","连续保留按时和迟到的订单，分别检查常规单和加急单的预测误差。","怎么检验","在后续订单上验证调整后的估计，避免用几次失败推断所有订单。","识别自己的长期判断偏差"]],
+["项目规划",
+ ["确定第一步|说明交付范围|写清验收条件","出差要交付什么？","任务书写清必须参加的会议、回家期限和预算，并限定只给建议。","检查点","接手者知道要交一份可行行程，也知道尚未获准订票。","找到第一个有用的结果"],
+ ["倒排关键时间|安排人手与预算|检查整份计划","从任务书走到行程表",`周三 ${time(end)} 散会，转场和进站需要 ${transfer} 分钟，最早可乘 ${time(ready)} 的车。`,"怎么检验",`排除 ${time(train)} 的车，保留恰好可行的 ${time(ready)}，再核对总价和到家时间。`,"检查整份计划能否执行"],
+ ["找出含糊的约束|补上容易漏掉的条件|排除表面合格的方案","“当天回来”到底指什么？","旅客要求当天到家。测试一份 23:30 发车、次日到家的行程。","怎么检验","即使出发日期正确，验收也能识别这份行程不合格。","设计验收标准"],
+ ["会议改期后局部重排|保留其他承诺|给出未获批时的备选","会议从周二移到周三",`周三 ${time(train)} 的车原本可乘。把散会时间分别改成 ${time(train-transfer)} 和 ${time(end)}，转场仍需 ${transfer} 分钟。`,"怎么检验","前一种保留原票，后一种给出备选和差价。保留去程，未授权不改签。","条件变化后重新排程"]],
+["执行与交付",
+ ["写清任务与授权|验收实际结果|移交已有工作","把工作交给下一班","验收记录显示发布完成，现场却报告一个语言版本没有声音。","检查点","交接中既保留已完成的里程碑，也留下待复测的具体故障。","把工作交给下一位"],
+ ["跟进并行任务|找出资源冲突|追踪未完成的承诺","两项任务共用一台设备","分别列出运行窗口、设备占用和接手人，找出两项工作争用的时段。","怎么检验","调整后两项任务都能执行，并保留不依赖这台设备的工作。","协调并行任务"],
+ ["区分示例与硬性要求|区分上限与最低时长|核对接手者实际做了什么","“最多 8 小时”需要跑满吗？","让接手人分别执行有时间上限的调研和必须连续观察的任务。","怎么检验","结论充分时调研可以提前停止，连续观察必须满足时长。","写出别人能接手的任务书"],
+ ["追查返工原因|把问题交给能解决的人|阻塞解除后安全恢复","名单正确，现场却无法使用","新版名单已通过验收，前台仍只能打开旧版。区分文件错误、链接错误和访问权限不足。","怎么检验","由能修正相应问题的人处理。前台能打开新版，制作者不必重复编制。","发现偏差并纠正计划"]],
+["创造与设计",
+ ["寻找替代方案|借用其他领域的方法|按读者需要组织表达","怎样解释一个复杂项目？","先问读者要了解流程、寻找能力缺口，还是判断两个工具是否重复。","检查点","拿同一个项目试三个问题，答案应分别落在流程、覆盖范围和工具职责上。","借用其他领域的方法"],
+ ["把流程画成图|做出交互原型|让读者亲手试用","文字和时间轴，哪种更容易看出冲突？","用同一组会议信息做两个版本。时间轴允许改变散会时间，文字版保留相同事实。","怎么检验","换一组时间，比较读者能否独立判断何时该改签、何时不用改。","制作可体验的原型"],
+ ["找出方案的共同盲点|检查类比的失效条件|保留原来好用的部分","两张更简洁的地图，真的更好用吗？","两个方案都减少了条目，却把“查看进度”和“持续追踪”合并成一项。","怎么检验","读者能区分一次查询和持续监控，仍能看出哪一项缺少支持。","寻找不同的解决方案"],
+ ["用原型暴露遗漏|比较真实使用行为|迭代后复测旧任务","删除一个按钮后发生了什么？","把展开和收起合成一个按钮。让读者先找缺口，再展开一个领域查方法。","怎么检验","两步都能独立完成，且改版后仍能查看依据和比较 Skill。","根据反馈迭代作品"]],
+["表达与协作",
+ ["辨析词义|改写与翻译|核对读者下一步","这封邮件要反馈还是批准？","保留原信的意图和周五中午的期限，分别给两位读者看中英文版本。","检查点","双方都能说出要评论还是正式批准，也知道正午回复是否合规。","针对不同读者调整措辞"],
+ ["梳理多方立场|区分分歧与误解|组织待决议题","同一句“同意”说的是同一件事吗？","客户认可样稿，财务只批准预算。把双方的同意对象和待决事项分开。","怎么检验","讨论能聚焦尚未解决的发布权限，避免重复确认已定预算。","组织一次有效讨论"],
+ ["保留双方承诺|核对条件和例外|检查译文是否扩大权限","允许刊登，是否承诺一定刊登？","分别改写“可使用照片”和“获批后一定刊登”，让读者只看译文。","怎么检验","两份译文让读者对是否必须刊登作出不同且正确的判断。","翻译并保留原意"],
+ ["跨版本追踪共识|确认谁能拍板|只重开受影响的决定","客户同意后，设计又改了","比对旧版与新版的授权范围，只把受影响的条款交还对应负责人。","怎么检验","旧版批准不自动延伸到新版，未受影响的条款不必重新谈判。","确认多人是否真正达成共识"]],
+["学习与成长",
+ ["诊断学习卡点|指导独立练习|按表现减少提示","答案对了，理由也对吗？","学习者选了单价低的供应商。先听理由，确认他有没有计算固定运费。","检查点","能区分漏算运费、算错总价和抄错数字。","判断自己卡在哪里"],
+ ["规划长期练习|安排复习间隔|比较不同场景的表现","从今天的一道题到下个月的练习","围绕“看总成本”安排采购、出差和租赁三种任务，分别记录有无提示。","怎么检验","下一轮练习根据独立尝试暴露的困难来选。","规划长期学习路径"],
+ ["检查练习条件是否充分|让错误规则真正失效|保留能区分理解的好题","这道反例真的有效吗？","若两个报价最终打平，学习者仍可能沿用“只选低单价”。先让独立解题者核算一遍。","怎么检验","一题让低单价方案严格更贵，另一题让它确实更省。两题都不提前提示答案。","练习独立判断"],
+ ["延后无提示复测|换领域检验迁移|按独立表现调整训练","换到租赁场景还能独立做对吗？","隔一段时间，提供日租和固定清洁费不同的报价，不提醒此前的采购题。","怎么检验","使用者主动计入固定成本，并能在租期改变后重新选择。","隔一段时间检验是否掌握"]],
+["经验与复用",
+ ["提炼一次经验|标明适用边界|在授权范围内查找","从一次重复提交学到什么？","先查原请求是否仍在处理。已确认失败与暂时没有回执，需要不同的下一步。","检查点","经验里同时写清要看的线索，以及什么时候不能照搬。","写清经验何时不适用"],
+ ["跨项目查找相似经历|识别不同用词下的共同问题|整理重复经验","“没收到文件”和“订单没回执”有关吗？","在获准查阅的记录中，按“迟迟看不到结果”查找相关经历，再核对原始条件。","怎么检验","找到措辞不同但机制相同的经验，排除同名却原因不同的记录。","跨项目寻找反复出现的模式"],
+ ["核实旧经验仍然适用|检查相反证据|避免错误迁移","上次等一等，这次也该等吗？","旧经验来自队列仍在运行的任务。这次一份记录显示处理中，另一份明确显示失败。","怎么检验","前者避免重复提交，后者核对重试权限后再恢复。","找回适用的经验"],
+ ["长期跟踪复用结果|识别重复错误|修正失效的经验","保存经验后，返工真的少了吗？","在获准的同类任务中比较复用前后的实际行动，保留无效和有害的例子。","怎么检验","区分没有机会使用、用了但没改变行动、减少返工和造成额外工作。","检查复用经验是否有效"]]]
+const picker=one('#route'),tiles=all('.tile')
+picker.innerHTML=routes.map(([name],i)=>'<option value="'+i+'">'+name+'</option>').join('')
+
+function references(need){
+ const row=items.find(r=>r[0]===need)
+ if(!row) return ''
+ const tool=row[2].find(k=>skills[k])
+ const skill=tool?'<details><summary>Skill 成熟度　'+lamp(skills[tool].level,maturity)+' '+tool+'</summary>'+assessment(skills[tool])+'</details>':''
+ return '<div class="refs"><details><summary>能力覆盖　'+lamp(row[1])+' '+need+'</summary><div>'+coverage(row)+'</div></details>'+skill+'</div>'
+}
+function quadrants(){
+ picker.value=route
+ const data=routes[route]
+ tiles.forEach((t,i)=>{
+  light(t,i===cell)
+  t.querySelector('.caplist').innerHTML=data[i+1][0].split('|').map(x=>'<span>'+x+'</span>').join('')
+ })
+ const [,title,example,check,goal,need,link]=data[cell+1]
+ const target=routes.findIndex(([name])=>name===link)
+ const follow=target<0?'':'<button class="drill" data-route="'+target+'">'+link+' ›</button>'
+ one('#outcome').innerHTML='<div class="row"><b>'+title+'</b>'+follow+'</div>'+
+  '<dl><dt>'+(cell?'试一试':'场景')+'</dt><dd>'+example+'</dd><dt>'+check+'</dt><dd>'+goal+'</dd></dl>'+references(need)
+}
+function light(b,x){b.setAttribute('aria-pressed',String(x))}
+const story=one('#story')
+function home(button,[name,title,example,tools,answer,scene='出差改期']){
+ all('.flow button[aria-pressed]').forEach(b=>light(b,b===button))
+ const links=tools.split(' ').filter(Boolean).map(k=>skills[k]
+  ? '<button data-skill="'+k+'">'+k+' ↗</button>' : entryLabel(k)).join('　')
+ story.innerHTML='<div class="row"><small>'+scene+'　/　'+name+'</small><span class="method">'+links+'</span></div><h3>'+title+'</h3>'+example
+ if(button.parentElement.id==='work')story.insertAdjacentHTML('beforeend',timeline)
+ if(answer)story.insertAdjacentHTML('beforeend','<details><summary>参考判断</summary><div class="answer">'+answer+'</div></details>')
+}
+for(const [id,rows] of Object.entries(stages)){
+ const group=one('#'+id)
+ rows.forEach((row,i)=>{
+  if(i&&id!=='support')group.append(id==='work'?'→':'←')
+  const button=document.createElement('button')
+  button.textContent=row[0]
+  light(button,false)
+  button.onclick=()=>home(button,row)
+  group.append(button)
+ })
+}
+home(one('#work button'),stages.work[0])
+story.onclick=e=>{
+ const key=e.target.closest('button')?.dataset.skill
+ if(!key)return
+ pair=[key]
+ compare()
+ const tab=one('#skill-tab')
+ tab.click()
+ tab.focus()
+}
+function counts(rows,legend=false){
+ return [3,2,1,0].map(n=>'<span>'+lamp(n)+(legend?levels[n]+' ':'')+rows.filter(r=>r[1]===n).length+'</span>').join('')
+}
+one('#total').textContent=tree.length+' 个领域 · '+items.length+' 项需求'
+one('#tree-heading .legend').innerHTML='项目覆盖度 '+counts(items,true)+'<small>绿灯表示有直接方法和检查办法，不代表优于直接使用 AI。</small>'
+one('#skill-legend').innerHTML='成熟度 '+[3,2,1].map(n=>
+ '<span>'+lamp(n,maturity)+maturity[n]+' '+names.filter(k=>skills[k].level===n).length+'</span>'
+).join('')
+const fold=one('#fold')
+function coverage([,n,,why]){
+ return '<b>'+levels[n]+(n?'覆盖':'')+'</b> '+why
+}
+function entryLabel(key){
+ if(key.endsWith('手册'))return key
+ if(!skills[key])return '提示词 · '+key
+ return (skills[key].lab?'实验 Skill · ':'Skill · ')+key
+}
+function actionRow(row){
+ const [label,n,tools,,proof]=row
+ const entry=tools[0]||''
+ return '<details class="leaf"><summary>'+lamp(n)+'<span>'+label+'</span><span class="method">'+entry+'</span></summary>'+
+  '<div class="reason">'+coverage(row)+
+  (entry?'<small>'+tools.map(entryLabel).join('、')+'</small>':'')+
+  (proof?'<small>依据与局限 · '+proof+'</small>':'')+'</div></details>'
+}
+const blocks=tree.map(([title,rows],i)=>
+ '<details class="domain" open><summary><span class="num">'+String(i+1).padStart(2,'0')+'</span>'+title+
+ '<span class="marks">'+counts(rows)+'</span></summary>'+rows.map(actionRow).join('')+'</details>')
+const half=Math.ceil(blocks.length/2)
+one('#tree').innerHTML=[blocks.slice(0,half),blocks.slice(half)].map(column=>'<div>'+column.join('')+'</div>').join('')
+const branches=all('.domain'),leaves=all('.leaf')
+const opened=()=>branches.every(b=>b.open)
+function label(){fold.textContent=opened()?'全部收起':'全部展开'}
+function assessment(skill){
+ const {level,evidence,limit,next,pr}=skill
+ return '<dl><dt>成熟度</dt><dd class="method">'+lamp(level,maturity)+maturity[level]+'</dd>'+
+  '<dt>依据</dt><dd>'+evidence+' <a href="https://github.com/xiongxianfei/AgentCompany/pull/'+pr+'" target="_blank" rel="noopener noreferrer">PR #'+pr+'</a></dd>'+
+  '<dt>局限</dt><dd>'+limit+'</dd><dt>下一步</dt><dd>'+next+'</dd></dl>'
+}
+const table=one('.table'),detail=one('#pair')
+const domains=tree.map(([,rows])=>new Set(rows.flatMap(r=>r[2])))
+table.innerHTML='<thead><tr><th>Skill<button id="jump" hidden>查看详情 ↓</button></th>'+
+ tree.map(([name],i)=>'<th scope="col"><button aria-controls="pair" data-area="'+i+'"><span>'+name+'</span></button></th>').join('')+'</tr></thead><tbody>'+
+ names.map(k=>'<tr><th scope="row"><button aria-controls="pair" data-key="'+k+'">'+lamp(skills[k].level,maturity)+
+ '<span>'+k+(skills[k].lab?' ＊':'')+'</span></button></th>'+
+ domains.map(keys=>'<td>'+(keys.has(k)?'●':'')+'</td>').join('')+'</tr>').join('')+'</tbody>'
+const jump=one('#jump')
+jump.onclick=()=>{detail.focus();detail.scrollIntoView({block:'start'})}
+function compare(area=-1){
+ const areas=domains.map((keys,j)=>j===area||pair.length>0&&pair.every(k=>keys.has(k)))
+ areas.forEach((hit,j)=>{
+  const cell=table.rows[0].cells[j+1]
+  cell.classList.toggle('on',hit)
+  light(cell.querySelector('button'),j===area)
+ })
+ for(const row of table.tBodies[0].rows){
+  const button=row.querySelector('button'),key=button.dataset.key
+  const selected=pair.includes(key)
+  light(button,selected)
+  areas.forEach((hit,j)=>{
+   const shared=pair.length===1&&tree[j][1].some(r=>r[2].includes(key)&&r[2].includes(pair[0]))
+   row.cells[j+1].classList.toggle('on',hit&&(j===area||selected||shared))
+  })
+ }
+ jump.hidden=detail.hidden=area<0&&!pair.length
+ if(detail.hidden){detail.replaceChildren();return}
+ if(area>=0){
+  const [name,rows]=tree[area]
+  detail.innerHTML='<b>'+name+'</b><dl>'+rows.map(([action,,tools])=>
+   '<dt>'+action+'</dt><dd>'+(tools.map(entryLabel).join('、')||levels[0])+'</dd>'
+  ).join('')+'</dl>'
+  return
+ }
+ const overlap=items.filter(r=>pair.every(k=>r[2].includes(k))).map(r=>r[0])
+ const areaNames=tree.filter((t,i)=>areas[i]).map(t=>t[0])
+ const single=pair.length===1
+ detail.innerHTML=pair.map(k=>'<div><b>'+k+'</b>　'+skills[k].role+'</div>').join('')+
+  (single?assessment(skills[pair[0]]):'')+
+  '<div class="meta">'+(single?'涉及领域':'共同领域')+'　'+(areaNames.join('、')||'无')+'</div>'+
+  '<div class="meta">'+(single?'支持能力':'共同能力')+'　'+(overlap.join('、')||'无')+'</div>'
+}
+function show(){
+ panes.forEach((p,i)=>p.hidden=i!==view)
+ tabs.forEach((b,i)=>light(b,i===view))
+}
+tabs.forEach((b,i)=>b.onclick=()=>{view=i;show()})
+one('#outcome').onclick=e=>{
+ const target=e.target.closest('[data-route]')
+ if(target){route=+target.dataset.route;quadrants();tiles[cell].focus({preventScroll:true})}
+}
+picker.onchange=()=>{route=+picker.value;quadrants()}
+tiles.forEach((t,i)=>t.onclick=()=>{cell=i;quadrants()})
+fold.onclick=()=>{const expand=!opened();branches.forEach(b=>b.open=expand);if(!expand)leaves.forEach(b=>b.open=false);label()}
+branches.forEach(branch=>branch.addEventListener('toggle',label))
+table.onclick=e=>{
+ const header=e.target.closest('[data-area]')
+ if(header){
+  pair=[]
+  compare(header.getAttribute('aria-pressed')==='true'?-1:Number(header.dataset.area))
+  return
+ }
+ const key=e.target.closest('button')?.dataset.key;if(!key)return
+ pair=pair.includes(key)?pair.filter(k=>k!==key):pair.length===2?[key]:[...pair,key]
+ compare()
+}
+show()
+quadrants()
+label()
+compare()
+})()
+</script>
+</body>
+</html>

@@ -40,6 +40,8 @@ If your usual tools work, keep the check and stop there. You can [work on paper]
 
 ## Recommended skills
 
+Open the [interactive maps (Chinese)](docs/maps.html) locally to find help, compare skills and explore what to improve next. See [how to maintain the maps](docs/CAPABILITIES.md).
+
 Open a question for an example. Copy the prompt's text block and add your request. In Codex, [install the skills](#optional-codex-setup) you use often. The [project instructions](native/AGENTS.md#adapt-to-the-work) help Codex choose how to respond even when you omit the skill name. Automatic selection can miss.
 
 For help with wording, [start with what the reader should understand or do](handbook/getting-started.md#help-with-wording). Otherwise choose by [what you need right now](handbook/getting-started.md#choose-by-what-you-need) or [see the judgment behind a clearer request](handbook/best-practices.md).
