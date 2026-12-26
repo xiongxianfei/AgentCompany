@@ -25,6 +25,8 @@ A credible risk can justify a precaution. Try a supported input that exposes it.
 
 Would a shorter average wait prove success? A caller who leaves the queue for a callback could still be waiting at close. Check the final result for every eligible caller, including missed callbacks. If the user asked only for ideas, judging the proposals is enough.
 
+When judging real work from feedback, include accepted work as well as returns. A desk can close a ticket before calling back. A caller can get an answer only because a colleague noticed the omission. The ticket status, the caller's outcome and the extra work support different claims. If you only have the ticket, report what it shows and leave the rest open.
+
 Give a substitute operator the handover and usual queue. A reviewer judging the shift needs the service agreement and call records too. Suppose a caller explicitly chose tomorrow and the agreement allows that. Two reviewers missing the exception might agree on the same false alarm. Check disputed or surprising verdicts against the governing evidence, even when reviewers agree.
 
 Use a known failure or [plant a fault](https://testing.googleblog.com/2021/04/mutation-testing.html) that matters to the user. Hide which copy changed. The check should reject the fault for the right reason, accept valid alternatives and pass after correction. If it misjudges either, keep the original verdicts and apply revised criteria to both versions. A planted error cannot establish frequency.
@@ -346,6 +348,10 @@ Record full, partial or missing support for each judgment and show the evidence 
 ## Comparing approaches
 
 Choose the comparison that can settle the question. To isolate an edit, compare the current and proposed versions of the affected form. To choose between native Codex, a short prompt and a skill, try each available option on the same fresh problems. Match settings, access, budgets and required reviews. Record the versions actually used. Include failed attempts, follow-ups, research, delegation, review and corrections in total tokens, elapsed time and monetary cost. Report unknowns explicitly.
+
+**Would a retry alone have worked?** If you selected failures from variable runs, keep those first attempts and rerun the unchanged original alongside the revision in fresh sessions. Give both the same information and opportunities to retry. If the revision recovers four cases and the original recovers three of those, only one recovery favors the edit. Without the control, report recovery and leave its cause open.
+
+**How many different cases support the claim?** Trace reports to the original work. Two audits of the same ten tickets can reveal different faults but still cover ten tickets. Count shared cases once and keep the separate judgments. If overlap is unknown, report the sets separately.
 
 Compare outcomes case by case. Suppose both versions answer eight of the same ten callers. One newly served caller can hide another left waiting. Identify both. Check who intervened and what a repair broke, even on work that already failed. If a simpler route works as well, what does the extra instruction, tool or review buy?
 

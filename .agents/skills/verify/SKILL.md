@@ -13,7 +13,7 @@ Before testing, say what the user should achieve, what could look right yet fail
 
 Reproduce a [reported defect](../../../benchmarks/EVALUATION.md#reproduce-a-reported-defect) through the supported workflow on the unchanged base. Run the same test on both revisions with identical inputs and expectations. A deterministic fix needs failure for the claimed reason, then success. If both pass, trace what reached the component. Drop redundant fixes. Missing evidence leaves the claim open.
 
-Test the working tree’s `skills/<name>/SKILL.md` or exact prompt from `PROMPTS.md` in fresh sessions. Confirm which ran. [Match the baseline](../../../benchmarks/EVALUATION.md#comparing-approaches) for improvement claims. Repeat variable trials and report mixed results. Test unfamiliar work before claiming transfer.
+Test the working tree’s `skills/<name>/SKILL.md` or exact prompt from `PROMPTS.md` in fresh sessions. Confirm which ran. [Match the baseline](../../../benchmarks/EVALUATION.md#comparing-approaches) for improvement claims. Repeat variable trials and report mixed results. When retesting selected failures, retry the original unchanged alongside the revision. Test unfamiliar work before claiming transfer.
 
 Give workers their normal inputs without answer keys or future turns. Give independent reviewers the brief, governing rules and outcome evidence. Hide version labels.
 
@@ -31,4 +31,6 @@ Does a [new check](../../../benchmarks/EVALUATION.md#challenge-the-check) reject
 
 Separate risks from reproduced defects. Retest authorized fixes through delivery. Did anything break or become harder?
 
-Recommend what to keep, change or drop. Report what ran, paired gains and losses, effort and uncertainty. A working tool, better decisions and less rework each need evidence. Simulations cannot establish human learning or real savings. Stop when more evidence would leave the decision unchanged.
+Trace overlapping reports to the underlying cases. Count each case once for breadth. For claims about real outcomes, check what happened after acceptance and who had to finish the work. Leave unseen outcomes open.
+
+Recommend what to keep, change or drop. Report what ran, paired gains and losses, effort and uncertainty. Simulations cannot establish human learning or real savings. Stop when more evidence would leave the decision unchanged.
