@@ -13,9 +13,28 @@ If everyone knows what counts as done, “Are we done?” may be enough. These e
 | Why is the daily brief still using the old wording? | Why is the wording unchanged? Check whether this update was approved and which instructions are active. | Trace the specific change |
 | Retry the failed request. | Check the first request. Resend it only if it failed and can no longer go through. | Avoid duplicate actions |
 | Keep our records in English. | Use English for internal records. Check that readers still get the usual translation. | Protect existing behavior ([regression testing](https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=30)) |
-| Are we done? | Have we verified the release on both Windows and WSL? What's still open? | Match evidence to scope |
+| Are we done? | We promised Windows and WSL support. Which release checks are still open? | Match evidence to scope |
 | Sum up the discussion. | What did we decide, why, and what did we leave open? | Separate decisions from proposals |
 | Teach me how you spotted that. | Show me the clue you used. Let me look for the same pattern in a different problem. | Practice [transfer of learning](https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/analogical-learning-in-negotiation-teams-comparing-cases-promotes-learning/) |
 | Let's remember this lesson. | Capture what tipped us off and when the same clue could mislead us. | Identify limits |
 
 **Try your own.** Could someone answer your rewrite and still miss the original question? In a handover, for instance, a colleague might understand the update yet miss who should act next. [Find the distinction that matters](../skills/terminology/references/questioning.md).
+
+## Did we cancel fewer lessons?
+
+In this practice case, a tutoring coordinator wants to tell families, “We cancelled fewer lessons this week.” The morning lists show five cancellations last week and three this week. Each list is printed at 8 a.m. Which record would you check before sending the update?
+
+<details>
+<summary>Compare your choice with the booking record</summary>
+
+Each week the center promised 100 lessons. Last week it cancelled five after the lists were printed. This week it withdrew seven the night before and cancelled three more after printing. All other lessons went ahead.
+
+For families, write “We cancelled 10 of the 100 lessons we promised this week, up from 5 last week.” If the shift lead asks only about cancellations after printing, the count really did fall from five to three.
+
+**Which cases could disappear before counting starts?** For the next family update, start with confirmed bookings and match each one to what happened. A second copy of the morning list would still miss the seven.
+
+**Only have the morning lists?** Ask the bookings team, “How many confirmed lessons did we cancel before printing in each week?” Leave the full-week comparison open until you know. The two counts are enough. Keep family names private.
+
+</details>
+
+The example borrows a distinction from the [Office of Rail and Road](https://dataportal.orr.gov.uk/media/lvqlsyh3/passenger-performance-quality-report.pdf#page=6). A train removed before the timetable is finalized can be absent from the day's cancellation figures.
