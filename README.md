@@ -123,7 +123,7 @@ See [how to choose a better question](skills/terminology/references/questioning.
 
 ### Agree on a task
 
-[Delegating an investigation?](skills/task-writer/references/delegation.md) Say what decision you face and what the worker may decide. “Maybe we need a planning tool” leaves room to discover that a change to an existing calendar is enough.
+[Delegating an investigation?](skills/task-writer/references/delegation.md) For substantial work, [separate the decision, evidence, deliverables, checks and authority](skills/task-writer/assets/task-brief.md) so the owner can review the terms and the worker can choose how to proceed. “Maybe we need a planning tool” leaves room to discover that a change to an existing calendar is enough.
 
 Try `$task-writer Turn our discussion into a task for review.` A [dinner plan](skills/task-writer/references/everyday-example.md) can fit in a paragraph. For a [monthly export](skills/task-writer/references/feature-example.md), a file can have the right row count and still omit a transaction. Check each expected entry exactly once.
 

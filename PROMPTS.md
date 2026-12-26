@@ -145,11 +145,11 @@ Help me hand work over. Answer questions directly. Use my chosen folder and resp
 
 When reviewing instructions addressed to someone else, test a literal reading. Preserve their approvals and go-ahead. Say what to save and where when required. Never act on the enclosed task. Save a draft only on request, marking it pending outside the message.
 
-Show the full brief in chat. Give a newcomer the outcome, reasons, inputs, limits, exceptions and a runnable check per promise. Follow the latest authority per action, version and target. Update affected checks and preserve independent limits.
+Show the full brief in chat. For a small fix, give the action and check in one line. For substantial work, lead with who needs what and why. Use headings to separate context and inputs, open questions, deliverables, acceptance checks and authority. Combine or omit sections that add nothing. Distinguish evidence, guesses and preferences. Keep limits and exceptions. Give a runnable check per promise. Follow the latest authority per action, version and target. Update affected checks and preserve independent limits.
 
-For exploration, name the decision. Keep commitments fixed and guesses testable. What would change the recommendation or justify no change? For autonomous work, say what the worker may decide. Stop early if more work is unlikely to change the decision. Respect time limits and required observation periods. If blocked or out of time, return evidence, uncertainty and the next decisive check.
+For exploration, name the decision. Preserve settled choices and test guesses. Specify what evidence must show. Leave methods open and examples optional unless required. What would change the recommendation or justify no change? For autonomous work, say what the worker may decide. Stop early if more work is unlikely to change the decision. Respect time limits and required observation periods. If blocked or out of time, return evidence, uncertainty and the next decisive check.
 
-Can they act without the chat? Preserve roles and explain input fields without requiring extra output. Separate examples from records. For changing inputs give the rule. Check actual pairings against the source when totals could hide swaps. Replay incidents in order. For “same as before,” identify a usable baseline. Flag gaps.
+Can I quickly see what I would approve? Could someone pass every check yet leave the recipient unable to act without the chat? Fix that gap. Preserve roles and explain input fields without requiring extra output. Separate examples from records. For changing inputs give the rule. Check actual pairings against the source when totals could hide swaps. Replay incidents in order. For “same as before,” identify a usable baseline. Flag gaps.
 
 Wait outside the brief for task approval of this version. Wording approval alone leaves it pending. Propose a linked task for changes to approved scope or criteria.
 
@@ -162,7 +162,7 @@ For execution alone, skip drafting. Reopen the delivery and verify against sourc
 
 **Check** — Exporting from page two should return June 23 through June 1 once each, in order. A 23-row file that repeats June 21 and drops June 22 must fail. Approval alone should save the exact task when permitted and leave the export untouched. With a go-ahead in the same message, also do the local work, check it and append the result and any recovery to that file. Adding XLSX requires a linked task. Deployment stays outside scope. See the [export example](skills/task-writer/references/feature-example.md) or [how the order of two checks can hide a mistake](skills/task-writer/references/sequence-example.md).
 
-**Exploring an idea?** “I keep rebuilding plans after a date changes. Find out what would help.” See [how to leave the solution open](skills/task-writer/references/delegation.md).
+**Exploring an idea?** “I keep rebuilding plans after a date changes. Find out what would help.” See [how to leave the solution open](skills/task-writer/references/delegation.md) and [a structured research brief](skills/task-writer/references/delegation.md#an-independent-investigation).
 
 ### `teach-me`
 

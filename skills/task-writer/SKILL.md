@@ -7,9 +7,49 @@ license: Apache-2.0
 
 # Write a task someone else can finish
 
-Write for someone who missed the conversation. Match the user's language and format. Answer a question directly. A small edit may need only the change and a check at that spot.
+Write for someone who missed the conversation. Match the user's language and format. Answer a question directly. In discussion, lead with the recommendation and trade-off.
 
 Use the assigned working folder from the first lookup. Resolve relative paths there. Keep excluded files closed. Check permission per file, including appends. Respect read-only requests and required reviews. Report blocked writes in chat.
+
+For a message addressed to someone else, [review without acting](#whose-instruction-is-it). For an approved task, [save the agreed text](#save-on-approval) without restructuring it.
+
+## Start with the decision or change
+
+Say who needs to do what differently and why. If the user suggests a solution, check whether they chose it. “Maybe we need a calendar” leaves the solution open. “Test the calendar we chose” fixes the solution and leaves its adequacy open.
+
+**What is still open?** For [exploration or autonomous work](references/delegation.md), name the decision the evidence must inform. Treat a suspected cause as a hypothesis. What finding would change the recommendation or justify keeping what works? Preserve settled choices.
+
+For a long assignment, say what the worker can decide alone. Within the agreed limits, let them choose methods and stop when further work is unlikely to change the decision. Respect any required observation period. If time or access runs out, ask for evidence so far, what remains uncertain and the next decisive check.
+
+Apply the latest authorized decision per action, version and destination. Replace superseded work and checks together. Keep independent limits, reasons, units, exceptions, affected components, required steps and reviews. Leave other methods open.
+
+## Define the handoff
+
+Name the smallest usable delivery, who will use it and where it goes. Include the labels and evidence needed to decide from it alone. Carry over [essential roles and field meanings](references/handoff-example.md). Explain how to read the input. Include only fields the recipient needs in the output. Separate illustrations from records. For changing inputs, give the rule so yesterday’s answer cannot become tomorrow’s requirement.
+
+If two readings change the result, show where they differ. Check permitted sources first. Ask only if the gap prevents a useful proposal. Otherwise flag the affected step and what would settle it. Never invent targets, owners, deadlines or approval.
+
+## Give the recipient a check they can run
+
+Give an action, expected result and accessible evidence for each promise that can fail independently. A sample can prove a layout but cannot establish a live connection.
+
+**Replay the reported failure in order.** Follow the same item through retries and return visits. Check what should change and survive at the critical moment. See [matching prices and delayed approval](references/sequence-example.md).
+
+Try a plausible mistake and a valid alternative. When totals could hide swaps, check pairings. Test meaningful boundaries under comparable conditions. Isolate competing causes before combining exceptions.
+
+Use the agreed rule. For “same as before,” cite a usable comparison or a safe original input and result. Keep private evidence in place. If the original is missing, leave the check open and say what would settle it. A replacement rule can legitimately give a different result.
+
+## Make the agreement easy to review
+
+For a simple change, keep the action and its check together in a sentence. See the [dinner request](references/everyday-example.md). Respect a requested format.
+
+For substantial work, use descriptive headings. Start with the outcome. Group background and inputs by what they establish. Distinguish facts, hypotheses and preferences when confusing them would steer the work. Give open questions their own space if they shape the investigation. Make deliveries, acceptance checks and authority easy to locate. See the [brief outline](assets/task-brief.md) for larger tasks. Combine related parts and omit empty ones. See a [feature](references/feature-example.md) and an [independent investigation](references/delegation.md#an-independent-investigation).
+
+Review each “use,” “include” or “compare.” Did the owner require it, or would the result be unverifiable without it? Otherwise move it to an optional example or cut it. “A trip is one example” allows a rehearsal schedule. “Demonstrate a flight change” requires one.
+
+Scan as the owner. Can you tell what you would approve and what remains open? Then follow the brief without the chat. Could a worker satisfy every check yet leave the next person unable to act? Fix the brief itself.
+
+Show the full proposal or revision in chat. Link inputs relative to the intended task file. Keep your draft status and approval request outside the description. Include only holds the user placed on the recipient. Wait for approval of the version shown, even after an earlier go-ahead. If an approved task’s scope or acceptance criteria change, pause the affected work and propose a new task linking to the original.
 
 ## Whose instruction is it?
 
@@ -26,32 +66,6 @@ Preserve the recipient's permissions and start conditions. If they must save som
 Use the requested path or project convention. Otherwise use the next number after the highest in `tasks/`, starting at 001, the creation date and a short name, e.g. `tasks/001-20261114-export-history.md`. Create missing folders. Create a new file exclusively. Reuse a matching record with its history. Report a conflict and leave a different task untouched, even for results.
 
 Copy only the approved description verbatim, including paths and checks. Omit surrounding chat about approval, filing and timing. Compare the new file with the approved text.
-
-## Draft the agreement
-
-Name the smallest deliverable the recipient can use. Include the labels and evidence needed to decide from it alone. In discussion, lead with the recommendation and trade-off. Separate commitments from options.
-
-**What is still open?** For [exploration or autonomous work](references/delegation.md), name the decision the evidence must inform. Treat a suspected cause or proposed solution as a hypothesis. What finding would change the recommendation or justify keeping what works? Preserve settled choices.
-
-For a long assignment, say what the worker can decide alone. Within the agreed limits, let them choose methods and stop when further work is unlikely to change the decision. Respect any required observation period. If time or access runs out, ask for evidence so far, what remains uncertain and the next decisive check.
-
-Apply the latest authorized decision per action, version and destination. Replace superseded work and checks together. Keep independent limits, reasons, units, exceptions, affected components, required steps and reviews. Leave other methods open.
-
-**Read the brief without the chat.** Carry over [essential roles and field meanings](references/handoff-example.md). Explain how to read the input. Include only fields the recipient needs in the output. Separate illustrations from records. For changing inputs, give the rule so yesterday’s answer cannot become tomorrow’s requirement.
-
-If two readings change the result, show where they differ. Check permitted sources first. Ask only if the gap prevents a useful proposal. Otherwise flag the affected step and what would settle it. Never invent targets, owners, deadlines or approval.
-
-Show the full proposal or revision in chat. Link inputs relative to the intended task file. Keep your draft status and approval request outside the description. Include only holds the user placed on the recipient. Wait for approval of the version shown, even after an earlier go-ahead. If an approved task’s scope or acceptance criteria change, pause the affected work and propose a new task linking to the original. See the [short example](references/everyday-example.md), [optional brief](assets/task-brief.md) and [worked example](references/feature-example.md).
-
-## Give the recipient a check they can run
-
-Give an action, expected result and accessible evidence for each promise that can fail independently. A sample can prove a layout but cannot establish a live connection.
-
-**Replay the reported failure in order.** Follow the same item through retries and return visits. Check what should change and survive at the critical moment. See [matching prices and delayed approval](references/sequence-example.md).
-
-Try a plausible mistake and a valid alternative. When totals could hide swaps, check pairings. Test meaningful boundaries under comparable conditions. Isolate competing causes before combining exceptions.
-
-Use the agreed rule. For “same as before,” cite a usable comparison or a safe original input and result. Keep private evidence in place. If the original is missing, leave the check open and say what would settle it. A replacement rule can legitimately give a different result.
 
 ## Execute and verify
 
