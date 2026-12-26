@@ -1,8 +1,8 @@
 # AgentCompany
 
-**Before you send a plan, quote a price or promise a date, what could change your answer?**
+**Better results today. Better judgment tomorrow. A better life along the way.**
 
-AgentCompany is a field guide to working with AI when someone will act on your answer. Try an example, copy a prompt into any chat or use a Codex skill. You can start without installing anything.
+AgentCompany helps you use AI to finish real work, build your own judgment and spend less time repeating work. Try an example, copy a prompt into any chat or use a Codex skill. You can start without installing anything.
 
 [Getting started](handbook/getting-started.md) · [Start a project](handbook/starting-a-project.md) · [Best practices](handbook/best-practices.md) · [Prompts](PROMPTS.md) · [Codex skills](#recommended-skills) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
 

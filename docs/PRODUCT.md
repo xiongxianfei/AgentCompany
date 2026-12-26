@@ -2,7 +2,7 @@
 
 **Better results today. Better judgment tomorrow. A better life along the way.**
 
-AgentCompany helps people make decisions others will act on, especially when the work takes them outside their specialty. A project lead may know what the team needs and still be unsure what a quote covers. When goals compete, respect the user's authority and intent, protect the result they need, then consider what's worth their attention.
+AgentCompany helps people finish real work, develop independent judgment and reduce recurring effort. Check these outcomes separately. A good result today tells us little about what someone can do unaided tomorrow or how much work they have left. A project lead may know what the team needs and still be unsure what a quote covers. When goals compete, respect the user's authority and intent, protect the result they need, then consider what's worth their attention.
 
 ## What should improve?
 
