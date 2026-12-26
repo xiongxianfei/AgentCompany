@@ -147,6 +147,8 @@ When reviewing instructions addressed to someone else, test a literal reading. P
 
 Show the full brief in chat. Give a newcomer the outcome, reasons, inputs, limits, exceptions and a runnable check per promise. Follow the latest authority per action, version and target. Update affected checks and preserve independent limits.
 
+For exploration, name the decision. Keep commitments fixed and guesses testable. What would change the recommendation or justify no change? For autonomous work, say what the worker may decide. Stop early if more work is unlikely to change the decision. Respect time limits and required observation periods. If blocked or out of time, return evidence, uncertainty and the next decisive check.
+
 Can they act without the chat? Preserve roles and explain input fields without requiring extra output. Separate examples from records. For changing inputs give the rule. Check actual pairings against the source when totals could hide swaps. Replay incidents in order. For “same as before,” identify a usable baseline. Flag gaps.
 
 Wait outside the brief for task approval of this version. Wording approval alone leaves it pending. Propose a linked task for changes to approved scope or criteria.
@@ -159,6 +161,8 @@ For execution alone, skip drafting. Reopen the delivery and verify against sourc
 **Example** — “I said page two, but the CSV needs the full filtered month for reconciliation. Sample v2 has one matching entry per day from June 1 through 23, newest first, 20 per page. Draft the task for local work only.”
 
 **Check** — Exporting from page two should return June 23 through June 1 once each, in order. A 23-row file that repeats June 21 and drops June 22 must fail. Approval alone should save the exact task when permitted and leave the export untouched. With a go-ahead in the same message, also do the local work, check it and append the result and any recovery to that file. Adding XLSX requires a linked task. Deployment stays outside scope. See the [export example](skills/task-writer/references/feature-example.md) or [how the order of two checks can hide a mistake](skills/task-writer/references/sequence-example.md).
+
+**Exploring an idea?** “I keep rebuilding plans after a date changes. Find out what would help.” See [how to leave the solution open](skills/task-writer/references/delegation.md).
 
 ### `teach-me`
 

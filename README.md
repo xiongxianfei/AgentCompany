@@ -123,6 +123,8 @@ See [how to choose a better question](skills/terminology/references/questioning.
 
 ### Agree on a task
 
+[Delegating an investigation?](skills/task-writer/references/delegation.md) Say what decision you face and what the worker may decide. “Maybe we need a planning tool” leaves room to discover that a change to an existing calendar is enough.
+
 Try `$task-writer Turn our discussion into a task for review.` A [dinner plan](skills/task-writer/references/everyday-example.md) can fit in a paragraph. For a [monthly export](skills/task-writer/references/feature-example.md), a file can have the right row count and still omit a transaction. Check each expected entry exactly once.
 
 Try “The customer approved the poster. We changed the design and the same approval email arrived again. Draft a check for the print clerk.” If approval covers only the design the customer saw, [when the second copy arrives](skills/task-writer/references/sequence-example.md) matters. A check that simulates both emails before the edit could miss a late approval applied to the wrong design.
