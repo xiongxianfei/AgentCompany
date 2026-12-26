@@ -1,14 +1,14 @@
 # AgentCompany
 
-**Better results today. Better judgment tomorrow. A better life along the way.**
+**Before you send a plan, quote a price or promise a date, what could change your answer?**
 
-AgentCompany draws on real work and expert practice to help you make decisions and learn from them.
+AgentCompany is a field guide to working with AI when someone will act on your answer. Try an example, copy a prompt into any chat or use a Codex skill. You can start without installing anything.
 
 [Getting started](handbook/getting-started.md) · [Start a project](handbook/starting-a-project.md) · [Best practices](handbook/best-practices.md) · [Prompts](PROMPTS.md) · [Codex skills](#recommended-skills) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
 
 ## Try it on a decision
 
-Paste this into any chat. To test your own judgment, write your sentence first.
+Try this on paper or in your usual chat. To practice, write your sentence before looking at the answer.
 
 ```text
 Eight hires lack software seats. We have three empty seats. Two are reserved for another team. We can use the third. New seats cost $30 each per month.
@@ -21,19 +21,22 @@ Check my $150 monthly estimate. Give my manager a one-sentence forecast of the e
 
 “We can reassign one seat, so seven new seats will cost an extra $210 a month.”
 
-The manager needs a forecast, so the sentence makes no request for approval. Next time a plan depends on spare capacity, ask “How much of it can we actually use?”
+The manager needs a forecast, so leave approval out. How much spare capacity can we actually use? If the other team releases one more seat to us, the sentence should say six new seats at $180 a month.
 
-Try changing one fact in the chat. “The other team only needs one of the two seats. We can use the other.” Look for a revised sentence with six new seats at $180 a month. Did the purpose of the message stay the same?
+**When can you stop checking?** Suppose one seat is available and two are uncertain. At $30 per seat, sold individually, the extra cost is $150 to $210 a month. “Will $210 cover it?” Yes. “Exactly how much will we pay?” Check the reservations first.
 
 </details>
 
 ## Use it on your work
 
-Write as you normally would. “Should I send it again?” calls for advice. “How could I have spotted this?” calls for a clue you can reuse. “Let me check my idea first” leaves the next step to you. You can switch mid-conversation without memorizing commands.
+Use your own words. Switch from practice to advice at any time.
 
-- **Get a better result.** Ask [think](PROMPTS.md#think) for a recommendation. Can the recipient act on the answer alone? If work stalls, use [step-back](PROMPTS.md#step-back) to see what actually changed.
-- **Practice your judgment.** For a decision you face now, tell [think](PROMPTS.md#think) “Let me decide first.” Afterward, ask “Which fact could change my decision?” To practice in a new setting, use [teach-me](PROMPTS.md#teach-me).
-- **Protect your time.** Ask directly for routine work. Say “Just the result” to skip coaching. On paper, start with a few keywords and keep the page to yourself.
+- **I need an answer.** Say who needs to do what. Ask [think](PROMPTS.md#think) for advice. For routine work, ask directly. “Just the result” skips coaching.
+- **Something feels wrong.** Describe what happened. [Trace a failed attempt](PROMPTS.md#step-back) or [find what a report leaves out](handbook/best-practices.md#did-we-cancel-fewer-lessons).
+- **I need a better idea.** Start with the last attempt. [What could a choir try tonight](handbook/starting-a-project.md#would-a-perfect-solution-help) before building an app?
+- **I want to try first.** “Let me decide what to check. Wait for my answer.” Try [teach-me](PROMPTS.md#teach-me) for practice in another setting.
+
+If your usual tools work, keep the check and stop there. You can [work on paper](handbook/daily-work.md) without sharing your notes.
 
 ## Recommended skills
 
