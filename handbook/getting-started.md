@@ -20,19 +20,25 @@ Starting a project? Try the [start-project prompt](../PROMPTS.md#start-project) 
 
 ## Choose by what you need
 
-Say it in your own words. Each link opens a prompt you can copy into any chat. In Codex you can also [install a skill](../README.md#optional-codex-setup). If the assistant misses your intent, name the installed skill, for example `$express`, and say what you want back.
+Say it in your own words. You can copy the prompts into any chat. In Codex you can also [install a skill](../README.md#optional-codex-setup). If the assistant misses your intent, name the installed skill, for example `$express`, and say what you want back.
 
-| When you're stuck | Try saying | Skill |
+| When you're stuck | Try saying | Start here |
 | --- | --- | --- |
 | A proposal sounds right too quickly | “Which fact could change your recommendation?” | [think](../PROMPTS.md#think) |
-| You want to see how to prevent a misunderstanding | “Sharpen ‘Check the budget.’ I need to know whether we have permission to spend.” | [terminology](../PROMPTS.md#terminology) |
-| You have a draft | “Will this sound like a request for approval? Feedback only.” | [express](../PROMPTS.md#express) |
+| You need better wording | “Help me ask about the budget.” | [Choose by intent](#help-with-wording) |
 | Someone else will do the work | “Turn our decision into a task a colleague can deliver and I can check.” | [task-writer](../PROMPTS.md#task-writer) |
 | Someone else will resume the work | “What has passed, what's still open and where should they start?” | [wrap-up](../PROMPTS.md#wrap-up) |
 | You want to do it yourself next time | “Here's my attempt. Which clue did I miss? Let me try again.” | [teach-me](../PROMPTS.md#teach-me) |
 | A correction could help on another project | “What should we check earlier next time? When would that check mislead us?” | [capture](../PROMPTS.md#capture) |
 
 Curious about a topic you wouldn't have thought to ask about? The experimental [expand-my-horizons](../lab/expand-my-horizons/README.md) offers a short article connected to your interests.
+
+## Help with wording
+
+Tell the assistant what the reader should do. You can use the same rough phrase for either job.
+
+- **Make the question precise.** “By ‘check the budget’ I mean permission to spend. Just give me the question.” → “Are we authorized to spend this amount?” Try [terminology](../PROMPTS.md#terminology).
+- **Edit the message.** “Polish ‘check the budget’ for a colleague. I need feedback only, by Friday. Just the English sentence.” → “Please send your feedback on the budget by Friday.” Try [express](../PROMPTS.md#express).
 
 ## Keep control of the work
 

@@ -37,6 +37,20 @@ If tonight’s message solves the problem, stop. Otherwise [test what could chan
 - **Will it work here?** If singers need to practice on the train without reception, try reopening the downloaded recording and finding the last cue offline. An online demo leaves that step untested.
 - **Is it worth doing every week?** Leave the usual recording available. At the next rehearsal ask singers to show you how they found their entrance. Separate people who chose their old method from those who never saw the cues or had no chance to practice. Praise alone won't tell you whether to keep preparing them.
 
+## What happened last time?
+
+A tool library is considering a live calendar because riders leave empty-handed. Before building it, ask what happened on the last trip. If nobody knows, try this anonymous desk slip with permission. Leave gaps unknown.
+
+> What made the rider set out? ___ · Pickup status when they left and how we know ___ · What prevented collection? ___
+
+An offer mistaken for a booking calls for a clearer notice. Try “Saturday offered. Wait for confirmation before travelling.” Change the status to confirmed and check that the reader now knows when to go. Someone who understood the offer and stopped by anyway gives little reason to rewrite it. If staff confirmed a drill still on loan, check returns before promising pickup. A sheet marked “confirmed” today cannot establish what the rider knew yesterday.
+
+**Would people switch?** Offer the calendar alongside the usual option. With permission to count anonymously, mark one line per visit.
+
+> First set aside visits where an option was unavailable or the choice was never offered. Otherwise mark declined, choice unknown, or the chosen option alongside its result (unaided, helped, unfinished or unknown).
+
+Three calendar users and three successful pickups could describe entirely different people. A first-time user can show uptake, but only someone who used the old method can show a switch. Leave prior use unknown unless established.
+
 ## Start from existing work
 
 In `20261225-notes`, a sheet of paper divided into **Target**, **Inbox** and **Resume** already worked well for the writer. The open question was what to carry into a searchable monthly file. A shorter draft had dropped a useful idea. Copying every line would make the evening review harder to sustain.
