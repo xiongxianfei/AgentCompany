@@ -1,4 +1,5 @@
 """Offline checks shared by the source checkout and the portable package."""
+from datetime import datetime, timezone
 from functools import cache
 import os
 from pathlib import Path
@@ -299,29 +300,68 @@ class Catalog(unittest.TestCase):
                 self.assertEqual(result.stdout, "")
 
     def test_reuse_append(self):
-        append = runpy.run_path(str(ROOT / "skills/capture/scripts/append.py"))["append"]
-        with tempfile.TemporaryDirectory() as folder:
-            note = Path(folder).resolve() / "lesson.md"
-            with self.assertRaises(FileNotFoundError):
-                append(note, "abcdef123456", "Improved", "Missing")
-            original = "Earlier lesson \\u65e7\\r\\n- Reuse 2026-01-01 | No change | Kept plan. <!-- reuse:111111111111 -->".encode()
-            note.write_bytes(original)
-            for outcome in ("Applied", "Rejected", "No change", "Pending"):
-                with self.assertRaises(ValueError):
-                    append(note, "abcdef123456", outcome, "Unverified.")
-                self.assertEqual(note.read_bytes(), original)
-            append(note, "abcdef123456", "Improved", "New check exposed a duplicate.")
-            first = note.read_bytes()
-            self.assertTrue(first.startswith(original))
-            self.assertIn(b"Improved | New check exposed a duplicate.", first)
-            append(note, "abcdef123456", "Improved", "Retry")
-            self.assertEqual(note.read_bytes(), first)
-            with self.assertRaises(ValueError):
-                append(note, "abcdef123457", "Improved", "First\nSecond")
-            append(note, "abcdef123457", "Harmful", "Extra check delayed delivery.")
-            self.assertIn(b"Harmful | Extra check delayed delivery.", note.read_bytes())
-            self.assertTrue(note.read_bytes().startswith(first))
-            self.assertEqual(list(note.parent.iterdir()), [note])
+        with tempfile.TemporaryDirectory(prefix="reuse notes ") as folder:
+            root = Path(folder).resolve()
+            count, timing = root / "count.md", root / "timing.md"
+            saved = {}
+
+            def record(note, key, outcome, detail, *, reject=False, retry=False):
+                start = datetime.now(timezone.utc).date()
+                result = subprocess.run(
+                    [sys.executable, "-IB", "scripts/append.py", note, key, outcome, detail],
+                    cwd=SKILLS / "capture", capture_output=True)
+                end = datetime.now(timezone.utc).date()
+                if reject:
+                    self.assertNotEqual(result.returncode, 0)
+                else:
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                if not (reject or retry):
+                    before, after = saved[note], note.read_bytes()
+                    self.assertTrue(after.startswith(before))
+                    suffix = after[len(before):].decode()
+                    self.assertTrue(before.endswith(b"\n") or suffix.startswith(("\n", "\r\n")))
+                    lines = [line for line in suffix.splitlines() if line.strip()]
+                    self.assertEqual(len(lines), 1, lines)
+                    self.assertTrue(lines[0].startswith("- Reuse "))
+                    heading, status, evidence = (part.strip() for part in lines[0].split("|", 2))
+                    when = datetime.fromisoformat(heading.removeprefix("- Reuse "))
+                    day = when.astimezone(timezone.utc).date() if when.tzinfo else when.date()
+                    self.assertIn(day, (start, end))
+                    self.assertEqual(status, outcome)
+                    marker = f"<!-- reuse:{key} -->"
+                    self.assertTrue(evidence.endswith(marker), evidence)
+                    self.assertEqual(evidence.removesuffix(marker).rstrip(), detail)
+                    saved[note] = after
+                self.assertEqual(set(root.iterdir()), set(saved))
+                for path, contents in saved.items():
+                    self.assertEqual(path.read_bytes(), contents)
+
+            key = "a013ec209d47f9816bc4b7d2e53fdcc8"
+            record(count, key, "Improved", "Missing", reject=True)
+            saved[count] = ("Earlier lesson \u65e7\r\n"
+                            "- Reuse 2026-01-01 | No change | Kept plan. <!-- reuse:111111111111 -->").encode()
+            saved[timing] = b"Timing lesson\n\n## Reuse Evidence\n"
+            for path, contents in saved.items():
+                path.write_bytes(contents)
+                os.utime(path, (946684800, 946684800))  # An old note can have new evidence.
+            for outcome in ("Applied", "Rejected", "No change", "Pending", "improved"):
+                record(count, key, outcome, "Unverified.", reject=True)
+            record(count, key[:12] + "z", "Improved", "Invalid key.", reject=True)
+            record(count, key, "Improved", "First\nSecond", reject=True)
+
+            # One task can benefit from one lesson and suffer from another.
+            benefit = "Comparing rows exposed a duplicate £5 charge.".ljust(500, ".")
+            # The limit counts characters. The pound sign takes two UTF-8 bytes.
+            record(count, key, "Improved", benefit + ".", reject=True)
+            record(count, key, "Improved", benefit)
+            record(count, key, "Improved", "Retry", retry=True)
+            record(timing, key, "Harmful", "Extra check delayed delivery.")
+
+            # The same finding can recur on a different task. A retry still refers to the first.
+            record(count, key[:12], "Improved", benefit)
+            record(count, key, "Improved", "Delayed retry", retry=True)
+            record(count, key, "Harmful", "Conflicting retry", retry=True)
+            record(timing, key[:12], "Improved", "Earlier review caught a late order.")
 
     def test_execution_rules(self):
         rules = (ROOT / "native/AGENTS.md").read_text(encoding="utf8")
