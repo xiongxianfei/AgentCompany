@@ -26,7 +26,7 @@ Say it in your own words. You can copy the prompts into any chat. In Codex you c
 | --- | --- | --- |
 | A proposal sounds right too quickly | “Which fact could change your recommendation?” | [think](../PROMPTS.md#think) |
 | You need better wording | “Help me ask about the budget.” | [Choose by intent](#help-with-wording) |
-| Someone else will do the work | “Turn our decision into a task a colleague can deliver and I can check.” | [task-writer](../PROMPTS.md#task-writer) |
+| Someone else will do the work | “Draft a brief for a colleague. We agreed on the goal. Leave the method open.” | [task-writer](../PROMPTS.md#task-writer) |
 | Someone else will resume the work | “What has passed, what's still open and where should they start?” | [wrap-up](../PROMPTS.md#wrap-up) |
 | You want to do it yourself next time | “Here's my attempt. Which clue did I miss? Let me try again.” | [teach-me](../PROMPTS.md#teach-me) |
 | A correction could help on another project | “What should we check earlier next time? When would that check mislead us?” | [capture](../PROMPTS.md#capture) |

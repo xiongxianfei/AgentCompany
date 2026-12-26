@@ -19,7 +19,7 @@
 
 ## Approach
 
-[Required steps, reviews and affected components. Label suggested methods as options. Leave room to investigate an unknown cause.]
+[Required steps, reviews and affected components. What may the recipient decide? Which methods are suggestions? For an investigation, what evidence could change the recommendation? For autonomous work, when should the recipient stop and what should they return if the decision is still open?]
 
 ## Verification
 

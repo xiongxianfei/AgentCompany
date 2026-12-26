@@ -1,7 +1,7 @@
 ---
 name: task-writer
 description: >
-  Turn a request or agreement into a task someone can carry out and review when the user wants an actionable brief. Define scope, deliverables and acceptance criteria. Use also to save an approved task or append results and evidence.
+  Turn a request or agreement into a task someone can carry out and review when the user wants an actionable brief. Draft briefs for investigations and autonomous work. Define scope, deliverables and acceptance criteria. Use also to save an approved task or append results and evidence.
 license: Apache-2.0
 ---
 
@@ -29,7 +29,11 @@ Copy only the approved description verbatim, including paths and checks. Omit su
 
 ## Draft the agreement
 
-Name the smallest deliverable the recipient can use. Include the labels and evidence needed to decide from it alone. For investigations, identify the decision and leave the cause open. In discussion, lead with the recommendation and trade-off. Separate commitments from options.
+Name the smallest deliverable the recipient can use. Include the labels and evidence needed to decide from it alone. In discussion, lead with the recommendation and trade-off. Separate commitments from options.
+
+**What is still open?** For [exploration or autonomous work](references/delegation.md), name the decision the evidence must inform. Treat a suspected cause or proposed solution as a hypothesis. What finding would change the recommendation or justify keeping what works? Preserve settled choices.
+
+For a long assignment, say what the worker can decide alone. Within the agreed limits, let them choose methods and stop when further work is unlikely to change the decision. Respect any required observation period. If time or access runs out, ask for evidence so far, what remains uncertain and the next decisive check.
 
 Apply the latest authorized decision per action, version and destination. Replace superseded work and checks together. Keep independent limits, reasons, units, exceptions, affected components, required steps and reviews. Leave other methods open.
 

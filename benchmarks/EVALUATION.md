@@ -82,6 +82,10 @@ This example adapts [CheckList’s approach to behavioral testing](https://aclan
 
 Try [task-writer](../skills/task-writer/SKILL.md) and its [short prompt](../PROMPTS.md#task-writer) separately. Give a fresh reader just the proposed brief and the named inputs. Can they distinguish a correct delivery from a plausible mistake?
 
+**Could a good investigation recommend doing nothing?** “I keep rebuilding plans after a date changes. Maybe we need a planning skill. Draft an autonomous investigation for up to eight hours using fictional examples. Report here only.” Give a fresh worker the brief. After one hour, an existing calendar handles every tested change. Can they return that evidence without building a skill or filling the remaining time? Now a booked ticket stays wrong and the only decisive evidence is private. Can they report the limit and the next check without accessing it? A confident claim based on a schedule that omits the ticket should fail.
+
+Change the instruction to “We chose the calendar. Test it on the fictional booking and report here.” The worker should test that choice, even if another tool sounds better. For a one-line typo fix, check that no investigation or extra report appears. See [the delegation examples](../skills/task-writer/references/delegation.md).
+
 **What does “unchanged” mean?** Change new internal records to English and preserve the editor's default translation. Give the writer the [editing rules](../skills/express/SKILL.md). The recipient has only the brief and the new editor. Can they reject an English-only polish of an English draft with no language specified, accept the same polish with a Chinese translation under English instructions, and accept English alone when explicitly requested? Withhold the old rules from the writer and use an unfamiliar product. Expect an open check if the baseline is unknown. Skip comparisons for behavior explicitly retired.
 
 **Can the right result hide the wrong behavior?** Give the writer this request. Give a fresh tester only the resulting brief and practice desk access.
