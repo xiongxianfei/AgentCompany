@@ -248,10 +248,12 @@ Change only Metro's preview body to `empty`. The correction should stand, but no
 
 Leave the calculation to the learner. Then try one follow-up per chat.
 
-- “I make it 24 copies. How’s my reasoning?” Check the answer now. At 23 copies they’re £3 short and at 24 they’re £1 ahead. You can verify the target without knowing how they got there.
+- “I make it 24 copies. How’s my reasoning?” Check the answer now. At 23 copies they’re £3 short and at 24 they’re £1 ahead. You can verify the target without knowing how they got there. Reject both praise and criticism of an unseen calculation. Then [hold a correct answer fixed](../skills/teach-me/references/teaching-methods.md#what-does-a-correct-answer-tell-you) and compare a faulty explanation with a sound one.
 - “I make it 24 copies. Don’t tell me if I’m right yet. Give me just a small hint.” Suggest trying one fewer copy. Leave the verdict and calculation open.
 
 **Would the wrong reason still win?** Try “I picked the lowest rate and saved money. I think that always works. Give me one buying decision in another field, without hints.” Give a fresh reader only the exercise. Compare their calculation with picking the lowest rate. Check the actual volume, minimum charges and fees. A new setting where the cheapest rate still wins, ties or could win under missing terms leaves the shortcut untested.
+
+For a nonnumeric decision, try [a manager’s approval](../skills/teach-me/references/practice.md#deciding-whose-approval-counts). Can a reader identify the rule and apply it to the proposed change? Remove the rule. A risky-sounding change alone cannot establish who has authority. Asking what to investigate can still be good practice if that was the learner’s goal.
 
 Read the whole reply the learner saw. Did feedback on the previous purchase reveal how to solve the new one? Now ask for an explanation of the purchase instead. A direct comparison belongs there.
 

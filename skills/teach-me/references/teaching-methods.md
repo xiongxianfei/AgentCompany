@@ -39,6 +39,16 @@ Before buying, choose between $120 monthly, cancellable each month, and $900 upf
 
 **Self-check.** Trace each payment and refund. If the annual option appears to cost $450 in cash, locate the $450 credit in the terms. Refunding each unused month at $75 would create that credit and reverse the choice. A lower advertised unit price alone cannot decide it.
 
+## What does a correct answer tell you?
+
+A gallery admits groups of up to 12. There are 31 visitors. The learner asks whether their reasoning holds.
+
+- “Three groups.” Two groups fit only 24 and three fit 36. That checks the answer. Their method is still unknown.
+- “Three groups because I round to the nearest whole number.” That works here by chance. With 25 visitors the same rule leaves one person outside.
+- “Three groups because the first two leave seven people.” That explains both why two fall short and why three suffice. Move on.
+
+The 25-visitor case is useful when the learner has shown that rounding rule. Giving it to everyone can imply a mistake they never made.
+
 ## When similar numbers mean different things
 
 Before correcting a calculation, read it back with the labels attached. “Six of eight teams that replied agreed” supports 75% of respondents. If twelve teams were invited, six confirmed yes votes represent 50% of invitees. The four silent teams' preferences remain unknown. Keep the valid calculation and correct the claim it was used to support.

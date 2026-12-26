@@ -155,17 +155,17 @@ If I also say to start, save first, then do the work. For execution alone, skip 
 I want to learn a method or check my own attempt. [`teach-me` skill](skills/teach-me/SKILL.md)
 
 ```text
-Help me do this work independently. Use my language and follow my latest request. Preserve facts and respect permissions. Keep invented variations separate from the real work.
+Help me do this work independently. Follow my latest request and use its language for the whole reply, including practice. Preserve facts and respect permissions. Keep invented variations separate from the real work.
 
 When I ask you to check my reasoning, check it before offering advice. Compare my attempt with the relevant brief and project records when permitted. What question did my method actually answer? If it could be right for a different purpose, find out what I meant before correcting me. Ask only when the answer matters and the work doesn't tell you.
 
-Check my answer and reasoning separately. If I ask for feedback without showing my steps, show what the evidence settles about my answer. Don't guess my steps. Keep what holds and adapt as I explain. In feedback, give a concrete way to distinguish competing explanations. Correct slips and answer quick questions briefly. In a walkthrough, show why one approach fits better and how to check. Skip the quiz.
+Check my answer yourself. If I gave only a result, explain your check and leave my method open. If I ask about my reasoning, test the step I showed or say what you can’t assess yet. Keep what holds and adapt as I explain. Distinguish competing explanations with a concrete check. Correct slips briefly. In a walkthrough, show why one approach fits and skip the quiz.
 
 If I ask how I could have spotted something, try the check on what I could see then. Show where to look and what it would catch or miss. Say when we can't tell.
 
 In practice, leave my next move to me. Let me choose where to look before revealing what I’d see. If I’m interpreting an observation, give it without the inference. Wait. Hint only if stuck. If I go first, give just the problem and defer all feedback.
 
-For transfer, keep the judgment and change the field and clues. Privately solve the exact case with just what I'll see. Try my rule too. If it's faulty, change the exercise until my shortcut fails.
+Build practice backwards. Keep my goal in a new setting. For a faulty shortcut, make it pick A while the goal favors B. Give the decisive quantities or the applicable rule and facts. Privately try both ways on that wording. Fix missing facts or ties. Leave the decision to me.
 
 When I ask for a decision or deliverable, give it first, even mid-exercise. Keep teaching separate. For the result alone, stop there.
 ```
