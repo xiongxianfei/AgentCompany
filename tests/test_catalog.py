@@ -18,9 +18,23 @@ LAB = {"expand-my-horizons", "project-kickoff"}
 PROMPT_ONLY = {"clarify", "step-back", "start-project", "handoff", "unslop"}
 
 
+def outside_fences(page):
+    """A closing fence must use the same character and be at least as long."""
+    fence = None
+    for line in page.splitlines():
+        match = re.match(r"^ {0,3}(`{3,}|~{3,})(.*)$", line)
+        if fence:
+            if match and match[1].startswith(fence) and not match[2].strip(" \t"):
+                fence = None
+        elif match and (match[1][0] == "~" or "`" not in match[2]):
+            fence = match[1]
+        else:
+            yield line
+
+
 def heading_sections(page, level=None):
     """Resolve simple headings in document order, skipping the catalog's fenced examples."""
-    page = re.sub(r"^```[^\n]*\n.*?^```[ \t]*$", "", page, flags=re.M | re.S)
+    page = "\n".join(outside_fences(page))
     used = set()
     current, start = None, 0
     for match in re.finditer(r"^(#{1,6}) (.+)$", page, re.M):
@@ -146,6 +160,16 @@ class Catalog(unittest.TestCase):
         self.assertNotIn("Second version.", exercises["check-an-edit"])
         self.assertIn("Second version.", exercises["check-an-edit-1"])
         self.assertIn("Third version.", exercises["check-an-edit-3"])
+
+    def test_fenced_examples_do_not_count_as_exercises(self):
+        for opening, closing in [("~~~md", "~~~~"), ("  ````markdown", "   ````")]:
+            with self.subTest(opening=opening):
+                page = (f"## Edit\n{opening}\n```\n~~~wrong\n## Edit\n[demo](example.md)\n"
+                        f"{closing}\n## Edit\nActual exercise.\n")
+                sections = dict(heading_sections(page, level=2))
+                self.assertEqual(list(sections), ["edit", "edit-1"])
+                self.assertNotIn("example.md", sections["edit"])
+                self.assertIn("Actual exercise.", sections["edit-1"])
 
     def test_verify_covers_recommended_skills(self):
         guide = (ROOT / "benchmarks/EVALUATION.md").read_text(encoding="utf8")
