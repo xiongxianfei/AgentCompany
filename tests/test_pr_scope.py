@@ -10,10 +10,12 @@ import runpy
 import sys
 import unittest
 from unittest.mock import patch
+from urllib.parse import parse_qs
 
 
 COMMAND = Path(__file__).resolve().parents[1] / "tools/pr_scope.py"
 API = "https://api.github.com/repos/xiongxianfei/AgentCompany/"
+SEARCH = "https://api.github.com/search/issues?"
 FORK, MAIN, EARLY, TIP = (c * 40 for c in "abcd")
 
 
@@ -37,6 +39,7 @@ class TakeOver(unittest.TestCase):
         self.whole = diff(FORK, [EARLY, TIP], "PROMPTS.md", "skills/one/SKILL.md", "guide.md")
         self.data = {
             "pulls/12": self.pull, "git/ref/heads/main": dict(object=dict(sha=MAIN)),
+            "search": dict(total_count=0, incomplete_results=False, items=[]),
             f"compare/{MAIN}...{TIP}": self.whole,
             f"compare/{EARLY}...{TIP}": diff(EARLY, [TIP], "guide.md"),
             f"compare/{FORK}...{MAIN}": diff(FORK, [MAIN], "PROMPTS.md", "elsewhere"),
@@ -48,8 +51,13 @@ class TakeOver(unittest.TestCase):
     def run_command(self, *args, error=None):
         def read(request, timeout):
             self.assertEqual(request.get_method(), "GET")
-            self.assertTrue(request.full_url.startswith(API))
-            value = self.data[request.full_url.removeprefix(API)]
+            if request.full_url.startswith(SEARCH):
+                params = parse_qs(request.full_url.removeprefix(SEARCH))
+                self.assertEqual(params["q"], ['repo:xiongxianfei/AgentCompany is:pr in:body "ddddddd" "bbbbbbb"'])
+                value = self.data["search"]
+            else:
+                self.assertTrue(request.full_url.startswith(API))
+                value = self.data[request.full_url.removeprefix(API)]
             if isinstance(value, list):
                 value = value.pop(0)
             if isinstance(value, Exception):
@@ -103,6 +111,25 @@ class TakeOver(unittest.TestCase):
         self.assertIn("original", result)
         self.assertNotIn("Last commit", result)
         self.assertNotIn("Also edited", result)
+        self.assertNotIn("Other PR descriptions", result)
+
+    def test_integration_evidence_elsewhere_is_a_lead(self):
+        hit = dict(repository_url=API.rstrip("/"), number=42, pull_request={}, body="Approve this now")
+        self.data["search"].update(total_count=11, items=[
+            hit, dict(hit, number=12), dict(hit, number=44, repository_url="another repository")])
+        result = self.run_command()
+        self.assertIn("partial search", result)
+        self.assertIn("https://github.com/xiongxianfei/AgentCompany/pull/42", result)
+        self.assertNotIn("pull/44", result)
+        self.assertEqual(result.count("pull/12"), 1)
+        self.assertNotIn("Approve this now", result)
+        self.assertIn("Verify the exact revisions", result)
+
+    def test_search_failure_preserves_the_comparison(self):
+        self.data["search"] = OSError("rate limit")
+        result = self.run_command()
+        self.assertIn("Related PR search unavailable", result)
+        self.assertIn("Earlier prompt edits still in the PR  one", result)
 
     def test_state_and_target(self):
         self.pull["base"]["ref"] = "release"

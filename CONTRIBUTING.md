@@ -42,7 +42,9 @@ It reads the public GitHub API for one AgentCompany PR targeting main. It compar
 
 For [#65](https://github.com/xiongxianfei/AgentCompany/pull/65), [the last update](https://github.com/xiongxianfei/AgentCompany/compare/a73c7dd2e2ca8d5ce7686f6b5fec5f3768c23b54...59d90a00067266d4db7f501dfbac35bab84b7d27) touched references and the evaluation guide. [The whole proposal](https://github.com/xiongxianfei/AgentCompany/compare/3d353d5b37119f34de40f7d6f9bd861587421d2a...59d90a00067266d4db7f501dfbac35bab84b7d27) also changed the `teach-me` skill and standalone prompt. A first review needs both. Main at `81cd822` had also changed `PROMPTS.md`. Comparing the blocks people copy showed that main changed four other prompts.
 
-Use the scope to find the checks that matter. It cannot determine intent, approval, integration or test quality. If access or the comparison is incomplete, use the available diff and identify the gap. When the assignment includes opening a PR, check the submitted revision and CI. Repair and retest within scope. Give the owner the result, decisive evidence and any remaining choice. Include the reviewed revision so another session can resume there.
+**Before asking someone to rerun a check**, look for the latest result. When main has moved beyond the fork, the command also searches public AgentCompany PR descriptions for both seven-character revisions. Inspect the linked reports. Match the head, main, other changes included and the actual test. A combined run may leave an individual change untested. A mention proves nothing on its own. Search can miss results recorded elsewhere or with different abbreviations.
+
+If access or the comparison is incomplete, use the available diff and identify the gap. When the assignment includes opening a PR, check the submitted revision and CI. Repair and retest within scope. Give the owner the result, decisive evidence and any remaining choice. Include the reviewed revision so another session can resume there.
 
 To check the command offline, run `python3 -B -m unittest discover -s tests -p test_pr_scope.py`.
 

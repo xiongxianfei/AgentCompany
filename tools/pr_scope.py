@@ -7,18 +7,41 @@ from http.client import HTTPException
 import json
 import re
 import sys
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 
 REPO = "xiongxianfei/AgentCompany"
 WEB = f"https://github.com/{REPO}"
+API = f"https://api.github.com/repos/{REPO}"
+READ_ERRORS = (OSError, HTTPException, KeyError, TypeError, ValueError, IndexError)
+
+
+def read(url):
+    request = Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "AgentCompany"})
+    with urlopen(request, timeout=15) as response:
+        return json.load(response)
 
 
 def get(path):
-    request = Request(f"https://api.github.com/repos/{REPO}/{path}",
-                      headers={"Accept": "application/vnd.github+json", "User-Agent": "AgentCompany"})
-    with urlopen(request, timeout=15) as response:
-        return json.load(response)
+    return read(f"{API}/{path}")
+
+
+def related_checks(number, head, main):
+    """An integration check can be recorded on a different PR."""
+    query = f'repo:{REPO} is:pr in:body "{head[:7]}" "{main[:7]}"'
+    params = urlencode({"q": query, "per_page": 10})
+    try:
+        results = read(f"https://api.github.com/search/issues?{params}")
+        items = results["items"]
+        others = {int(i["number"]) for i in items if i["repository_url"] == API and "pull_request" in i}
+        others.discard(number)
+        partial = results["incomplete_results"] or results["total_count"] > len(items)
+    except READ_ERRORS:
+        return "Related PR search unavailable. Check for earlier runs separately."
+    links = ", ".join(f"{WEB}/pull/{n}" for n in sorted(others)) or "no matches"
+    note = " (partial search)" if partial else ""
+    return f"Other PR descriptions mentioning {head[:7]} and {main[:7]}{note}  {links}"
 
 
 def prompt_texts(page):
@@ -139,6 +162,8 @@ def report(number, since=None):
         upstream = changes("Also edited on main (shared paths only)", fork, main, shared)
         if "PROMPTS.md" in shared:
             lines.append(f"  Standalone prompts changed on both sides  {names(proposed_prompts & upstream)}")
+        lines.append("\n" + related_checks(number, head, main))
+        lines.append("Verify the exact revisions, combination and checks before requesting another run.")
 
     if snapshot(number) != current or main_tip() != main:
         raise ValueError("The PR or main changed. Rerun for the new revisions.")
@@ -153,5 +178,5 @@ if __name__ == "__main__":
     args = parser.parse_args()
     try:
         print(report(args.number, args.since))
-    except (OSError, HTTPException, KeyError, TypeError, ValueError, IndexError) as exc:
+    except READ_ERRORS as exc:
         sys.exit(f"Scope unavailable. {exc}")
