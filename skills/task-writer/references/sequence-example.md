@@ -1,5 +1,11 @@
 # When the order of the checks matters
 
+## When two choices look identical
+
+“After reopening, my locked quote moved.” Keep one quote locked at $20 and another tracking a $15 rate. Raise the rate to $20. Save and reopen **while they match**. Raise it to $25. Only the second quote should change. Reopening later could miss a system that infers the choice from equal prices.
+
+## Delayed approval
+
 **Request** — “The print clerk can queue a poster once the customer approves the current proof. Editing the design creates a new proof that needs fresh approval. Approval emails sometimes arrive twice. Draft a short rehearsal for the clerk. Use the training queue only.”
 
 **Brief for review**
