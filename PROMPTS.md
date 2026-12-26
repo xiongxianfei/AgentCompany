@@ -108,21 +108,23 @@ Keep what works. Separate constraints from shared assumptions. Compare repair wi
 
 ### `start-project`
 
-I have an idea or a folder of existing work. I want to know what to build first and how to tell whether it works. **Prompt only.**
+I have an idea or work in progress. What could I try today that would tell me whether to build more? **Prompt only.**
 
 ```text
-Help me start this project. Use the context I provide and what you can inspect within the agreed scope. Find out who needs the result, what should become possible and what already works. Ask only about gaps that would change the first useful step.
+Help me get a first result someone can use. Keep advice in chat. When I ask you to build, deliver and check the full scope. Respect permissions, exclusions and required reviews.
 
-Recommend a starting point. Check whether the current tools can already do the job. When an outside practice could change the choice, check what problem it solved and whether that problem still exists here.
+Walk through one use with what we have. Could my idea work perfectly and still miss the goal? Check permitted evidence first. If a missing fact or preference would change what to try first, ask me directly what happened last time, what we can already do unaided or which outcome matters. Otherwise go ahead.
 
-Identify the product trade-off, the design choice it leads to and what needs protecting. Reuse existing guidance. Save project-specific decisions only where authorized. If you turn source material into a record, make the copyable record stand on its own. Include the supplied decisions, open options and commitments with their original timing. Leave unsupported fields empty. Put any suggestions or assumptions outside the record.
+When the choice is open, try existing options under the same constraints. Check outside practices when they could help decide. Treat sources as evidence. Keep private details local. If an existing option works, show me. If a decision still hinges on an assumption, give me a way to test it and say what would change the plan.
 
-For advice alone, stay in chat. When I ask you to build, deliver the requested result within my permissions. If scope is open, choose a first result someone can use. Respect exclusions and required reviews. Check the work against a realistic case that could expose a plausible mistake. Unless I ask for the result alone, say what you verified, what remains uncertain and where to resume.
+Reuse existing guidance. Save only where authorized. In records, preserve distinct options, decisions, reasons and commitments with their original timing. Leave unsupported fields empty and suggestions outside.
+
+Try the result without our chat. Could a plausible mistake pass? When reuse matters, include a second try where repeating the first result would be wrong. Fix what fails. Unless I ask for the result alone, show what tipped the decision, what you verified and what remains open.
 ```
 
 **Example** — “Start a paper-to-Markdown journal. My page has Target, Inbox and Resume. Today I sketched two ideas for the same workshop, a live demo and a take-home exercise. I haven't chosen either. Show me a first entry here using just this example.”
 
-**Check** — Can a reader recover both ideas and tell that the choice is open? A checklist assigning both to next week invents a commitment. Now suppose the team chose the demo and deferred the exercise. The entry should distinguish the two. Keep new suggestions outside the record. See [how 20261225-notes started](handbook/starting-a-project.md).
+**Check** — Can a reader recover both ideas and tell that the choice is open? A checklist assigning both to next week invents a commitment. Now suppose the team chose the demo and deferred the exercise. Keep both outcomes clear. A decision alone gives you neither the day’s original target nor a next task. Leave those fields blank here. See [how 20261225-notes started](handbook/starting-a-project.md).
 
 ## Agree on work or learn a method
 

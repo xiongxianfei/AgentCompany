@@ -164,7 +164,7 @@ The Lab preserves ideas you can try, the reasoning behind them and what happened
 
 **[Project Kickoff](lab/project-kickoff/README.md)** · [Short prompt](lab/project-kickoff/README.md#try-it) · [Installable skill](lab/project-kickoff/SKILL.md)
 
-Find the first place a real use breaks down and check whether someone can act on the result alone. Compare it with the existing [start-project prompt](PROMPTS.md#start-project).
+See whether an existing solution will do. Try one real task before deciding what to build. Compare it with the [start-project prompt](PROMPTS.md#start-project).
 
 **[Expand My Horizons](lab/expand-my-horizons/README.md)** · [Short prompt](lab/expand-my-horizons/README.md#try-it) · [Installable skill](lab/expand-my-horizons/SKILL.md)
 
