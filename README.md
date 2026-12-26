@@ -39,7 +39,7 @@ Write as you normally would. “Should I send it again?” calls for advice. “
 
 Open a question for an example. Copy the prompt's text block and add your request. In Codex, [install the skills](#optional-codex-setup) you use often. The [project instructions](native/AGENTS.md#adapt-to-the-work) help Codex choose how to respond even when you omit the skill name. Automatic selection can miss.
 
-Choose by [what you need right now](handbook/getting-started.md#choose-by-what-you-need) or [see the judgment behind a clearer request](handbook/best-practices.md).
+For help with wording, [start with what the reader should understand or do](handbook/getting-started.md#help-with-wording). Otherwise choose by [what you need right now](handbook/getting-started.md#choose-by-what-you-need) or [see the judgment behind a clearer request](handbook/best-practices.md).
 
 - **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [`$think`](skills/think/SKILL.md)
 - **[How do I ask for what I mean?](#find-the-right-term)** See a concise rewrite and why it works, or check a term in context. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
@@ -79,6 +79,8 @@ This copies the seven complete folders in [skills/](skills/). It skips existing 
 For continuing projects, merge missing instructions from [`native/AGENTS.md`](native/AGENTS.md) into your [active project instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md) without weakening local restrictions. The [root `AGENTS.md`](AGENTS.md) is for maintaining AgentCompany. Check for `AGENTS.override.md` first. Even an empty one can hide `AGENTS.md` in the same project directory.
 
 If your CLI supports `codex debug prompt-input`, run it from your usual working directory. Keep the output private. Check that your own rules and the added guidance appear. Visibility alone cannot guarantee compliance.
+
+**Moving from Project Kickoff?** Use the [start-project prompt](PROMPTS.md#start-project) without installing anything. Try the [pickup example](handbook/starting-a-project.md#what-happened-last-time). Before updating a checkout linked to your skill directory, back up the actual `project-kickoff` folder outside that checkout and all skill directories. Keep a custom copy or point its link at the backup. To retire it, move the copy or remove just the link. To roll back, restore the folder or relink to the backup and check in a new session.
 
 **Upgrading** — Replace saved calls to `editor` with `$express`. `think` now includes Search and Innovation. Replace calls to `search-and-innovation`, `thought-partner`, `think-with-me` and `challenge-me` with `$think`. Move unmodified copies you intend to replace or retire to a backup outside all skill directories. Record their original locations. Keep personal variants in place. Check that a fresh session lists each selected skill once. To roll back, set the new copies aside, restore the originals and check again.
 
@@ -161,10 +163,6 @@ Separately authorize [lookup across fields](skills/capture/README.md#reuse-a-les
 ## Experimental Lab
 
 The Lab preserves ideas you can try, the reasoning behind them and what happened when we tested them. Try a prompt directly or install its skill separately. The recommended skills work without the Lab.
-
-**[Project Kickoff](lab/project-kickoff/README.md)** · [Short prompt](lab/project-kickoff/README.md#try-it) · [Installable skill](lab/project-kickoff/SKILL.md)
-
-See whether an existing solution will do. Try one real task before deciding what to build. Compare it with the [start-project prompt](PROMPTS.md#start-project).
 
 **[Expand My Horizons](lab/expand-my-horizons/README.md)** · [Short prompt](lab/expand-my-horizons/README.md#try-it) · [Installable skill](lab/expand-my-horizons/SKILL.md)
 

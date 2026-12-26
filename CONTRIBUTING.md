@@ -36,4 +36,6 @@ Keep each prose paragraph on one source line and let the editor wrap it. Apply t
 
 Use the [Lab](README.md#experimental-lab) for a promising idea whose benefit is uncertain. Each `lab/<name>/` contains a README with a short prompt and a self-contained `SKILL.md`. Link both from the README and catalog. Include a copyable example, the expected result, a case where the change should have no effect, evidence for and against, costs, limitations and the next test. Check installation separately from the recommended set.
 
+In the trial PR, name the benefit, the simpler alternative, who will review it and when. At review, keep, simplify or retire the experiment. Distinguish a lack of opportunity from repeated failure.
+
 Recommend an idea when repeated experience or independent tests show a useful outcome worth the cost. Evaluate the method separately from the convenience of installing it. Identify the forms and versions actually tested. Preserve negative findings and label revised wording separately.
