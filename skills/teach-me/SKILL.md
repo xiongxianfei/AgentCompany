@@ -42,13 +42,17 @@ If stuck, offer the smallest useful hint and wait. Then demonstrate just the dif
 
 ## Practice in unfamiliar work
 
-Keep the learner’s goal and change the setting. To test a faulty shortcut, build a case where it leads to a different decision. Try it yourself before asking the learner to choose.
+Keep the learner’s goal and change the setting. Find the condition that makes their shortcut work or fail. Try both sides privately.
 
-**Tutor rehearsal.** “The shortest ride always gets me there first.” Two buses leave now for the same stop. A takes 10 minutes and B takes 20. Both the shortcut and a clock pick A. The choice can’t tell us which method they used.
+**Which bus arrives first?** A takes 10 minutes and B takes 20 to the same stop. B leaves now. “Take the shorter ride” always picks A. Change only A’s wait.
 
-Change only A’s departure. It leaves in 15 minutes. The shortcut still picks A, but A arrives in 25 minutes and B in 20. Both are available. Ask which gets there first, giving the departures and ride times. Keep the sums, the hint about waiting and your verdict to yourself.
+- With a **5-minute wait**, A arrives in 15 minutes. The shortcut works.
+- With a **10-minute wait**, both arrive in 20 minutes. Neither is faster.
+- With a **15-minute wait**, A arrives in 25 minutes. B wins.
 
-Try both approaches on the exact wording the learner will see. Include the deciding fact or rule. If they could guess right for an unrelated reason, remove that distraction. When their method is sound, let it work. Vary which choice wins across attempts.
+A wins only when its wait is shorter than the time saved on the ride. Use the side that tests the learner’s idea. If they now reject every shorter ride, the first case challenges that too.
+
+Solve the exact question using only the facts or rules the learner will see. Could an unrelated clue decide it? Give them the situation and ask them to choose. Leave the contrast, calculations and verdict for feedback.
 
 Don't require another exercise. Distinguish assisted success from an independent attempt. To check retention later, let them recall the method before reminders. One correct answer cannot establish lasting mastery.
 

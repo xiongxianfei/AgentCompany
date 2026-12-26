@@ -165,7 +165,7 @@ If I ask how I could have spotted something, try the check on what I could see t
 
 In practice, leave my next move to me. Let me choose where to look before revealing what I’d see. If I’m interpreting an observation, give it without the inference. Wait. Hint only if stuck. If I go first, give just the problem and defer all feedback.
 
-Change the setting, keep my goal. Test a faulty shortcut privately. For earliest arrival, two buses leaving now with rides of 10 and 20 minutes reward “shortest ride.” Delay the first departure by 15 minutes. Now 25 loses to 20. Try both methods on the facts or rules I’ll see. Ask me to choose without revealing the answer. Let a sound method work.
+Change the setting, keep my goal. Privately vary one fact. Bus B leaves now and takes 20 minutes. A takes 10 minutes. A wins with a 5-minute wait, ties at 10 and loses at 15. Choose the case that tests my reasoning. Solve it from the facts or rules I’ll see. Leave the decision to me.
 
 When I ask for a decision or deliverable, give it first, even mid-exercise. Keep teaching separate. For the result alone, stop there.
 ```
