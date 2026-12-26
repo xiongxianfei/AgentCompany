@@ -1,4 +1,5 @@
 """Offline checks shared by the source checkout and the portable package."""
+from ast import literal_eval
 from datetime import datetime, timezone
 from functools import cache
 import os
@@ -188,6 +189,40 @@ class Catalog(unittest.TestCase):
                     self.assertIn(f"../skills/{name}/SKILL.md", files, anchor)
                     self.assertIn(f"../PROMPTS.md#{name}", references, anchor)
 
+    def test_map_references(self):
+        page = (ROOT / "docs/maps.html").read_text(encoding="utf8")
+        # Read the inline data without executing JavaScript. Interpolated times
+        # appear only in example text, never in the references checked here.
+        def data_for(name):
+            data = page.split(f"const {name}=", 1)[1].split("\nconst ", 1)[0]
+            return literal_eval(re.sub(r"`[^`]*`", '""', data))
+
+        skills = page.split("const skills={", 1)[1].split("\n}", 1)[0]
+        keys = set(re.findall(r"^\s*'?([a-z-]+)'?:\s*\{", skills, re.M))
+        self.assertEqual(keys, NAMES | LAB)
+        entries = keys | PROMPT_ONLY
+        for group in data_for("stages").values():
+            for name, _, _, tools, *_ in group:
+                self.assertFalse(set(tools.split()) - entries, (name, tools))
+
+        entries |= {"每日手册", "每周手册", "每月手册"}
+        actions = set()
+        for _, area in data_for("tree"):
+            for action, level, tools, *_ in area:
+                self.assertNotIn(action, actions)
+                actions.add(action)
+                self.assertEqual(bool(level), bool(tools), action)
+                self.assertFalse(set(tools) - entries, (action, tools))
+
+        routes = data_for("routes")
+        titles = {title for title, *_ in routes}
+        for title, *cells in routes:
+            self.assertEqual(len(cells), 4, title)
+            for cell in cells:
+                self.assertIn(cell[5], actions, title)
+                if len(cell) > 6:
+                    self.assertIn(cell[6], titles, title)
+
     def test_local_references(self):
         @cache
         def entries(folder):
@@ -200,7 +235,7 @@ class Catalog(unittest.TestCase):
         guides = [ROOT / name for name in (
             "AGENTS.md", "README.md", "CONTRIBUTING.md", "benchmarks/EVALUATION.md")]
         for path in [VERIFY, *guides, ROOT / "SECURITY.md", ROOT / "docs/PRODUCT.md", ROOT / "docs/DESIGN.md",
-                     ROOT / "PROMPTS.md", *(ROOT / "handbook").rglob("*.md"),
+                     ROOT / "docs/CAPABILITIES.md", ROOT / "PROMPTS.md", *(ROOT / "handbook").rglob("*.md"),
                      *SKILLS.rglob("*.md"), *(ROOT / "lab").rglob("*.md")]:
             text = path.read_text(encoding="utf8")
             if path in guides and (ROOT / "dev.py").is_file() and not (ROOT / "discovery").exists():
