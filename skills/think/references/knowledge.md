@@ -66,6 +66,10 @@ Suppose the forecast catches every rainy day but also predicts rain on half the 
 
 [Cochrane's guidance on missing outcomes](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08) asks how much plausible missing results could change an estimate. [Canessa and colleagues on the value of information](https://doi.org/10.1111/2041-210X.12423) ask how much a better informed choice would improve the outcome. The figures above illustrate those ideas.
 
+**What does the check displace?** A theatre has the stage from 09:00 to 10:00. The set needs 55 uninterrupted minutes. A ten-minute test on the empty stage would tell the crew which lighting preset to use, saving twenty minutes of programming later, offstage. Skip the test and build the set. Testing first would leave only fifty minutes for the build. Even a perfect answer would cost the crew its only chance to finish the set.
+
+If the lighting crew can run the same test in the studio while the set goes up, do both. The information is just as useful. What changed is the option you lose by getting it.
+
 ## Review or approval?
 
 **Try this.** When someone asks for a review, finish “After reading, this person should …” Check that they can do it. Lead with the action if it makes sense on its own. If a discrepancy explains what to check, give that fact first. Ask a reviewer who cannot commit funds to flag gaps.

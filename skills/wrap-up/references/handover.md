@@ -14,6 +14,14 @@ If the director only suggested accepting a receipt, the milestone stays open. Th
 
 If you can read W9 yourself, use it. A staff preview leaves the public download unverified. With a successful public test and no other work pending, the entire handover could be “Both branches can now download the book. West confirmed the public link in W9 at 16:10. Nothing else is due.”
 
+## When no one replies
+
+“Open another desk if the queue gets long” leaves the next librarian guessing. Lee can switch the returns desk to pickups. The manager has until 17:00 to approve a later closing time.
+
+> Lee, six readers are waiting for pickups. We have no set threshold. I’d switch the returns desk to pickups now, since the returns chute is open. That’s your call. Close at 17:30 as planned unless the manager approves an extension in the shift log by 17:00.
+
+If only the manager can reassign the desk, keep it on returns unless that change is approved too. Permission to stay open longer covers only the hours.
+
 ## When the risk returns
 
 Both downloads now work. Supplier bulletin B4 warns that importing a replacement edition can reset borrowing rights. The import guide checks only the cover. A loan test in a troubleshooting article comes too late to protect the first reader.
