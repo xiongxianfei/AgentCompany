@@ -33,6 +33,8 @@ For families, write “We cancelled 10 of the 100 lessons we promised this week,
 
 **Which cases could disappear before counting starts?** For the next family update, start with confirmed bookings and match each one to what happened. A second copy of the morning list would still miss the seven.
 
+**Only have the morning lists?** Ask the bookings team, “How many confirmed lessons did we cancel before printing in each week?” Leave the full-week comparison open until you know. The two counts are enough. Keep family names private.
+
 </details>
 
 The example borrows a distinction from the [Office of Rail and Road](https://dataportal.orr.gov.uk/media/lvqlsyh3/passenger-performance-quality-report.pdf#page=6). A train removed before the timetable is finalized can be absent from the day's cancellation figures.

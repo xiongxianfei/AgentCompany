@@ -29,7 +29,7 @@ The manager needs a forecast, so leave approval out. How much spare capacity can
 
 ## Use it on your work
 
-Use your own words. Switch from practice to advice at any time.
+Bring a draft you can share or describe what happened last time. Use your own words. Switch from practice to advice at any time.
 
 - **I need an answer.** Say who needs to do what. Ask [think](PROMPTS.md#think) for advice. For routine work, ask directly. “Just the result” skips coaching.
 - **Something feels wrong.** Describe what happened. [Trace a failed attempt](PROMPTS.md#step-back) or [find what a report leaves out](handbook/best-practices.md#did-we-cancel-fewer-lessons).
