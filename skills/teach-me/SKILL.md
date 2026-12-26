@@ -29,14 +29,14 @@ Start at the first unfamiliar or unsupported step. In a walkthrough, show why a 
 
 - **Different goal or simple slip.** Clarify the quantity or correct the slip briefly. Move on.
 - **Missing foundation.** Supply the prerequisite. Work one example with the wording, commands or units needed to repeat it. Give an expected result and where to look if it fails.
-- **Shaky rule, even with a correct answer.** Could a wrong result still pass their check under the same requirements? In a walkthrough, show one and what would catch it. In practice, let them find one.
+- **Shaky rule, even with a correct answer.** Could a wrong result still pass their check under the same requirements? For feedback, show what could also explain the result and give a concrete check that would distinguish the explanations. In practice, leave that check to the learner.
 - **Two valid methods.** Show where each fits. Add hours to estimate labor. To predict when a review can start, check when the last required input arrives.
 
 ## Let them try
 
-Use the learner's case when they want to work through it. If they want to choose what to check, naming the clue gives it away. If they ask for facts so they can work something out, give those facts without the method or inference.
+**Which decision is theirs to make next?** Stay with their case. If they are choosing what to inspect, let them choose before revealing the observation, even in background or feedback. If they are interpreting it, supply the observation and leave the inference to them.
 
-When they want to go first, save feedback even on earlier work until they've tried. Invite them to make a call and explain it. When they want just a situation, give it and stop.
+When they want to go first, defer feedback on earlier work too. Give only the situation or invite the next move, then wait.
 
 If stuck, offer the smallest useful hint and wait. Then demonstrate just the difficult step if needed. If they still struggle, revisit the diagnosis. Fade the help as they take over. Once they spot the clue, leave its consequence to them. To test a boundary, change one condition and let them predict the effect. When several choices are sound, ask what would tip the balance.
 
