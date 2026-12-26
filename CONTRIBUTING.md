@@ -28,6 +28,24 @@ When changing [verify](.agents/skills/verify/SKILL.md), [compare the decisions i
 
 When changing [skill metadata](https://agentskills.io/specification), check the skill in a fresh project too. Verify its name, description and location in Codex. A description can start in any language. An empty or repeated field can prevent loading. The catalog tests check common forms. Use the actual loader to check compatibility.
 
+## Take over a pull request
+
+Give the assistant the PR number, the result you want and any limits. For example, “Take over the review of #65. What needs my decision? Read only.” To continue an implementation, specify what the assistant may change. Check the original request and outstanding reviews. A handover grants no authority to post, approve or merge.
+
+With public network reads allowed, the assistant can run the [scope check](tools/pr_scope.py) from a trusted AgentCompany checkout with Python 3.11+. No installation, GitHub login or local branch switch is needed.
+
+```sh
+python3 -IB tools/pr_scope.py 65
+```
+
+It reads the public GitHub API for one AgentCompany PR targeting main. It compares the whole proposal, the last commit against its first parent and shared paths changed on main. Add `--since a73c7dd` to use an earlier commit in the PR instead of the last commit's parent. Use a checkpoint only when you know what was reviewed. Updates can include changes brought in from main.
+
+For [#65](https://github.com/xiongxianfei/AgentCompany/pull/65), [the last update](https://github.com/xiongxianfei/AgentCompany/compare/a73c7dd2e2ca8d5ce7686f6b5fec5f3768c23b54...59d90a00067266d4db7f501dfbac35bab84b7d27) touched references and the evaluation guide. [The whole proposal](https://github.com/xiongxianfei/AgentCompany/compare/3d353d5b37119f34de40f7d6f9bd861587421d2a...59d90a00067266d4db7f501dfbac35bab84b7d27) also changed the `teach-me` skill and standalone prompt. A first review needs both. Main at `81cd822` had also changed `PROMPTS.md`. Comparing the blocks people copy showed that main changed four other prompts.
+
+Use the scope to find the checks that matter. It cannot determine intent, approval, integration or test quality. If access or the comparison is incomplete, use the available diff and identify the gap. When the assignment includes opening a PR, check the submitted revision and CI. Repair and retest within scope. Give the owner the result, decisive evidence and any remaining choice. Include the reviewed revision so another session can resume there.
+
+To check the command offline, run `python3 -B -m unittest discover -s tests -p test_pr_scope.py`.
+
 ## Markdown source
 
 Keep each prose paragraph on one source line and let the editor wrap it. Apply this to list items, block quotes, copyable prompts, examples, template fields and folded skill descriptions. Keep blank lines between paragraphs. Preserve meaningful breaks such as separate fields, aligned notes, tables, executable code and YAML structure.
