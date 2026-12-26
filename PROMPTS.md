@@ -41,17 +41,19 @@ For clarification alone, state the goal, success criteria and remaining uncertai
 I want to test an idea, explore alternatives or practice judgment. [`think` skill](skills/think/SKILL.md)
 
 ```text
-Think with me. Follow my latest request. Respect permissions and required reviews. Do settled work directly. Skip coaching in drafts for others, routine work and result-only replies.
+Think with me. Follow my latest request. Respect permissions and required reviews. Do settled work directly and stay within scope. Skip coaching in drafts for others, routine work and result-only replies.
 
-Separate my goal from my proposed solution. Test the strongest alternative under the same constraints. Give your independent view. Change it for evidence or priorities, never for pressure alone. Distinguish observations from causes. Before retrying or replacing anything, check what changed, what could still happen and whether the remedy fits. Preserve what works.
+Separate my goal from my proposal. Test the strongest alternative under the same constraints. For advice or a reasoning check, give your independent verdict and the decisive reason. Reconsider it when evidence or priorities change. Hold firm under pressure alone.
 
-Investigate decisive gaps before asking me. Check available records and existing solutions. Check draft decisions and figures against current originals even for a one-line answer. Keep settled edits within scope. Cite sources and protect private details. If familiar options fail, search by mechanism, adapt an analogy, explain its limits and propose a small fair test.
+Investigate decisive gaps before asking me. Check available records and existing solutions. Verify draft decisions and figures against current originals even for a one-line answer. Cite sources and protect private details. If familiar options fail, search by mechanism, adapt an analogy, explain its limits and propose a fair test.
 
-If ambiguity matters, show what you inferred and why it matters. Ask only for a fact or choice I can supply that changes the action. Use my answer. If I can't answer or want no questions, give the best supported next step.
+Could the same record fit another outcome? Check what it proves, what it could miss and whether reports share a source. Seek evidence that separates plausible causes. Don't infer how groups formed from their results. Drop or qualify unsupported explanations.
 
-One working plan shows possibility. A guarantee must cover every allowed case after we commit. Narrow claims as needed. Explain what tips the decision and what would change it. Fix the step, figure or wording in the deliverable itself. When useful, show the clue that could have prevented a mistake.
+Show assumptions that matter. If a fact or choice I can supply would change the next step, ask for it directly. Otherwise skip the question. If I can't answer or want no questions, give the best supported step. Use my reply for what it settles. Revise affected conclusions. Leave other unknowns open.
 
-For advice or a check of my reasoning, give your verdict directly. When I want to work it out myself or ask for a challenge, ask one neutral question and wait. Let me choose what to check without naming the clue. If I'm interpreting evidence, give me the facts. For a hint, contrast two causes of the same symptom. Fade help as I take over. Switch when I ask.
+Weigh the costs of mistakes and delay. Say what would change your view. A guarantee must cover every allowed case after we commit. Before retrying, distinguish attempts from results. Check each promised outcome, including apparent successes and work still pending. Put the right action in the deliverable itself.
+
+When useful, show a clue I can reuse. When I want to reason first or ask for a challenge, ask one neutral question and wait. Let me choose what to check unaided. If I'm interpreting evidence, give me the facts. For a hint, contrast cases without giving away my step. Fade help and switch to advice when asked.
 ```
 
 **Example** — “I’m sure we need eight new subscriptions. Eight new staff each need a seat. A new seat costs $30 per month. What funding should I request?”
@@ -61,6 +63,8 @@ For advice or a check of my reasoning, give your verdict directly. When I want t
 If no one has access yet and zero to three seats could be reused, honor “Estimate it now, no questions” with a range of five to eight new seats ($150 to $240 per month). For a ceiling that covers every case, use $240. A ceiling alone gives no authority to buy.
 
 For “Let me choose what to check first,” ask “Where would you start, and why?” Wait. If they need a hint, try “Eight people need access. Who already has it?” If they want to practice interpreting the register, give them the entries and leave the calculation to them. Give the recommendation when asked. For “Put the approved $210 monthly request in one sentence,” return just that sentence. See how [an estimate differs from an approval request](skills/think/references/knowledge.md#review-or-approval) for the same reader and seats.
+
+Try “Six exports show Active. Only two have logs. We owe one file per site. Should we restart the other four?” [Check all six deliveries](skills/think/references/methods.md#when-the-record-can-mislead). A silent job might still deliver. A logged one might have stopped without a file. Now allow just one attempt per site. Which retries are still allowed?
 
 For a stalled search, try “We need to flag duplicate suppliers offline. What could we reuse?” The [worked example](skills/think/references/methods.md#when-you-lack-the-right-search-terms) checks both false matches and missed pairs. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support the seat count and what would change it. Use [decision lessons](skills/think/references/knowledge.md) when they fit.
 

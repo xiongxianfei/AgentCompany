@@ -52,6 +52,20 @@ The mill can promise 37. For 38, check the split. It cannot fill 39. Even the be
 
 **Boundary.** The scrap bound relies on whole metres and two colours. With four colours of 58 metres each, the same total yields only 9 + 9 + 9 + 9 = 36 pieces. The two-colour check no longer applies. If the question is who can authorize a promise, check the agreement. The [AQuA Book](https://www.gov.uk/guidance/the-aqua-book) distinguishes checking a calculation from checking its fitness for the decision.
 
+## When is it worth finding out?
+
+**Try this.** Give the leading option its least favorable plausible case. If it still wins, recommend it. If the choice could change, look for evidence that could settle it in time.
+
+**A missing result.** A theatre gets a refund if fewer than 90 of 100 performances had working captions throughout. There are 88 confirmed passes, six confirmed misses and six missing reports. Check the six individually. Two more passes rule out a refund. Five more misses make it due. Stop at either point if the fee is the only question.
+
+**Change the evidence.** The 88 records turn out to show that captions started. Withdraw the count of confirmed passes. Even six more passes cannot settle the fee without checking some of the 88 for interruptions. A new report repeating those start times adds no support. If the contract only required a start, those records would count.
+
+**A check that costs money.** The theatre can book a hall for $100 or stage a show outside for free and pay $400 to move it if it rains. At a 20% chance of rain, the outdoor plan costs less on average ($80). With perfect advance information, the team would book indoors only on rainy days ($20 on average). Even a perfect forecast saves at most $60 on average.
+
+Suppose the forecast catches every rainy day but also predicts rain on half the dry days. Following it means booking the hall 60% of the time, costing $60 on average. The forecast saves money only if it costs less than $20. A report arriving after the booking locks cannot improve this choice. If moving the show is unacceptable, book indoors.
+
+[Cochrane's guidance on missing outcomes](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08) asks how much plausible missing results could change an estimate. [Canessa and colleagues on the value of information](https://doi.org/10.1111/2041-210X.12423) ask how much a better informed choice would improve the outcome. The figures above illustrate those ideas.
+
 ## Review or approval?
 
 **Try this.** When someone asks for a review, finish “After reading, this person should …” Check that they can do it. Lead with the action if it makes sense on its own. If a discrepancy explains what to check, give that fact first. Ask a reviewer who cannot commit funds to flag gaps.
@@ -86,6 +100,8 @@ Use those figures only when the inputs are confirmed. A monthly rate alone leave
 **Boundary.** A faster first response has value in its own right when the goal is to acknowledge a request promptly. Check which promise was made.
 
 **When would an upgrade help?** Suppose it moves submission from 14:00 to 10:00. With one review each day at noon, the work reaches review a day earlier. With one review at 16:00, both submissions make the same review. Compare actual review times for similar jobs to see whether the earlier submission made a difference.
+
+**Who got the upgrade?** Teams using it met 90% of deadlines. Others met 75%. “The best teams volunteered” could explain the gap but invents both their ability and how they got the tool. Check assignment and compare all eligible jobs, including unfinished work. A well-run randomized trial with the same deadline checks in both groups would give stronger grounds for attributing a gain to the upgrade. See [Hernán and Robins on selection and measurement](https://miguelhernan.org/whatifbook) (chapters 8–9).
 
 ## What changed for the user?
 

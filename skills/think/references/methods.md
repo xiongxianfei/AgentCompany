@@ -52,6 +52,26 @@ If a hint would help, keep the symptom fixed and change one condition. “Both t
 
 If the user asks for your verdict, give it. Extra reviewers could have helped the second team meet that deadline. For the first team, investigate the late handoff. Neither outcome alone tells you whether to hire permanently.
 
+## When the record can mislead
+
+“Six cloud exports show Active. Two have logs. Should we restart the other four? We owe each site one file.”
+
+**First call.** Hold the restarts. Check what Active means here and when a log becomes visible. An enabled schedule could be waiting for a worker. A worker could run without a visible log. Even a genuine start leaves delivery open.
+
+**Find the gaps.** Match all six sites and reporting periods to the files at their destinations and to any work that could still deliver them. A second dashboard built from the same logs shares their blind spot. [Auditors use the same principle](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2315) when they look for missing sales by starting from shipping records (paragraph .17).
+
+One logged job stopped permanently without a file. The other delivered. Three silent jobs delivered and the fourth is still running. What would the next engineer do with this instruction?
+
+> Restart only exports that never started.
+
+They'd leave one site without a file. For one delivery per site, tell the engineer “Retry the failed export once, leave the four delivered files alone and track the running job to delivery. Verify one correct file per site.” Insisting on restarting the silent jobs changes none of the evidence.
+
+**Change the terms.** If the client allows only one attempt per site, the failed run used its attempt. Seek an exception before another launch.
+
+**When silence matters.** Suppose every start creates a receipt. A complete register through 10:00 with no receipt for this job rules out a start by 10:00. If dispatch closed at 10:15, check the last 15 minutes too. For less reliable signals, ask how often each explanation would produce silence. [CloudWatch's guidance](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/alarms-and-missing-data.html) contrasts a regular signal with one emitted only on error.
+
+**For practice.** If the user is choosing the check, let them start. If they're interpreting the records, give them the outcomes above and ask which sites still need action. For a hint, pair a silent delivery with a logged failure and let them revise their rule.
+
 ## Before trying again
 
 Trace one attempt from the requested change to the result the recipient sees. Match any pending action to that change. Check who can act and where, what must survive and how to confirm the outcome. A stale display, an unfinished step and a failed attempt call for different remedies.
