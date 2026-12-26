@@ -90,6 +90,8 @@ For an English draft, an English editing request normally produces English and C
 
 ## Teach the underlying pattern
 
+“The cost of the samples are pending” → “The cost of the samples is pending” supports a note on subject–verb agreement. If you write “We’re waiting for a price” instead, explain the change of focus only if the source establishes who is waiting. A useful grammar tip about a discarded sentence can misdescribe the delivered edit.
+
 **Semantics · Scope** — If the restriction concerns the approver, change `Lee can approve only refunds.` to `Only Lee can approve refunds.` Before moving *only*, ask who or what is excluded. If the restriction concerns the transactions Lee can approve, keep the original.
 
 **English grammar · Double comparatives** — `much more worse` → `much worse`. *Worse* already expresses comparison. Use *much* for emphasis, as in *much better*.

@@ -23,7 +23,7 @@ Follow explicit language, length, format and note requests first. Decide the lan
 
 What should the recipient understand, feel or do? Where could a misreading matter most?
 
-- **Action.** What reply would satisfy the writer? Even a budget approver may be asked only for comments on costs. Try answering yes to one part and no to another. Separate the questions if the writer needs both answers.
+- **Action.** Imagine the shortest satisfactory reply to the original. Would it still answer the revision, and vice versa? A yes to proposed wording supplies no evidence for a claim. Keep suggestions as suggestions. Preserve independent requests even when the reader could authorize more.
 - **Evidence.** What was observed? What does the wording assume? An unreported result may still have been measured. If another change could explain the result, say why the effects can’t be separated. Keep established causes firm within the setting studied.
 - **Comparison.** Check the measure, baseline, population and denominator. Compare like with like where possible. Distinguish counts from rates and state only what the figures establish.
 
@@ -49,14 +49,14 @@ Read the subject or opening alone, then the whole piece without your notes. Coul
 
 - **Play out the reply.** What may the reader do now? What must wait? What has the writer promised in return? “If you cancel, we’ll refund you” promises a refund. “We’ll refund you only if you cancel” requires cancellation without guaranteeing a refund. Restore lost commitments. Check every new request or promise against the brief. Keep your own suggestions outside the copy.
 - Match actions to people, authority, conditions and dates. Distinguish pending from granted and targets from promises. Trace the events in order. If the brief puts one before another, say so when the dates alone allow either reading. Two weekdays can fall in either order. Test the exact cutoff for each event. A reply **by** noon can arrive at noon. **Before** noon excludes it.
-- Verify names, quantities, units, terms and attribution. Keep direct quotations exact when editing. Preserve who speaks for whom, including “I” and “we”. Leave unknown actors unnamed in every language. Check negation, scope, degree and certainty separately. See [meaning contrasts](references/examples.md#check-what-the-reader-can-infer) for possible shifts in permission or cause.
+- Verify names, quantities, units, terms and attribution. In each language, what does one count represent? Events can repeat for the same person. Keep direct quotations exact when editing. Preserve who speaks for whom, including “I” and “we”. Leave unknown actors unnamed in every language. Check negation, scope, degree and certainty separately. See [meaning contrasts](references/examples.md#check-what-the-reader-can-infer) for possible shifts in permission or cause.
 
 ## 6. Deliver the text, then teach from it
 
-Put copyable text first. Use short bold labels for multiple versions. Unless excluded, teach one substantive choice in a brief, separate note. Add up to two more brief notes for distinct lessons. Favor reader impact, the writer’s goals and patterns the text supports. Skip trivial notes. Even a one-word edit can reveal a pattern.
+Put copyable text first. Use short bold labels for multiple versions. By default, give one short, separate note on a substantive choice. Honor requests for more or none. Favor reader impact, the writer’s goals and patterns the text supports. Skip trivial notes. Even a one-word edit can reveal a pattern.
 
-- **Find the edit.** Compare the passage with the finished copy. Quote short, exact fragments inline, preserving case and punctuation, or describe the change precisely. Check what now precedes what. A paragraph break can highlight a request without moving it earlier.
+- **Find the edit.** Start from the finished copy. Which words or structural choice actually carry the lesson? Trace them back to the passage. Quote exact fragments with case and punctuation intact or describe the change. If restructuring removed the construction, teach the choice that survived.
 - **Name the concept.** Start each substantive note with an established field and concept in English, such as **Semantics · Modality** for `may` versus `will`. Would the term still fit the same edit on another topic? Use plain words if no reliable term fits. Explain in the language from step 1. Add local equivalents if useful. If English is excluded, use the requested language alone. For subtle distinctions consult the [language guide](references/knowledge.md).
-- **Teach the decision.** Point to a cue in the wording or structure. Show when to act on it and why. If the note only describes this reader’s benefit, make the condition explicit. Test a plausible alternative. Distinguish error from preference. A short contrast can show when each choice fits.
+- **Teach the decision.** Explain which cue favors this choice, why and when another would fit. Distinguish error from preference.
 
 When no change is needed, explain an effective choice if useful. Never invent a correction or guess the writer's proficiency. Offer exercises only on request.
