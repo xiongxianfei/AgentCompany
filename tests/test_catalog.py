@@ -19,8 +19,40 @@ LAB = {"expand-my-horizons", "project-kickoff"}
 PROMPT_ONLY = {"clarify", "step-back", "start-project", "handoff", "unslop"}
 
 
-def heading_anchor(heading):
-    return re.sub(r"[^\w -]", "", heading.lower()).replace(" ", "-")
+def outside_fences(page):
+    """A closing fence must use the same character and be at least as long."""
+    fence = None
+    for line in page.splitlines():
+        match = re.match(r"^ {0,3}(`{3,}|~{3,})(.*)$", line)
+        if fence:
+            if match and match[1].startswith(fence) and not match[2].strip(" \t"):
+                fence = None
+        elif match and (match[1][0] == "~" or "`" not in match[2]):
+            fence = match[1]
+        else:
+            yield line
+
+
+def heading_sections(page, level=None):
+    """Resolve simple headings in document order, skipping the catalog's fenced examples."""
+    page = "\n".join(outside_fences(page))
+    used = set()
+    current, start = None, 0
+    for match in re.finditer(r"^(#{1,6}) (.+)$", page, re.M):
+        stem = re.sub(r"[^\w -]", "", match[2].strip().lower()).replace(" ", "-")
+        anchor = stem
+        suffix = 0
+        # GitHub numbers collisions across all heading levels, including subheadings.
+        while anchor in used:
+            suffix += 1
+            anchor = f"{stem}-{suffix}"
+        used.add(anchor)
+        if level is None or len(match[1]) == level:
+            if current is not None:
+                yield current, page[start:match.start()]
+            current, start = anchor, match.end()
+    if current is not None:
+        yield current, page[start:]
 
 
 def text_blocks(page):
@@ -117,12 +149,32 @@ class Catalog(unittest.TestCase):
                 self.assertLessEqual(len(description), 1024)
                 self.assertTrue(instructions.strip())
 
+    def test_repeated_headings(self):
+        page = ("## Check an edit\nFirst version.\n"
+                "```markdown\n## Check an edit\n```\n"
+                "## Check an edit\nSecond version.\n"
+                "### Check an edit?\nAside.\n"
+                "## Check an edit\nThird version.\n")
+        exercises = dict(heading_sections(page, level=2))
+        self.assertEqual(list(exercises), ["check-an-edit", "check-an-edit-1", "check-an-edit-3"])
+        self.assertIn("First version.", exercises["check-an-edit"])
+        self.assertNotIn("Second version.", exercises["check-an-edit"])
+        self.assertIn("Second version.", exercises["check-an-edit-1"])
+        self.assertIn("Third version.", exercises["check-an-edit-3"])
+
+    def test_fenced_examples_do_not_count_as_exercises(self):
+        for opening, closing in [("~~~md", "~~~~"), ("  ````markdown", "   ````")]:
+            with self.subTest(opening=opening):
+                page = (f"## Edit\n{opening}\n```\n~~~wrong\n## Edit\n[demo](example.md)\n"
+                        f"{closing}\n## Edit\nActual exercise.\n")
+                sections = dict(heading_sections(page, level=2))
+                self.assertEqual(list(sections), ["edit", "edit-1"])
+                self.assertNotIn("example.md", sections["edit"])
+                self.assertIn("Actual exercise.", sections["edit-1"])
+
     def test_verify_covers_recommended_skills(self):
         guide = (ROOT / "benchmarks/EVALUATION.md").read_text(encoding="utf8")
-        sections = {}
-        for section in re.split(r"^## ", guide, flags=re.M)[1:]:
-            title, _, body = section.partition("\n")
-            sections[heading_anchor(title)] = re.findall(r"\]\(([^)]+)\)", body)
+        exercises = dict(heading_sections(guide, level=2))
 
         # The task handoff mentions express as background. Look for both forms of the skill.
         links = re.findall(r"\[([^\]]+)\]\([^)]+/EVALUATION\.md#([^)]+)\)", VERIFY.read_text(encoding="utf8"))
@@ -131,7 +183,7 @@ class Catalog(unittest.TestCase):
                 targets = [anchor for label, anchor in links if label == name]
                 self.assertTrue(targets, "Missing verification case")
                 for anchor in targets:
-                    references = sections.get(anchor, [])
+                    references = re.findall(r"\]\(([^)]+)\)", exercises.get(anchor, ""))
                     files = [ref.partition("#")[0] for ref in references]
                     self.assertIn(f"../skills/{name}/SKILL.md", files, anchor)
                     self.assertIn(f"../PROMPTS.md#{name}", references, anchor)
@@ -140,6 +192,10 @@ class Catalog(unittest.TestCase):
         @cache
         def entries(folder):
             return set(os.listdir(folder))
+
+        @cache
+        def anchors(page):
+            return {key for key, _ in heading_sections(page)}
 
         guides = [ROOT / name for name in (
             "AGENTS.md", "README.md", "CONTRIBUTING.md", "benchmarks/EVALUATION.md")]
@@ -172,9 +228,7 @@ class Catalog(unittest.TestCase):
                     folder /= part
                 if fragment:
                     page = text if dest == path else dest.read_text(encoding="utf8")
-                    headings = re.findall(r"^#+ (.+)$", page, re.M)
-                    anchors = {heading_anchor(h) for h in headings}
-                    self.assertIn(fragment, anchors, reason)
+                    self.assertIn(fragment, anchors(page), reason)
 
     def test_task_record_boundary(self):
         writer = SKILLS / "task-writer"
