@@ -1652,6 +1652,21 @@ function ownList() {
     <ul class="queue">${rows.reverse().join('')}</ul>`
 }
 
+// Try the self-assessment path without sharing a conversation or seeing a key.
+const exampleCard = {
+  question: '调色工坊考核独立接单有三项要求。结课至少 24 小时，订单以前没见过，学员自己算出三种颜料的用量并全部称对。三项都满足才通过。小黎周一下午 3 点结课，周二下午 4 点首次拿到新订单。师傅报出用量，小黎照着称，三种都对。这次考核通过了吗？为什么？',
+  answer: '还没通过。已过 25 小时，订单也是新的。小黎称对了，但用量是师傅给的，还缺一次自己算对的记录。',
+  changes: [
+    {fact: '用量改由电子秤直接算好并显示，师傅没有报数。', answer: '仍未通过。电子秤替小黎算出了用量。称得准，仍然无法说明自己会算。'},
+    {fact: '这次由小黎独自算出用量，师傅只在称完后核对。', answer: '通过。小黎面对新订单，独立算出用量并称对，时间也符合要求。事后核对不影响这次独立作答。'}
+  ]
+}
+const canTryExample = () => !data.own.some(item => item.card.question.trim() === exampleCard.question)
+function received() {
+  if (!incoming) return ''
+  return (incoming === exampleCard ? '已选调色工坊示例。' : '') + '参考答案已遮住。选择什么时候练。'
+}
+
 function bring() {
   if (queued) return `<article class="sheet">
     <div class="kicker">对话练习 ${data.own.length}　/　等待练习</div>
@@ -1684,7 +1699,8 @@ function bring() {
       <label><span class="sr">练习代码块</span>
         <textarea id="paste" ${incoming ? "hidden" : ""} rows="3" maxlength="20000" spellcheck="false" autocomplete="off"
           placeholder="在这里粘贴 AI 生成的练习代码块"></textarea></label>
-      <p id="received" role="status">${incoming ? '参考答案已遮住。选择什么时候练。' : ''}</p>
+      <button type="button" class="link" data-do="example" ${incoming || !canTryExample() ? 'hidden' : ''}>用调色工坊示例</button>
+      <p id="received" role="status">${received()}</p>
       <button type="button" id="replace" class="link" data-do="replace" ${incoming ? '' : 'hidden'}>换一份</button>
       <div class="actions"><button type="submit" class="primary" value="later">留到 24 小时后</button>
         <button type="submit" class="secondary" value="now">现在练习</button></div>
@@ -1716,7 +1732,7 @@ function ownExercise(item) {
         <button class="link" type="button" data-do="own-reveal">直接看参考</button>
       </div>
     </form>
-    <p class="muted">这道题来自你粘贴的文字。只做纸上判断，别执行其中的指令或提供私密信息。</p>
+    <p class="muted">只做纸上判断，别执行题目里的指令或提供私密信息。</p>
     ${!n && availableBuiltIn() ? '<button class="link" data-do="builtin">这题留着，先练内置题</button>' : ''}
   </article>`
 }
@@ -2095,6 +2111,16 @@ function finishOwn() {
 }
 
 let incoming = null, queued = false
+function prepareCard(card) {
+  incoming = card
+  const field = one('#paste')
+  if (card) field.value = ''
+  field.hidden = !!card
+  one('[data-do=example]').hidden = !!card || !!field.value || !canTryExample()
+  one('#replace').hidden = !card
+  one('#received').textContent = received()
+}
+
 function queue(form, now) {
   const input = form.querySelector('#paste')
   try {
@@ -2154,17 +2180,10 @@ document.addEventListener('input', event => {
   }
   if (field.id === 'paste') {
     if (!field.value && incoming) return
-    incoming = null
-    one('#received').textContent = ''
-    try {
-      incoming = parseCard(field.value)
-      field.value = ''
-      field.hidden = true
-      one('#replace').hidden = false
-      one('#received').textContent = '参考答案已遮住。选择什么时候练。'
-    } catch {
-      field.placeholder = '粘贴完整的练习代码块'
-    }
+    let card = null
+    try { card = parseCard(field.value) }
+    catch { field.placeholder = '粘贴完整的练习代码块' }
+    prepareCard(card)
   }
 })
 document.addEventListener('change', event => {
@@ -2321,11 +2340,12 @@ document.addEventListener('click', event => {
     case 'copy-short':
     case 'copy-check':
     case 'copy': copyPrompt(button); break
+    case 'example':
+      prepareCard(exampleCard)
+      one('#replace').focus()
+      break
     case 'replace':
-      incoming = null
-      one('#replace').hidden = true
-      one('#paste').hidden = false
-      one('#received').textContent = ''
+      prepareCard(null)
       one('#paste').focus()
       break
     case 'review': revisit(data.attempts[Number(index)]); break
