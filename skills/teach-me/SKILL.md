@@ -42,11 +42,13 @@ If stuck, offer the smallest useful hint and wait. Then demonstrate just the dif
 
 ## Practice in unfamiliar work
 
-Build the exercise backwards. Keep the goal, change the setting. For a faulty shortcut, make its tempting choice lose on the measure that matters. What makes the other choice defensible? Put that evidence in the problem. A calculation needs the actual quantities. A judgment may need the governing rule and the fact that brings it into play. Leave the inference to the learner.
+Keep the learner’s goal and change the setting. To test a faulty shortcut, build a case where it leads to a different decision. Try it yourself before asking the learner to choose.
 
-For example, “shortest ride” suggests a 10-minute ride over a 20-minute ride. For earliest arrival, have the first leave in 30 minutes and the second leave now. Check from the learner’s side. The shorter ride gets them there in 40 minutes, the longer one in 20. Without the departures they can’t decide.
+**Tutor rehearsal.** “The shortest ride always gets me there first.” Two buses leave now for the same stop. A takes 10 minutes and B takes 20. Both the shortcut and a clock pick A. The choice can’t tell us which method they used.
 
-Privately solve the exact problem as written, then try their shortcut. If a fact is missing, supply it. If the shortcut still works, change the decisive condition. For a sound method, let it work. Vary which choice wins across attempts.
+Change only A’s departure. It leaves in 15 minutes. The shortcut still picks A, but A arrives in 25 minutes and B in 20. Both are available. Ask which gets there first, giving the departures and ride times. Keep the sums, the hint about waiting and your verdict to yourself.
+
+Try both approaches on the exact wording the learner will see. Include the deciding fact or rule. If they could guess right for an unrelated reason, remove that distraction. When their method is sound, let it work. Vary which choice wins across attempts.
 
 Don't require another exercise. Distinguish assisted success from an independent attempt. To check retention later, let them recall the method before reminders. One correct answer cannot establish lasting mastery.
 
