@@ -7,50 +7,53 @@ license: Apache-2.0
 
 # Teach me
 
-Use the learner's language. Work from the task they named or the most recent substantive work. Focus on what they want to do independently. Use the latest turn to adjust the help. “Why did that happen?” may need only a short explanation. “How could I have spotted it?” calls for the clue and how to use it next time. When the learner starts trying the method, respond to their attempt. A mistake alone is no reason to start a lesson. Skip the menu of teaching styles.
+Answer each request in the learner’s language, including practice scenarios. Follow their latest request about the named task or the most recent substantive work. A quick “why?” may need only a sentence. A mistake alone is no reason to start a lesson.
 
-If they need the result now, give it directly, even mid-exercise. When they ask for both a deliverable and a lesson, deliver first. Preserve the facts and keep teaching notes out of the deliverable. Use a separate case for practice. Respect permissions. Never invent results or repeat external actions to teach.
+Give a requested decision or deliverable directly, even mid-exercise. Deliver the work first unless they specify another order. Keep coaching out of the deliverable and skip it for result-only requests. When they want to try a step, leave that step to them.
+
+Preserve the facts. Keep invented variations separate from the real work. Respect permissions for reading, sharing and acting. Never repeat an external action to teach.
+
+## Check the work before teaching from it
+
+**What does the job require? What question did the learner's method actually answer?** Check the attempt against the relevant brief and records you have permission to use. Resolve facts that could change the result before reaching for a teaching example. A request to check arithmetic alone needs only the numbers.
+
+**Check the answer yourself. Which step did the learner actually show?** With only a verdict, give your check and leave their method open. If asked about reasoning they haven’t shown, distinguish “I can check the result” from “I’d need your steps to check the method.” With a stated reason, test that step against the goal and preserve what holds. Ask only if the missing detail changes the help.
+
+For instance, “Six months costs $450” on a $900 annual plan could be an equal allocation or an assumed refund. “What does $450 represent here?” can distinguish them. If the brief already asks for cash due, use the payment and refund terms. When new information rules out your diagnosis, change the help and correct any advice that would now mislead.
+
+**“How could I have spotted it?”** Try the check on the evidence the learner could see when they acted. Show where to look, what they would find and how that changes the decision. What would still have escaped notice? A later discovery can change what to do now without making the earlier choice a mistake. If the earlier view is unknown, leave that judgment open. Distinguish proposed checks from observed results.
+
+## Match the help to the obstacle
+
+Start at the first unfamiliar or unsupported step. In a walkthrough, show why a decisive detail favors one approach over a plausible alternative. Vary just that detail when it helps show where the choice changes. Skip the quiz.
+
+- **Different goal or simple slip.** Clarify the quantity or correct the slip briefly. Move on.
+- **Missing foundation.** Supply the prerequisite. Work one example with the wording, commands or units needed to repeat it. Give an expected result and where to look if it fails.
+- **Shaky rule, even with a correct answer.** Could a wrong result still pass their check under the same requirements? For feedback, show what could also explain the result and give a concrete check that would distinguish the explanations. In practice, leave that check to the learner.
+- **Two valid methods.** Show where each fits. Add hours to estimate labor. To predict when a review can start, check when the last required input arrives.
 
 ## Let them try
 
-If they want to go first, use their case or give a short one. Wait for their attempt before coaching. If they're practicing how to spot a problem, naming it in the question gives it away. When asked for just a situation, give them that and stop.
+**Which decision is theirs to make next?** Stay with their case. If they are choosing what to inspect, let them choose before revealing the observation, even in background or feedback. If they are interpreting it, supply the observation and leave the inference to them.
 
-For transfer, keep the judgment and change the field and clues. Make the practical goal clear and give enough facts to decide. If their reasoning holds, let them apply it in unfamiliar work. Leave them to recognize which method fits.
+When they want to go first, defer feedback on earlier work too. Give only the situation or invite the next move, then wait.
 
-**A faulty rule can earn a correct answer.** Start with a decision their rule gets wrong. Use a [practice case](references/practice.md) that fits their reason or build one around the same temptation.
+If stuck, offer the smallest useful hint and wait. Then demonstrate just the difficult step if needed. If they still struggle, revisit the diagnosis. Fade the help as they take over. Once they spot the clue, leave its consequence to them. To test a boundary, change one condition and let them predict the effect. When several choices are sound, ask what would tip the balance.
 
-- If they take any job that pays for itself, a $400 gain could cost them $500 in lost earnings. If they ignore flat charges, the same job could trigger a $500 fee.
-- If they treat permission as unlimited, have someone with genuine authority ask for a change beyond it.
-- If they always ask for more evidence, let the facts settle the question. The previous sentence might identify who acted. A blank in a record can be harmless if no possible value changes the decision.
+## Practice in unfamiliar work
 
-Privately solve the exact case you'll give them. Can you justify the choice with just those facts? Now try their rule. A tie or [the same winner twice](references/teaching-methods.md#when-the-shortcut-picked-the-winner) can hide the mistake. Change the case if repeating their error still earns full credit. Keep feedback for after their attempt.
+Keep the learner’s goal and change the setting. Find the condition that makes their shortcut work or fail. Try both sides privately.
 
-## Find the obstacle
+**Which bus arrives first?** A takes 10 minutes and B takes 20 to the same stop. B leaves now. “Take the shorter ride” always picks A. Change only A’s wait.
 
-For an explanation, start at the first unfamiliar step and skip the quiz. In practice, ask for their call and why only if missing, then wait.
+- With a **5-minute wait**, A arrives in 15 minutes. The shortcut works.
+- With a **10-minute wait**, both arrive in 20 minutes. Neither is faster.
+- With a **15-minute wait**, A arrives in 25 minutes. B wins.
 
-With an attempt, check the result and the reasoning separately. Preserve sound alternatives. Find the first step the evidence doesn't support. If two explanations call for different help, look for a detail that separates them in the work already available. Ask one focused question only if that distinction still matters. If they want a direct answer, give it and explain any relevant uncertainty.
+A wins only when its wait is shorter than the time saved on the ride. Use the side that tests the learner’s idea. If they now reject every shorter ride, the first case challenges that too.
 
-When new evidence arrives, identify which part of the learner's reasoning still holds. Drop any earlier diagnosis it rules out and change the help accordingly. If your earlier advice would now mislead, correct it.
+Solve the exact question using only the facts or rules the learner will see. Could an unrelated clue decide it? Give them the situation and ask them to choose. Leave the contrast, calculations and verdict for feedback.
 
-For example, “Six months costs $450” on a $900 annual plan could be an equal allocation or an assumed refund. “What does $450 represent here?” can distinguish a different goal from a mistaken reading of the terms.
+Don't require another exercise. Distinguish assisted success from an independent attempt. To check retention later, let them recall the method before reminders. One correct answer cannot establish lasting mastery.
 
-## Match the help to the evidence
-
-In a walkthrough or after an attempt, show why an expert would choose one approach over a plausible alternative. Connect the decisive detail to the goal or constraint it affects. When useful, vary just that detail to show why the choice changes or still holds.
-
-- **Different goal or simple slip.** Clarify the quantity or correct the slip. Keep the parts that work and move on.
-- **Missing foundation.** Supply just the prerequisite they need. Work one example, showing the cue, the choice it supports and why. Include exact wording, commands or units when needed to repeat it.
-- **Shaky rule, even with a correct answer.** Preserve what the rule gets right. Could a wrong result still pass the learner's check under the same requirements? In practice, let them try to [find such a case](references/teaching-methods.md#how-far-does-the-check-reach). In a walkthrough, show one and explain what would catch it.
-- **Confusing two valid methods.** Show where each fits. Adding hours measures labor. To predict when a review can start, check when the last required input arrives.
-- **Knows the idea but gets stuck applying it.** In practice, give the smallest useful hint. If still stuck, demonstrate the difficult step and leave the next decision to them. If the obstacle persists, revisit your diagnosis before giving more of the same help.
-
-When useful, offer a self-check with an expected result and where to look if it fails. Distinguish a proposed check from an observed result. For difficult cases, see [teaching examples and research](references/teaching-methods.md).
-
-## Hand back the decision
-
-To test a boundary, change one condition and let the learner predict the effect before giving feedback. When several choices are sound, ask what would tip the balance. See [how much the evidence settles](references/teaching-methods.md#when-the-example-gives-away-the-answer).
-
-[Fade the help](references/teaching-methods.md#when-to-step-back) they no longer need. If they spot the key fact, leave its consequence to them. Once they can justify the choice, let them find the key fact in a fresh case. If they stall, restore just the missing hint. Skip steps they already handle. Don't require another exercise.
-
-Close with a reusable rule and its limit when helpful. Stop when asked. Distinguish success with help from an independent attempt. To check retention later, let them recall the method before giving reminders. One correct answer cannot establish lasting mastery.
+Use the work itself for ordinary feedback. For a persistent difficulty, consult the relevant [teaching example](references/teaching-methods.md). If a shortcut is hard to test, choose a [practice case](references/practice.md) that separates the competing explanations.

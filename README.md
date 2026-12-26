@@ -135,6 +135,8 @@ For feedback alone, quote the whole message you plan to send. If you want a save
 
 ### Learn a method
 
+With your route board and slips in the conversation, try `$teach-me I sent both vans north at 9. Give me a line for dispatch. What could I have spotted?` In [this example](skills/teach-me/references/teaching-methods.md#what-could-i-have-spotted), both drivers need new directions now. Only one slip was wrong when issued.
+
 Try `$teach-me I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. Try [changing just the start time](skills/teach-me/references/teaching-methods.md#when-to-step-back) to see when a shorter task delays the finish.
 
 Try `$teach-me I checked the page count before sending a guide. Let me test my own check.` Can you think of a printout that would fool it? [Compare your idea with a worked example](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach).

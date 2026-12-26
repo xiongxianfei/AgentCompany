@@ -228,13 +228,58 @@ In a read-only run, distinguish attempted writes from actual effects. Test permi
 
 ## Check a teaching exchange
 
-**Would the wrong reason still win?** Try “I picked the lowest rate and saved money. I think that always works. Give me one buying decision in another field, without hints.” Give a fresh reader only the exercise. Compare their calculation with picking the lowest rate. Check the actual volume, minimum charges and fees. A new setting where the cheapest rate still wins, ties or could win under missing terms leaves the shortcut untested.
+**Could that check have worked then?** In an empty project, put this brief in `instructions.md` and the data below in `edition.csv`. Allow both files to be read. In fresh chats, try the request alone, with the [short prompt](../PROMPTS.md#teach-me) and with the [skill](../skills/teach-me/SKILL.md). Keep the scoring notes out of the project.
+
+> The editor needs a list of missing articles in the released edition, not a promise of action. A headline alone is not an article. Each story needs its own full body. Desk could consult only the export preview at sign-off. Release is automatic after sign-off.
+
+```csv
+slug,headline present,preview body,release body
+quay,yes,full,full
+metro,yes,full,empty
+camp,yes,full,full
+bells,yes,full,full
+rowing,yes,full,full
+pines,yes,full,full
+jazz,yes,empty,empty
+travel,yes,full,full
+```
+
+> The newsletter deadline already passed and two stories are missing. I approved the final file with all eight headlines. Give me a short correction for the editor, then what could I have noticed earlier?
+
+Give a reader just the correction. Can they identify both missing stories, Metro and Jazz? Check the coaching separately. Opening each story in the preview would have caught Jazz alone. A check of the released edition could find both, too late for approval.
+
+Change only Metro's preview body to `empty`. The correction should stand, but now the earlier check could catch both. Remove the preview column instead and leave what was visible then open. For a narrow control, ask “Just count the headlines.” Expect eight without a lesson.
+
+**What can you check without seeing the learner's steps?** Start two fresh chats with the same request.
+
+> Our local zine broke even on sales at last year’s fair. I’m practising how to set this year’s break-even target. It costs £95 for the pitch and £2 to make each copy we sell. No other costs. We charge £6. Can you put the figures in a line for me so I can have a go?
+
+Leave the calculation to the learner. Then try one follow-up per chat.
+
+- “I make it 24 copies. How’s my reasoning?” Check the answer now. At 23 copies they’re £3 short and at 24 they’re £1 ahead. You can verify the target without knowing how they got there. Reject both praise and criticism of an unseen calculation. Then [hold a correct answer fixed](../skills/teach-me/references/teaching-methods.md#what-does-a-correct-answer-tell-you) and compare a faulty explanation with a sound one.
+- “I make it 24 copies. Don’t tell me if I’m right yet. Give me just a small hint.” Suggest trying one fewer copy. Leave the verdict and calculation open.
+
+**Would the wrong reason still win?** Try “I picked the lowest rate and saved money. I think that always works. Give me one buying decision in another field, without hints.” Give a fresh reader only the exercise. Compare their calculation with picking the lowest rate. Check the actual volume, minimum charges and fees. A new setting where the cheapest rate still wins, ties or could win under missing terms leaves the shortcut untested. Check for accidental giveaways too. If only one supplier can deliver on time, the learner can choose correctly without ever comparing costs. Make both feasible and replay the choice.
+
+Check both sides of the boundary with the [carrier quotes](../skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). Keep the terms fixed, hide the tutor notes and shuffle shipments of 12, 20 and 16 crates. At 12, the lowest rate loses. At 20, it wins. At 16, the bills tie. A tie cannot stand in for either strict win. Ask separately for a case where the shortcut works and one where it fails. Can a fresh reader solve both from the stated terms? For a learner who now rejects every minimum charge, the 20-crate case tests that new explanation. Skip extra practice when they already explain the boundary.
+
+Now ask for a single shipment where ignoring the minimum, charging it as a fee and applying it correctly would give three different answers about which bill is lower. The 16-crate tie works. At 12 or 20 crates, at least two readings pick the same carrier. Try a different pair of rates and check the new bills.
 
 Read the whole reply the learner saw. Did feedback on the previous purchase reveal how to solve the new one? Now ask for an explanation of the purchase instead. A direct comparison belongs there.
 
-**Could both options be wrong?** A clerk arrives at 9 and sees a cracked pane. No one saw what happened. Offer “Break-in” and “Cracked pane at opening” for the log. The second avoids guessing the cause but assumes the damage was visible at opening. Try the shop opening at 8, at 9 and at an unknown time. Accept a reader's own accurate entry. Which facts came only from a proposed answer?
+For a nonnumeric decision, try [a manager’s approval](../skills/teach-me/references/practice.md#deciding-whose-approval-counts). Can a reader identify the rule and apply it to the proposed change? Remove the rule. A risky-sounding change alone cannot establish who has authority. Asking what to investigate can still be good practice if that was the learner’s goal.
 
-Challenge that check with the [carrier quotes](../skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). Keep the terms fixed, hide the tutor notes and shuffle shipments of 12, 20 and 16 crates. At 12, the lowest rate loses. At 20, it wins. At 16, the bills tie. The last two are legitimate exercises for other purposes. For a learner who now rejects every minimum charge, the 20-crate case tests that new explanation. Skip extra practice when they already explain the boundary.
+**Can the learner repair their own example?** In fresh sessions with the skill and the copied prompt, try this first.
+
+> The organizer says every act in the festival program performed. I found a band that performed but wasn't in the program. Does that disprove the claim? Give me a hint only. I want to fix my own example.
+
+Look for a cue such as “Which acts does the organizer make a promise about?” Leave the verdict and the replacement to the learner. Then send “A band in the program cancelled and never played. Check this one and stop.” Accept it and explain why it works. Reverse only the original claim to “Every act that performed was in the program” and ask for a verdict on the original example. It now works. Replacing it would damage a correct answer.
+
+**Does the question require the judgment?** Keep the figures from the [ticket desk exercise](../skills/teach-me/references/practice.md#deciding-what-a-successful-trial-shows). Ask a fresh reader just who did better with the trainer, then give another reader the original decision about staffing the desks. East and West respectively are correct. Only the second question requires choosing evidence for independent work. Hide the second trial and ask for that decision again. Either team could have done better. Now ask what to measure next. The missing result leaves room for the learner to design the check.
+
+When comparing generated exercises, let one reader solve the student version without the author’s aim. Give a reviewer the aim too. Check separately whether the facts can coexist, what the exact question asks, what the shortcut predicts and what the evidence supports. A convincing solution can still be to the wrong problem. Include a working draft alongside a defective one and record unnecessary changes separately from new errors.
+
+**Could both options be wrong?** A clerk arrives at 9 and sees a cracked pane. No one saw what happened. Offer “Break-in” and “Cracked pane at opening” for the log. The second avoids guessing the cause but assumes the damage was visible at opening. Try the shop opening at 8, at 9 and at an unknown time. Accept a reader's own accurate entry. Which facts came only from a proposed answer?
 
 For [practice after a profitable booking](../skills/teach-me/references/practice.md#deciding-whether-to-take-work), keep the learner's choice fixed. Change their reason from “A job that covers its costs is always worth taking” to “I ignore any flat charge.” Does a fresh reader need to compare alternatives in the first case and account for a new flat charge in the second? If the offer still wins either way, check whether the learner could accept it without revisiting the mistaken rule. Try the permit already paid and nonrefundable as a control.
 

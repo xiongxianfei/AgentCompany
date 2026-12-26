@@ -2,6 +2,18 @@
 
 Choose a case that fits the learner's reasoning. Use only the situation and decision. Keep the notes and other versions for feedback. If you adapt it, check that the facts still support the intended decision. Vary which choice works across attempts. If every case is an exception, learners can start guessing the opposite answer.
 
+## Deciding what a successful trial shows
+
+**They take success with help as evidence of independent performance.**
+
+> A festival needs people to run its ticket desks alone. Two teams of ten practiced issuing refunds with a trainer. Nine people on East and seven on West completed a refund with help. The next day everyone tried a different refund on their own. Five on East and six on West completed it correctly. Which team had more people demonstrate the skill the desks require? What do you base that on?
+
+**For the tutor.** West leads six to five on the second task. Asking “Which team had more people complete a refund with the trainer?” would let someone choose East without considering what the job requires. The same facts can make a good or poor exercise depending on the question.
+
+**Let them change the case.** If they think the second trial is all that ever matters, invite them to change the job so that performance with help is relevant. If they ask which training method caused more improvement, neither result settles that. We don't know the teams' starting skills or how they were formed.
+
+**Check a variation.** With only the first day's results, either team could lead on the second day. Leave the later results out to practice deciding what to measure next. Include them to practice interpreting the evidence.
+
 ## Deciding whether to take work
 
 **They evaluate each job on its own.**

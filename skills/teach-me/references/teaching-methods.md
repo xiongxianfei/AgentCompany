@@ -2,6 +2,31 @@
 
 Use the example that fits the obstacle. Keep practice answers out of the learner's first attempt.
 
+## What could I have spotted?
+
+“I sent both drivers to the north gate at 9. Now they both have to turn back. Give me a line for dispatch and show me what I missed.”
+
+Drivers use the gate on their slip. The dispatcher can check only the route board when issuing slips. Its history shows when each change became visible.
+
+| Van | Slip issued at 9 | Board at 9 | Board now |
+|---|---|---|---|
+| A | North | South | South |
+| B | North | North | South |
+
+**For dispatch**
+
+> Please tell the drivers of vans A and B to use the south gate instead of the north gate on their slips.
+
+**For the learner**
+
+> Compare each slip with that van's board entry at the time you issued it. You could have caught A. B still showed North at 9, so even a perfect check then would have cleared it. For B you'd need a way to hear about changes after issuing the slip.
+
+If the board shows only the current gate, you can still correct the directions. Leave open which slips were wrong when issued. If a log recovered later shows B already displayed South at 9, revise the feedback. When the log was found and when the dispatcher could see the change are different questions.
+
+For practice, let the learner choose what to inspect before showing the history. If they ask to interpret the board, show the table and wait. If they already spot the late change, let them propose a check that would catch it.
+
+This adapts [John Allspaw's incident reviews at Etsy](https://www.etsy.com/codeascraft/blameless-postmortems), which reconstruct what people saw and expected when they acted. [Research on outcome bias](https://doi.org/10.5334/irsp.751) gives a reason to separate the decision from the outcome. Its medical vignettes leave transfer to workplace coaching open.
+
 ## Same answer, different obstacles
 
 Before buying, choose between $120 monthly, cancellable each month, and $900 upfront for a nonrefundable year. Service is needed for six months. The learner says the annual option costs $450 for six months.
@@ -13,6 +38,16 @@ Before buying, choose between $120 monthly, cancellable each month, and $900 upf
 | “I know I pay the whole year. I copied the wrong column.” | Correct the figure and keep their method. No lesson on contracts is needed. |
 
 **Self-check.** Trace each payment and refund. If the annual option appears to cost $450 in cash, locate the $450 credit in the terms. Refunding each unused month at $75 would create that credit and reverse the choice. A lower advertised unit price alone cannot decide it.
+
+## What does a correct answer tell you?
+
+A gallery admits groups of up to 12. There are 31 visitors. The learner asks whether their reasoning holds.
+
+- “Three groups.” Two groups fit only 24 and three fit 36. That checks the answer. Their method is still unknown.
+- “Three groups because I round to the nearest whole number.” That works here by chance. With 25 visitors the same rule leaves one person outside.
+- “Three groups because the first two leave seven people.” That explains both why two fall short and why three suffice. Move on.
+
+The 25-visitor case is useful when the learner has shown that rounding rule. Giving it to everyone can imply a mistake they never made.
 
 ## When similar numbers mean different things
 
@@ -42,9 +77,17 @@ For practice in another setting, ask “The team preferred the revised proposal.
 
 “The guide has six pages and I have six sheets, so everything made it into the printout.” The job is to print each original page once, in order, single-sided.
 
-**Let them try.** “Would you hand it over? What would you rely on?” If they already gave a reason, try “Could a different printout pass your check? What would that mean for the handover?” Wait.
+**Let them try.** “Would you hand it over? What would you rely on?” Wait for their reason.
 
-**A useful hint.** “Keep all six sheets on the table.” A five-page printout would fail their check too. It can't expose what the count misses.
+**Let them build the test.** “Give me a printout that would pass your check but still fail the job.” Give only as much help as they ask for.
+
+| Their attempt | What to do with it |
+|---|---|
+| “Pages 1 through 5. The last page is missing.” | They found a real failure. The count would catch it. For a hint, ask “How many sheets would get past your check?” Leave the repair to them. |
+| “Pages 1, 2, 3, 5, 4, 6.” | Accept it. Six sheets pass and the order is wrong. If they want to continue, let them design a check that would catch the swap. |
+| “I'll check that all the page numbers are there.” | Try that check on their swap. All six numbers are present. Ask what they would change if they want to try again. |
+
+If the job changes to supplying all six pages in any order, the swap is a good delivery. A check for each number once suffices for numbered originals whose contents are known to be correct. Revisit the requirement before asking for a stronger check.
 
 **Walkthrough.** Pages 1, 2, 3, 3, 5, 6 pass the count and omit page 4. Match each page to the original in sequence. If the job were simply to check that the printer fed six sheets, the count could be enough.
 
@@ -61,7 +104,7 @@ For practice in another setting, ask “The team preferred the revised proposal.
 
 ## When the example gives away the answer
 
-Try the learner's likely shortcut and the intended method on the same facts. If the shortcut still works, keep its tempting clue and change a condition that affects the decision.
+Try the learner's likely shortcut and the intended method on the same facts. If the goal is to challenge the shortcut and it still works, keep its tempting clue and change a condition that affects the decision. If the learner now rejects the shortcut every time, a case where it works may be just what they need.
 
 For example, a learner assumes the activity with fewer available staff must limit a workshop. Four coaches can each guide five people. Six reviewers can each assess two. With both activities required, coaching supports 20 participants and review supports 12. Counting staff alone points to the wrong activity.
 
@@ -79,11 +122,19 @@ For an open choice, ask what change would reverse a defensible decision. Don't f
 
 > You need to send 12 crates. Pine charges $4 per crate with an $80 minimum per shipment. Lake charges $5 per crate with no minimum. Both can deliver on time and those are the full terms. Which carrier costs less for this shipment, and why?
 
-**For the tutor.** At 20 crates Pine would cost $80 and Lake $100. That realistic question would reward the learner's shortcut. At 12 crates Pine still bills $80 while Lake bills $60. Even a learner who can multiply correctly needs to decide which amount is payable.
+**For the tutor.** A minimum sets a floor on the bill. A fixed fee is added to the charge for the crates. Try each reading on the same order. Keep the comparison for feedback.
 
-If they choose Pine at $48 and ask for a hint, try “What amount would appear on Pine's invoice?” Leave the choice to them. If they choose Lake because “any minimum is bad,” keep the correct choice and let them try 20 crates. If they already explain when the minimum matters, skip the extra round.
+| Crates | Pine, ignore the minimum | Pine, apply the minimum | Pine, add $80 as a fee | Lake |
+|---|---:|---:|---:|---:|
+| 12 | $48 | $80 | $128 | $60 |
+| 16 | $64 | $80 | $144 | $80 |
+| 20 | $80 | $80 | $160 | $100 |
 
-To check your own reasoning on another quote, ask what you'd owe for the actual order. A minimum sets a floor on the bill. A fixed fee is added to the charge for the crates. At 12 crates, $4 per crate **plus** $80 would cost $128. The same carrier wins either way, so listen for the reason.
+At 12 crates, the lowest rate loses. Someone who adds a fee also chooses Lake. To check their reasoning, ask “What amount would appear on Pine’s invoice?” That can also help someone stuck at $48.
+
+**One question, three predictions.** With both quotes in view, ask “For 16 crates, which bill is lower, or are they the same?” Ignoring the minimum favors Pine. Adding a fee favors Lake. Applying the minimum gives a tie. A single choice separates those predictions. It could also be a guess. If you need their reasoning to decide how to help, let them explain their choice in their own words. A tie won't do if they asked for a clear winner.
+
+If they think any minimum makes a carrier worse, try 20 crates. Pine wins. If they want to build their own test, leave the shipment size to them. Check what their choice would reveal. Skip the extra round when they can already explain the boundary.
 
 This applies [Dylan Wiliam's guidance on hinge questions](https://ascd.org/el/articles/designing-great-hinge-questions). Choose facts that let different explanations lead to different responses. The answer tells you which part of the reasoning to check next.
 
@@ -107,6 +158,8 @@ Suppose they then show you that the condition already appears beside the approva
 
 ## Why choose these moves?
 
+- [Evidence-centered design](https://files.eric.ed.gov/fulltext/ED483399.pdf) connects what you want to infer with what someone could do to show it and the task that would elicit it. A learner who can recognize a bad check may still need help devising a better one.
+- [Research on posing problems in mathematics](https://doi.org/10.5951/jresematheduc-2024-0105) gives a reason to let learners construct problems from examples. Whether this helps in a particular job is a separate question. Look for what they can build and check without help.
 - [Formative assessment](https://ascd.org/el/articles/designing-great-hinge-questions) guides the next teaching move. A question is useful when plausible explanations lead to different responses and different help.
 - [Worked examples and practice](https://ies.ed.gov/ncee/wwc/PracticeGuide/1) let a novice see a complete solution before taking over. When a step is new, keep attention on that step. [Prior knowledge](https://eric.ed.gov/?id=EJ860917) can affect whether comparing several methods helps.
 - [Analogical encoding](https://groups.psych.northwestern.edu/gentner/papers/GentnerLoewensteinThompson03.pdf) uses comparison to help learners recognize a common principle across situations with different surface features.
