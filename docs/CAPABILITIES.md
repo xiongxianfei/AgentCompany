@@ -1,6 +1,6 @@
 # Maintaining the AgentCompany maps
 
-Open [maps.html](maps.html) locally. The file works offline without a build. Edit its data directly.
+Open [maps.html](maps.html) locally. The file works offline without a build. Edit its data directly. Keep [practice.html](practice.html) alongside it for the optional [independent practice](../handbook/independent-practice.md) links. Both pages also work on their own.
 
 - Edit each need once in `tree`. Each area has a name and rows of `[action, coverage, entry points, rationale, optional comparison]`. List the usual starting point first. Area details show every entry point. Only skills get matrix rows. Use `[]` for a gap. Counts and overlaps follow automatically.
 - Update the skill’s entry in `skills` once. Keep its role, level, decisive observation, source PR, remaining limitation and next check together. The legend and matrix use that entry. The optional `lab` flag tracks release status separately.

@@ -2,6 +2,7 @@
 from ast import literal_eval
 from datetime import datetime, timezone
 from functools import cache
+import json
 import os
 from pathlib import Path
 import re
@@ -205,7 +206,8 @@ class Catalog(unittest.TestCase):
             for name, _, _, tools, *_ in group:
                 self.assertFalse(set(tools.split()) - entries, (name, tools))
 
-        entries |= {"每日手册", "每周手册", "每月手册"}
+        entries |= {"每日手册", "每周手册", "每月手册", "判断练习"}
+        self.assertIn('href="practice.html"', page)
         actions = set()
         for _, area in data_for("tree"):
             for action, level, tools, *_ in area:
@@ -223,6 +225,100 @@ class Catalog(unittest.TestCase):
                 if len(cell) > 6:
                     self.assertIn(cell[6], titles, title)
 
+    def test_practice_answers(self):
+        # Solutions from the learner-visible questions, checked separately with
+        # each condition. Reordering the choices should preserve these decisions.
+        answers = {
+            "cost-1": ("选松果", "选麦田", 280),
+            "cost-2": ("北街店", "桥西店", 240),
+            "cost-3": ("青禾", "青禾", 90),
+            "cost-4": ("花费相同", "办十次卡", 120),
+            "cost-5": ("纸船", "纸船", 1),
+            "cost-6": ("团体票", "普通票", 20),
+            "scope-1": ("可以交印", "还须取得许可", "手册内页"),
+            "scope-2": ("可以直接下单", "可以直接下单", 40),
+            "scope-3": ("需要改写", "可以原样发", "编辑部是否有义务刊登"),
+            "scope-4": ("还需书面批准", "可以开工", "量产 B 版"),
+            "scope-5": ("还需批准", "还需批准", "舞台监督批准布景移位"),
+            "scope-6": ("够用", "需要新授权", "为甲项目读取资料"),
+            "time-1": ("能提前", "不能提前", 60),
+            "time-2": ("不能提前", "不能提前", 100),
+            "time-3": ("能提前", "能提前", 30),
+            "time-4": ("不能提前", "能提前", 30),
+            "time-5": ("不能提前", "不能提前", 35),
+            "time-6": ("不能提前", "能提前", 5),
+            "rate-1": ("晴空版", "春日版", 15),
+            "rate-2": ("上升", "持平", 15),
+            "rate-3": ("小叶", "小林", 75),
+            "rate-4": ("二线", "二线", 90),
+            "rate-5": ("周日", "周日", 60),
+            "rate-6": ("东线", "西线", 15),
+            "bound-1": ("一定在预算内", "还不能确定", 200),
+            "bound-2": ("还不能确定", "一定不成团", 11),
+            "bound-3": ("还不能确定", "还不能确定", 35),
+            "bound-4": ("一定够", "一定够", 2),
+            "bound-5": ("还不能确定", "一定胜出", 18),
+            "bound-6": ("一定不行", "还不能确定", 5),
+        }
+        html = (ROOT / "docs/practice.html").read_text(encoding="utf8")
+        cards = json.loads(html.split('<script id="deck" type="application/json">')[1].split("</script>")[0])
+        self.assertCountEqual([c["id"] for c in cards], list(answers))
+        self.assertEqual(len({c["title"] for c in cards}), len(cards))
+        for c in cards:
+            with self.subTest(card=c["id"]):
+                self.assertEqual(len(c["choices"]), len(set(c["choices"])))
+                self.assertEqual(len(c["conditions"]), 2)
+                self.assertNotEqual(*c["conditions"])
+                self.assertEqual(len(c["why"]), 2)
+                self.assertTrue(all(type(i) is int and 0 <= i < len(c["choices"]) for i in c["key"]))
+                first, second, fact = answers[c["id"]]
+                self.assertEqual(tuple(c["choices"][i] for i in c["key"]), (first, second))
+                check = c["check"]
+                if "unit" in check:
+                    self.assertEqual(check["key"], fact)
+                else:
+                    self.assertIn(check["key"], range(len(check["choices"])))
+                    self.assertEqual(check["choices"][check["key"]], fact)
+        for area in {name.split("-")[0] for name in answers}:
+            changes = {a != b for name, (a, b, _) in answers.items() if name.startswith(area + "-")}
+            self.assertEqual(changes, {True, False}, area)
+
+    def test_personal_comparison_answers(self):
+        # Two unfamiliar decisions and both conditions of the worked example.
+        # Each pair of adjacent topics splits between predicting and reading.
+        expected = [
+            ["能，四个编号都出现过", "不能，没有南钥匙的记录", "还没到齐", "已到齐"],
+            ["先调整，红封面少了 5 本", "合格，场租两笔合计 300，材料 700", "需要调整", "需要调整"],
+            ["另买，接下来少付 10 元", "继续修，从现在起可少付 15 元", "换店", "换店"],
+            ["老市场，净赚比新市集多 40 元", "乙货，比甲货多赚 30 元", "保留原单", "换成新单"],
+            ["查上个月全部发件编号及最终状态", "直接数底表中的撤回行", "需要另一份记录", "可以算出"],
+            ["使用者更常按时付款，可能本来就更自律", "人均量升了 15%，软件单独贡献还不清楚", "还不能认定", "还不能认定"],
+            ["5 工时，两人的投入相加", "6 台时，逐台相加", "超过", "没超过"],
+            ["13 件，卖出 7 件还净多 6 件", "4 单，关闭 9 单只净少 5 单", "超过", "超过"],
+        ]
+        page = (ROOT / "docs/practice.html").read_text(encoding="utf8")
+        data = page.split('<script id="comparison-items" type="application/json">')[1].split("</script>")[0]
+        topics = json.loads(data)
+        self.assertEqual(len(topics), len(expected))
+        questions = set()
+        for topic, answers in zip(topics, expected):
+            with self.subTest(topic=topic["name"]):
+                self.assertEqual(len(topic["forms"]), 2)
+                first = []
+                for q in topic["forms"]:
+                    questions.add(q["question"])
+                    self.assertEqual(len(q["choices"]), 3)
+                    self.assertEqual(len(set(q["choices"])), 3)
+                    self.assertIn(q["key"], range(3))
+                    first.append(q["choices"][q["key"]])
+                lesson = topic["lesson"]
+                self.assertEqual(len(lesson["choices"]), 2)
+                self.assertEqual(len(set(lesson["conditions"])), 2)
+                self.assertEqual(len(lesson["why"]), 2)
+                self.assertTrue(all(i in (0, 1) for i in lesson["key"]))
+                self.assertEqual(first + [lesson["choices"][i] for i in lesson["key"]], answers)
+        self.assertEqual(len(questions), 16)
+
     def test_local_references(self):
         @cache
         def entries(folder):
@@ -234,7 +330,8 @@ class Catalog(unittest.TestCase):
 
         guides = [ROOT / name for name in (
             "AGENTS.md", "README.md", "CONTRIBUTING.md", "benchmarks/EVALUATION.md")]
-        for path in [VERIFY, *guides, ROOT / "SECURITY.md", ROOT / "docs/PRODUCT.md", ROOT / "docs/DESIGN.md",
+        for path in [VERIFY, *guides, ROOT / "benchmarks/PRACTICE.md",
+                     ROOT / "SECURITY.md", ROOT / "docs/PRODUCT.md", ROOT / "docs/DESIGN.md",
                      ROOT / "docs/CAPABILITIES.md", ROOT / "PROMPTS.md", *(ROOT / "handbook").rglob("*.md"),
                      *SKILLS.rglob("*.md"), *(ROOT / "lab").rglob("*.md")]:
             text = path.read_text(encoding="utf8")
