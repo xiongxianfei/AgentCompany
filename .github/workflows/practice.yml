@@ -6,6 +6,7 @@ on:
       - 'tests/test_practice.py'
       - 'requirements-dev.txt'
       - 'tools/setup.sh'
+      - 'tools/check_environment.py'
       - '.github/workflows/practice.yml'
 
 permissions:
