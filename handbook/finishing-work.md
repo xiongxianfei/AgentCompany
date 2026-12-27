@@ -4,27 +4,13 @@ When you find yourself relaying messages between assistants, give one of them th
 
 > Take over the work in the workshop folder. Get the trainers ready to run the exercise offline. You may edit `out/` and include the public practice files. Leave sending to me.
 
-Try that directly. If you're still getting separate status reports, add the [take-over prompt](../PROMPTS.md#take-over). An assistant can use only the work it can access. Share a permitted source or excerpt if a missing decision matters.
+If the pieces still come back separately, try [take-over](../PROMPTS.md#take-over). For a summary alone, use [wrap-up](../PROMPTS.md#wrap-up).
 
-For recurring work, you can add the first paragraph of [Continuing work](../native/AGENTS.md#continuing-work) to your [project instructions](../README.md#optional-codex-setup) once. Then name the outcome and limits in your own words. If you already know who will finish the job, give them the delivery from the start.
+## What can proceed?
 
-## What would you still have to do?
+Open only the folder the trainer receives. A link to `../practice/` may work for the author and fail offline. Include the permitted sample, fix the link and retry from the delivered folder.
 
-Imagine two assistants prepared an AgentCompany workshop. One checked seven skill folders. The other tested a download. You're about to send the folder to a trainer.
-
-**Try taking your own computer out of the picture.** Copy only what the trainer will get. Open the instructions there, follow the download link and run the exercise. The author's computer can find a sample at `../practice/` that nobody else will receive.
-
-With permission, the assistant can put the public sample inside the delivery, fix the instructions and check both the download and the USB copy. If the sample is private, it stays out. The assistant can still check the software and finish independent materials. If the exercise allows a fictional sample, try that. If it must use the real one, report the missing access.
-
-## Which decision is actually yours?
-
-A separate booklet needs clearance. If it's optional, the assistant can finish the kit without it. If you require one complete packet, the same missing clearance holds the release. It needn't hold up testing.
-
-An update you can answer in one line might read like this.
-
-> The ZIP and USB copies both found lesson 13 on page two. The booklet is cleared only for last season. I recommend using the kit alone for tomorrow. Can I leave the booklet out?
-
-“Yes, leave it out” is enough to continue. If the agreement already says to omit uncleared inserts, the assistant can leave it out and tell you the kit is ready.
+If a booklet lacks clearance, leave it out when the agreement allows that. If the booklet is required, hold release and finish the independent checks. Give the owner the remaining choice and your recommendation.
 
 ## How AgentCompany checked two fixes
 

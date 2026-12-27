@@ -30,23 +30,15 @@ When changing [skill metadata](https://agentskills.io/specification), check the 
 
 ## Take over a pull request
 
-Give the assistant the PR number, the result you want and any limits. For example, “Take over the review of #65. What needs my decision? Read only.” To continue an implementation, specify what the assistant may change. Check the original request and outstanding reviews. A handover grants no authority to post, approve or merge.
-
-With public network reads allowed, the assistant can run the [scope check](tools/pr_scope.py) from a trusted AgentCompany checkout with Python 3.11+. No installation, GitHub login or local branch switch is needed.
+For a first review, inspect the whole PR with `gh pr diff NUMBER`. The last commit can omit changes to the skill or its standalone prompt. When a reviewer names a checkpoint, confirm it is an ancestor of the current head and compare those two revisions. For example, with both commits available locally:
 
 ```sh
-python3 -IB tools/pr_scope.py 65
+git merge-base --is-ancestor a73c7dd 59d90a0 && git diff --name-only a73c7dd 59d90a0
 ```
 
-It reads the public GitHub API for one AgentCompany PR targeting main. It compares the whole proposal, the last commit against its first parent and shared paths changed on main. Add `--since a73c7dd` to use an earlier commit in the PR instead of the last commit's parent. Use a checkpoint only when you know what was reviewed. Updates can include changes brought in from main.
+In [#65](https://github.com/xiongxianfei/AgentCompany/pull/65), that narrowed six files to three. If history changed or the checkpoint is uncertain, review the full change. When main also touched a shared file, compare the affected sections.
 
-For [#65](https://github.com/xiongxianfei/AgentCompany/pull/65), [the last update](https://github.com/xiongxianfei/AgentCompany/compare/a73c7dd2e2ca8d5ce7686f6b5fec5f3768c23b54...59d90a00067266d4db7f501dfbac35bab84b7d27) touched references and the evaluation guide. [The whole proposal](https://github.com/xiongxianfei/AgentCompany/compare/3d353d5b37119f34de40f7d6f9bd861587421d2a...59d90a00067266d4db7f501dfbac35bab84b7d27) also changed the `teach-me` skill and standalone prompt. A first review needs both. Main at `81cd822` had also changed `PROMPTS.md`. Comparing the blocks people copy showed that main changed four other prompts.
-
-**Before asking someone to rerun a check**, look for the latest result. When main has moved beyond the fork, the command also searches public AgentCompany PR descriptions for both seven-character revisions. Inspect the linked reports. Match the head, main, other changes included and the actual test. A combined run may leave an individual change untested. A mention proves nothing on its own. Search can miss results recorded elsewhere or with different abbreviations.
-
-If access or the comparison is incomplete, use the available diff and identify the gap. When the assignment includes opening a PR, check the submitted revision and CI. Repair and retest within scope. Give the owner the result, decisive evidence and any remaining choice. Include the reviewed revision so another session can resume there.
-
-To check the command offline, run `python3 -B -m unittest discover -s tests -p test_pr_scope.py`.
+Before requesting another run, check CI and related reports. For example, `gh search prs 59d90a0 81cd822 --repo xiongxianfei/AgentCompany --match body` finds reports mentioning both revisions. Inspect the actual checks and combination. The old catalog passed, but [#79](https://github.com/xiongxianfei/AgentCompany/pull/79) later changed the evaluation guide and introduced a conflict with that same PR head. Recheck affected work on the current base. Search can miss other abbreviations and comments.
 
 ## Markdown source
 

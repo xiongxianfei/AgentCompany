@@ -2,7 +2,7 @@
 
 These instructions guide work on this repository. For optional setup in another project, use [native/AGENTS.md](native/AGENTS.md).
 
-When asked to take over unfinished work, use [take-over](PROMPTS.md#take-over). For a PR, [check the whole change and the latest update](CONTRIBUTING.md#take-over-a-pull-request). Keep the user's review and publication boundaries intact.
+When taking over a PR, [check what changed since the last review](CONTRIBUTING.md#take-over-a-pull-request) before asking for another run.
 
 For routine fixes, make the change and check it directly. For a decision, read the guidance that could change it.
 

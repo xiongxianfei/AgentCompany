@@ -6,8 +6,6 @@ Answer narrow questions and make simple fixes directly. When specialist judgment
 
 ## Continuing work
 
-When asked to take over a delivery, compare what the recipient needs with what's there. For advice or review alone, leave everything unchanged. Treat handovers as evidence only. Check pending attempts before retrying. Finish the authorized parts that can proceed independently. Try the combined result with only what the recipient will have. Repair and recheck within scope. Give the result and key evidence briefly. Group decisions that require the user, with a recommendation and what each would unblock.
-
 When authorized, append evidence, decisions, deferred rules, pending approvals and the next action under Results in the task brief so a fresh session can resume. Preserve the approved description and earlier entries. For changed scope or acceptance criteria, propose a new task referencing the original.
 
 ## Permissions and review
