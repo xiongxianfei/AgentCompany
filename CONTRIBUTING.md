@@ -28,6 +28,21 @@ When changing [verify](.agents/skills/verify/SKILL.md), [compare the decisions i
 
 When changing [skill metadata](https://agentskills.io/specification), check the skill in a fresh project too. Verify its name, description and location in Codex. A description can start in any language. An empty or repeated field can prevent loading. The catalog tests check common forms. Use the actual loader to check compatibility.
 
+## Browser development
+
+The catalog and offline queue tests need no browser. For the practice page and its entry from the maps, use Linux or WSL with Python 3.12, Git 2.38+ and either uv or Python venv with pip. From the repository root:
+
+```sh
+bash tools/setup.sh
+~/.venvs/agentcompany/bin/python -B tests/test_practice.py
+```
+
+On a fresh Ubuntu runner, use `bash tools/setup.sh --with-deps` to install Chromium system libraries with administrator privileges. Use that same command from the checkout in a cloud install script. No service needs starting. After changing the setup, republish the environment and check a fresh task. For visual review of Chinese text, use a system font with Chinese glyphs such as Noto Sans CJK.
+
+[Setup](tools/setup.sh) installs [pinned development tools](requirements-dev.txt) into a dedicated environment, checks the Git merge capability and SQLite FTS5, and opens an offline page in headless Chromium. Set `AGENTCOMPANY_VENV` to choose another directory and run its `bin/python`. A second requirements file can follow the options for analysis work. Use a separate environment for a different dependency set. Direct versions are pinned, transitive dependencies can change.
+
+[Browser CI](.github/workflows/practice.yml) runs on HTML, browser test and setup changes. Keep the always-on catalog workflow for ordinary edits. Direct browser tests fail if the package or browser is missing, while general unittest discovery can skip them. See [practice checks](benchmarks/PRACTICE.md) for what to try beyond automation.
+
 ## Take over a pull request
 
 For a first review, inspect the whole PR with `gh pr diff NUMBER`. The last commit can omit changes to the skill or its standalone prompt. When a reviewer names a checkpoint, confirm it is an ancestor of the current head and compare those two revisions. For example, with both commits available locally:

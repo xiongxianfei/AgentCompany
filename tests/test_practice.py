@@ -1,4 +1,4 @@
-"""Optional end-to-end checks. Run with Playwright and its Chromium installed."""
+"""Direct execution requires Playwright and Chromium. Discovery keeps these optional."""
 
 from datetime import datetime, timedelta, timezone
 import json
@@ -8,6 +8,8 @@ import unittest
 try:
     from playwright.sync_api import Error, sync_playwright
 except ImportError:
+    if __name__ == "__main__":
+        raise
     sync_playwright = None
 
 
@@ -36,7 +38,7 @@ class Practice(unittest.TestCase):
         try:
             cls.browser = playwright.chromium.launch()
         except Error as exc:
-            if "Executable doesn't exist" in str(exc):
+            if __name__ != "__main__" and "Executable doesn't exist" in str(exc):
                 raise unittest.SkipTest("Optional checks require Playwright's Chromium") from exc
             raise
         cls.addClassCleanup(cls.browser.close)
@@ -551,3 +553,7 @@ class Practice(unittest.TestCase):
         self.assertNotIn("personal note", printed)
         self.assertNotIn("松果", printed)
         self.assertNotIn("播客", printed)
+
+
+if __name__ == "__main__":
+    unittest.main()
