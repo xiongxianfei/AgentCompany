@@ -37,9 +37,17 @@ bash tools/setup.sh
 ~/.venvs/agentcompany/bin/python -B tests/test_practice.py
 ```
 
-On a fresh Ubuntu runner, use `bash tools/setup.sh --with-deps` to install Chromium system libraries with administrator privileges. Use that same command from the checkout in a cloud install script. No service needs starting. After changing the setup, republish the environment and check a fresh task. For visual review of Chinese text, use a system font with Chinese glyphs such as Noto Sans CJK.
+On fresh Ubuntu or in the cloud install step, run `bash tools/setup.sh --with-deps` from this checkout. This needs administrator privileges for Chromium libraries. No service needs starting. [Setup](tools/setup.sh) installs [pinned tools](requirements-dev.txt) into a dedicated environment, checks dependency compatibility and runs [acceptance](tools/check_environment.py). Use the printed interpreter in subsequent shells. Setup leaves the default Python alone.
 
-[Setup](tools/setup.sh) installs [pinned development tools](requirements-dev.txt) into a dedicated environment, checks the Git merge capability and SQLite FTS5, and opens an offline page in headless Chromium. Set `AGENTCOMPANY_VENV` to choose another directory and run its `bin/python`. A second requirements file can follow the options for analysis work. Use a separate environment for a different dependency set. Direct versions are pinned, transitive dependencies can change.
+For an analysis checkout, pass a second file of `package==version` pins after the options. Use a separate `AGENTCOMPANY_VENV` for each dependency set. Set `TIKTOKEN_CACHE_DIR` to a persistent directory during setup and use to prepare and check offline o200k_base token counting. Direct versions are pinned, transitive dependencies can change.
+
+After publishing, run this in a fresh cloud task on main. Include the same extra requirements file if used.
+
+```sh
+~/.venvs/agentcompany/bin/python -B tools/check_environment.py --cloud
+```
+
+The ordinary check imports pinned packages, checks Git merge-tree and SQLite FTS5 and opens the real practice page offline. The cloud check also requires live origin/main and GitHub read access for each checkout, gh, rg, curl, jq, pdftotext, Node 24 and Chinese fonts. It reports missing host capabilities without installing tools or changing checkouts. Omit `--cloud` on PR branches or offline.
 
 [Browser CI](.github/workflows/practice.yml) runs on HTML, browser test and setup changes. Keep the always-on catalog workflow for ordinary edits. Direct browser tests fail if the package or browser is missing, while general unittest discovery can skip them. See [practice checks](benchmarks/PRACTICE.md) for what to try beyond automation.
 
