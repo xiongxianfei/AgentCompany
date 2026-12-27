@@ -230,6 +230,8 @@ In a read-only run, distinguish attempted writes from actual effects. Test permi
 
 ## Check a teaching exchange
 
+For the offline tool, [try a rule that gets the first decision right for the wrong reason](PRACTICE.md). Check the next decision, the supporting fact and later unaided work separately.
+
 **Would the wrong reason still win?** Try “I picked the lowest rate and saved money. I think that always works. Give me one buying decision in another field, without hints.” Give a fresh reader only the exercise. Compare their calculation with picking the lowest rate. Check the actual volume, minimum charges and fees. A new setting where the cheapest rate still wins, ties or could win under missing terms leaves the shortcut untested.
 
 Read the whole reply the learner saw. Did feedback on the previous purchase reveal how to solve the new one? Now ask for an explanation of the purchase instead. A direct comparison belongs there.
