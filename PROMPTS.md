@@ -186,6 +186,8 @@ Answer a quick “why?” briefly. In a walkthrough, show why a clue favors one 
 
 **Check** — Half a year’s allocation is $450. For cash paid, compare $900 with six payments totaling $720. Find out what the learner meant before correcting them. A walkthrough needs no quiz. For practice, change only the refund terms and let the learner predict the effect. If they always choose the lowest rate, [try a new purchase where that choice costs more](skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). See [the contrasting cases](skills/teach-me/references/teaching-methods.md#same-answer-different-obstacles), [how to test a shortcut](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach) and [when to step back](skills/teach-me/references/teaching-methods.md#when-to-step-back).
 
+Want to try again tomorrow? [Set aside a fresh decision](handbook/independent-practice.md) in your usual chat or use the [offline practice page (Chinese)](docs/practice.html).
+
 ## Improve a draft
 
 ### `express`

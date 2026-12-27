@@ -1,0 +1,2427 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>判断练习 · AgentCompany</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg:#f7f6f0; --paper:#fffefa; --ink:#163732; --sub:#546762; --rule:#d5dfd8;
+  --wash:#eaf2eb; --accent:#086857; --on:#fff; --sun:#f9bc63;
+  --rust:#a04521; --mark:#ffedca; --hover:#eff5ef;
+  --shadow:0 10px 30px #1d493409,0 2px 4px #1d493406;
+  font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg); color:var(--ink); scrollbar-gutter:stable;
+}
+@media(prefers-color-scheme:dark) {
+  :root {
+    color-scheme:dark;
+    --bg:#111d1d; --paper:#1a2928; --ink:#eef6ed; --sub:#b6c6bf; --rule:#40534f;
+    --wash:#233934; --accent:#85d9bc; --on:#102721; --sun:#c68739;
+    --rust:#ffc1a2; --mark:#563f25; --hover:#2d4440;
+  }
+}
+* {box-sizing:border-box}
+body,h1,h2,h3,dl,dd,fieldset,legend,p,pre,ul {margin:0;padding:0}
+body {overflow-wrap:anywhere}
+button,input,textarea {font:inherit;color:inherit}
+button {
+  cursor:pointer; touch-action:manipulation; border:0; background:none; min-height:44px;
+  display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:7px 0;
+  text-underline-offset:5px; transition:background .12s,color .12s;
+}
+button:disabled {cursor:default;opacity:.54}
+button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,pre:focus-visible {
+  outline:3px solid var(--accent);outline-offset:4px;
+}
+h1:focus {outline:none}
+button.primary,button.secondary {
+  padding:11px 20px; border-radius:10px; line-height:1.45; font-weight:640;
+}
+button.primary {color:var(--on);background:var(--accent)}
+button.primary span {font-size:1.25em;line-height:1}
+button.primary:enabled:hover {background:var(--ink)}
+button.secondary {color:var(--accent);border:1px solid var(--rule);background:var(--paper)}
+button.secondary[aria-pressed=true],button.secondary:hover {background:var(--wash);border-color:var(--accent)}
+.link {font-size:14px;color:var(--accent);font-weight:550}
+.link:hover,summary:hover {text-decoration:underline}
+.danger,.miss,#file-error {color:var(--rust)}
+.sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.row,.actions,.foot,.helpers,.queue li,header,.brand,nav,.steps {display:flex;align-items:center}
+.row,.foot,.queue li,header {justify-content:space-between;gap:12px}
+.actions,.foot,.helpers {flex-wrap:wrap}
+.actions {gap:10px 18px;margin-block:16px}
+header {max-width:1140px;margin:auto;height:94px;padding:0 38px}
+header,nav button,#storage {font-size:15px}
+.brand {gap:10px;line-height:1.25;color:var(--accent)}
+.brand span {font-size:19px;color:var(--ink);font-weight:760;letter-spacing:.04em}
+.brand small {display:block;font-size:11px;letter-spacing:.02em;font-weight:600;color:var(--accent)}
+.sun {fill:var(--sun)}
+nav {gap:8px}
+nav button {border-radius:28px;color:var(--sub);padding:7px 18px}
+nav button:hover,#storage:hover {background:var(--hover);color:var(--accent)}
+nav button[aria-pressed=true] {color:var(--accent);font-weight:700;background:var(--wash)}
+#storage {padding:7px 12px;border:1px solid var(--rule);border-radius:30px;font-size:14px;color:var(--sub)}
+main {max-width:1084px;margin:clamp(24px,6vh,100px) auto 44px;padding:0 30px}
+#message:not(:empty) {margin:0 auto 18px;color:var(--ink);background:var(--mark);padding:10px 20px;border-radius:12px;font-size:14px;max-width:818px}
+.desk,.sheet,dialog {
+  background:var(--paper); border:1px solid var(--rule); border-radius:22px; box-shadow:var(--shadow);
+}
+.desk {display:grid;grid-template-columns:1fr 1fr}
+.brief,.desk form {padding:clamp(32px,4vw,56px)}
+.brief {background:var(--wash);border-radius:21px 0 0 21px;min-width:0}
+.sketch {display:block;width:205px;color:var(--accent);margin:0 0 25px -20px}
+h1,h2,h3,legend {line-height:1.4;text-wrap:balance}
+h1 {font-size:clamp(26px,2.6vw,33px);letter-spacing:-.02em;font-weight:720;margin:0 0 16px}
+h2 {font-size:20px;margin:28px 0 12px}
+h3 {font-size:17px;margin:8px 0}
+p {margin:12px 0}
+small,.muted,.foot {font-size:14px;color:var(--sub);line-height:1.6}
+.brief p {font-size:17px;line-height:1.85}
+dl {margin:25px 0 22px}
+dl div {display:grid;grid-template-columns:5em 1fr;gap:10px;padding:12px 0;border-block-start:1px solid var(--rule)}
+dl div:last-child {border-block-end:1px solid var(--rule)}
+dt {font-weight:670}
+.brief>div {font-weight:640;line-height:1.8;margin-top:20px}
+.brief>div strong {
+  display:inline-block;vertical-align:2px;background:var(--paper);padding:2px 9px;
+  color:var(--accent);font-size:13px;border-radius:6px;margin-right:4px;
+}
+.brief>.revised strong {background:var(--mark);color:var(--rust)}
+.brief>small {display:block;margin-top:9px}
+fieldset {border:none;min-inline-size:0}
+.steps {
+  align-items:flex-start;font-size:13px;font-weight:600;color:var(--sub);margin-bottom:28px;line-height:1.6;gap:16px;
+}
+.steps span {padding:0 0 10px;border-bottom:1px solid var(--rule);flex:1}
+.steps [aria-current=step] {font-weight:740;color:var(--accent);border-bottom:3px solid var(--accent)}
+legend {font-weight:680;font-size:22px;margin-bottom:18px}
+.options {display:grid;gap:10px}
+.choice {
+  min-height:52px;border:1px solid var(--rule);border-radius:10px;display:flex;
+  align-items:center;gap:12px;padding:10px 16px;cursor:pointer;touch-action:manipulation;
+}
+.choice:hover {background:var(--hover)}
+.choice:has(:checked) {background:var(--wash);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);color:var(--accent);font-weight:650}
+.choice input {margin:0;accent-color:var(--accent);width:18px;height:18px;flex-shrink:0}
+.field {font-size:14px;font-weight:600;display:block;margin:20px 0 16px}
+.field small {margin-left:10px;font-weight:400;font-size:13px}
+input:not([type]),textarea {
+  font-size:16px;font-weight:400;line-height:1.55;width:100%;display:block;border-radius:9px;
+  padding:10px 12px;border:1px solid var(--rule);background:var(--paper);margin-top:7px;
+}
+input::placeholder,textarea::placeholder {color:var(--sub);opacity:.88;font-size:14px}
+textarea {resize:vertical}
+.desk .primary {width:100%;margin-top:6px}
+.amount {display:flex;gap:12px;align-items:center}
+.amount input {max-width:13em;margin:0}
+#invalid {color:var(--rust)}
+#verify .muted {font-size:15px;margin-top:14px}
+.fact-result {margin:12px 0;border-top:1px solid var(--rule);padding-top:18px}
+.fact-result p {margin-top:6px}
+.helpers {justify-content:center;gap:0 22px;margin:7px 0 -14px}
+.helpers button {font-size:14px;color:var(--sub);font-weight:500}
+.helpers button:hover {color:var(--accent)}
+.foot {padding:12px 3px 0}
+.foot .link {margin-left:5px}
+
+.sheet {max-width:820px;margin:auto;padding:clamp(25px,4vw,50px)}
+.sheet .steps {margin:25px 0}
+.sheet h1 {margin-bottom:12px}
+.sheet .brief {border-radius:12px;padding:16px 22px;margin:12px 0}
+.sheet .brief h1,.sheet .sketch {display:none}
+.kicker {font-size:14px;font-weight:630;color:var(--accent);margin-bottom:12px}
+.pair {display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:13px 0 22px}
+.review-row {padding-top:18px;border-top:1px solid var(--rule)}
+.review-row p {margin:9px 0}
+.review-row h2 {font-size:17px;margin:8px 0;font-weight:600}
+.judgment {font-weight:640;color:var(--accent)}
+.judgment.miss {color:var(--rust)}
+.note {border-left:3px solid var(--rule);padding-left:14px;color:var(--sub);font-size:15px;white-space:pre-wrap}
+.tip {padding:16px 20px;margin:16px 0;border-radius:12px;background:var(--wash);color:var(--ink)}
+.tip strong,.tip b,.ok {color:var(--accent)}
+#exercise .tip {font-size:15px}
+summary {cursor:pointer;padding:10px 0;color:var(--accent);font-size:15px;min-height:44px;text-underline-offset:4px}
+pre,.plain {white-space:pre-wrap;font:inherit}
+pre {font-size:14px;background:var(--bg);padding:16px;border-radius:6px}
+#copied,#received {margin-left:10px;font-size:14px;color:var(--accent)}
+#received {margin:7px 0}
+#receive {margin-block:14px}
+#receive textarea {background:var(--bg)}
+.queue {margin:18px 0 10px}
+.queue li {list-style:none;padding-block:12px;border-top:1px solid var(--rule);font-size:15px}
+.queue li>div {margin-right:auto}
+.queue small {display:block;margin-top:4px;font-size:13px}
+.queue .link {flex-shrink:0}
+.stats small {display:block}
+.stats {gap:12px}
+#paired {margin:18px 0 25px}
+#paired p {margin:5px 0;font-size:15px}
+#paired h2 {font-size:18px;margin:0 0 8px}
+.stats>div {background:var(--wash);padding:12px 20px 20px;border-radius:12px;min-width:0}
+.stats b {display:block;color:var(--accent);font-size:23px;line-height:1.4}
+.stats h2 {margin:8px 0;font-size:15px;font-weight:560}
+table {width:100%;border-collapse:collapse;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}
+td,th {padding:12px 8px 12px 0;vertical-align:top;border-bottom:1px solid var(--rule)}
+th {font-weight:600}
+thead th {color:var(--sub);font-size:13px}
+tbody th {width:26%}
+td:first-of-type {width:21%}
+td:last-child {width:24%;padding-right:0}
+.entry {display:inline-block}
+dialog {color:var(--ink);max-height:86dvh;width:min(510px,94vw);padding:28px 32px}
+dialog::backdrop {background:#0a242057}
+.old-question {font-size:15px;background:var(--wash);padding:14px 18px;border-radius:10px}
+.old-question p {margin:0 0 8px}
+dialog h2 {margin:0}
+dialog p {font-size:15px}
+hr {border:0;border-top:1px solid var(--rule);margin:22px 0}
+.close {width:44px;font-size:28px;font-weight:400;line-height:1;border-radius:50%;margin-right:-12px}
+.close:hover {background:var(--wash)}
+@media(max-width:860px) {
+  header {padding:0 24px}
+  main {margin-top:18px;padding:0 20px}
+  .brief,.desk form {padding:26px}
+  .brief p {font-size:16px}
+  dl div {grid-template-columns:4.3em 1fr;gap:6px}
+  .helpers {gap:0 14px}
+}
+@media(max-width:720px) {
+  header {height:auto;flex-wrap:wrap;max-width:560px;padding:16px 18px 0;gap:12px}
+  nav {order:3;flex-basis:100%;justify-content:space-between;gap:2px;border-bottom:1px solid var(--rule)}
+  nav button {border-radius:0;padding:7px 8px 10px;border-bottom:2px solid transparent}
+  nav button[aria-pressed=true] {background:transparent;border-color:currentColor}
+  .brand {gap:7px}
+  .brand span {font-size:17px}
+  .brand svg {width:28px}
+  #storage {padding:6px 14px}
+  main {max-width:560px;padding:0 14px;margin-top:14px}
+  .desk,.sheet {border-radius:16px}
+  .desk {display:block}
+  .brief,.desk form,.sheet {padding:21px}
+  .brief {border-radius:15px 15px 0 0}
+  .brief .sketch {float:right;width:96px;margin:-6px -12px 0 0}
+  .brief h1 {font-size:23px;margin:0 0 12px}
+  .brief p {line-height:1.65;clear:both;margin:0}
+  dl {margin:14px 0}
+  dl div {padding:8px 0;font-size:15px}
+  .brief>div {margin-top:12px}
+  .steps {margin:0 0 16px;gap:10px}
+  .steps span {padding:0 0 7px}
+  legend {font-size:19px;margin-bottom:12px}
+  .options {display:flex;flex-wrap:wrap;gap:6px}
+  .choice {flex:1 0 auto;min-height:46px;padding:8px;gap:7px;font-size:15px;justify-content:center}
+  .choice input {width:15px;height:15px}
+  .field {margin:15px 0 9px}
+  .foot {display:block;padding:16px 4px}
+  .foot span {display:block}
+  .pair:not(.stats) {grid-template-columns:1fr;gap:12px}
+  h1 {font-size:24px}
+  .sheet h2 {font-size:18px}
+  .stats>div {padding:10px 12px 14px}
+  .stats h2 {font-size:14px;min-height:2.8em}
+  .stats small {font-size:12px}
+  .stats b {font-size:19px}
+  .tip {padding:12px 14px}
+  .actions {gap:8px 12px}
+  button.primary,button.secondary {padding:12px 15px}
+  table,.queue li {font-size:13px}
+  td,th {padding:10px 5px 10px 0}
+  .queue li {gap:8px}
+  .queue .entry {flex:none}
+  dialog {padding:18px 22px}
+}
+@media(max-width:360px) {
+  main {padding:0 8px}
+  .brief,.desk form,.sheet {padding:16px}
+  .brief .sketch {display:none}
+  nav button,.helpers button {font-size:14px}
+  .helpers {gap:0 8px}
+}
+
+[hidden] {display:none!important}
+.work p {font-size:15px;margin-block:5px}
+.work span {color:var(--sub);font-size:14px}
+.work[open] {margin-bottom:20px}
+
+#work select,#work input {
+  display:block;font:inherit;font-weight:400;font-size:16px;line-height:1.5;color:var(--ink);
+  width:100%;max-width:100%;min-width:0;border:1px solid var(--rule);border-radius:9px;
+  padding:11px 12px;margin-top:7px;background:var(--paper)
+}
+#work input {max-width:9em}
+#work select:focus-visible {outline:3px solid var(--accent);outline-offset:4px}
+#work .pair {gap:16px;margin-block:16px 24px}
+#work .pair .field {margin:0;min-width:0}
+#work-log .queue {margin-top:0}
+@media(max-width:930px) {
+  nav button {padding-inline:10px}
+}
+@media(max-width:720px) {
+  nav button {padding-inline:5px}
+}
+@media(max-width:360px) {
+  nav button {padding-inline:2px}
+  #work select {padding-inline:6px;font-size:15px}
+}
+
+
+.comparison ol,.comparison ul {padding-left:1.4em}
+#allocation {padding:6px 14px;background:var(--wash);border-radius:10px}
+#allocation li {list-style:disc;margin-block:3px;font-size:15px}
+@media(prefers-reduced-motion:reduce) {
+  button {transition:none}
+}
+.comparison li {margin-block:12px}
+.comparison h1 {font-size:clamp(21px,2.2vw,26px);line-height:1.6;text-wrap:pretty}
+.comparison legend {font-size:16px;color:var(--sub);margin:10px 0 14px}
+.comparison .options {display:grid;gap:10px}
+.comparison .choice {justify-content:flex-start}
+.comparison .stats p {font-size:15px;margin-block:6px}
+.comparison .review-row {min-width:0}
+.comparison details .pair {gap:18px}
+.start-trial {font-size:15px;border:1px solid var(--rule);border-radius:12px;padding:8px 14px;margin-block:16px}
+.start-trial span {margin-right:8px}
+@media(max-width:720px) {
+  .comparison .stats {grid-template-columns:1fr}
+  .comparison .stats>div {padding:12px 16px}
+  .comparison .stats h2 {margin-top:0}
+  .start-trial span {display:block;margin-top:6px}
+}
+
+
+/* Forced colors can make a transparent border look selected. */
+@media(forced-colors:active) {
+  nav button {border-bottom:none}
+  button[aria-pressed=true] {text-decoration:underline;text-decoration-thickness:2px}
+  button.primary {border:2px solid ButtonText}
+  button:disabled {color:GrayText;border-color:GrayText;opacity:1}
+}
+
+#worksheet {display:none}
+@page {margin:13mm 15mm}
+@media print {
+  :root,body {color-scheme:light;background:white;color:#173630;font:11pt/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  header,main,dialog {display:none!important}
+  #worksheet {display:block;color:#173630}
+  #worksheet h1 {font-size:22pt;margin:4mm 0 2mm}
+  #worksheet p {font-size:10.5pt;line-height:1.65;margin:0}
+  .paper-top,.paper-head,.ticks {display:flex;align-items:baseline}
+  .paper-top {font-size:10pt;color:#086857;border-bottom:1.5pt solid;padding-bottom:2.5mm}
+  .paper-top b {font-size:12pt}
+  .paper-top span,.paper-head span {margin-left:auto}
+  #worksheet section {break-inside:avoid;margin-top:6mm}
+  .paper-head {border-top:1pt solid #086857;padding-top:2mm;font-size:10pt}
+  .paper-head i {display:inline-block;border-bottom:.65pt solid #829b91;width:29mm}
+  .paper-head i:last-child {width:14mm}
+  .paper-head b,.paper-foot b {font-size:13pt;color:#086857}
+  .write-line {height:10.5mm;padding-top:3.5mm;font-size:10pt;border-bottom:.65pt solid #829b91}
+  .ticks {font-size:10pt;margin-top:3mm;justify-content:space-between}
+  .ticks span:before {content:"";display:inline-block;width:3mm;height:3mm;border:.8pt solid;vertical-align:-.35mm;margin-right:1.6mm}
+  .ticks span:nth-child(3) {border-left:.6pt solid #829b91;padding-left:7mm}
+  .paper-foot {border-top:1.5pt solid #086857;margin-top:6mm;padding-top:3mm}
+  #worksheet .paper-foot p {margin:2mm 0}
+  .paper-foot .write-line {height:13mm}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+      <path fill="currentColor" d="M2 34 16 5h8L10 34zm15 0 8-16 10 16z"/>
+      <circle cx="32" cy="9" r="5" class="sun"/>
+    </svg>
+    <span>判断练习<small>AgentCompany</small></span>
+  </div>
+  <nav aria-label="主菜单">
+    <button data-view="practice" aria-pressed="true">练一题</button>
+    <button data-view="bring" aria-pressed="false">从对话出题</button>
+    <button data-view="work" aria-pressed="false">工作核对</button>
+    <button data-view="progress" aria-pressed="false">练习记录</button>
+  </nav>
+  <button id="storage" data-do="manage" aria-haspopup="dialog">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>
+    <span>仅本页</span>
+  </button>
+</header>
+<main>
+  <div id="message" role="status"></div>
+  <div id="app"><noscript>请在浏览器里启用 JavaScript。所有练习都能离线完成。</noscript></div>
+</main>
+<section id="worksheet" aria-label="工作核对单"></section>
+<dialog aria-labelledby="dialog-title"></dialog>
+<script id="comparison-items" type="application/json">
+[
+  {
+    "name": "查齐应有的对象",
+    "lesson": {
+      "setup": "四支队都要签到，编号为甲、乙、丙、丁。同队可以重复签到。看完整的签到流水，现在所有队都签到了吗？",
+      "conditions": ["今天依次记录了甲、丙、乙、乙。", "今天依次记录了甲、丙、乙、丁。"],
+      "choices": ["已到齐", "还没到齐"],
+      "key": [1, 0],
+      "why": ["四行里乙出现两次，没有丁。", "四支队都能在流水里找到。要查的是覆盖了谁，行数相等还不够。"]
+    },
+    "forms": [
+      {
+        "question": "档案室须扫描 21 到 24 号四份文件，每份至少一次。机器可重复扫描。当天全部记录是 22、21、24、22、23。能收工吗？",
+        "choices": ["不能，多出一次要重做", "能，四个编号都出现过", "能，记录超过四行就够"],
+        "key": 1,
+        "why": "21、22、23、24 都出现了。重复一次无妨，但五行本身不能保证齐全。"
+      },
+      {
+        "question": "四把钥匙各配一个编号，分别为东、西、南、北。每把归还时至少会扫一次，也能重复扫。全部归还记录依次为北、东、西、北、东。能确认都还了吗？",
+        "choices": ["能，扫描多于四次", "不能，重复扫描会让整批作废", "不能，没有南钥匙的记录"],
+        "key": 2,
+        "why": "每把归还都会留下记录，南没有出现。重复扫描不影响其他钥匙的记录。"
+      }
+    ]
+  },
+  {
+    "name": "逐项核对分配",
+    "lesson": {
+      "setup": "茶会要求东厅恰好 8 份，西厅恰好 12 份。送货单数量准确，能原样签收为分配无误吗？",
+      "conditions": ["东厅收 12 份，西厅收 8 份。", "东厅收 10 份，西厅收 10 份。"],
+      "choices": ["能签收", "需要调整"],
+      "key": [1, 1],
+      "why": ["总数 20 份没错，东厅多 4 份，西厅少 4 份。", "每厅 10 份也凑足了 20，但两厅都不符合各自的要求。"]
+    },
+    "forms": [
+      {
+        "question": "印刷单指定红封面 14 本、蓝封面 9 本。库房清点蓝封面 14 本、红封面 9 本，总共 23 本。要按单交付，下一步怎么做？",
+        "choices": ["先调整，红封面少了 5 本", "可交付，两个数量都出现了", "先调整，两色合计少了 5 本"],
+        "key": 0,
+        "why": "订单把 14 本指定给了红色。蓝色多出的 5 本不能抵掉红色的缺口。"
+      },
+      {
+        "question": "预算指定材料 700 元、场租 300 元，须按这两项金额原样入账。凭证把场租分成 180 和 120 两笔，材料为 700 元。允许分笔。金额归类合格吗？",
+        "choices": ["合格，合计为 1,000 元就够", "合格，场租两笔合计 300，材料 700", "不合格，场租有一笔比 300 少"],
+        "key": 1,
+        "why": "把两笔场租归到同一项后，与材料分别核对。只看 1,000 元无法排除项目报反。"
+      }
+    ]
+  },
+  {
+    "name": "从现在开始算",
+    "lesson": {
+      "setup": "做海报已付一笔设计费，换不换店都不退。现在留在原店要再付 80 元，换店全部还要付 65 元。质量和时间相同。选哪个省钱？",
+      "conditions": ["之前付了 30 元。", "之前付了 120 元。"],
+      "choices": ["留在原店", "换店"],
+      "key": [1, 1],
+      "why": ["已付的 30 元两边都会损失。换店从现在起少花 15 元。", "即使之前付得更多，仍只有接下来要付的 80 与 65 元不同。若可以退款，比较就要重算。"]
+    },
+    "forms": [
+      {
+        "question": "你已为旧车票付过 140 元，不能退或转让。现在改签还要付 45 元，另买新票只需 35 元。两张票时间、座位相同，只需一次出行。怎样少花钱？",
+        "choices": ["改签，新买等于白花了 140 元", "另买，能省下整笔 140 元", "另买，接下来少付 10 元"],
+        "key": 2,
+        "why": "两种做法都收不回 140 元。另买共付 175，改签共付 185，差 10 元。"
+      },
+      {
+        "question": "维修站已经收走 90 元检测费，完工与否都不退不抵扣。继续修还要 55 元。买同等替代品共要 70 元，旧件无残值。怎么做更省？",
+        "choices": ["继续修，从现在起可少付 15 元", "改买新品，修理合计 145 元超过 70 元", "继续修，这样 90 元能抵修理费"],
+        "key": 0,
+        "why": "已付的 90 元在两种方案里都回不来。继续修实际少花 70 − 55 = 15 元。"
+      }
+    ]
+  },
+  {
+    "name": "计算被放弃的机会",
+    "lesson": {
+      "setup": "周末仅有一个工作时段。可以保留原订单净赚 180 元，也可以无罚金地换成新单。两个订单不能兼做。要让净收入最高，选哪个？",
+      "conditions": ["新单扣掉成本可赚 140 元。", "新单扣掉成本可赚 210 元。"],
+      "choices": ["保留原单", "换成新单"],
+      "key": [0, 1],
+      "why": ["新单虽赚钱，但要放弃能赚 180 元的原单，少赚 40 元。", "换单后净收入比原来多 30 元。若两个都能做，就没有这项取舍。"]
+    },
+    "forms": [
+      {
+        "question": "餐车只剩一个摊位可去。老市场可净赚 260 元，新市集收入 400 元、全部成本 180 元。只能二选一。只看净收益，该去哪里？",
+        "choices": ["新市集，收入比 260 元高", "老市场，净赚比新市集多 40 元", "老市场，可多赚 180 元"],
+        "key": 1,
+        "why": "新市集净收益 220 元，老市场 260 元，只能去一处，差 40 元。"
+      },
+      {
+        "question": "仓库最后一格只能存一种货。存甲货卖完能净赚 150 元。存乙货能卖 260 元，相关费用共 80 元。两种都保证卖完，利润最大的是哪种？",
+        "choices": ["乙货，比甲货多赚 30 元", "甲货，乙货要花 80 元", "乙货，能把利润提高 110 元"],
+        "key": 0,
+        "why": "乙货净赚 260 − 80 = 180 元，代价是放弃甲货的 150 元，净多 30 元。"
+      }
+    ]
+  },
+  {
+    "name": "看清名单漏掉了谁",
+    "lesson": {
+      "setup": "要算出昨天所有预约中有多少被取消。每次预约只有一个编号，已取消的会标记“取消”。只用手头这张表能算出来吗？",
+      "conditions": ["导出的表只保留最终到场的预约。", "导出的表保留全部预约编号和最终状态。"],
+      "choices": ["可以算出", "需要另一份记录"],
+      "key": [1, 0],
+      "why": ["到场表已经排除了取消者，找不到他们的状态。", "完整预约表保留了每个编号和状态，可以直接数取消项。先问要找的对象会不会出现在记录里。"]
+    },
+    "forms": [
+      {
+        "question": "要查出上个月所有寄出的包裹中，有几件最终退回。面前的报表只列成功签收且未退回的件，逐行都有编号。哪一步能得到退回件数？",
+        "choices": ["统计这张表里未标签收的行数", "只查一次当前在途包裹数", "查上个月全部发件编号及最终状态"],
+        "key": 2,
+        "why": "退回件进不了当前报表。查符合寄出时间范围的全体包裹及结局才能找全。"
+      },
+      {
+        "question": "要数清上季度递交申请后撤回的人数。每人限一份申请。现有底表列出该季所有递交者，每人一行，含最终状态“通过、未通过、撤回”。该怎么查？",
+        "choices": ["数所有没通过的人", "直接数底表中的撤回行", "另找通过名单数缺席的人"],
+        "key": 1,
+        "why": "底表完整保留撤回者，撤回与未通过分开标记。只需按撤回状态计数。"
+      }
+    ]
+  },
+  {
+    "name": "区分一同出现和因果",
+    "lesson": {
+      "setup": "学员自愿选择早班或晚班，早班结业率较高。没有其他资料。能否仅凭这项比较认定早上上课提高了结业率？",
+      "conditions": ["共 100 名学员。", "共 10,000 名学员。"],
+      "choices": ["可以认定", "还不能认定"],
+      "key": [1, 1],
+      "why": ["选早班的人也许原本就更有时间完成课程。", "人数增加，仍是自己选班。两组原先就可能不同，无法从这次比较分离上课时间的作用。"]
+    },
+    "forms": [
+      {
+        "question": "自选使用记账提醒的人更常按时付款。所有人的付款时间都记录完整，没有其他资料。给团队写哪一句有依据？",
+        "choices": ["使用者更常按时付款，可能本来就更自律", "提醒使付款更准时，记录完整排除了其他原因", "记录没有漏项，说明两组起点相同"],
+        "key": 0,
+        "why": "主动选择提醒的人可能和其他人不同。完整的结果记录无法消除这种起点差异。"
+      },
+      {
+        "question": "一座仓库在旺季换了拣货软件，当月人均处理量提高 15%。同期还增加了传送带。只有这两个月的汇总，能怎么写？",
+        "choices": ["人均值已经排除传送带的影响", "新软件单独带来 15% 的提升", "人均量升了 15%，软件单独贡献还不清楚"],
+        "key": 2,
+        "why": "软件、设备和时段一起变了。汇总值能描述变化，无法把变化全部归给某一项。"
+      }
+    ]
+  },
+  {
+    "name": "区分总工时和经过的时间",
+    "lesson": {
+      "setup": "两人同时开工，全程各做自己的任务。每人每工作一小时计一工时，无其他工作。两人合计是否超过 5 工时？",
+      "conditions": ["甲工作 3 小时，乙工作 3 小时。", "甲工作 3 小时，乙工作 2 小时。"],
+      "choices": ["超过", "没超过"],
+      "key": [0, 1],
+      "why": ["两人同时做完，用了 3 小时，但合计 3 + 3 = 6 工时。", "工时合计 5，刚好没超。算人工成本要加总每个人的实际投入。"]
+    },
+    "forms": [
+      {
+        "question": "两名译员上午 9 点同时开工。一人连续做了 2 小时，另一人连续做了 3 小时。按每人实际工作时长结算，不计等待。合计应付多少工时？",
+        "choices": ["5 工时，两人的投入相加", "3 工时，取最后一人结束的时间差", "6 工时，两人都按最长时段算"],
+        "key": 0,
+        "why": "一人 2 工时，另一人 3 工时。重叠时段里两个人各有投入。"
+      },
+      {
+        "question": "两台仪器同时启动，一台连续运行 4 小时，另一台连续运行 2 小时。租金按每台实际运行的小时数分别收。合计计费多少台时？",
+        "choices": ["4 台时，并行只算最长时间", "6 台时，逐台相加", "8 台时，两台都按 4 小时计"],
+        "key": 1,
+        "why": "同时运行的两小时每台都要计费。按台分别统计，合计 4 + 2 = 6 台时。"
+      }
+    ]
+  },
+  {
+    "name": "区分净变化和新增量",
+    "lesson": {
+      "setup": "读书会月初有 40 人，月底有 46 人。只发生入会和退会，无人反复加入。这个月入会人数是否超过 8 人？",
+      "conditions": ["本月有 3 人退会。", "本月有 5 人退会。"],
+      "choices": ["超过", "没超过"],
+      "key": [0, 0],
+      "why": ["净增 6 人，另有 3 人退出，入会人数为 9。", "退会变为 5 人时，入会人数是 11。两次净增相同，实际新增不同。"]
+    },
+    "forms": [
+      {
+        "question": "周初货架有 24 件，周末有 30 件。期间卖出 7 件，另有一批补货，无退货、损耗或其他出入。一共补了多少件？",
+        "choices": ["6 件，期末 30 减期初 24", "7 件，补货刚好抵掉卖出的数量", "13 件，卖出 7 件还净多 6 件"],
+        "key": 2,
+        "why": "期末数等于期初数加补货再减卖出。补货为 30 − 24 + 7 = 13 件。"
+      },
+      {
+        "question": "工单池周初有 17 单，周末还剩 12 单。期间关闭 9 单，只发生新增和关闭。期间新增几单？",
+        "choices": ["4 单，关闭 9 单只净少 5 单", "5 单，期初和期末相差 5 单", "14 单，关闭数再加净减少量"],
+        "key": 0,
+        "why": "17 + 新增 − 9 = 12，所以新增 4 单。"
+      }
+    ]
+  }
+]
+</script>
+<script id="deck" type="application/json">
+[
+  {
+    "id": "cost-1", "title": "给播客做字幕",
+    "setup": "两家工作室质量相同，都能按时交付。只下一单，以下是全部费用。",
+    "facts": [["松果字幕", "每期 20 元，开工另付 120 元"], ["麦田字幕", "每期 40 元，免开工费"]],
+    "conditions": ["这次要做 8 期。", "这次只做 5 期。"],
+    "ask": "怎样下单最省钱？",
+    "choices": ["选松果", "选麦田", "两家一样"], "key": [0, 1],
+    "why": ["松果 20 × 8 + 120 = 280 元，麦田 40 × 8 = 320 元。选松果省 40 元。", "松果 20 × 5 + 120 = 220 元，麦田 40 × 5 = 200 元。选麦田省 20 元。"],
+    "hint": "两家工作室各会开出一张多少钱的账单？",
+    "lesson": "松果每期省 20 元，做满 6 期刚好抵掉开工费。比较报价时，找一找从多少件开始才值得换。",
+    "check": {"ask": "做 8 期时，松果的账单总额是多少？", "unit": "元", "key": 280, "why": "8 期共 160 元，另有一次开工费 120 元。"}
+  },
+  {
+    "id": "cost-2", "title": "借一台投影仪",
+    "setup": "两台投影仪都合用，按整天租。租期太短也要付满起租天数，没有其他开支。",
+    "facts": [["北街店", "每天 90 元，1 天起租"], ["桥西店", "每天 60 元，4 天起租"]],
+    "conditions": ["使用 2 天。", "使用 3 天。"],
+    "ask": "哪家租金更低？",
+    "choices": ["北街店", "桥西店", "两家一样"], "key": [0, 1],
+    "why": ["北街 180 元，桥西要付 4 天的 240 元。北街少 60 元。", "北街 270 元，桥西仍收 240 元。即便多付一天，桥西也便宜 30 元。"],
+    "hint": "把实际使用天数和店家会收钱的天数分别写出来。",
+    "lesson": "碰到起租、起送或最低消费，先算会被收费的数量，再比较。",
+    "check": {"ask": "用 3 天时，桥西店实际会收多少租金？", "unit": "元", "key": 240, "why": "虽然只用 3 天，桥西店仍按起租的 4 天收费。"}
+  },
+  {
+    "id": "cost-3", "title": "咖啡车的纸杯",
+    "setup": "两款杯子相同，只能整包买。今天用不完的不能退，之后也用不上。只选一家，均包邮。",
+    "facts": [["青禾", "每包 50 只，25 元"], ["小满", "每包 30 只，18 元"]],
+    "conditions": ["需要 90 只杯子。", "需要 80 只杯子。"],
+    "ask": "备足纸杯，选谁花钱少？",
+    "choices": ["青禾", "小满", "两家一样"], "key": [0, 0],
+    "why": ["青禾买 2 包共 50 元，小满要 3 包共 54 元。", "用量虽少了 10 只，两家都没有少买一包。仍是 50 元对 54 元。"],
+    "hint": "每种包装最少要买几整包？",
+    "lesson": "用量变化不一定改变订单。到 60 只时小满才只需买两包，花 36 元，比青禾的 50 元便宜。",
+    "check": {"ask": "要备足 80 只时，最少得向小满买多少只杯子？", "unit": "只", "key": 90, "why": "两包只有 60 只。第三包不能拆开买，一共 90 只。"}
+  },
+  {
+    "id": "cost-4", "title": "报一季游泳课",
+    "setup": "同样的课可按次购买，也可以买卡。卡过季作废，不能退款或转让。两种方式均能约到课，价格全包。",
+    "facts": [["单次", "每节 60 元"], ["十次卡", "一张 420 元"]],
+    "conditions": ["这一季只上 7 节。", "这一季只上 9 节。"],
+    "ask": "怎么付最便宜？",
+    "choices": ["按次付", "办十次卡", "花费相同"], "key": [2, 1],
+    "why": ["7 × 60 = 420 元，和买卡恰好持平。", "9 × 60 = 540 元，买卡付 420 元。即使空一节，也能省 120 元。"],
+    "hint": "没上完的课能拿回多少钱？",
+    "lesson": "按自己会用的次数算。标称每节 42 元只在全部用完时成立，但有剩余也可能值得买。",
+    "check": {"ask": "上 9 节时，买卡能比按次付省多少？", "unit": "元", "key": 120, "why": "按次要付 540 元。卡上剩一节，实际仍要付 420 元。"}
+  },
+  {
+    "id": "cost-5", "title": "一箱书的运费",
+    "setup": "只寄一个包裹，按实际整公斤计费，时效相同。最低运费指一票至少要付这么多，没有其他费用。",
+    "facts": [["海鸥", "每公斤 3 元，最低 36 元"], ["纸船", "每公斤 5 元，无最低运费"]],
+    "conditions": ["包裹重 5 公斤。", "包裹重 7 公斤。"],
+    "ask": "哪家寄起来便宜？",
+    "choices": ["海鸥", "纸船", "两家一样"], "key": [1, 1],
+    "why": ["海鸥按最低运费收 36 元，纸船收 25 元。", "海鸥仍收 36 元，纸船收 35 元。只差 1 元，仍是纸船便宜。"],
+    "hint": "低于最低运费时，账单上会写多少？",
+    "lesson": "最低收费是下限，和另加一笔费用不同。比如寄 8 公斤，海鸥收 36 元，已经比纸船的 40 元低。",
+    "check": {"ask": "寄 7 公斤时，两家实际运费相差多少？", "unit": "元", "key": 1, "why": "海鸥按最低运费收 36 元，纸船按重量收 35 元。"}
+  },
+  {
+    "id": "cost-6", "title": "周末去看展",
+    "setup": "同一场展览，两种购票方式都能让全组入场。只买一种票，没有其他费用。",
+    "facts": [["团体票", "整组 320 元，最多 8 人"], ["普通票", "每人 50 元"]],
+    "conditions": ["确定去 8 人。", "确定去 6 人。"],
+    "ask": "怎么买最省钱？",
+    "choices": ["团体票", "普通票", "总价相同"], "key": [0, 1],
+    "why": ["8 张普通票 400 元，团体票 320 元。", "6 张普通票只要 300 元，团体票依然是 320 元。"],
+    "hint": "人少了以后，哪种票的付款金额会跟着变？",
+    "lesson": "“人均 40 元”要坐满 8 人。用确定会来的人数核算，7 人就值得买团体票，6 人还不值得。",
+    "check": {"ask": "如果是 6 人去，买团体票会比普通票多付多少？", "unit": "元", "key": 20, "why": "团体票要付整组的 320 元，普通票共 300 元。"}
+  },
+  {
+    "id": "scope-2", "title": "补一份午餐",
+    "setup": "活动规则要求负责人书面批准餐费。负责人已签字同意「本场活动的午餐，合计不超过 600 元即可下单」。其他条件都满足。",
+    "facts": [["已有餐费", "共 560 元"], ["要做的事", "同一场活动再订一份午餐"]],
+    "conditions": ["新增午餐含税送达价 35 元。", "新增午餐含税送达价 40 元。"],
+    "ask": "可以沿用已有批准下单吗？",
+    "choices": ["需要重新申请", "可以直接下单"], "key": [1, 1],
+    "why": ["560 + 35 = 595 元。这顿午餐属于本场，且合计未超限。", "560 + 40 = 600 元。“不超过”包含 600 元本身，无须重新申请。"],
+    "hint": "把批准的原话和下单后的合计金额放在一起看。",
+    "lesson": "金额、用途和活动都要对上。若只批准了某一张具体清单，同样的总价也未必能加菜。",
+    "check": {"ask": "已有餐费不变，按批准原文还能再花多少钱订本场午餐？", "unit": "元", "key": 40, "why": "600 减去 560，还能用满 40 元。"}
+  },
+  {
+    "id": "scope-1", "title": "展览手册的封面",
+    "setup": "主办方规定，封面印刷须有版权方书面许可。设计师打算直接用这张照片，其他手续都已办妥。下方是目前唯一的许可。",
+    "facts": [["拟用位置", "展览的纸质手册封面"]],
+    "conditions": ["版权方写道「同意用于本展网页和纸质手册的任意位置。」", "版权方写道「仅同意用于本展网页和纸质手册内页。」"],
+    "ask": "可以按计划交印吗？",
+    "choices": ["可以交印", "还须取得许可"], "key": [0, 1],
+    "why": ["许可明确包括纸质手册的任意位置，封面也在范围内。", "许可只覆盖网页和内页，封面没有获准。应先取得封面许可。"],
+    "hint": "把今天要用的位置和原话允许的位置各圈一次。",
+    "lesson": "看到“同意”时，补完整它的宾语。新用途超出原文才需要再问，原许可已经覆盖的部分可以保留。",
+    "check": {"ask": "第二份许可明确允许用在哪里？", "choices": ["手册封面", "手册内页", "展厅入口海报"], "key": 1, "why": "第二份只写了网页和手册内页。"}
+  },
+  {
+    "id": "scope-3", "title": "给读者的更新说明",
+    "setup": "主编让你核对一句即将发出的通知。双方没有其他约定，通知只能写协议已经明确的承诺。",
+    "facts": [["拟发通知", "「我们将在周五前刊登获奖作品。」"]],
+    "conditions": ["协议写明「编辑部可以在周五前刊登获奖作品。」", "协议写明「编辑部须在周五前刊登获奖作品。」"],
+    "ask": "这句话能按原样发吗？",
+    "choices": ["可以原样发", "需要改写"], "key": [1, 0],
+    "why": ["协议给了刊登的选择，但没有承诺一定刊登。“将”替编辑部作了新承诺。", "“须”已明确了刊登义务，作品和期限也与通知一致。"],
+    "hint": "如果最后没有刊登，协议里的这句话是否被违反？",
+    "lesson": "把草稿里的“可以”和“会”分别代回原约定。前者允许做，后者会让读者期待兑现。",
+    "check": {"ask": "两版协议之间，究竟哪一点不同？", "choices": ["刊登的期限", "被刊登的作品", "编辑部是否有义务刊登"], "key": 2, "why": "“可以”和“须”对编辑部的约束不同。"}
+  },
+  {
+    "id": "scope-5", "title": "改动音乐会的节目单",
+    "setup": "剧院规定，指挥有权独立调整曲目与次序。凡需改变舞台布景位置的调整，还要舞台监督批准。指挥已决定更换闭幕曲，尚无舞台监督批准。",
+    "facts": [],
+    "conditions": ["换曲后，合唱台也要移到台前。合唱台属于布景。", "换曲后，只需将属于布景的背景板向左移半米。"],
+    "ask": "现有授权足够执行全部改动吗？",
+    "choices": ["还需批准", "足够执行"], "key": [0, 0],
+    "why": ["指挥可以换曲，移动合唱台还需舞台监督批准。", "移动半米也改变了布景位置。换曲已定，移动背景板仍要批准。"],
+    "hint": "把计划拆成需要不同人动手的几件事。",
+    "lesson": "一句同意可以解决其中一件事。把仍缺批准的部分单独拿出来，不必重开整项决定。",
+    "check": {"ask": "两次方案中，哪一项手续都还没办妥？", "choices": ["指挥选定新闭幕曲", "舞台监督批准布景移位", "两项都已办妥"], "key": 1, "why": "更换闭幕曲的决定已经作出，布景怎么移动还没得到舞台监督批准。"}
+  },
+  {
+    "id": "scope-6", "title": "给新同事开通权限",
+    "setup": "项目规则规定，资料库访问须由库管理员书面开通，且只能用于开通时注明的项目。管理员已书面为小林开通甲项目的读取权。没有其他授权。",
+    "facts": [["申请操作", "小林只需读取同一资料库的一份说明"]],
+    "conditions": ["这次阅读用于甲项目。", "这次阅读用于乙项目。"],
+    "ask": "原来的授权够用吗？",
+    "choices": ["够用", "需要新授权"], "key": [0, 1],
+    "why": ["人员、读取操作、资料库和用途都与授权一致。", "虽然人、库和操作没变，乙项目用途没有获准。"],
+    "hint": "除了谁可以做什么，规则还限定了什么？",
+    "lesson": "能打开资料仅说明技术上可用。授权有用途限制时，复用前还要核对这一次为谁、为了什么。",
+    "check": {"ask": "现有书面授权明确包含哪一种操作？", "choices": ["为甲项目读取资料", "为甲项目修改资料", "为甲乙两个项目读取资料"], "key": 0, "why": "已开通的只有甲项目的读取权。"}
+  },
+  {
+    "id": "scope-4", "title": "把样衣送去量产",
+    "setup": "只有经客户书面批准量产的版型才能投产。每份批准只对上面注明的版型有效，换版须另批。当前只有下面这份书面回复，其他条件齐全。",
+    "facts": [["客户回复", "「同意 B 版量产。」"], ["车间计划", "今天开始量产"]],
+    "conditions": ["车间拿到的是 C 版。", "车间拿到的是 B 版。"],
+    "ask": "现有批准足够开工吗？",
+    "choices": ["可以开工", "还需书面批准"], "key": [1, 0],
+    "why": ["B 版获批，车间要做的却是 C 版。没有针对 C 版的批准。", "回复和车间使用的都是 B 版，且明确批准了量产，可以开工。"],
+    "hint": "客户和车间说的是同一个对象、同一个动作吗？",
+    "lesson": "把批准和将要执行的版本逐一对上。同一封批准再转发一次，也不会自动覆盖新版本。",
+    "check": {"ask": "客户的书面回复已经批准哪一步？", "choices": ["量产 B 版", "只准 B 版打样", "量产 B 版和后续版本"], "key": 0, "why": "回复明确同意量产，效力限于 B 版。"}
+  },
+  {
+    "id": "time-4", "title": "给杂志校色",
+    "setup": "照片和文字分别处理，全部到齐后，排版师立即排版 30 分钟并交稿。照片从 9:00 开始校色，原需 3 小时，换设备能缩到 2 小时。文字编辑需要 2 小时。",
+    "facts": [],
+    "conditions": ["文字编辑 10:30 开工。", "文字编辑 9:30 开工。"],
+    "ask": "换设备能提前交稿吗？",
+    "choices": ["不能提前", "能提前"], "key": [0, 1],
+    "why": ["照片 12:00 或 11:00 好，都得等文字到 12:30。交稿同为 13:00。", "文字 11:30 好。原来等照片到 12:00，12:30 交稿。换设备后 11:30 开排，12:00 交稿。"],
+    "hint": "把各自要干多久换成各自几点完工。",
+    "lesson": "耗时长的工序未必最后完成。先对齐时钟，再算提前的时间有多少能传到交付。",
+    "check": {"ask": "文字编辑 9:30 开工时，换设备能提前几分钟交稿？", "unit": "分钟", "key": 30, "why": "排版开工从 12:00 提到 11:30，排版本身用时不变。"}
+  },
+  {
+    "id": "time-2", "title": "新店开门",
+    "setup": "8:00 开始摆货和调试设备，两个小组互不干扰。两项都结束后还要一起验收 20 分钟，随即开门。增派人手可把摆货从 80 分钟缩到 50 分钟。",
+    "facts": [],
+    "conditions": ["设备调试用 100 分钟。", "设备调试用 80 分钟。"],
+    "ask": "只给摆货组加人，能更早开门吗？",
+    "choices": ["不能提前", "能提前"], "key": [0, 0],
+    "why": ["设备要到 9:40 才好。无论是否加人，都是 10:00 开门。", "原来两组都在 9:20 完成。摆货提前，调试仍在 9:20 完成，开门仍是 9:40。"],
+    "hint": "验收最早什么时候能开始？",
+    "lesson": "两条并行任务同时到点，只缩短一条也没用。先核对其他任务能否跟上。",
+    "check": {"ask": "调试用 80 分钟时，加人后从开工到开门共需多久？", "unit": "分钟", "key": 100, "why": "摆货和调试并行，等 80 分钟两项才全好，再一起验收 20 分钟。"}
+  },
+  {
+    "id": "time-3", "title": "博物馆的讲解场次",
+    "setup": "耳机到馆即发放完毕。耳机、讲解员都到场，就能参加下一场讲解。正点到齐也能参加。改走快线能让耳机从 13:35 到馆改为 13:00 到馆。",
+    "facts": [["场次", "13:00、13:30、14:00"]],
+    "conditions": ["讲解员 13:10 到场。", "讲解员 12:50 到场。"],
+    "ask": "走快线能让团队更早参加讲解吗？",
+    "choices": ["能提前", "不能提前"], "key": [0, 0],
+    "why": ["原本只能参加 14:00 场。快线到后还要等讲解员，能参加 13:30 场。", "原本参加 14:00 场。快线让全团刚好赶上 13:00 场，正点也算。"],
+    "hint": "从两种到齐时间各找第一个可以参加的场次。",
+    "lesson": "同样提早 35 分钟，可能省半小时，也可能省一小时。跨过了几个分界点才决定收益。",
+    "check": {"ask": "讲解员 13:10 到场时，走快线能让团队提前几分钟开始听讲解？", "unit": "分钟", "key": 30, "why": "原本赶上 14:00 场。即使耳机 13:00 到，讲解员也只能赶上 13:30 场。"}
+  },
+  {
+    "id": "time-6", "title": "接力做一桌菜",
+    "setup": "两名厨师 17:00 分头动手。汤先煮 40 分钟再炖，主菜独立烤 55 分钟。两样都好就能上桌。另一台烤箱可把主菜缩到 35 分钟。",
+    "facts": [],
+    "conditions": ["汤煮完还要炖 30 分钟。", "汤煮完只需炖 10 分钟。"],
+    "ask": "改用更快的烤箱，能更早上桌吗？",
+    "choices": ["能提前", "不能提前"], "key": [1, 0],
+    "why": ["汤要 70 分钟，到 18:10 才好。主菜无论 17:55 还是 17:35 好，都要等汤。", "汤在 17:50 好。原本要等主菜到 17:55，换烤箱后 17:50 即可上桌，提前 5 分钟。"],
+    "hint": "汤的两步能同时做吗？先把它们放到同一条时间线上。",
+    "lesson": "先加起必须连续做的步骤，再比较能同时做的工作。一个环节省下的 20 分钟，传到最后可能只有 5 分钟。",
+    "check": {"ask": "汤只需再炖 10 分钟时，换烤箱能提前几分钟上桌？", "unit": "分钟", "key": 5, "why": "换烤箱前等主菜到 17:55，换后等汤到 17:50。"}
+  },
+  {
+    "id": "time-1", "title": "花店的下一趟车",
+    "setup": "花束和贺卡都到齐就能随车发货，恰好到点也能上车。加急能把花束送到店里的时间从 10:20 提前到 9:40。其余时间不变。",
+    "facts": [["发车", "10:00、11:00、12:00 各一趟"]],
+    "conditions": ["贺卡 9:50 到店。", "贺卡 10:05 到店。"],
+    "ask": "为花束加急，能让这单更早发车吗？",
+    "choices": ["能提前", "不能提前"], "key": [0, 1],
+    "why": ["原本 10:20 齐，搭 11:00 的车。加急后 9:50 齐，能搭 10:00 的车。", "加急后仍要等到 10:05 才齐，和原来一样搭 11:00 的车。"],
+    "hint": "每次发车时，司机手里都有哪些东西？",
+    "lesson": "先找最后一件必需品，再看能否赶上更早的班次。备齐得早一点，未必能早发。",
+    "check": {"ask": "贺卡 9:50 到店时，加急能让这单早发几分钟？", "unit": "分钟", "key": 60, "why": "花束早到 40 分钟，发车却从 11:00 提到 10:00，足足提早一班。"}
+  },
+  {
+    "id": "time-5", "title": "小剧场排练",
+    "setup": "舞台搭好、演员到齐，下一轮排练才能开始。场地只允许整点开始，正点就绪可以用。包车能让最后一位演员从 18:50 到改为 18:25 到。",
+    "facts": [["可选时间", "18:00、19:00、20:00"]],
+    "conditions": ["舞台 18:10 搭好。", "舞台 17:50 搭好。"],
+    "ask": "包车能让排练更早开始吗？",
+    "choices": ["能提前", "不能提前"], "key": [1, 1],
+    "why": ["18:50 和 18:25 到齐，都只能从 19:00 开始。", "舞台虽早就准备好了，演员最早 18:25 到。两种交通方案仍只能赶上 19:00。"],
+    "hint": "把人到齐的时刻放到场地的时间表上。",
+    "lesson": "就算加快了最晚到的环节，也要看能否赶上更早的窗口。这里需要演员和舞台都在 18:00 前或正点就绪。",
+    "check": {"ask": "舞台 17:50 搭好，改坐包车后，从全员到齐到能开练还要等多久？", "unit": "分钟", "key": 35, "why": "18:25 到齐，要等到 19:00 整点才能开练。"}
+  },
+  {
+    "id": "rate-4", "title": "两条生产线",
+    "setup": "厂长要比较当班产品的一次合格率。所有产品都经过初检，没有补送或漏检。",
+    "facts": [["一线", "生产 200 件，初检合格 180 件"], ["二线", "初检合格 96 件"]],
+    "conditions": ["二线生产 100 件。", "二线生产 105 件。"],
+    "ask": "哪条线的一次合格率高？",
+    "choices": ["二线", "一线", "相同"], "key": [0, 0],
+    "why": ["二线 96%，一线 90%。二线合格品少，但比率更高。", "二线 96 ÷ 105 约为 91.4%，仍高于一线的 90%。"],
+    "hint": "二线要达到一线的比率，至少得有多少件合格？",
+    "lesson": "数量大可以说明产出多。比较合格率还需要知道送检的总量，尤其要留意两边规模不同的情况。",
+    "check": {"ask": "两版中，一线的一次合格率都是多少？", "unit": "%", "key": 90, "why": "一线的 180 件合格品来自 200 件产品。"}
+  },
+  {
+    "id": "rate-3", "title": "球队罚球训练",
+    "setup": "教练要比较两名球员这轮训练的罚球命中率，所有罚球都计入。",
+    "facts": [["小林", "投 20 球，进 16 球"], ["小叶", "进 18 球"]],
+    "conditions": ["小叶投了 20 球。", "小叶投了 24 球。"],
+    "ask": "谁的命中率高？",
+    "choices": ["小林", "小叶", "两人相同"], "key": [1, 0],
+    "why": ["两人都投 20 球，小叶进得多。90% 高于 80%。", "小叶 18 ÷ 24 = 75%，小林 16 ÷ 20 = 80%。"],
+    "hint": "什么情况下比较进球数就足够？",
+    "lesson": "尝试次数相同时，直接数成功次数就能排高低。尝试次数不同，再换成相同的比较单位。",
+    "check": {"ask": "小叶投 24 球时，命中率是多少？", "unit": "%", "key": 75, "why": "18 球命中，除以 24 次尝试。"}
+  },
+  {
+    "id": "rate-2", "title": "修车铺的返工单",
+    "setup": "店长要比较两周交车后 7 天内的返工率。观察期都已结束，每车只算一次。",
+    "facts": [["前一周", "交车 80 辆，返工 8 辆"], ["后一周", "返工 6 辆"]],
+    "conditions": ["后一周交车 40 辆。", "后一周交车 60 辆。"],
+    "ask": "后一周的返工率怎么样？",
+    "choices": ["上升", "下降", "持平"], "key": [0, 2],
+    "why": ["前一周 8 ÷ 80 = 10%，后一周 6 ÷ 40 = 15%。返工少了两辆，占比却上升。", "6 ÷ 60 = 10%，和前一周相同。"],
+    "hint": "返工车辆是从多少辆交付车辆里数出来的？",
+    "lesson": "工作量减少也会让返工单变少。评估比例时，要把同一批交车的总量带回来。",
+    "check": {"ask": "后一周交车 40 辆时，这一批的返工率是多少？", "unit": "%", "key": 15, "why": "后一周的 6 辆返工车，要除以同一批的 40 辆。"}
+  },
+  {
+    "id": "rate-6", "title": "这月的迟到记录",
+    "setup": "两趟班车的发车次数不同。站长要比较这个月迟到的比例。记录完整。",
+    "facts": [["东线", "实际发车 50 次，迟到 5 次"], ["西线", "迟到 3 次"]],
+    "conditions": ["西线实际发车 20 次。", "西线实际发车 60 次。"],
+    "ask": "哪条线迟到率更低？",
+    "choices": ["东线", "两线相同", "西线"], "key": [0, 2],
+    "why": ["东线 5 ÷ 50 = 10%，西线 3 ÷ 20 = 15%。东线迟到次数多，迟到率低。", "西线 3 ÷ 60 = 5%，只有东线迟到率的一半。"],
+    "hint": "用同样多次发车来比较，再看哪条线更准时。",
+    "lesson": "若要安排补偿，迟到次数可能有用。若要比较准时表现，先看每条线给了多少次迟到的机会。",
+    "check": {"ask": "西线实际发车 20 次时，西线迟到率是多少？", "unit": "%", "key": 15, "why": "3 次迟到，除以 20 次实际发车。"}
+  },
+  {
+    "id": "rate-5", "title": "社区旧物交换",
+    "setup": "每件物品最多交换一次。换出件数按登记日统计。志愿者想知道哪天登记物品的换出比例更高。两天的数据均已结清。",
+    "facts": [["周六", "登记 60 件，换出 30 件"], ["周日", "换出 45 件"]],
+    "conditions": ["周日登记 75 件。", "周日登记 80 件。"],
+    "ask": "哪天换出比例高？",
+    "choices": ["周六", "周日", "相同"], "key": [1, 1],
+    "why": ["周六换出一半，周日 45 ÷ 75 = 60%。", "周日 45 ÷ 80 = 56.25%，仍高于周六的 50%。"],
+    "hint": "换出 45 件，要登记多少件才刚好换出一半？",
+    "lesson": "周日登记量小于 90 件就领先，等于 90 件就持平。拿基准比例反推临界点，可以少算几步。",
+    "check": {"ask": "周日登记 75 件时，周日的换出比例是多少？", "unit": "%", "key": 60, "why": "周日换出 45 件，除以当天登记的 75 件。"}
+  },
+  {
+    "id": "rate-1", "title": "两封活动邀请",
+    "setup": "编辑要汇报哪封邀请让更大比例的收件人报了名。名单没有重叠，均已送达，每人只统计一次。",
+    "facts": [["春日版", "发给 100 人，20 人报名"], ["晴空版", "30 人报名"]],
+    "conditions": ["晴空版发给 120 人。", "晴空版发给 200 人。"],
+    "ask": "哪封邀请的报名率高？",
+    "choices": ["春日版", "晴空版", "一样高"], "key": [1, 0],
+    "why": ["晴空版 30 ÷ 120 = 25%，高于春日版的 20%。", "晴空版 30 ÷ 200 = 15%，低于春日版的 20%，虽然多了 10 人报名。"],
+    "hint": "假如两边都折算成每 100 名收件人，会各有多少人报名？",
+    "lesson": "写报告前先把“更多人”和“更高比例”分别算一遍。用不同名单，还不能断定是文案让人报名。",
+    "check": {"ask": "发给 200 人时，晴空版报名率是多少？", "unit": "%", "key": 15, "why": "30 人报名，占 200 名收件人的 15%。"}
+  },
+  {
+    "id": "bound-1", "title": "周五的场地",
+    "setup": "你只需判断活动费用是否在预算内，正好用完也可以。合同费用只有以下两项。清洁费尚未结算，在所列范围内的金额都可能发生。",
+    "facts": [["固定场租", "1,600 元"], ["清洁费", "100 至 300 元"]],
+    "conditions": ["总预算 1,900 元。", "总预算 1,800 元。"],
+    "ask": "现在能确定费用是否在预算内吗？",
+    "choices": ["一定在预算内", "一定超支", "还不能确定"], "key": [0, 2],
+    "why": ["最多付 1,900 元，正好是预算上限。无需等结算才能作这个保证。", "最低 1,700 元，最高 1,900 元。清洁费高于 200 元就会超支，目前两种结果都可能。"],
+    "hint": "把清洁费按两个端点各算一次，会得到相同的答复吗？",
+    "lesson": "对方若只问是否够用，先看最不利的情况。要报精确金额时，仍需等实际结算。",
+    "check": {"ask": "预算 1,800 元时，清洁费最高多少还能不超支？", "unit": "元", "key": 200, "why": "扣掉固定场租 1,600 元，剩下 200 元可付清洁费。"}
+  },
+  {
+    "id": "bound-4", "title": "展厅的折椅",
+    "setup": "每位来宾需要一把折椅，不能合用。实际来宾可能有 42 至 48 人。只看椅子够不够，不考虑其他限制。",
+    "facts": [["库房", "一共 55 把，除借出部分外均能用"], ["借出", "活动结束前不会归还"]],
+    "conditions": ["已借出 5 把。", "已借出 7 把。"],
+    "ask": "今天的折椅够吗？",
+    "choices": ["还不能确定", "一定不够", "一定够"], "key": [2, 2],
+    "why": ["还有 50 把，最多 48 人，至少多 2 把。", "还有 48 把，即使来了 48 人也正好够。"],
+    "hint": "不用知道准确人数也能排除某种情况吗？",
+    "lesson": "核对实际可用量，再看需求上限。若要报出空几把椅子，还要等人数确定。",
+    "check": {"ask": "借出 5 把时，按最多来宾数安排，还剩几把椅子？", "unit": "把", "key": 2, "why": "55 把减去 5 把外借，再减去 48 把给来宾用。"}
+  },
+  {
+    "id": "bound-5", "title": "评选下一期封面",
+    "setup": "只在山景和海景之间选票数严格较多的一张。每人一票，已投的不能改，剩余投票者都会投票，平票不算胜出。",
+    "facts": [["当前票数", "山景 18 票，海景 14 票"]],
+    "conditions": ["还有 4 人没投。", "还有 3 人没投。"],
+    "ask": "现在能判断山景最终是否胜出吗？",
+    "choices": ["一定胜出", "还不能确定", "一定无法胜出"], "key": [1, 0],
+    "why": ["4 票全投海景会打平。只要有一票投山景，山景就胜出。", "3 票全投海景也只有 17 票，仍少于山景的 18 票。"],
+    "hint": "把剩下的票全给目前落后的一方，会发生什么？",
+    "lesson": "先找能改变决定的最后一种可能。平票算不算胜出，决定了领先 4 票时能否提前下结论。",
+    "check": {"ask": "还有 4 人没投时，海景最终最多能得多少票？", "unit": "票", "key": 18, "why": "已有 14 票，若剩下 4 票全投海景，就会打平。"}
+  },
+  {
+    "id": "bound-3", "title": "傍晚送达的花篮",
+    "setup": "从现在起，送达时间只由备货和随后运输两段决定。备货固定 20 分钟，运输可能用 30 至 45 分钟。客户允许正点送达。",
+    "facts": [["现在", "16:00"]],
+    "conditions": ["客户要求 17:00 前或正点送达。", "客户要求 16:55 前或正点送达。"],
+    "ask": "这单能准时送达吗？",
+    "choices": ["一定准时", "还不能确定", "一定迟到"], "key": [1, 1],
+    "why": ["最早 16:50，最晚 17:05。可能赶上，也可能迟到。", "16:55 仍落在 16:50 至 17:05 之间。要知道运输是否能在 35 分钟内完成。"],
+    "hint": "分别写出最早和最晚的送达时刻。",
+    "lesson": "无法保证准时和确定会迟到是两件事。要缩小不确定性，只查可能改变结论的那一段。",
+    "check": {"ask": "要赶上 16:55，运输最多可以用多久？", "unit": "分钟", "key": 35, "why": "从 16:00 到 16:55 共 55 分钟，备货占去 20 分钟。"}
+  },
+  {
+    "id": "bound-2", "title": "读书会是否成团",
+    "setup": "至少 12 人报名就成团，已经报名的人不会退出。只有受邀的人能报名，未回复的人可能来，也可能不来。",
+    "facts": [["已报名", "10 人"], ["其他受邀者", "除了下列未回复的人，其余都已明确不参加"]],
+    "conditions": ["3 人未回复。", "1 人未回复。"],
+    "ask": "只凭现有信息，能下什么结论？",
+    "choices": ["一定不成团", "还不能确定", "一定成团"], "key": [1, 0],
+    "why": ["最少 10 人，最多 13 人。还要至少 2 人报名才够。", "就算最后一人报名也只有 11 人，达不到 12 人。"],
+    "hint": "如果所有没回复的人都来呢？如果都不来呢？",
+    "lesson": "没回音不一定值得等。只要所有可能的回复都改变不了决定，就可以答复了。",
+    "check": {"ask": "只剩 1 人未回复时，最终报名人数最多是多少？", "unit": "人", "key": 11, "why": "10 人已报名，至多再增加 1 人。"}
+  },
+  {
+    "id": "bound-6", "title": "咖啡店的周末订单",
+    "setup": "门店承诺每个已确认的订单交付一个礼盒。已确认 75 单，另有 10 个意向订单可能全部、部分或一个也不确认。没有库存、其他订单或补货。",
+    "facts": [],
+    "conditions": ["本周末能做 70 盒。", "本周末能做 80 盒。"],
+    "ask": "能满足周末最终的全部订单吗？",
+    "choices": ["还不能确定", "一定可以", "一定不行"], "key": [2, 0],
+    "why": ["已经确定的 75 单就超过了 70 盒，哪怕没有新增也不够。", "总量在 75 至 85 单之间。新增不超过 5 单就够，超过 5 单就不够。"],
+    "hint": "先看不再新增的情况，再看意向单全部确认的情况。",
+    "lesson": "下限已超产能时可以立即报告缺口。产能落在范围内时，指出还需确认多少单才会改变结论。",
+    "check": {"ask": "本周末能做 80 盒时，最多再确认几单仍能全部交付？", "unit": "单", "key": 5, "why": "产能 80 盒减去已有 75 单，还能接 5 单。"}
+  }
+]
+</script>
+<script id="engine">
+'use strict'
+// Built-in keys are local. Imported work can only be self-checked.
+const day = 86400000
+const areas = {
+  cost: '比较实际花费', scope: '核对权限与承诺', time: '判断能否提前',
+  rate: '比较比例', bound: '判断信息是否足够'
+}
+const areaOf = id => id.split('-')[0]
+const newState = () => ({ version: 1, attempts: [], current: null, own: [], work: [], trial: null })
+const start = id => ({ id, picks: [], hinted: null, seen: false })
+
+function exact(obj, keys) {
+  return obj && typeof obj === 'object' && !Array.isArray(obj) &&
+    Object.keys(obj).length === keys.length && keys.every(k => Object.hasOwn(obj, k))
+}
+
+function readCard(value) {
+  const text = s => typeof s === 'string' && s.trim() && s.length <= 1200
+  if (!exact(value, ['question','answer','changes']) || !text(value.question) || !text(value.answer) ||
+      !Array.isArray(value.changes) || value.changes.length !== 2 ||
+      !value.changes.every(c => exact(c, ['fact','answer']) && text(c.fact) && text(c.answer)) ||
+      value.changes[0].fact.trim() === value.changes[1].fact.trim()) {
+    throw Error('需要一道完整的题、两种不同的变化和三份参考。请按提示重新出题。')
+  }
+  return value
+}
+
+function parseCard(raw) {
+  if (raw.length > 20000) throw Error('内容过长。请只粘贴一个练习代码块。')
+  const fence = raw.trim().match(/^`{3}(?:json)?\s*([\s\S]*?)\s*`{3}$/i)
+  let value
+  try { value = JSON.parse(fence ? fence[1] : raw) }
+  catch { throw Error('没有读到完整练习。请复制代码块里的全部内容，不用加聊天记录。') }
+  return readCard(value)
+}
+
+function outcome(card, attempt) {
+  const right = attempt.picks.map((choice, i) => choice === card.key[i])
+  const independent = attempt.picks.map((_, i) =>
+    !attempt.seen && (attempt.hinted === null || i < attempt.hinted))
+  const complete = right.length === 2
+  const unaided = complete && independent.every(Boolean)
+  const pass = unaided && right.every(Boolean)
+  const label = attempt.seen ? '见过或有外援' : !complete ? '直接核对'
+    : !unaided ? '用过提示' : pass ? '两次都对' : right.some(Boolean) ? '答对一次' : '两次都错'
+  return { right, independent, unaided, pass, label }
+}
+
+// First return after 24 hours. Space successful returns further apart.
+// Never recycle a familiar example as a delayed test.
+function interval(cards, records) {
+  let streak = 0
+  for (const record of records.slice(1)) {
+    const card = cards.find(c => c.id === record.id)
+    streak = outcome(card, record).pass && record.checked !== false ? streak + 1 : 0
+  }
+  return [1, 3, 7][Math.min(streak, 2)] * day
+}
+
+function schedule(cards, attempts) {
+  const next = []
+  for (const [area, title] of Object.entries(areas)) {
+    const records = attempts.filter(a => areaOf(a.id) === area)
+    const remaining = cards.filter(c => areaOf(c.id) === area && !records.some(a => a.id === c.id))
+    const due = records.length ? records.at(-1).at + interval(cards, records) : 0
+    next.push({ area, title, records, card: remaining[0], due })
+  }
+  return next
+}
+
+function nextUp(cards, data, now) {
+  if (data.current) return { id: data.current.id }
+  const available = schedule(cards, data.attempts).filter(r => r.card)
+    .map(r => ({ id: r.card.id, due: r.due }))
+  data.own.forEach((item, own) => {
+    if (!item.result) available.push({ own, due: item.due })
+  })
+  // A promised return takes precedence over starting a new topic.
+  const planned = available.filter(row => row.due > 0).sort((a, b) => a.due - b.due)
+  if (planned.length && planned[0].due <= now) return planned[0]
+  return available.find(row => !row.due) || { wait: planned[0]?.due }
+}
+
+// Real work is a self-report, independent of the built-in score and timing.
+const workAreas = { other: '其他判断', ...areas }
+const evidenceLabels = { source: '原始记录', outcome: '实际结果', none: '证据不足' }
+const workLabels = { held: '初判成立', revise: '需要修正', open: '暂不下结论' }
+
+function validWork(row) {
+  return exact(row, ['area', 'at', 'help', 'evidence', 'result', 'minutes']) &&
+    Object.keys(workAreas).includes(row.area) && typeof row.help === 'boolean' &&
+    Object.keys(evidenceLabels).includes(row.evidence) && Object.keys(workLabels).includes(row.result) &&
+    (row.evidence !== 'none' || row.result === 'open') &&
+    (row.minutes === null || (Number.isInteger(row.minutes) && row.minutes >= 0 && row.minutes <= 9999))
+}
+
+
+// Eight topics in four fixed pairs. Responses are indexed by presentation
+// order. Assignments and the choice of initial form are indexed by topic.
+function startComparison() {
+  const order = () => {
+    const ids = [0,1,2,3,4,5,6,7]
+    for (let i = ids.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1))
+      const x = ids[i]
+      ids[i] = ids[j]
+      ids[j] = x
+    }
+    return ids
+  }
+  return {
+    order: [order(), order(), order()],
+    active: [0,2,4,6].map(id => id + Math.floor(Math.random() * 2)),
+    first: order().map(() => Math.floor(Math.random() * 2)),
+    pre: [], post: [], done: 0, picks: [], omitted: [], due: 0, end: 0
+  }
+}
+
+function validComparison(t, stamp) {
+  if (t === null) return true
+  const series = (xs, low, high, size) => Array.isArray(xs) && xs.length <= size &&
+    xs.every(n => Number.isInteger(n) && low <= n && n <= high)
+  const unique = ids => series(ids, 0, 7, 8) && new Set(ids).size === ids.length
+  if (!exact(t, ['order','active','first','pre','post','done','picks','omitted','due','end']) ||
+      !Array.isArray(t.order) || t.order.length !== 3 || !t.order.every(a => unique(a) && a.length === 8) ||
+      !unique(t.active) || t.active.length !== 4 || !t.active.every((n,i) => Math.floor(n/2) === i) ||
+      !series(t.first, 0, 1, 8) || t.first.length !== 8 || !series(t.pre, -1, 2, 8) ||
+      !series(t.post, -1, 2, 8) || !series([t.done], 0, 8, 1) ||
+      !series(t.picks, 0, 1, 2) || !unique(t.omitted)) return false
+  if (t.pre.length < 8 && (t.done || t.picks.length || t.omitted.length)) return false
+  const id = t.order[1][t.done]
+  if (t.picks.length && (!t.active.includes(id) || t.omitted.includes(id))) return false
+  if (t.omitted.some(n => t.order[1].indexOf(n) > t.done || (id === n && !t.active.includes(n)))) return false
+  if (t.done < 8 ? t.due !== 0 || t.post.length : !stamp(t.due)) return false
+  return t.post.length < 8 ? t.end === 0 : stamp(t.end) && t.end >= t.due
+}
+
+function compareTopics(t, items) {
+  const topics = items.map((item, id) => {
+    const before = t.pre[t.order[0].indexOf(id)]
+    const after = t.post[t.order[2].indexOf(id)]
+    const first = item.forms[t.first[id]], last = item.forms[1 - t.first[id]]
+    return { name: item.name, active: t.active.includes(id), before, after, first, last,
+      scored: before >= 0 && after >= 0 && !t.omitted.includes(id),
+      pre: before === first.key, post: after === last.key }
+  })
+  for (let i = 0; i < topics.length; i += 2) {
+    const keep = topics[i].scored && topics[i+1].scored
+    topics[i].paired = topics[i+1].paired = keep
+  }
+  const sides = [true, false].map(active => {
+    const use = topics.filter(row => row.active === active && row.paired)
+    const count = test => use.filter(test).length
+    return { n: use.length, pre: count(r => r.pre), post: count(r => r.post),
+      gain: count(r => !r.pre && r.post), loss: count(r => r.pre && !r.post) }
+  })
+  return { topics, sides }
+}
+
+
+// A descriptive check, with each topic's two scores held fixed. Swapping
+// the labels in a pair changes the sign of its contribution to the gap.
+function comparisonGap({ topics, sides }) {
+  let totals = [0]
+  for (let i = 0; i < topics.length; i += 2) {
+    const a = topics[i], b = topics[i+1]
+    if (!a.paired) continue
+    const diff = (Number(a.post) - Number(a.pre)) - (Number(b.post) - Number(b.pre))
+    totals = totals.flatMap(sum => [sum + diff, sum - diff])
+  }
+  const changes = sides.map(side => side.post - side.pre)
+  const gap = Math.abs(changes[0] - changes[1])
+  const gaps = totals.map(Math.abs)
+  return { gap, n: gaps.length, asLarge: gaps.filter(x => x >= gap).length,
+    sizes: [...new Set(gaps)].sort((x, y) => x - y).map(x => [x, gaps.filter(g => g === x).length]) }
+}
+
+
+function validState(data, cards) {
+  const stamp = t => Number.isSafeInteger(t) && t > 0 && t < 8640000000000000 - 8 * day
+  const byArea = new Map()
+  function valid(a, pending) {
+    const fields = ['id', 'seen', 'hinted', 'picks']
+    if (!pending) fields.push('at', 'checked')
+    if (!exact(a, fields)) return false
+    const card = cards.find(c => c.id === a.id)
+    if (!card || typeof a.seen !== 'boolean' ||
+        !Array.isArray(a.picks) || a.picks.length > 2 ||
+        !a.picks.every(x => Number.isInteger(x) && x >= 0 && x < card.choices.length) ||
+        !(a.hinted === null || ([0, 1].includes(a.hinted) && a.hinted <= a.picks.length))) return false
+    const area = areaOf(a.id)
+    const previous = byArea.get(area) || []
+    if (previous.some(r => r.id === a.id)) return false
+    if (pending) return true
+    if (a.checked !== null && (typeof a.checked !== 'boolean' || a.picks.length !== 2)) return false
+    if (!stamp(a.at) || (previous.length && a.at < previous.at(-1).at + interval(cards, previous))) return false
+    byArea.set(area, [...previous, a])
+    return true
+  }
+  try {
+    return exact(data, ['version', 'attempts', 'current', 'own', 'work', 'trial']) && data.version === 1 &&
+      validComparison(data.trial, stamp) &&
+      Array.isArray(data.work) && data.work.length <= 500 &&
+      data.work.every(row => validWork(row) && stamp(row.at)) &&
+      Array.isArray(data.attempts) && data.attempts.length <= cards.length &&
+      data.attempts.every(a => valid(a, false)) &&
+      (data.current === null || valid(data.current, true)) &&
+      Array.isArray(data.own) && data.own.length <= 60 &&
+      data.own.every(item => exact(item, ['card', 'due', 'variant', 'result']) &&
+        stamp(item.due) && [0, 1].includes(item.variant) &&
+        [null, 'opened', 'yes', 'again', 'bad'].includes(item.result) && readCard(item.card)) &&
+      new Set(data.own.map(item => item.card.question.trim())).size === data.own.length
+  } catch { return false }
+}
+</script>
+<script>
+'use strict'
+const one = selector => document.querySelector(selector)
+const app = one('#app')
+const modal = one('dialog')
+const cards = JSON.parse(one('#deck').textContent)
+const find = id => cards.find(c => c.id === id)
+const practicePrompt = `请从刚完成的工作中挑一个值得我下次自己做的判断。换到另一个领域，编一个简短的虚构任务，写清目标、事实和限制。让我选一个行动并说明理由，别提示方法。
+
+再写两个互不叠加的版本。每个都从原题出发，只替换一个事实。一个版本仍应选原行动，另一个必须改选。用真正会影响判断的条件，别用改名之类的变化。题面别暗示答案。只凭每版给出的事实分别试做，确保看似合理的错误做法至少会错一次。参考写明行动和关键依据，接受合理的不同表述。
+
+用中文，不带入原文、身份或敏感信息，不调用工具。只输出下面格式的一个 JSON 代码块，值用简短的纯文本，两个版本顺序不限。若只是例行工作，没有合适的判断，直接说“这次可以跳过”。
+
+{"question":"完整任务","answer":"原题参考","changes":[{"fact":"替换后的事实","answer":"这版参考"},{"fact":"替换后的事实","answer":"这版参考"}]}`
+const chatOnly = `我想把这个判断留到明天自己练。请换到一个陌生领域，给一道虚构的决策题。另给两个互不叠加的版本，每个只换一个有实际意义的条件，一个应该保持原行动，一个必须改选。别提示方法或答案。把三种情形的答案和理由放在最后隔开，方便我遮住它们。只用本对话，别操作文件或其他工具。`
+
+// Treat every pasted field and free response as plain text.
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[c])
+}
+const dueTime = t => format(Math.ceil(t / 60000) * 60000)
+const format = t => new Date(t).toLocaleString('zh-CN', {
+  year: new Date(t).getFullYear() === new Date().getFullYear() ? undefined : 'numeric',
+  month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false
+})
+const key = 'agentcompany.practice.v1'
+let data = newState(), saved = null, view = 'practice'
+let ownIndex = null, notes = [], response = '', noteDraft = '', selected = null, factAnswer = ''
+let result = null, backup = null, shown = null, unreadable = null
+function notice(text = '', temporary = false) {
+  const message = one('#message')
+  message.textContent = text
+  message.toggleAttribute('data-temporary', temporary)
+}
+function dismissConfirmation() {
+  if (one('#message[data-temporary]')) notice()
+}
+function status() {
+  one('#storage span').textContent = saved === null ? '仅本页' : '本机保存中'
+}
+function decode(raw) {
+  const state = JSON.parse(raw)
+  if (exact(state, ['version','attempts','current','own'])) state.work = []
+  if (exact(state, ['version','attempts','current','own','work'])) state.trial = null
+  if (!validState(state, cards)) throw Error('记录无效或不属于此版本。')
+  return state
+}
+
+function load() {
+  try {
+    const raw = localStorage.getItem(key)
+    if (raw !== null) {
+      unreadable = raw
+      data = decode(raw)
+      saved = raw
+      unreadable = null
+    }
+  } catch {
+    notice(unreadable === null ? '浏览器限制了本机保存。可以在本页练习，关闭前请导出备份。'
+      : '本机原记录无法读取，已保留原件。点“仅本页”可先导出原件。')
+  }
+  status()
+}
+
+function save(enable = false) {
+  if (!enable && saved === null) return
+  try {
+    if (localStorage.getItem(key) !== saved) {
+      notice('其他页面或版本已有记录，未覆盖。可先导出本页，再刷新读取。')
+      saved = null
+    } else {
+      const next = JSON.stringify(data)
+      localStorage.setItem(key, next)
+      saved = next
+      if (enable) notice('已开启本机保存。下次用同一浏览器打开同一文件。', true)
+    }
+  } catch {
+    saved = null
+    notice('浏览器未能保存。进度仍在本页，关闭前可导出备份。')
+  }
+  status()
+}
+window.addEventListener('storage', event => {
+  if (saved !== null && (event.key === key || event.key === null)) {
+    saved = null
+    status()
+    notice('本机记录已在别处变更。此页已暂停保存，刷新可读取最新进度。')
+  }
+})
+
+function dialog(title, body) {
+  modal.innerHTML = `<div class="row"><h2 id="dialog-title">${title}</h2>
+    <button class="close" data-do="close" aria-label="关闭">×</button></div>${body}`
+  if (!modal.open) modal.showModal()
+  modal.querySelector('.close').focus()
+}
+
+modal.addEventListener('close', () => { backup = null })
+
+function manage() {
+  dialog('进度与隐私', `<p>${saved === null
+    ? '现在只用本页。刷新或关闭会丢失本页尚未导出的进度。'
+    : '已开启本机保存。同一浏览器和文件位置通常可以接着练。'} 页面不联网，也不会发提醒。</p>
+    <p>保存和备份包含两次选择、依据核对的对错、提示使用情况、时间，你导入的完整练习与参考，以及工作核对的类别、帮助情况、证据类型、结果和用时。参加个人对照还会记录分组、选择、排除项、排期和完成时间。工作初判原文、你写的理由和自由回答只留在当前练习中。请勿放入敏感信息。</p>
+    ${unreadable !== null
+      ? `<p>本机的原记录格式有误或版本不符。移除后才能保存本页进度。</p>
+        <div class="actions"><button class="secondary" data-do="original">导出原件</button>
+        <button class="link danger" data-do="disable">移除原件…</button></div>`
+      : saved === null ? '<button class="primary" data-do="enable">在此浏览器保存</button>'
+      : '<button class="secondary" data-do="disable">移除本机副本，仅保留本页</button>'}
+    <hr>
+    <h3>换设备或换浏览器</h3>
+    <p>本地文件的保存方式因浏览器而异。移动文件、隐私浏览或清理数据后可能找不到进度。备份文件没有加密，请妥善保管。</p>
+    <div class="actions"><button class="secondary" data-do="export">导出备份</button>
+      <button class="secondary" data-do="import">读取备份</button>
+      <input type="file" accept="application/json,.json" id="file" hidden>
+    </div><p role="alert" id="file-error"></p>
+    <button class="link danger" data-do="reset">清空练习记录…</button>`)
+}
+
+function exportData(original = false) {
+  const link = document.createElement('a')
+  const blob = new Blob([original ? unreadable : JSON.stringify(data)], {type:'application/json'})
+  link.href = URL.createObjectURL(blob)
+  link.download = (original ? 'original-' : 'practice-') + new Date().toISOString().slice(0, 10) + '.json'
+  link.click()
+  setTimeout(() => URL.revokeObjectURL(link.href), 3000)
+}
+
+// A clock change or a backup from another device must not create
+// a return that the same spacing check would reject on the next load.
+function earliest(state, id) {
+  return schedule(cards, state.attempts).find(r => r.area === areaOf(id)).due
+}
+
+async function readBackup(input) {
+  const file = input.files[0]
+  if (!file) return
+  try {
+    if (file.size > 3000000) throw Error()
+    const candidate = decode(await file.text())
+    if (!input.isConnected || !modal.open) return
+    if (candidate.current && Date.now() < earliest(candidate, candidate.current.id)) {
+      input.value = ''
+      one('#file-error').textContent = '本机时间早于备份中未完成的复测。请核对时间后再试，现有记录未变。'
+      return
+    }
+    backup = candidate
+    confirmAction('要恢复备份吗？',
+      `将用备份中的 ${backup.attempts.length} 次练习、${backup.own.length} 道对话题和 ${backup.work.length} 次工作核对替换现有记录（包括个人对照），未完成的输入也会丢失。`,
+      'restore', '替换并恢复')
+  } catch {
+    input.value = ''
+    if (one('#file-error')) one('#file-error').textContent = '无法读取这份备份，现有记录未变。请选本页导出的原始 JSON 文件。'
+  }
+}
+
+function confirmAction(title, text, action, button) {
+  dialog(title, `<p>${text}</p><div class="actions">
+    <button class="secondary" data-do="close">取消</button>
+    <button class="primary" data-do="${action}">${button}</button></div>`)
+}
+
+const arrow = '<span aria-hidden="true">→</span>'
+function step(n) {
+  const steps = ['01　先做判断', '02　只改一处']
+  return `<div class="steps" role="group" aria-label="第 ${n+1} 步，共 2 步">
+    ${steps.map((name,i) => `<span${n === i ? ' aria-current="step"' : ''}>${name}</span>`).join('')}
+  </div>`
+}
+function clearInput() {
+  selected = null
+  response = ''
+  noteDraft = ''
+}
+function leaveExercise() {
+  clearInput()
+  notes = []
+  factAnswer = ''
+  result = null
+  ownIndex = null
+  shown = null
+}
+function rationale(n) {
+  return `<label class="field">${n ? '这次依据什么？' : '你的依据是什么？'}<small>可选 · 不保存</small>
+    <input id="note" spellcheck="false" autocomplete="off" maxlength="240" placeholder="记下最关键的一点" value="${esc(noteDraft)}"></label>`
+}
+function remember() {
+  return saved === null
+    ? '本页关闭后进度会消失。<button class="link" data-do="manage">保留进度</button>'
+    : '进度保存在此浏览器。<button class="link" data-do="manage">管理记录</button>'
+}
+
+function artwork(mic) {
+  return `<svg class="sketch" viewBox="0 0 270 116" aria-hidden="true" fill="none" stroke="currentColor"
+    stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <circle class="sun" cx="183" cy="41" r="34" stroke="none"/>
+    <g fill="currentColor" stroke="none"><circle cx="63" cy="26" r="3"/><circle cx="207" cy="92" r="3"/><circle cx="90" cy="94" r="2"/></g>
+    <path d="M37 76h13m-6.5-6.5v13M232 48h13m-6.5-6.5v13M151 11h8m-4-4v8" stroke-width="2.5"/>
+    ${mic ? `<path d="M68 58v3m8-10v17m8-28v39m8-27v15m77-11v7m8-15v23m8-37v52m8-44v32m8-19v9m8-5v1" stroke-width="4"/>
+    <path d="M100 53a30 30 0 0 0 60 0m-30 30v17m-17 0h34" stroke-width="5"/>
+    <rect x="111" y="12" width="38" height="60" rx="19" fill="var(--paper)" stroke-width="4"/>
+    <path d="M112 33h10m-10 9h10m-10 9h10m27-18h-10m10 9h-10m10 9h-10"/>` :
+    `<path d="m75 83 27-58 76 17-25 58z" fill="currentColor"/>
+    <path d="m82 73 18-54 85 17-20 55z" fill="var(--paper)"/>
+    <path d="m107 35 32 7m-36 6 47 10m-51 3 21 5m43-51-22 47-1 12 10-8 24-46z" fill="var(--paper)"/>
+    <path d="m163 15 11 5-4 8-11-5zm-22 47 9 4-10 8z" fill="currentColor"/>
+    <path d="M64 49h8m-11 9h10m110 21h13"/>`}
+    </svg>`
+}
+
+function material(c, n) {
+  const condition = n === 2
+    ? `<div><strong>原条件</strong> ${c.conditions[0]}</div>
+       <div><strong>新条件</strong> ${c.conditions[1]}</div>`
+    : `<div class="${n ? 'revised' : ''}"><strong>${n ? '新条件' : '当前条件'}</strong> ${c.conditions[n]}</div>
+       ${n ? `<small>原先是「${c.conditions[0]}」其余不变。</small>` : ''}`
+  const facts = c.facts.map(([term, fact]) => `<div><dt>${term}</dt><dd>${fact}</dd></div>`).join('')
+  return `<section class="brief">${artwork(c.id === 'cost-1')}
+    <h1>${c.title}</h1><p>${c.setup}</p>
+    ${facts ? `<dl>${facts}</dl>` : ''}
+    ${condition}</section>`
+}
+
+function options(labels) {
+  const items = labels.map((label, i) => `<label class="choice">
+    <input type="radio" name="pick" value="${i}" ${selected === i ? 'checked' : ''}>
+    <span>${label}</span></label>`).join('')
+  return `<div class="options">${items}</div>`
+}
+
+function factQuestion(c) {
+  const q = c.check
+  const field = q.unit ? `<label class="amount">
+    <input id="amount" inputmode="numeric" aria-label="填写整数，单位${q.unit}"
+      maxlength="12" required placeholder="填写整数" value="${esc(noteDraft)}"> ${q.unit}</label>`
+    : options(q.choices)
+  return `<article class="desk">
+    ${material(c, 2)}
+    <form id="verify" autocomplete="off">
+      <div class="kicker">两次选择已确定　/　核对一处依据</div>
+      <fieldset><legend>${q.ask}</legend>${field}</fieldset>
+      <p id="invalid" role="alert"></p>
+      <p class="muted">只记对错。看过帮助时请跳过。</p>
+      <button class="primary" type="submit">看结果 ${arrow}</button>
+      <div class="helpers">
+        <button type="button" class="link" data-do="skip">跳过，直接看解析</button>
+      </div>
+    </form>
+  </article>`
+}
+
+function checkFact() {
+  const q = find(shown).check
+  if (q.unit) {
+    let value = noteDraft.normalize('NFKC').trim()
+    if (value.endsWith(q.unit)) value = value.slice(0, -q.unit.length).trim()
+    if (/^[0-9]{1,3},[0-9]{3}$/.test(value)) value = value.replace(',', '')
+    if (!/^[0-9]{1,6}$/.test(value)) {
+      one('#invalid').textContent = '请填写一个整数，不用写单位。'
+      return one('#amount').focus()
+    }
+    selected = Number(value)
+  }
+  if (selected === null) {
+    one('#invalid').textContent = '请选一项，或者直接跳过。'
+    return
+  }
+  const right = selected === q.key
+  factAnswer = q.unit ? selected + ' ' + q.unit : q.choices[selected]
+  finish(right)
+}
+
+function factResult(q, a) {
+  if (a.checked === null) return ''
+  const answer = q.unit ? q.key + ' ' + q.unit : q.choices[q.key]
+  return `<div class="fact-result">
+    <strong class="${a.checked ? 'ok' : 'miss'}">${a.checked ? '这条依据正确' : '这条依据需要修正'}</strong>
+    <p>${q.ask} 你答「${factAnswer}」${a.checked ? '。' : `，应为「${answer}」。`}${q.why}</p>
+  </div>`
+}
+
+
+function exercise(c, a) {
+  const n = a.picks.length
+  if (n === 2) return factQuestion(c)
+  return `<article class="desk">
+    ${material(c, n)}
+    <form id="exercise" autocomplete="off">
+      ${step(n)}
+      <fieldset><legend>${c.ask}</legend>
+        ${options(c.choices)}</fieldset>
+      ${rationale(n)}
+      ${a.hinted !== null ? `<aside class="tip"><b>提示</b>　${c.hint}</aside>` : ''}
+      ${a.seen ? '<small class="assisted">这组只作练习，不计为独立完成。</small>' : ''}
+      <button type="submit" class="primary" ${selected === null ? 'disabled' : ''}>
+        ${n ? '确定，再验一处依据' : '确定，换个条件'} ${arrow}</button>
+      <div class="helpers">
+        ${a.hinted === null ? '<button type="button" class="link" data-do="hint">给点提示</button>' : ''}
+        <button type="button" class="link" data-do="reveal">直接看解析</button>
+        ${!a.seen ? '<button type="button" class="link" data-do="seen">见过或有外援</button>' : ''}
+      </div>
+    </form></article>
+    <div class="foot"><span>${n ? '两次选择确定后，可以再核对一个细节。' : '先自己判断两次。用过提示会单独标记。'}</span><span>${remember()}</span></div>`
+}
+
+function reviewRow(c, a, i, note) {
+  const {right, independent} = outcome(c, a)
+  const made = i < a.picks.length
+  const label = made ? (independent[i] ? '独立选择' : a.seen ? '练习选择' : '提示后选择') : '未作答'
+  return `<div class="review-row">
+    <small>${i ? '条件变化后' : '第一次'}　·　${label}</small>
+    <h2>${c.conditions[i]}</h2>
+    <p class="judgment ${made && !right[i] ? 'miss' : ''}">${made
+      ? `你的选择「${c.choices[a.picks[i]]}」${right[i] ? '，正确' : `，应选「${c.choices[c.key[i]]}」`}`
+      : `参考选择「${c.choices[c.key[i]]}」`}</p>
+    ${note ? `<p class="note">你的依据　${esc(note)}</p>` : ''}
+    <p>${c.why[i]}</p></div>`
+}
+
+function nextLabel() {
+  const next = nextUp(cards, data, Date.now())
+  if (next.own !== undefined) return '做对话练习'
+  return next.id ? '再练一题' : '查看下次练习'
+}
+
+// Use one real artifact to check the next decision. Never copy a learner's
+// text or a chat exercise to the clipboard.
+const fieldChecks = {
+  cost: ['下一份报价', '先写下你会选谁、会付多少钱。', '用我提供的用量和报价，独立给出选择和付款金额，列出算式和影响总价的原条款。', '用原报价或实际账单核对，检查有没有漏掉起收、整包或一次性费用。'],
+  time: ['下一次改期', '先写最早能兑现的时间，以及你准备改动和保留的安排。', '根据我的排期，独立判断最早能兑现的时间，注明决定这个时间的记录。', '用日历和实际的到齐时刻复算。若后来又发生变动，把当时未知的事实分开。'],
+  rate: ['下一份报告', '先把你准备发给读者的结论写成一句话。', '根据我的原始数据，独立写一句比较结论，附上用到的范围、数字和计算。', '回到原始明细，核对分子和分母是否来自同一批记录，结论是否超出已知事实。'],
+  scope: ['下一次确认', '先写清谁现在能做什么，哪些承诺还没成立。', '根据我的材料，独立判断哪些动作已获准、哪些承诺已成立。引用关键原话。', '逐项比对原文的对象、动作和范围。确有歧义时，留给有权限的人确认。'],
+  bound: ['下一次信息不全时', '先写现在能否决定、还要查什么。', '根据已有材料，独立判断现在能否作决定。只列出会改变决定的未知信息和依据。', '用记录允许的不同取值重做判断。若结果始终相同，看看当初的追问能否省下。']
+}
+// Printing always produces the same blank worksheet. Never include a pasted
+// question, a free response or a saved result in the printout.
+one('#worksheet').innerHTML = `
+  <div class="paper-top"><b>AgentCompany</b>　/　判断练习<span>工作核对单</span></div>
+  <h1>换件事，还能自己判断吗？</h1>
+  <p>选两件难度相近、需要同一种判断的工作。先做一次，再练习，隔天换件事试试。先写初判，再看 AI 的建议。即使意见一致，也要回到原始记录核实。</p>
+  <div class="write-line"><b>我想练的判断</b></div>
+  ${['练习前的工作', '后来遇到的新工作'].map((title,i) => `
+    <section>
+      <div class="paper-head"><b>0${i+1}　${title}</b>
+        <span>日期 <i></i>　用时 <i></i> 分钟</span></div>
+      <div class="write-line">任务和限制　</div>
+      <div class="write-line">我的初判和理由　</div>
+      <div class="write-line"></div>
+      <div class="write-line">原始证据和实际结果　</div>
+      <div class="write-line"></div>
+      <div class="ticks"><span>先独立判断</span><span>先看过建议</span>
+        <span>初判成立</span><span>需要修正</span><span>证据不足</span></div>
+    </section>`).join('')}
+  <div class="paper-foot">
+    <b>下一次，保留哪一步？</b>
+    <p>只比较有证据的独立判断。哪条线索帮你发现了错误？花的时间值得吗？</p>
+    <div class="write-line"></div>
+  </div>`
+
+
+function workCheck(area) {
+  const [name, start, check, evidence] = fieldChecks[area]
+  return `<details class="work"><summary>用在工作里 · ${name}</summary>
+    <p>${start}把初判留在纸上。需要 AI 复核时，只给它可以分享的原始材料，别附上你的结论。</p>
+    <p class="note">${check}只给建议，不执行操作。</p>
+    <button class="link" data-do="copy-check">复制核对要求</button>
+    <span role="status"></span>
+    <p>${evidence}在纸上标记原判断成立、需要修正或尚无证据。两份回答一致也要核对。</p>
+  </details>`
+}
+
+// Keep the private decision in memory only, even when saving progress.
+const emptyDraft = () => ({ area: 'other', decision: '', help: '', locked: false, evidence: '', result: '', minutes: '' })
+let draft = emptyDraft(), justChecked = false
+const unassisted = row => !row.help && row.result !== 'open'
+
+function workHistory() {
+  if (!data.work.length) return ''
+  const rows = data.work.map((r, i) => `<li>
+    <div><b>${workAreas[r.area]}　·　${workLabels[r.result]}</b>
+      <small>${format(r.at)}　${r.help ? '先看过建议' : '先独立判断'}　·　${evidenceLabels[r.evidence]}${r.minutes === null ? '' : `　·　${r.minutes} 分钟`}</small></div>
+    <button class="link danger" data-do="remove-work" data-index="${i}" aria-label="删除第 ${i+1} 次工作核对">删除</button>
+  </li>`)
+  return `<details id="work-log"><summary>工作核对记录（${rows.length}）</summary>
+    <p class="muted">其中 ${data.work.filter(unassisted).length} 次先独立判断，后来有证据能核对。间隔至少 24 小时，才会在新结果里显示同类对照。“其他判断”不自动配对。这些是你自己的记录，和练习成绩分开。</p>
+    <ul class="queue">${rows.reverse().join('')}</ul></details>`
+}
+
+function workPage() {
+  const footer = `<hr>${workHistory()}
+    <button class="link" data-do="print">打印空白工作核对单</button>
+    <p class="muted">${remember()}</p>`
+  if (justChecked) {
+    const r = data.work.at(-1)
+    const match = unassisted(r) && r.area !== 'other' && data.work.slice(0,-1).reverse()
+      .find(old => old.area === r.area && unassisted(old) && old.at + day <= r.at)
+    const message = r.result === 'open' ? '还缺哪一份原始材料？先找证据，即使 AI 也同意你的判断。'
+      : r.result === 'held' ? '哪一条证据最能支持你的初判？下次遇到相似情形，先自己找这条线索。'
+        : '是哪一条证据让你改了主意？把这一步加进平时用的模板，看看能否少一次返工。'
+    return `<article class="sheet">
+      <div class="kicker">工作核对　/　${workAreas[r.area]}</div><h1>${workLabels[r.result]}</h1>
+      <p>${r.help ? '判断前已看过建议，这次不作独立比较。' : ''}${message}</p>
+      ${match ? `<aside class="tip"><b>上次可对照的独立判断</b>　${format(match.at)} · ${workLabels[match.result]}
+        <p>${match.minutes !== null && r.minutes !== null ? `上次用了 ${match.minutes} 分钟，这次 ${r.minutes} 分钟。` : ''}若两件事难度相当，回想这次是否更早找到了关键证据。一次对照还不能说明趋势。</p></aside>` : ''}
+      <p class="muted">初判原文已清除。只记录类别、帮助情况、证据类型、核对结果和时间。</p>
+      <div class="actions"><button class="primary" data-do="new-work">再核对一件事</button>
+        <button class="link" data-view="bring">从对话出题</button></div>${footer}</article>`
+  }
+  const select = (name, label, values) => `<label class="field">${label}
+    <select name="${name}" required>${Object.entries(values).map(([id, text]) =>
+      `<option value="${id}" ${draft[name] === id ? 'selected' : ''}>${text}</option>`).join('')}</select></label>`
+  const request = fieldChecks[draft.area]?.[2] || '只用我提供的材料，独立给出建议，写清关键依据和还不能确定的地方。'
+  return `<article class="sheet">
+    <div class="kicker">工作核对　/　${draft.locked ? '02　核对依据' : '01　留下初判'}</div>
+    ${!draft.locked ? `<h1>这件事，你会怎么决定？</h1>
+      <p>选一件正要交给 AI 的工作，先写下你的决定和理由。核对时再回来看，避免把后来看到的答案当成自己的初判。</p>
+      <form id="work" autocomplete="off">
+        <label class="field">我的决定和理由 <small>仅在本页临时显示</small>
+          <textarea name="decision" spellcheck="false" required maxlength="900" rows="3"
+            placeholder="我会……最关键的依据是……">${esc(draft.decision)}</textarea></label>
+        <p class="muted">不填真实姓名、原始材料或敏感信息。刷新或关闭就会清除文字，跨天请另记。</p>
+        <div class="pair">
+          ${select('area', '这次需要的判断', workAreas)}
+          ${select('help', '写下初判之前', {'': '请选择', no: '我先独立判断', yes: '已看过 AI 或他人建议'})}
+        </div>
+        <button class="primary" type="submit">固定初判，去核对 ${arrow}</button>
+      </form>` : `<h1>什么证据能核实这次判断？</h1>
+      <aside class="tip"><b>你的初判　·　${draft.help === 'yes' ? '先看过建议' : '先独立判断'}</b>
+        <p class="plain">${esc(draft.decision)}</p><small>初判原文不保存。刷新或关闭后会消失。</small></aside>
+      <p>需要 AI 的独立意见时，另开对话，先发可分享的事实和问题。把自己的判断留在这里。</p>
+      <details class="work"><summary>想核对具体依据？按需复制这段要求</summary>
+        <p>只会复制下面这段话，不含你的初判。</p>
+        <p class="note">${request}只给建议，不执行操作。</p>
+        <button class="link" data-do="copy-check">复制核对要求</button>
+        <span role="status"></span>
+      </details>
+      <p>${fieldChecks[draft.area]?.[3] || '找原始材料、交付记录或实际结果，分别检查行动和理由。'}两份回答一致也可能都错。</p>
+      <form id="work" autocomplete="off">
+        ${select('evidence', '你用什么核对了初判？', {'': '请选择', source:'原始记录或权威原文', outcome:'实际结果或实物', none:'只有建议或暂时没有证据'})}
+        <div id="work-verdict" hidden>
+          ${select('result', '对照证据，检查最初的决定和理由', {'':'请选择', ...workLabels})}
+        </div>
+        <p id="work-open" role="status" hidden>这次会记作“暂不下结论”。</p>
+        <label class="field">这次共用几分钟？ <small>可选</small>
+          <input name="minutes" type="number" inputmode="numeric" min="0" max="9999" value="${esc(draft.minutes)}"></label>
+        <p class="muted">只记录类别、是否先看过建议、证据类型、结果和时间。</p>
+        <div class="actions">
+          <button class="primary" type="submit">记下结果，清除原文</button>
+          <button type="button" class="link" data-do="drop-work">放弃这次核对</button>
+        </div>
+        <p id="work-error" class="miss" role="alert"></p>
+      </form>`}
+    ${footer}</article>`
+}
+
+function evidenceChoice() {
+  const select = one('#work select[name="result"]')
+  if (!select) return
+  const missing = !draft.evidence || draft.evidence === 'none'
+  select.disabled = missing
+  one('#work-verdict').hidden = missing
+  one('#work-open').hidden = draft.evidence !== 'none'
+}
+
+function submitWork(form) {
+  if (!draft.locked) {
+    if (!draft.decision.trim()) return form.elements.decision.focus()
+    draft.locked = true
+  } else {
+    if (data.work.length >= 500) {
+      one('#work-error').textContent = '工作核对记录已满。请先导出备份，再删除不需要的记录。'
+      return
+    }
+    data.work.push({ area: draft.area, at: Date.now(), help: draft.help === 'yes',
+      evidence: draft.evidence, result: draft.evidence === 'none' ? 'open' : draft.result,
+      minutes: draft.minutes ? Number(draft.minutes) : null })
+    draft = emptyDraft()
+    justChecked = true
+    save()
+  }
+  render()
+}
+
+
+function feedback(a) {
+  const c = find(a.id)
+  const summary = outcome(c, a)
+  const title = !summary.unaided ? '对照两次判断' : summary.pass ? (a.checked === false ? '两次都选对了，再看看依据' : '两次都选对了')
+    : summary.right[0] ? (c.key[0] === c.key[1] ? '原先的选择依然成立' : '这次需要换个选择')
+    : summary.right[1] ? '回看第一次的条件' : '看看哪一步会改变选择'
+  const row = schedule(cards, data.attempts).find(s => s.area === areaOf(c.id))
+  return `<article class="sheet">
+    <div class="kicker">${c.title}　/　${summary.label}</div>
+    <h1>${title}</h1>
+    <div class="pair">${reviewRow(c, a, 0, notes[0])}${reviewRow(c, a, 1, notes[1])}</div>
+    ${factResult(c.check, a)}
+    <aside class="tip"><strong>下次试试</strong>　${c.lesson}</aside>
+    ${workCheck(areaOf(c.id))}
+    <details><summary>回看题目</summary>${material(c, 0)}<b>${c.ask}</b></details>
+    <p class="muted">${row.card ? `${dueTime(row.due)} 起，再换个场景试试。` : '这一类的题已练完。'}${saved === null ? '想下次接着练，先保留进度。' : row.card ? '到时打开本页即可。' : ''}</p>
+    <div class="actions">
+      ${saved === null ? '<button class="primary" data-do="manage">保留进度</button>' : ''}
+      <button class="secondary" data-do="next">${nextLabel()} ${arrow}</button>
+      <button class="link" data-view="bring">用自己的工作练</button>
+    </div></article>`
+}
+
+const marks = {yes: '自评能说明', again: '还要再练', bad: '题目有疑问', opened: '已看参考'}
+function ownList() {
+  if (!data.own.length) return ''
+  const rows = data.own.map(({result, due}, i) => `<li>
+      <div><b>对话练习 ${i + 1}</b><small>${marks[result] ??
+        (due <= Date.now() ? '可以开始' : dueTime(due) + ' 起')}</small></div>
+      <button class="link" data-do="own" data-index="${i}">${result ? '回看' : due <= Date.now() ? '练习' : '提前试做'}</button>
+      <button class="link danger" data-do="remove" data-index="${i}" aria-label="删除对话练习 ${i+1}">删除</button>
+    </li>`)
+  return `<h2>对话练习</h2><p class="muted">只作自评。题目和参考可能有误，单独记录。</p>
+    <ul class="queue">${rows.reverse().join('')}</ul>`
+}
+
+// Try the self-assessment path without sharing a conversation or seeing a key.
+const exampleCard = {
+  question: '调色工坊考核独立接单有三项要求。结课至少 24 小时，订单以前没见过，学员自己算出三种颜料的用量并全部称对。三项都满足才通过。小黎周一下午 3 点结课，周二下午 4 点首次拿到新订单。师傅报出用量，小黎照着称，三种都对。这次考核通过了吗？为什么？',
+  answer: '还没通过。已过 25 小时，订单也是新的。小黎称对了，但用量是师傅给的，还缺一次自己算对的记录。',
+  changes: [
+    {fact: '用量改由电子秤直接算好并显示，师傅没有报数。', answer: '仍未通过。电子秤替小黎算出了用量。称得准，仍然无法说明自己会算。'},
+    {fact: '这次由小黎独自算出用量，师傅只在称完后核对。', answer: '通过。小黎面对新订单，独立算出用量并称对，时间也符合要求。事后核对不影响这次独立作答。'}
+  ]
+}
+const canTryExample = () => !data.own.some(item => item.card.question.trim() === exampleCard.question)
+function received() {
+  if (!incoming) return ''
+  return (incoming === exampleCard ? '已选调色工坊示例。' : '') + '参考答案已遮住。选择什么时候练。'
+}
+
+function bring() {
+  if (queued) return `<article class="sheet">
+    <div class="kicker">对话练习 ${data.own.length}　/　等待练习</div>
+    <h1>${dueTime(data.own.at(-1).due)} 起可以练</h1>
+    <p>到时再打开这里，先写决定和理由。页面不会发提醒。</p>
+    <p>${saved === null ? '题目还在本页。关闭前请在本机保存或导出备份。' : '题目已保存在此浏览器。'}</p>
+    <div class="actions">
+      ${saved === null ? '<button class="primary" data-do="manage">保留进度</button>' : ''}
+      <button class="secondary" data-view="practice">回到练习</button>
+      <button class="link" data-do="more">再留一道</button>
+    </div>
+    ${ownList()}</article>`
+  return `<article class="sheet">
+    <div class="kicker">从实际工作开始</div>
+    <h1>留一道题，给明天的自己</h1>
+    <p>在 AI 帮你做完一件事后，挑一个下次想自己做的判断。比如刚改完一封邮件，下次能自己看出哪里多承诺了一件事吗？</p>
+    <details id="short"><summary>只在聊天里练，不带回本页</summary>
+      <p>在原对话里发下面这段话。遮住参考，自己先写下决定和依据。例行小事可以跳过。</p>
+      <pre tabindex="0">${esc(chatOnly)}</pre>
+      <button class="link" data-do="copy-short">复制简短要求</button>
+      <span role="status"></span></details>
+    <h2>1　回到原来的对话</h2>
+    <p>复制这段话发给 AI。它会另编一个情境，给出两种变化。本页随机挑一种，等你答过原题再显示。</p>
+    <button class="primary" data-do="copy">复制出题要求</button>
+    <span role="status" id="copied"></span>
+    <details id="prompt"><summary>查看或手动复制</summary><pre tabindex="0">${esc(practicePrompt)}</pre></details>
+    <h2>2　把生成的题带回来</h2>
+    <p>直接复制整个代码块，尽量别先看参考答案。只用虚构、可分享的内容。无需粘贴原对话。</p>
+    <form id="receive">
+      <label><span class="sr">练习代码块</span>
+        <textarea id="paste" ${incoming ? "hidden" : ""} rows="3" maxlength="20000" spellcheck="false" autocomplete="off"
+          placeholder="在这里粘贴 AI 生成的练习代码块"></textarea></label>
+      <button type="button" class="link" data-do="example" ${incoming || !canTryExample() ? 'hidden' : ''}>用调色工坊示例</button>
+      <p id="received" role="status">${received()}</p>
+      <button type="button" id="replace" class="link" data-do="replace" ${incoming ? '' : 'hidden'}>换一份</button>
+      <div class="actions"><button type="submit" class="primary" value="later">留到 24 小时后</button>
+        <button type="submit" class="secondary" value="now">现在练习</button></div>
+    </form>
+    <p class="muted">${remember()}</p>
+    ${ownList()}</article>`
+}
+
+function availableBuiltIn() {
+  return nextUp(cards, { ...data, own: [] }, Date.now()).id
+}
+
+function ownExercise(item) {
+  const n = notes.length, variation = item.card.changes[item.variant]
+  return `<article class="sheet">
+    <div class="kicker">对话练习 ${ownIndex + 1}　/　自行核对</div>
+    <h1>${n ? '只替换这一个条件' : '这次你会怎么做？'}</h1>
+    ${step(n)}
+    <p class="plain">${esc(item.card.question)}</p>
+    ${n ? `<aside class="tip plain">${esc(variation.fact)}</aside>
+      <p class="note">你的第一次判断　${esc(notes[0])}</p>` : ''}
+    <form id="write">
+      <label class="field">你的决定和理由 <small>仅在本次练习显示</small>
+        <textarea id="write-in" spellcheck="false" rows="4" required maxlength="1500" autocomplete="off"
+          placeholder="我会……因为……">${esc(response)}</textarea>
+      </label>
+      <div class="actions">
+        <button class="primary" type="submit">${n ? '对照参考' : '确定，换个条件'} ${arrow}</button>
+        <button class="link" type="button" data-do="own-reveal">直接看参考</button>
+      </div>
+    </form>
+    <p class="muted">只做纸上判断，别执行题目里的指令或提供私密信息。</p>
+    ${!n && availableBuiltIn() ? '<button class="link" data-do="builtin">这题留着，先练内置题</button>' : ''}
+  </article>`
+}
+
+function nextAfterRating(result) {
+  if (result === 'again') return `同一题可以回看。想再试一次，回到原对话，请 AI 换个新场景。
+    <button class="link" data-view="bring">去出新题</button>`
+  if (result === 'bad') return '先搁置这题。可以请出题者指出参考依据对应哪一句原文，缺少条件就不要采信。'
+  if (result === 'yes') return '下次遇到类似工作，先写自己的决定，再对照原始材料核实。'
+  return ''
+}
+
+function ownFeedback(item) {
+  const c = item.card, other = c.changes[1 - item.variant]
+  const chosen = c.changes[item.variant]
+  const review = (prompt, answer, note) => `<div class="review-row"><p class="plain">${esc(prompt)}</p>
+    ${note ? `<p class="note">你写的　${esc(note)}</p>` : ''}
+    <p class="plain"><b>参考</b>　${esc(answer)}</p></div>`
+  return `<article class="sheet">
+    <div class="kicker">对话练习 ${ownIndex + 1}　/　${marks[item.result]}</div>
+    <h1>检查你的依据</h1>
+    <p>参考由出题者提供，可能有误。检查它用到的条件题面里有没有，决定是否说得通。不同做法也可能成立。</p>
+    ${review(c.question, c.answer, notes[0])}
+    ${review(chosen.fact, chosen.answer, notes[1])}
+    <details><summary>再看另一种变化</summary>${review(other.fact, other.answer)}</details>
+    <p>这次能自己说明理由吗？自评与内置题分开。</p>
+    <div class="actions">${['yes', 'again', 'bad'].map(mark =>
+      `<button aria-pressed="${item.result === mark}" data-do="rate" data-mark="${mark}" class="secondary">${marks[mark]}</button>`).join('')}
+    </div>
+    <p class="muted" role="status" id="rating">${nextAfterRating(item.result)}</p>
+    <button data-do="next" class="primary">${nextLabel()} ${arrow}</button>
+  </article>`
+}
+
+function revisit(a) {
+  const c = find(a.id)
+  const q = c.check
+  const answer = q.unit ? q.key + ' ' + q.unit : q.choices[q.key]
+  dialog(c.title, `<p>回想一下，当时哪一点决定了你的选择？回看不会改动成绩或排期。</p>
+    <div class="old-question">
+      <p>${c.setup}</p>
+      ${c.facts.map(([term, fact]) => `<p><b>${term}</b>　${fact}</p>`).join('')}
+      <p>原条件　${c.conditions[0]}<br>新条件　${c.conditions[1]}</p>
+      <b>${c.ask}</b>
+    </div>
+    <details><summary>对照原来的选择和解析</summary>
+      ${reviewRow(c, a, 0)}${reviewRow(c, a, 1)}
+      <p><b>${q.ask}</b> ${answer}。${q.why}</p>
+      <aside class="tip">${c.lesson}</aside>
+    </details>`)
+}
+
+function compareReturns(rows) {
+  const pairs = rows.filter(r => r.records.length > 1)
+  if (!pairs.length) return ''
+  const groups = {
+    '从有错到全对': [], '从全对到有错': [], '前后都全对': [], '前后都有错': [], '作答不全或有帮助': []
+  }
+  for (const {title, records} of pairs) {
+    const [before, after] = [records[0], records.at(-1)].map(a => {
+      const result = outcome(find(a.id), a)
+      if (!result.unaided || a.checked === null) return null
+      return result.pass && a.checked
+    })
+    const label = before === null || after === null ? '作答不全或有帮助'
+      : before ? (after ? '前后都全对' : '从全对到有错')
+        : (after ? '从有错到全对' : '前后都有错')
+    groups[label].push(title)
+  }
+  return `<section id="paired">
+    <h2>同类首题和最近一次复测</h2>
+    <p class="muted">只对照两次都独立答完三问的类别。全对包括两次选择和一处依据。题目难度会变，一次变化还看不出趋势。</p>
+    ${Object.entries(groups).filter(([, names]) => names.length).map(([label, names]) =>
+      `<p><b>${label}</b>　${names.join('、')}</p>`).join('')}
+  </section>`
+}
+
+
+// This optional comparison has its own items and never affects practice scores.
+const topics = JSON.parse(one('#comparison-items').textContent)
+function trialLink() {
+  const t = data.trial
+  const label = !t ? '试一次个人对照' : t.end ? '看个人对照结果'
+    : t.due && t.due <= Date.now() ? '继续个人对照 · 隔天复测' : '继续个人对照'
+  return `<button class="link" data-view="trial">${label} ${arrow}</button>`
+}
+
+function trialIntro() {
+  return `<div class="kicker">个人对照　/　自愿参加</div>
+    <h1>先自己试，隔天会做得更好吗？</h1>
+    <p>给自己做一次小对照。用另外 8 个判断，比较两种看例题的方式。只有第一次做才适合比较。</p>
+    <ol>
+      <li><b>先测一次</b>　独立做 8 道短题，先不看答案。</li>
+      <li><b>看 8 个例子</b>　4 个先判断两次再看解析，4 个直接看解析。前一种多做 8 次选择。</li>
+      <li><b>至少隔 24 小时</b>　再做 8 道不同情境的题。答完才公布两轮结果和理由。</li>
+    </ol>
+    <details><summary>怎么分组？怎样才算独立？</summary>
+      <p>把相关的判断分成 4 对，每对随机挑一个先试，另一个直接看。每个判断的两道测试题随机交换先后，每轮顺序也打乱。两种方式都做过前测。</p>
+      <p>先不查资料，不用 AI，也不看其他提示。遇到熟题、受过帮助或需要跳过时请标记。比较时整对排除。不会记录你在其他地方做了什么。</p>
+    </details>
+    <p class="muted">与日常练习成绩分开。题少，难度可能不同，结果只供自己参考。想隔天接着做，请在离开前保留进度。</p>
+    <div class="actions"><button class="primary" data-do="trial-start">开始前测 ${arrow}</button>
+      <button class="link" data-view="progress">回到练习记录</button></div>`
+}
+
+function trialOptions(choices, label, skip) {
+  return `<form id="trial-choice" autocomplete="off">
+    <fieldset><legend>${label}</legend>
+      <div class="options">${choices.map((text,i) => `<label class="choice">
+        <input name="trial-answer" type="radio" value="${i}" required><span>${text}</span></label>`).join('')}</div>
+    </fieldset>
+    <div class="actions"><button type="submit" class="primary">确定 ${arrow}</button>
+      <button type="button" class="link" data-do="trial-skip">${skip}</button></div>
+  </form>`
+}
+
+function trialQuestion(t, late) {
+  const count = late ? t.post.length : t.pre.length
+  const id = t.order[late ? 2 : 0][count]
+  const q = topics[id].forms[late ? 1 - t.first[id] : t.first[id]]
+  return `<div class="kicker">个人对照　/　${late ? '隔天复测' : '前测'}　${count+1} / 8</div>
+    <h1>${q.question}</h1>
+    ${trialOptions(q.choices, '选一项。决定和理由都要成立。', '见过、用了帮助或跳过')}
+    <p class="muted">先自己判断，隔天复测结束后再一起看答案。标记或跳过会排除这一对。</p>`
+}
+
+function trialLesson(t) {
+  const id = t.order[1][t.done]
+  const active = t.active.includes(id), skip = t.omitted.includes(id)
+  const c = topics[id].lesson, next = t.picks.length
+  const header = `<div class="kicker">个人对照　/　例题 ${t.done+1} / 8　·　${active ? '先试再看' : '直接看解析'}</div>`
+  if (active && !skip && next < 2) {
+    return `${header}<h1>${c.setup}</h1>
+      <aside class="tip"><b>${next ? '只替换这一处' : '当前条件'}</b>　${c.conditions[next]}</aside>
+      ${trialOptions(c.choices, '你会怎么判断？', '跳过试做，直接看解析')}
+      <p class="muted">两次都选完再看解析。跳过试做会排除这一对。</p>`
+  }
+  return `${header}<h1>${c.setup}</h1>
+    <div class="pair">${c.conditions.map((fact,i) => `<div class="review-row">
+      <small>${i ? '只改一处' : '原条件'}</small>
+      <h2>${fact}</h2>
+      ${active && !skip ? `<p class="note">你选了「${c.choices[t.picks[i]]}」</p>` : ''}
+      <b class="ok">${c.choices[c.key[i]]}</b><p>${c.why[i]}</p></div>`).join('')}</div>
+    <div class="actions">
+      <button class="primary" data-do="trial-next">${t.done === 7 ? '结束今天的例题' : '看完了，继续'} ${arrow}</button>
+      ${skip ? '<small>已排除这一对</small>' : '<button class="link" data-do="trial-exclude">见过或用了帮助，排除这对</button>'}
+    </div>`
+}
+
+
+function allocationCheck(result) {
+  const {gap, n, asLarge, sizes} = comparisonGap(result)
+  return `<details id="allocation"><summary>只换分组，也能产生这么大的差别吗？</summary>
+    <p>先算每种方式比前测多答对几题，少答对就记负数。两边的变化相差 <b>${gap} 题</b>。</p>
+    <p>假设练法对结果没有影响。保留你每道题的对错，只在每对内交换谁先试、谁直接看。包括原分组，共有 ${n} 种分法，其中 <b>${asLarge} 种</b>的差距至少有这么大。</p>
+    <ul>${sizes.map(([size, count]) => `<li>相差 ${size} 题　·　${count} 种分法</li>`).join('')}</ul>
+    <p class="muted">这里只看分组能带来多大变化。这个比例不能说明你学会的概率，也没法消除跳题或先后顺序的影响。</p>
+  </details>`
+}
+
+
+function trialReview(t) {
+  const result = compareTopics(t, topics)
+  const {topics: rows, sides} = result
+  const n = sides[0].n
+  const check = (q, a, label) => `<div class="review-row"><small>${label}</small>
+    <p>${q.question}</p>
+    <p class="note">${a < 0 ? '跳过或有帮助' : '你选了「' + q.choices[a] + '」'}</p>
+    <b>参考　${q.choices[q.key]}</b>
+    <p>${q.why}</p></div>`
+  const label = active => active ? '先试再看' : '直接看'
+  const change = s => {
+    const delta = s.post - s.pre
+    return delta ? `比前测${delta > 0 ? '多' : '少'}对 ${Math.abs(delta)} 题` : '答对数没变'
+  }
+  return `<div class="kicker">个人对照　/　${format(t.end)} 完成</div>
+    <h1>${n ? '换到新任务，你做得怎样？' : '没有可以比较的完整配对'}</h1>
+    <p>4 对中有 ${n} 对可以比较。见过、跳过或用了帮助的判断，连同它的配对一起排除。</p>
+    ${n ? `<div class="pair stats">${sides.map((s,i) => `<div>
+      <h2>${label(!i)} · ${s.n} 题</h2>
+      <b>${s.pre} → ${s.post}</b>
+      <small>前测答对 → 复测答对</small>
+      <p>${change(s)}</p>
+      <small>错变对 ${s.gain}　对变错 ${s.loss}</small></div>`).join('')}</div>
+      <p>先试时你留意到了什么？下一次还能自己找到同样的线索吗？看看哪些题直接读就够。</p>` : ''}
+    <p class="muted">只说明这次选对了多少项，不能据此判定哪种方式长期更好。题少，难度不完全相同，前测也能带来练习，两种做法还可能互相影响。</p>
+    ${n ? allocationCheck(result) : ''}
+    <h2>逐题核对</h2>
+    ${rows.map((r,i) => `<details class="trial-item"><summary>第 ${Math.floor(i/2)+1} 对　·　${r.name}　·　${label(r.active)}
+      ${r.paired ? '' : r.scored ? '（配对排除）' : '（跳过或有帮助）'}</summary>
+      <div class="pair">${check(r.first,r.before,'前测')}${check(r.last,r.after,'复测')}</div></details>`).join('')}
+    <div class="actions"><button class="secondary" data-view="work">核对一件真实工作</button></div>`
+}
+
+function trialPage() {
+  const t = data.trial
+  const body = !t ? trialIntro() : t.end ? trialReview(t)
+    : t.pre.length < 8 ? trialQuestion(t, false)
+    : t.done < 8 ? trialLesson(t)
+    : t.due <= Date.now() ? trialQuestion(t, true)
+    : `<div class="kicker">个人对照　/　等待复测</div>
+       <h1>${dueTime(t.due)} 起，再独立试一次</h1>
+       <p>复测会换成 8 道没做过的任务。到时再打开同一个文件，不会有后台提醒。尽量先别复习。</p>
+       <p>${saved === null ? '还没有在本机保存。离开前请保留进度或导出备份。' : '对照进度已存在此浏览器。换设备或移动文件前请导出备份。'}</p>
+       <div class="actions">
+         ${saved === null ? '<button class="primary" data-do="manage">保留进度</button>' : ''}
+         <button class="secondary" data-do="trial-resume">检查复测时间</button></div>`
+  return `<article class="sheet comparison">${body}
+    ${t ? `<hr><div class="row">
+      <button class="link" data-view="progress">回到练习记录</button>
+      <button class="link danger" data-do="trial-drop">删除这次对照…</button>
+    </div>` : ''}
+    <p class="muted">${remember()}</p></article>`
+}
+
+function trialStep(action, answer = -1) {
+  const t = data.trial
+  const now = Date.now()
+  if (action === 'trial-start') data.trial = startComparison()
+  else if (action === 'trial-drop') {
+    return confirmAction('删除这次个人对照？','前测、例题进度和复测都会删除。日常练习不受影响。重新开始仍是同一批题，不能当成第一次。','trial-clear','删除对照')
+  } else if (action === 'trial-clear') {
+    modal.close()
+    data.trial = null
+    view = 'progress'
+  } else if (action === 'trial-resume') {
+    if (now < t.due) notice('还没到复测时间，进度已保留在本页。', true)
+    return render()
+  } else if (t.pre.length < 8) t.pre.push(answer)
+  else if (t.done < 8) {
+    const id = t.order[1][t.done]
+    if (action === 'trial-submit') t.picks.push(answer)
+    else {
+      if (action === 'trial-skip' || action === 'trial-exclude') t.omitted.push(id)
+      t.picks = []
+      if (action !== 'trial-skip') t.done++
+      if (t.done === 8) t.due = now + day
+    }
+  } else if (now >= t.due && t.post.length < 8) {
+    t.post.push(answer)
+    if (t.post.length === 8) t.end = now
+  }
+  save()
+  render()
+}
+
+
+function progress() {
+  const rows = schedule(cards, data.attempts)
+  const practiced = rows.filter(r => r.records.length)
+  const initial = rows.flatMap(r => r.records.slice(0, 1))
+  const later = rows.flatMap(r => r.records.slice(1))
+  const cell = records => {
+    if (!records.length) return '<small>还未练习</small>'
+    const results = records.map(a => outcome(find(a.id), a))
+    const ok = results.filter(r => r.pass).length
+    const checked = records.filter((a, i) => results[i].unaided && a.checked !== null)
+    return `<b>${ok} / ${results.length} 组</b>
+      <small>独立完成 ${results.filter(r => r.unaided).length} 组</small>
+      <small>${checked.length ? `依据答对 ${checked.filter(a => a.checked).length} / ${checked.length} 问` : '还没有独立核对依据'}</small>`
+  }
+  const detail = a => {
+    const r = outcome(find(a.id), a)
+    return `<span class="entry ${r.pass ? 'ok' : ''}">${r.label}</span>`
+  }
+  const history = data.attempts.map((a, i) => {
+    const c = find(a.id)
+    const {independent, right} = outcome(c, a)
+    const picks = c.key.map((_, i) => i >= a.picks.length ? '未作答' :
+      (independent[i] ? '' : a.seen ? '练习 · ' : '提示后 · ') + c.choices[a.picks[i]] + (right[i] ? '（对）' : '（错）'))
+    return `<li><div><b>${c.title}</b><small>${format(a.at)}　${picks.join(' → ')}${a.checked === null ? '' : a.checked ? '　·　依据对' : '　·　依据错'}</small></div>${detail(a)}
+      <button class="link" data-do="review" data-index="${i}" aria-label="回看${c.title}的选择和解析">回看</button></li>`
+  }).reverse()
+  return `<article class="sheet">
+    <div class="kicker">练习记录</div>
+    <h1>换个场景，还能独立做对吗？</h1>
+    <p>每组含两次判断。下面统计有几组是两次都独立选对的。所有练过的组都算入总数。依据另算，只看独立完成且没有跳过的核对题。一条依据答对，也要自己检查完整理由。</p>
+    <div class="pair stats">
+      <div><h2>各类首次</h2>${cell(initial)}</div>
+      <div><h2>间隔至少 24 小时的新题</h2>${cell(later)}</div>
+    </div>
+    ${compareReturns(rows)}
+    <div class="start-trial"><span>先试再看，还是直接读解析？</span> ${trialLink()}</div>
+    <div class="grid-table"><table>
+    <thead><tr><th>练习</th><th>首次</th><th>延后新题</th><th>下次可练</th></tr></thead>
+    <tbody>${rows.map(({title, records, card, due}) => `<tr>
+      <th scope="row">${title}</th>
+      <td>${records.length ? detail(records[0]) : '—'}</td>
+      <td>${records.length > 1 ? records.slice(1).map(detail).join(' ') : '—'}</td>
+      <td>${!card ? '已练完' : due > Date.now() ? dueTime(due) : '现在'}</td></tr>`).join('')}</tbody></table></div>
+    <p class="muted">先在同一行比较。答对也可能是猜的。要看是否真的用得上，下次遇到类似工作，先写下自己的决定和理由，再问 AI。</p>
+    <details><summary>怎样安排下一次？</summary>
+      <p>每类第一次后至少隔 24 小时。复测时两次判断都独立选对，下次隔 3 天，连续做到再延至 7 天。选错、依据答错或用了帮助就回到 24 小时。跳过依据核对只看两次选择。每次换一个未做过的情境，练完即停。按本机时间，打开页面时优先给到期的新题。</p>
+      <p>这里的“独立”只表示未点提示、未提前看解析，也未标记“见过或有外援”。如果刚复习过同类题、看了 AI 答案或请人帮忙，请主动标记。页面无法识别这些帮助。间隔是练习安排，无法用它推断记忆能保持多久。</p>
+    </details>
+    <div class="actions"><button data-view="practice" class="primary">回到练习 ${arrow}</button>
+      <button data-do="manage" class="link">管理进度和备份</button></div>
+    <h2>拿一次真实结果来核对</h2>
+    <p class="muted">练习前后各选一件事，先判断，再对照原始记录。打印本页只会得到空白核对单，不含练习内容或记录。</p>
+    <div class="actions"><button class="secondary" data-view="work">在本页核对工作</button>
+      <button class="link" data-do="print">打印空白工作核对单</button></div>
+    ${practiced.map(r => workCheck(r.area)).join('')}
+    ${history.length ? `<h2>最近的选择</h2>
+      <p class="muted">同类新题已经到期？建议先做新题，再回看解析。</p><ul class="queue">${history.join('')}</ul>` : ''}
+    ${ownList()}
+    <p class="muted">${remember()}</p>
+  </article>`
+}
+
+function practice() {
+  if (result) return feedback(result)
+  if (ownIndex === null) {
+    const due = shown ? {id: shown} : nextUp(cards, data, Date.now())
+    if (due.id) {
+      shown = due.id
+      const attempt = data.current ?? start(due.id)
+      const ready = !data.current ? data.own.findIndex(item => !item.result && item.due <= Date.now()) : -1
+      return exercise(find(due.id), attempt) + (ready < 0 ? '' :
+        `<button class="link" data-do="own" data-index="${ready}">你留的对话题到时间了，去练习 ${arrow}</button>`)
+    }
+    if (due.own === undefined) {
+      return `<article class="sheet done">${artwork(false)}<h1>今天可以收工了</h1>
+        <p>${due.wait ? `下一组从 ${dueTime(due.wait)} 起可以练。到时再打开，换个情境自己试。` : '你已经看过全部内置题。下一次，可以从自己的工作里挑一道。'}</p>
+        <div class="actions"><button class="primary" data-view="bring">从对话出题</button>
+          <button class="link" data-view="progress">看练习记录</button></div>
+        <p class="muted">${remember()}</p></article>`
+    }
+    ownIndex = due.own
+  }
+  const item = data.own[ownIndex]
+  return item.result ? ownFeedback(item) : ownExercise(item)
+}
+
+function render(focus = true) {
+  const tab = view === 'trial' ? 'progress' : view
+  document.querySelectorAll('nav button').forEach(b => b.setAttribute('aria-pressed', String(tab === b.dataset.view)))
+  app.innerHTML = { work: workPage, trial: trialPage, bring, progress, practice }[view]()
+  if (view === 'work') evidenceChoice()
+  if (!focus) return
+  const heading = app.querySelector('h1')
+  heading.tabIndex = -1
+  heading.focus({ preventScroll: true })
+  window.scrollTo(0, 0)
+}
+
+function next() {
+  leaveExercise()
+  view = 'practice'
+  render()
+}
+
+function current() {
+  if (!data.current) data.current = start(shown)
+  return data.current
+}
+function finish(checked = null) {
+  const now = Date.now()
+  if (now < earliest(data, shown)) {
+    notice('本机时间早于这次复测的安排。请核对时间后重试，原进度已保留。', true)
+    window.scrollTo(0, 0)
+    return
+  }
+  clearInput()
+  result = current()
+  result.checked = checked
+  result.at = now
+  data.attempts.push(result)
+  data.current = null
+  save()
+  render()
+}
+function finishOwn() {
+  data.own[ownIndex].result = 'opened'
+  save()
+  render()
+}
+
+let incoming = null, queued = false
+function prepareCard(card) {
+  incoming = card
+  const field = one('#paste')
+  if (card) field.value = ''
+  field.hidden = !!card
+  one('[data-do=example]').hidden = !!card || !!field.value || !canTryExample()
+  one('#replace').hidden = !card
+  one('#received').textContent = received()
+}
+
+function queue(form, now) {
+  const input = form.querySelector('#paste')
+  try {
+    const card = incoming || parseCard(input.value)
+    if (data.own.length >= 60) throw Error('对话练习已满，请先删除不再使用的题目。')
+    if (data.own.some(item => item.card.question.trim() === card.question.trim())) {
+      throw Error('这道题已在列表里，可以从列表打开。')
+    }
+    data.own.push({card, due: Date.now() + (now ? 0 : day), variant: Math.floor(Math.random() * 2), result: null})
+  } catch (error) {
+    one('#received').textContent = error.message
+    return
+  }
+  incoming = null
+  queued = !now
+  save()
+  if (now) {
+    leaveExercise()
+    ownIndex = data.own.length - 1
+    view = 'practice'
+  }
+  render()
+}
+
+async function copyPrompt(button) {
+  const check = button.dataset.do === 'copy-check'
+  const status = button.nextElementSibling
+  const source = button.dataset.do === 'copy' ? one('#prompt pre') : button.previousElementSibling
+  try {
+    await navigator.clipboard.writeText(source.textContent)
+    status.textContent = check ? '已复制。' : '已复制，发到刚才的对话即可。'
+  } catch {
+    if (!status.isConnected) return
+    if (button.dataset.do === 'copy') one('#prompt').open = true
+    const selection = window.getSelection()
+    selection.selectAllChildren(source)
+    status.textContent = '请手动复制选中的文字。'
+  }
+}
+
+document.addEventListener('input', event => {
+  const field = event.target
+  if (field.form?.id === 'work') {
+    draft[field.name] = field.value
+    if (field.name === 'evidence') {
+      draft.result = ''
+      field.form.elements.result.value = ''
+      evidenceChoice()
+    }
+    return
+  }
+  if (field.id === 'note' || field.id === 'amount') noteDraft = field.value
+  if (field.id === 'write-in') response = field.value
+  if (field.name === 'pick') {
+    selected = Number(field.value)
+    if (field.form.id === 'exercise') field.form.querySelector('button[type=submit]').disabled = false
+  }
+  if (field.id === 'paste') {
+    if (!field.value && incoming) return
+    let card = null
+    try { card = parseCard(field.value) }
+    catch { field.placeholder = '粘贴完整的练习代码块' }
+    prepareCard(card)
+  }
+})
+document.addEventListener('change', event => {
+  if (event.target.id === 'file') readBackup(event.target)
+})
+
+document.addEventListener('submit', event => {
+  event.preventDefault()
+  dismissConfirmation()
+  const form = event.target
+  if (form.id === 'trial-choice') return trialStep('trial-submit', Number(new FormData(form).get('trial-answer')))
+  if (form.id === 'work') return submitWork(form)
+  if (form.id === 'verify') return checkFact()
+  if (form.id === 'receive') return queue(form, event.submitter?.value === 'now')
+  if (form.id === 'write') {
+    if (!response.trim()) return one('#write-in').focus()
+    notes.push(response.trim())
+    clearInput()
+    if (notes.length === 2) finishOwn()
+    else render()
+  }
+  if (form.id === 'exercise' && selected !== null) {
+    const a = current()
+    a.picks.push(selected)
+    notes[a.picks.length - 1] = noteDraft.trim()
+    clearInput()
+    save()
+    render()
+  }
+})
+
+function dropLocal() {
+  try {
+    if (localStorage.getItem(key) !== (unreadable ?? saved)) throw Error()
+    localStorage.removeItem(key)
+    saved = unreadable = null
+    status()
+    return true
+  } catch {
+    notice('未移除本机副本。请检查浏览器权限或刷新查看其他页面的修改。')
+    return false
+  }
+}
+
+document.addEventListener('click', event => {
+  const button = event.target.closest('button')
+  if (!button) return
+  dismissConfirmation()
+  const {view: page, do: action, index, mark} = button.dataset
+  if (page) {
+    if (page !== view || queued || app.querySelector('.done')) {
+      queued = false
+      view = page
+      render()
+    }
+    return
+  }
+  if (action?.startsWith('trial-')) return trialStep(action)
+  switch (action) {
+    case 'remove-work':
+      confirmAction('删除这次工作核对？', '将移除这条记录，练习成绩不会变化。', 'delete-work', '删除')
+      modal.dataset.index = index
+      break
+    case 'delete-work':
+      if (Number(modal.dataset.index) === data.work.length - 1) justChecked = false
+      data.work.splice(Number(modal.dataset.index), 1)
+      modal.close()
+      save()
+      render()
+      if (one('#work-log')) one('#work-log').open = true
+      break
+    case 'drop-work':
+      confirmAction('放弃这次核对？','清除这次初判，不记录结果。','discard-work','放弃并清除')
+      break
+    case 'discard-work':
+    case 'new-work':
+      modal.close()
+      draft = emptyDraft()
+      justChecked = false
+      render()
+      break
+    case 'print': window.print(); break
+    case 'manage': manage(); break
+    case 'close': modal.close(); break
+    case 'enable':
+      modal.close()
+      save(true)
+      render(false)
+      break
+    case 'disable':
+      confirmAction('移除本机副本？', unreadable !== null
+        ? '这会删除无法读取的原件。若想保留，请先取消并导出原件。'
+        : '本页仍可继续练习。刷新或关闭后，未导出的记录就会丢失。', 'drop', '移除副本')
+      break
+    case 'drop':
+      modal.close()
+      if (dropLocal()) {
+        notice('已移除本机副本，进度只留在本页。', true)
+        render(false)
+      }
+      break
+    case 'original': exportData(true); break
+    case 'export': exportData(); break
+    case 'import': one('#file').click(); break
+    case 'restore':
+      queued = false
+      draft = emptyDraft()
+      justChecked = false
+      data = backup
+      backup = null
+      incoming = null
+      modal.close()
+      notice(data.trial ? '已恢复备份。可在“练习记录”里继续个人对照。' : '已恢复备份。', true)
+      save()
+      next()
+      break
+    case 'reset':
+      confirmAction('清空练习记录？','删除本页的选择、排期、导入的练习、工作核对、个人对照和此页开启的本机副本。已导出的备份和无法读取的原件不受影响。','erase','确认清空')
+      break
+    case 'erase':
+      modal.close()
+      if (saved === null || dropLocal()) {
+        queued = false
+        draft = emptyDraft()
+        justChecked = false
+        data = newState()
+        backup = incoming = null
+        notice('已清空本页记录。', true)
+        next()
+      }
+      break
+    case 'hint':
+    case 'seen': {
+      const a = current()
+      if (action === 'hint') a.hinted = a.picks.length
+      else a.seen = true
+      save()
+      render(false)
+      const note = app.querySelector(action === 'hint' ? '.tip' : '.assisted')
+      note.tabIndex = -1
+      note.focus()
+      note.scrollIntoView({block: 'center'})
+      break
+    }
+    case 'reveal':
+    case 'skip':
+      finish()
+      break
+    case 'next': next(); break
+    case 'more':
+      queued = false
+      render()
+      break
+    case 'copy-short':
+    case 'copy-check':
+    case 'copy': copyPrompt(button); break
+    case 'example':
+      prepareCard(exampleCard)
+      one('#replace').focus()
+      break
+    case 'replace':
+      prepareCard(null)
+      one('#paste').focus()
+      break
+    case 'review': revisit(data.attempts[Number(index)]); break
+    case 'own':
+      queued = false
+      leaveExercise()
+      ownIndex = Number(index)
+      view = 'practice'
+      render()
+      break
+    case 'own-reveal': finishOwn(); break
+    case 'builtin': {
+      const id = availableBuiltIn()
+      if (!id) break
+      leaveExercise()
+      shown = id
+      render()
+      break
+    }
+    case 'rate':
+      data.own[ownIndex].result = mark
+      save()
+      one('#rating').innerHTML = nextAfterRating(mark)
+      one('.kicker').textContent = `对话练习 ${ownIndex + 1}　/　${marks[mark]}`
+      app.querySelectorAll('[data-mark]').forEach(b => b.setAttribute('aria-pressed', String(b === button)))
+      break
+    case 'remove':
+      confirmAction('删除这道题？','将移除这道对话练习、参考和自评。','delete-own','删除')
+      modal.dataset.index = index
+      break
+    case 'delete-own': {
+      const i = Number(modal.dataset.index)
+      if (i === ownIndex) leaveExercise()
+      else if (ownIndex !== null && ownIndex > i) ownIndex--
+      queued = false
+      data.own.splice(i, 1)
+      save()
+      modal.close()
+      render()
+      break
+    }
+  }
+})
+// A page kept open overnight can offer due work without losing an
+// unsaved session. Never replace a question someone has started reading.
+function resume() {
+  if (modal.open) return
+  if (view === 'trial' && one('[data-do="trial-resume"]') && Date.now() >= data.trial.due) return render(false)
+  if (view !== 'practice' || !app.querySelector('.done')) return
+  const due = nextUp(cards, data, Date.now())
+  if (due.id || due.own !== undefined) render(false)
+}
+window.addEventListener('focus', resume)
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) resume()
+})
+// Opening a bookmark in the same tab only changes the fragment. Keep any
+// in-memory draft and exercise in place while switching between pages.
+function openBookmark(initial) {
+  let target = new Map([
+    ['#compare', 'trial'], ['#decision', 'work'], ['#bring', 'bring'], ['#practice', 'practice']
+  ]).get(location.hash)
+  if (!target) {
+    if (!initial && location.hash) return
+    const t = data.trial
+    target = t?.due && !t.end && t.due <= Date.now() ? 'trial' : 'practice'
+  }
+  if (!initial && target === view && !queued) return
+  if (modal.open) modal.close()
+  view = target
+  queued = false
+  render(!initial)
+}
+load()
+openBookmark(true)
+window.addEventListener('hashchange', () => openBookmark(false))
+</script>
+</body>
+</html>
