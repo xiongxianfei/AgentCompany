@@ -9,3 +9,7 @@ For routine fixes, make the change and check it directly. For a decision, read t
 - **What needs permission?** Check [security boundaries](SECURITY.md) before changing how private data, tools or external actions are handled.
 
 When a recommended skill, its short prompt or a user-facing tool changes behavior, use [verify](.agents/skills/verify/SKILL.md) to test the affected outcome. Follow the [contribution guide](CONTRIBUTING.md) for checks and reporting. State what you verified and what remains uncertain.
+
+## Reviewing parallel work
+
+For a queue review, [check how open PRs interact](CONTRIBUTING.md#review-parallel-work) when network reads and temporary writes are allowed. Otherwise use available evidence and flag untested combinations. Surface required reviews separately from pending checks. Recommend an action for each decision the owner needs to make.

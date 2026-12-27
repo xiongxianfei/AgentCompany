@@ -39,3 +39,17 @@ Use the [Lab](README.md#experimental-lab) for a promising idea whose benefit is 
 In the trial PR, name the benefit, the simpler alternative, who will review it and when. At review, keep, simplify or retire the experiment. Distinguish a lack of opportunity from repeated failure.
 
 Recommend an idea when repeated experience or independent tests show a useful outcome worth the cost. Evaluate the method separately from the convenience of installing it. Identify the forms and versions actually tested. Preserve negative findings and label revised wording separately.
+
+## Review parallel work
+
+When several open PRs may interact, ask “Which changes conflict, duplicate work or need my decision?” With permission for network reads and temporary writes, run [the queue check](tools/review_queue.py) from a trusted checkout on Linux with Python 3.11+, Git 2.38+ and an authenticated GitHub CLI.
+
+```sh
+python3 -IB tools/review_queue.py
+```
+
+The command fetches AgentCompany main and open non-draft PRs targeting it into a temporary repository. It executes the trusted upstream catalog only on regular Markdown-only changes. A new combined tree gets a catalog run only if both individual checks passed. Git comparisons alone cannot prove that links or features work together. Check overlapping intent before dropping duplicate work.
+
+Required reviews remain visible while checks run. Confirm who needs to act and respect holds. Missing checks need investigation. A successful exit means the report ran. If the queue changed, rerun it.
+
+Pairs use the lower PR number first. Above 15 pairs, only individual checks run. More than 100 open PRs stops the report. Test larger combinations separately.
