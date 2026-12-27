@@ -83,10 +83,12 @@ def github(row):
         return "Fix", "address requested changes"
     if states & {"FAILURE", "ERROR", "CANCELLED", "TIMED_OUT", "ACTION_REQUIRED", "STARTUP_FAILURE"}:
         return "Fix", "inspect failed or interrupted checks"
-    if not states or states != {"SUCCESS"}:
-        return "Wait", "checks missing, pending or inconclusive"
-    if row["reviewDecision"] == "REVIEW_REQUIRED":
-        return "Review", "required review outstanding"
+    if not states:
+        return "Check", "no checks reported"
+    if states != {"SUCCESS"}:
+        if states <= {"SUCCESS", "PENDING", "IN_PROGRESS", "QUEUED", "WAITING", "REQUESTED"}:
+            return "Wait", "checks pending"
+        return "Check", "inspect inconclusive checks"
     if row["mergeStateStatus"] != "CLEAN":
         return "Check", "GitHub merge state " + row["mergeStateStatus"]
     return "Review", "inspect outcome evidence"
@@ -117,6 +119,8 @@ def assess(repo, base, rows):
         if git(repo, "rev-parse", f"refs/pull/{number}/head") != head:
             report.append(("Check", label, "head changed during fetch, rerun"))
             continue
+        if row["reviewDecision"] == "REVIEW_REQUIRED":
+            report.append(("Required", label, "review outstanding"))
         tree, error = trial(repo, base, head)
         if error:
             report.append(("Fix", label, error))
@@ -159,6 +163,7 @@ def assess(repo, base, rows):
         report.append(("Check", "Pair checks skipped", f"{pairs} pairs exceed limit of {MAX_PAIRS}"))
         return report
 
+    catalog_runs = 0
     for a, b in combinations(candidates, 2):
         left, paths, tree = candidates[a]
         right, others, second = candidates[b]
@@ -169,6 +174,7 @@ def assess(repo, base, rows):
         together, error = trial(repo, first, right)
         tested = a in passed and b in passed
         if tested and not error and together not in (tree, second):
+            catalog_runs += 1
             error = catalog(repo, base, together)
         if error:
             report.append(("Coordinate", label, error))
@@ -179,11 +185,13 @@ def assess(repo, base, rows):
         elif together == tree:
             report.append(("Coordinate", label, f"#{b} has no additional effect in the pair beyond #{a}"))
         elif paths & others:
-            result = "pair passed" if tested else "combined catalog untested"
+            result = "combined catalog passed" if tested else "Git only, combined catalog untested"
             report.append(("Overlap", label, result + ", compare intent in " +
                            ", ".join(sorted(paths & others))))
+        elif not tested:
+            report.append(("Check", label, "Git only, combined catalog untested"))
     if pairs:
-        report.append(("Coverage", "Pairs tested", str(pairs)))
+        report.append(("Coverage", "Pair checks", f"Git comparisons: {pairs}. Combined catalog runs: {catalog_runs}."))
     return report
 
 
@@ -202,7 +210,7 @@ def main():
         if not git(repo, "ls-remote", REMOTE, "refs/heads/main").startswith(base) or pulls() != rows:
             raise RuntimeError("Queue changed during checks. Refresh before relying on these results.")
         print(f"https://github.com/{REPO}/pulls | main {base[:8]} | {len(rows)} open")
-        for group in ("Coordinate", "Fix", "Check", "Review", "Overlap", "Wait", "Skip", "Coverage"):
+        for group in ("Coordinate", "Fix", "Required", "Check", "Review", "Overlap", "Wait", "Skip", "Coverage"):
             for category, label, reason in report:
                 if group == category:
                     print(f"{group}  {label}\n  {line(reason)}")

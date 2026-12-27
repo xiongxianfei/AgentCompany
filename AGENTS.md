@@ -12,6 +12,4 @@ When a recommended skill, its short prompt or a user-facing tool changes behavio
 
 ## Reviewing parallel work
 
-When asked to triage delegated work or when another open PR may affect your delivery, check the [review queue](CONTRIBUTING.md#review-parallel-work) if network reads and temporary writes are permitted. For a read-only review, use available records and identify any untested combination.
-
-Resolve routine issues in your own authorized work and retest. For each remaining decision, give one recommendation, the evidence that changes it and a link to the relevant diff or test. Group duplicate reports under the same decision. Keep waiting items out of the decision list. If nothing needs the user's attention, say so. Never treat a passing check as acceptance or change another contributor's work without permission.
+For a queue review, [check how open PRs interact](CONTRIBUTING.md#review-parallel-work) when network reads and temporary writes are allowed. Otherwise use available evidence and flag untested combinations. Surface required reviews separately from pending checks. Recommend an action for each decision the owner needs to make.

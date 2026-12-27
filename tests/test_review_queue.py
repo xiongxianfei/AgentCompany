@@ -55,6 +55,7 @@ class Guide(unittest.TestCase):
         report = queue.assess(self.root, self.base, {1: link, 2: rename})
         self.assertEqual([r[0] for r in report], ["Review", "Review", "Coordinate", "Coverage"])
         self.assertIn("missing early heading", report[2][2])
+        self.assertIn("Combined catalog runs: 1", report[-1][2])
         repaired = self.pull(2, {"method.md": "# Early\n# Later"})
         report = queue.assess(self.root, self.base, {1: link, 2: repaired})
         self.assertEqual([r[0] for r in report], ["Review", "Review", "Coverage"])
@@ -70,7 +71,7 @@ class Guide(unittest.TestCase):
     def test_overlap_conflict_and_duplicate_are_different(self):
         source = (self.root / "method.md").read_text()
         first = self.pull(1, {"method.md": source.replace("Early", "Later")})
-        for replacement, expected in [(source + "Nine", "pair passed"),
+        for replacement, expected in [(source + "Nine", "combined catalog passed"),
                                       (source.replace("Early", "Now"), "CONFLICT"),
                                       (source.replace("Early", "Later"), "identical trees")]:
             second = self.pull(2, {"method.md": replacement})
@@ -92,12 +93,28 @@ class Guide(unittest.TestCase):
         for fields, expected in [
             (dict(reviewDecision="CHANGES_REQUESTED"), "Fix"),
             (dict(reviewDecision="REVIEW_REQUIRED"), "Review"),
-            (dict(statusCheckRollup=[]), "Wait"),
+            (dict(statusCheckRollup=[]), "Check"),
+            (dict(statusCheckRollup=[{"conclusion": "NEUTRAL"}]), "Check"),
             (dict(statusCheckRollup=[{"state": "FAILURE"}]), "Fix"),
             (dict(statusCheckRollup=[{"status": "IN_PROGRESS"}]), "Wait"),
             (dict(mergeStateStatus="BLOCKED"), "Check"),
         ]:
             self.assertEqual(queue.github(dict(row, **fields))[0], expected)
+
+    def test_pending_checks_never_hide_required_review(self):
+        row = self.pull(1, {"code.py": "pass"})
+        for checks, status in [([], "Check"), ([{"status": "IN_PROGRESS"}], "Wait"),
+                               ([{"conclusion": "FAILURE"}], "Fix")]:
+            item = dict(row, reviewDecision="REVIEW_REQUIRED", statusCheckRollup=checks)
+            report = queue.assess(self.root, self.base, {1: item})
+            self.assertEqual([r[0] for r in report], ["Required", status])
+
+    def test_disjoint_git_only_pair_does_not_claim_catalog_coverage(self):
+        link = self.pull(1, {"README.md": "[Guide](method.md#early)"})
+        rename = self.pull(2, {"method.md": "# Later", "example.txt": "sample"})
+        report = queue.assess(self.root, self.base, {1: link, 2: rename})
+        self.assertIn(("Check", "#1 + #2", "Git only, combined catalog untested"), report)
+        self.assertIn("Combined catalog runs: 0", report[-1][2])
 
     def test_complete_command_rechecks_snapshot_and_leaves_checkout_alone(self):
         from contextlib import redirect_stdout

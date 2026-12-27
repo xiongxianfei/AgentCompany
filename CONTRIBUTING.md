@@ -42,20 +42,14 @@ Recommend an idea when repeated experience or independent tests show a useful ou
 
 ## Review parallel work
 
-Ask the assistant “Which open PRs need my decision? Check them together and recommend what to do.” For example, if one PR adds a link and another removes its target, fix the link in your own authorized change before asking the maintainer to review it.
-
-To see the underlying checks, run this from a trusted checkout with Python 3.11+, Git 2.38+ on Linux and an authenticated GitHub CLI.
+When several open PRs may interact, ask “Which changes conflict, duplicate work or need my decision?” With permission for network reads and temporary writes, run [the queue check](tools/review_queue.py) from a trusted checkout on Linux with Python 3.11+, Git 2.38+ and an authenticated GitHub CLI.
 
 ```sh
 python3 -IB tools/review_queue.py
 ```
 
-The [tool](tools/review_queue.py) reads open PRs from xiongxianfei/AgentCompany. It fetches current main and PR heads into a temporary repository. It leaves the checkout and GitHub unchanged. Run it only where you trust current upstream main to run its catalog tests. It skips drafts and other target branches. A changed queue during verification invalidates the report. Rerun for a new snapshot.
+The command fetches AgentCompany main and open non-draft PRs targeting it into a temporary repository. It executes the trusted upstream catalog only on regular Markdown-only changes. A new combined tree gets a catalog run only if both individual checks passed. Git comparisons alone cannot prove that links or features work together. Check overlapping intent before dropping duplicate work.
 
-- **Coordinate** first. Check whether a pair conflicts, breaks a check or delivers the same changes. Compare the intended outcomes before dropping duplicate work. **Overlap** means the paths intersect. Both edits might be useful.
-- **Fix** covers conflicts, requested changes and interrupted or failed checks. **Check** flags gaps such as changed code requiring separate testing. **Wait** leaves unresolved checks visible.
-- **Review** means read the actual change and its evidence. Check the brief, discussion, holds and required reviews before acting. A green check may predate a change on main. The local catalog result applies to the displayed revisions. It cannot establish the effect of a prompt on a user.
+Required reviews remain visible while checks run. Confirm who needs to act and respect holds. Missing checks need investigation. A successful exit means the report ran. If the queue changed, rerun it.
 
-The tool checks the net change on main. It runs the catalog for regular Markdown-only changes and for pairs that passed individually. Other pairs get Git comparisons only. It tries the lower PR number first. It skips pair checks above 15 combinations and stops above 100 open PRs. It cannot predict three-way interactions between PRs or interpret review conversations. A successful exit means the report ran, even when it lists problems.
-
-For an offline check of the queue itself, run `python3 -B -m unittest discover -s tests -p test_review_queue.py`. The fixtures use temporary Git histories and simulated GitHub status.
+Pairs use the lower PR number first. Above 15 pairs, only individual checks run. More than 100 open PRs stops the report. Test larger combinations separately.
