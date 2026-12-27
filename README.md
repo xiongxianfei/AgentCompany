@@ -35,6 +35,7 @@ Bring a draft you can share or describe what happened last time. Use your own wo
 - **Something feels wrong.** Describe what happened. [Trace a failed attempt](PROMPTS.md#step-back) or [find what a report leaves out](handbook/best-practices.md#did-we-cancel-fewer-lessons).
 - **I need a better idea.** Start with the last attempt. [What could a choir try tonight](handbook/starting-a-project.md#would-a-perfect-solution-help) before building an app?
 - **I want to try first.** “Let me decide what to check. Wait for my answer.” Try [teach-me](PROMPTS.md#teach-me) for practice in another setting.
+- **Could I do it tomorrow?** [Turn a finished conversation into a practice question](handbook/independent-practice.md), or download [practice.html (Chinese)](docs/practice.html) and open it locally. Decide twice before seeing the explanation. Save a fresh case for later, or check your next real decision against the original records.
 
 If your usual tools work, keep the check and stop there. You can [work on paper](handbook/daily-work.md) without sharing your notes.
 

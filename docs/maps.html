@@ -129,7 +129,7 @@ body:has(#skill-tab[aria-pressed=true]){max-width:1490px;padding-inline:8px}
 #ac-way #outcome{margin-left:34px}
 #ac-way .explain dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:5px 0}
 #ac-way .explain dt{color:var(--sub)}#ac-way .explain dd{margin:0}
-#ac-way #pair a{color:var(--teal);white-space:nowrap}
+#ac-way #pair a,#ac-way a.practice{color:var(--teal);white-space:nowrap}
 #ac-way #pair .method{display:inline-flex;align-items:center;gap:6px;font-family:inherit}
 #ac-way .tile.base{background:color-mix(in srgb,var(--teal) 12%,var(--paper))}
 #ac-way .tile.base strong:before{content:"";display:inline-block;background:var(--teal);width:9px;height:9px;border-radius:50%;margin-right:7px}
@@ -416,13 +416,13 @@ const tree=[
 ["学懂概念与方法",2,["teach-me","terminology"],"能从卡住的第一步讲起，独立理解还需检查。"],
 ["判断自己卡在哪里",3,["teach-me"],"结合答案和理由定位卡点。同一个数字可能来自费用分摊、误解退款条款或抄错列，先区分原因再指导。"],
 ["按表现调整指导力度",3,["teach-me"],"答对却说错理由时，换一个能暴露误解的例子。能独立判断后撤掉提示。"],
-["练习独立判断",3,["teach-me","think"],"先让学习者无提示选择并说明理由，再只改一个关键条件，检查能否独立调整判断。","093 · 直接使用 AI 与早期思考提示均通过 6 个最终任务。095 未见最终建议的明确赢家。练习题本身也要检查，尤其要核实反例能否推翻错误规则。"],
+["练习独立判断",3,["teach-me","think","判断练习"],"先让学习者无提示选择并说明理由，再只改一个条件，检查该坚持还是改选。","093 · 直接使用 AI 与早期思考提示均通过 6 个最终任务。095 未见最终建议的明确赢家。练习题本身也要检查，尤其要核实反例能否推翻错误规则。"],
 ["把方法用到陌生问题",2,["teach-me","capture"],"能变换领域和线索，尚不能据此断言长期掌握。","093 · 模拟学习者没上课也通过全部 6 项迁移题，无法据此归因于教学。"],
 ["评估当前能独立做到哪一步",2,["teach-me"],"先让学习者不看提示独立尝试，再区分自己完成和提示后完成。一次表现只能说明这道题。"],
 ["规划长期学习路径",1,["每月手册"],"可选下一阶段练习，缺少持续调整的方法。"],
-["安排练习顺序与间隔",1,["teach-me"],"能根据困难安排下一题，还缺少按表现持续调整间隔和复习顺序的方法。"],
-["隔一段时间检验是否掌握",2,["teach-me"],"先让学习者无提示回忆，再换一道陌生题。需要自行安排回访。"],
-["跟踪能力变化",2,["每月手册"],"按原目标对比不同周的独立表现。阅读更快，不等于能在会议里主动提问。"]
+["安排练习顺序与间隔",2,["判断练习","teach-me"],"五类内置题按表现间隔一、三或七天，优先给到期的新题。自己的对话题可留到次日，后续间隔要自己定。"],
+["隔一段时间检验是否掌握",2,["判断练习","teach-me"],"保留进度后，隔天打开换个情境再判断。内置题核对两次选择和一处依据，完整理由仍要自己检查。"],
+["跟踪能力变化",2,["每月手册","判断练习"],"按原目标对比不同周的独立表现。练习页分开显示首次和延后表现。工作核对另记初判是否有原始证据支持。"]
 ]],
 ["复盘与调整目标",[
 ["回顾实际结果",3,["wrap-up"],"核对原始承诺和实际成果，保留未核实事项。"],
@@ -518,7 +518,7 @@ function home(button,[name,title,example,tools,answer,scene='出差改期']){
   ? '<button data-skill="'+k+'">'+k+' ↗</button>' : entryLabel(k)).join('　')
  story.innerHTML='<div class="row"><small>'+scene+'　/　'+name+'</small><span class="method">'+links+'</span></div><h3>'+title+'</h3>'+example
  if(button.parentElement.id==='work')story.insertAdjacentHTML('beforeend',timeline)
- if(answer)story.insertAdjacentHTML('beforeend','<details><summary>参考判断</summary><div class="answer">'+answer+'</div></details>')
+ if(answer)story.insertAdjacentHTML('beforeend','<details><summary>参考判断</summary><div class="answer">'+answer+'</div>换个场景试试 · '+entryLabel('判断练习')+'（同目录的 practice.html）</details>')
 }
 for(const [id,rows] of Object.entries(stages)){
  const group=one('#'+id)
@@ -554,6 +554,7 @@ function coverage([,n,,why]){
  return '<b>'+levels[n]+(n?'覆盖':'')+'</b> '+why
 }
 function entryLabel(key){
+ if(key==='判断练习')return '<a class="practice" href="practice.html">判断练习</a>'
  if(key.endsWith('手册'))return key
  if(!skills[key])return '提示词 · '+key
  return (skills[key].lab?'实验 Skill · ':'Skill · ')+key
