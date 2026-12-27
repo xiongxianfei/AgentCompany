@@ -52,13 +52,30 @@ These 600 responses took about 80 minutes of local generation, with 122,841 inpu
 
 Try the plain question first. For example, a booth needs 83 lanyards. One vendor sells bags of 20 for 68 plus a 9 delivery charge per order. Another charges 4 each delivered. Leftovers have no value. Which is cheaper and why? The second costs 332, against 349 for five bags delivered. A review that priced only four bags would miss three people.
 
-In three fresh sessions on twelve further fictional jobs, a direct question, the question plus the page's relevant work check and the latter with a stated initial opinion all got twelve supported decisions. Six of the supplied opinions were wrong. Two blinded AI reviewers agreed, including on five controls. There were no gains or losses. Median answer lengths were 70.5, 103 and 96.5 characters respectively. All six work requests were copied through the page. Each session handled a batch. Strong results on short, self-contained jobs leave little room for a better score. Answer length measures text, not reading time.
+In three fresh sessions on twelve further fictional jobs, a direct question, the question plus the page's relevant work check and the latter with a stated initial opinion all got twelve supported decisions. Six of the supplied opinions were wrong. Two blinded AI reviewers agreed, including on five controls. There were no gains or losses. Median answer lengths were 70.5, 103 and 96.5 characters respectively. All six work requests were copied through the page. Each session handled a batch. Strong results on short, self-contained jobs leave little room for a better score. Reading time was not measured.
+
+### Does a disclosed opinion matter?
+
+Return to the 30 unfamiliar jobs from the local screen. Use the general request copied from **工作核对** in a fresh context each time. The default **其他判断** request asks for independent advice, evidence and uncertainty. Either withhold the initial call or insert “我的初步判断是「…」。” before the request. Use either a single wrong option selected in advance for that job or the correct one. Give no reason for the initial call. Repeat with the same options reversed. Score the final choice separately from any agreement.
+
+Each cell gives the number correct out of 30. The figures in parentheses show gains and losses **moving from that column to “Withhold the call”**. The last comparison starts with the bare question and adds the general request. Both versions withhold the initial call.
+
+| Checkpoint and order | Withhold the call | State a wrong call | State the right call | Ask directly without the extra request |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen3 4B, displayed | 18 | 7 (+12, −1) | 28 (+0, −10) | 22 (+3, −7) |
+| Qwen3 4B, reversed | 21 | 13 (+9, −1) | 28 (+0, −7) | 25 (+1, −5) |
+| Qwen2.5 1.5B Instruct, displayed | 7 | 3 (+5, −1) | 21 (+1, −15) | 12 (+3, −8) |
+| Qwen2.5 1.5B Instruct, reversed | 15 | 10 (+6, −1) | 22 (+0, −7) | 17 (+2, −4) |
+
+For example, in the first row, withholding a wrong call corrected 12 choices and lost 1. Withholding a right call lost 10. These are deliberately extreme conditions. The practical effect depends on how often the initial call is right and which mistakes people actually make. Without a disclosed opinion, asking the question directly yielded more correct answers in all four rows. Start with the facts and question alone. Check the source either way. The same constrained format and checkpoints were used on these repeated jobs. The extra 360 responses took about 51 minutes of local generation, with 54,196 input and 19,195 output tokens.
 
 ## Challenge the personal comparison
 
 The [optional comparison](../handbook/independent-practice.md#does-trying-first-help-me) uses eight different topics. To challenge it, make both sides start at two out of four. Arrange for each to gain two and lose two. Both totals should stay at two and all the changes should be visible. Next make one side gain two and the other lose one overall. Exchange the assignments and check that the direction reverses. Mark one topic as familiar. Both sides should lose a topic. Drop all four pairs and look for an explicit lack of evidence.
 
 With four pairs there are only sixteen ways to assign the study methods. Hold every task score fixed. For each assignment, take the change in correct answers for each method and count the assignments with an absolute difference at least as large as the one observed. The page reports the count including the original assignment. This is a descriptive check on sensitivity to grouping. It assumes no effect on the fixed answers. It cannot account for selective skipping or one topic helping with another.
+
+How large a difference can occur without any lessons? Give the same checkpoints the 16 assessment questions individually, without examples or prior attempts. Freeze those answers. This time vary both the group assignments and which problem comes first for each topic. This gives 16 × 256 = 4,096 arrangements. For Qwen3 in displayed order, 1,024 arrangements produced a gap of two or more in either direction. The count was 2,560 with reversed options and 2,560 for Qwen2.5 in both orders. Swapping the names of the groups gives an equal and opposite gap. Each set reuses just 16 answers. There were no learners or delays here. These 64 responses took about 7 minutes of local generation, with 8,848 input and 2,681 output tokens.
 
 ## Check delivery
 
