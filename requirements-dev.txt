@@ -1,0 +1,4 @@
+# Browser tests and inspection of HTML reports and screenshots.
+playwright==1.66.1
+beautifulsoup4==4.15.0
+pillow==13.0.0

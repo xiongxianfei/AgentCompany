@@ -1,0 +1,25 @@
+name: Browser practice
+on:
+  pull_request:
+    paths:
+      - 'docs/**/*.html'
+      - 'tests/test_practice.py'
+      - 'requirements-dev.txt'
+      - 'tools/setup.sh'
+      - '.github/workflows/practice.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  practice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Prepare headless Chromium
+        run: bash tools/setup.sh --with-deps
+      - name: Exercise the offline pages
+        run: ~/.venvs/agentcompany/bin/python -B tests/test_practice.py
