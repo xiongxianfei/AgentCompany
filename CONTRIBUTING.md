@@ -39,9 +39,9 @@ bash tools/setup.sh
 
 On fresh Ubuntu or in the cloud install step, run `bash tools/setup.sh --with-deps` from this checkout. This needs administrator privileges for Chromium libraries. No service needs starting. [Setup](tools/setup.sh) installs [pinned tools](requirements-dev.txt) into a dedicated environment, checks dependency compatibility and runs [acceptance](tools/check_environment.py). Use the printed interpreter in subsequent shells. Setup leaves the default Python alone.
 
-For an analysis checkout, pass a second file of `package==version` pins after the options. Use a separate `AGENTCOMPANY_VENV` for each dependency set. Set `TIKTOKEN_CACHE_DIR` to a persistent directory during setup and use to prepare and check offline o200k_base token counting. Direct versions are pinned, transitive dependencies can change.
+The same environment supports browser work, numerical analysis and plotting. Set `AGENTCOMPANY_VENV` to choose another directory. Direct versions are pinned, transitive dependencies can change. Use a fresh directory to verify a clean install. Setup does not remove unrelated packages from an existing environment.
 
-After publishing, run this in a fresh cloud task on main. Include the same extra requirements file if used.
+After publishing, run this in a fresh cloud task on main. For a multi-repository environment, append each additional checkout directory after `--cloud`.
 
 ```sh
 ~/.venvs/agentcompany/bin/python -B tools/check_environment.py --cloud

@@ -48,17 +48,6 @@ def git_merge():
     return "--write-tree" in help_text.stdout + help_text.stderr
 
 
-def tokenizer():
-    from unittest.mock import patch
-    import tiktoken
-    with patch("socket.socket.connect", side_effect=OSError):
-        try:
-            codec = tiktoken.get_encoding("o200k_base")
-        except OSError as exc:
-            raise ValueError("cache missing or corrupt, rerun setup with TIKTOKEN_CACHE_DIR") from exc
-        return codec.decode(codec.encode("验证 test")) == "验证 test"
-
-
 def browser():
     from playwright.sync_api import sync_playwright
     with sync_playwright() as api:
@@ -71,8 +60,8 @@ def browser():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("extra", nargs="?", type=Path, help="Additional pinned requirements")
-    parser.add_argument("--cloud", action="store_true", help="Also check host tools and live main refs")
+    parser.add_argument("--cloud", nargs="*", type=Path, metavar="CHECKOUT",
+                        help="Check host tools, this checkout and any additional checkouts against live main")
     args = parser.parse_args()
     errors = []
 
@@ -88,25 +77,16 @@ def main():
 
     print(sys.executable, sys.version.split()[0])
     check("Python 3.11+", lambda: sys.version_info >= (3, 11))
-    manifests = [ROOT / "requirements-dev.txt"]
-    if args.extra:
-        manifests.append(args.extra.resolve())
-    for manifest in manifests:
-        check(manifest.name, lambda: packages(manifest))
-        if args.cloud:
-            repo = manifest.parent
-            check(f"{repo.name} matches origin main", lambda: current(repo))
-            check(f"{repo.name} GitHub access", lambda: command("gh", "repo", "view", "--json", "name", cwd=repo))
-
-    if os.environ.get("TIKTOKEN_CACHE_DIR"):
-        check("offline o200k_base", tokenizer)
-    else:
-        print("SKIP offline o200k_base (TIKTOKEN_CACHE_DIR unset)")
+    check("requirements-dev.txt", lambda: packages(ROOT / "requirements-dev.txt"))
     check("Git merge-tree", git_merge)
     check("SQLite FTS5", lambda: sqlite3.connect(":memory:").execute(
         "CREATE VIRTUAL TABLE probe USING fts5(text)"))
     check("offline practice page", browser)
-    if args.cloud:
+    if args.cloud is not None:
+        for repo in [ROOT, *args.cloud]:
+            repo = repo.resolve()
+            check(f"{repo.name} matches origin main", lambda: current(repo))
+            check(f"{repo.name} GitHub access", lambda: command("gh", "repo", "view", "--json", "name", cwd=repo))
         for tool in ("gh", "rg", "curl", "jq", "pdftotext"):
             check(tool, lambda: command(tool, "-v" if tool == "pdftotext" else "--version"))
         check("Node 24", lambda: command("node", "--version").startswith("v24."))

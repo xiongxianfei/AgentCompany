@@ -1,12 +1,17 @@
-# Common tools for source documents, structured data and token counting.
+# Common tools for source documents, structured data.
 requests==2.34.2
 beautifulsoup4==4.15.0
 lxml==6.1.1
 httpx==0.28.1
 PyYAML==6.0.3
 pypdf==6.21.4
-tiktoken==0.14.0
 
 # Browser tests and visual inspection.
 playwright==1.66.1
 pillow==13.0.0
+
+# Numerical analysis and plots.
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2
