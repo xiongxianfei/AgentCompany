@@ -28,6 +28,18 @@ When changing [verify](.agents/skills/verify/SKILL.md), [compare the decisions i
 
 When changing [skill metadata](https://agentskills.io/specification), check the skill in a fresh project too. Verify its name, description and location in Codex. A description can start in any language. An empty or repeated field can prevent loading. The catalog tests check common forms. Use the actual loader to check compatibility.
 
+## Take over a pull request
+
+For a first review, inspect the whole PR with `gh pr diff NUMBER`. The last commit can omit changes to the skill or its standalone prompt. When a reviewer names a checkpoint, confirm it is an ancestor of the current head and compare those two revisions. For example, with both commits available locally:
+
+```sh
+git merge-base --is-ancestor a73c7dd 59d90a0 && git diff --name-only a73c7dd 59d90a0
+```
+
+In [#65](https://github.com/xiongxianfei/AgentCompany/pull/65), that narrowed six files to three. If history changed or the checkpoint is uncertain, review the full change. When main also touched a shared file, compare the affected sections.
+
+Before requesting another run, check CI and related reports. For example, `gh search prs 59d90a0 81cd822 --repo xiongxianfei/AgentCompany --match body` finds reports mentioning both revisions. Inspect the actual checks and combination. The old catalog passed, but [#79](https://github.com/xiongxianfei/AgentCompany/pull/79) later changed the evaluation guide and introduced a conflict with that same PR head. Recheck affected work on the current base. Search can miss other abbreviations and comments.
+
 ## Markdown source
 
 Keep each prose paragraph on one source line and let the editor wrap it. Apply this to list items, block quotes, copyable prompts, examples, template fields and folded skill descriptions. Keep blank lines between paragraphs. Preserve meaningful breaks such as separate fields, aligned notes, tables, executable code and YAML structure.

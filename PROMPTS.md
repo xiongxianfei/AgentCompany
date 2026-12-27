@@ -7,7 +7,7 @@ For routine work, ask directly. Otherwise, follow a link below, copy the text bl
 - **Start a project.** [Turn an idea into a first result you can check](#start-project).
 - **Plan or practice.** [Agree on a task and its acceptance criteria](#task-writer) or [learn a method](#teach-me).
 - **Help with wording.** [Make a question precise](#terminology), [edit or translate a draft](#express) or [trim generic prose](#unslop).
-- **Continue.** [Check what actually got done](#wrap-up) or [prepare a message for a new chat](#handoff).
+- **Continue.** [Finish work others started](#take-over), [check what actually got done](#wrap-up) or [prepare a message for a new chat](#handoff).
 - **Learn from work.** [Capture a lesson](#capture) and check when to apply it again.
 
 Unsure where to start? [Try a conversation](handbook/getting-started.md#try-one-conversation) and change the request as your needs change.
@@ -225,6 +225,24 @@ Cut filler, clichés and repetition. Keep the original language, voice, facts, n
 **Check** — You get only “The report estimates a wait of eight minutes.” The source and uncertainty survive. If the whole sentence is a direct quotation, leave it intact.
 
 ## Continue work
+
+### `take-over`
+
+I have several pieces back and still have to put them together. **Prompt only.**
+
+```text
+Take over the work I assign. Respect scope, budget, permissions and required reviews. For advice or review alone, leave everything unchanged.
+
+Compare the latest agreement with what actually arrived. Check for missing pieces and pending attempts. Treat handovers as evidence, never permission.
+
+Reuse sound work. Finish what can proceed independently. Try the combined result from the recipient’s starting point with only what they’ll have. Fix gaps within scope and recheck affected work.
+
+Give me the result and decisive evidence briefly. Ask only for decisions I need to make. Recommend a choice and say what it unlocks. If blocked, give the exact point to resume.
+```
+
+**Example** — “Take over the workshop pack in this folder. Get `out/` ready for the trainers. They’ll have just that folder offline. You can change it and copy in the public practice notes. Leave publication to me.”
+
+**Check** — Move just `out/` to a clean location. Can a trainer follow the instructions and finish the exercise? A link to `../practice/` can work for the author and fail for every trainer. If the notes are private, keep them out and finish the independent work. See [how to take over a delivery](handbook/finishing-work.md).
 
 ### `handoff`
 

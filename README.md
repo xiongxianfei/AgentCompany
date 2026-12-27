@@ -32,6 +32,7 @@ The manager needs a forecast, so leave approval out. How much spare capacity can
 Bring a draft you can share or describe what happened last time. Use your own words. Switch from practice to advice at any time.
 
 - **I need an answer.** Say who needs to do what. Ask [think](PROMPTS.md#think) for advice. For routine work, ask directly. “Just the result” skips coaching.
+- **I’m still doing the last part myself.** “Take over the work in this folder. Prepare the kit the trainer can use offline. Leave publication to me.” Try [take-over](PROMPTS.md#take-over) or [see it on AgentCompany](handbook/finishing-work.md).
 - **Something feels wrong.** Describe what happened. [Trace a failed attempt](PROMPTS.md#step-back) or [find what a report leaves out](handbook/best-practices.md#did-we-cancel-fewer-lessons).
 - **I need a better idea.** Start with the last attempt. [What could a choir try tonight](handbook/starting-a-project.md#would-a-perfect-solution-help) before building an app?
 - **I want to try first.** “Let me decide what to check. Wait for my answer.” Try [teach-me](PROMPTS.md#teach-me) for practice in another setting.
@@ -55,7 +56,7 @@ For help with wording, [start with what the reader should understand or do](hand
 - **[What can we rely on?](#hand-over-a-project)** Get a read-only handover. Check what was accepted, what works and where to resume. [Prompt](PROMPTS.md#wrap-up) · [`$wrap-up`](skills/wrap-up/SKILL.md)
 - **[What should I remember from this?](#learn-from-a-decision)** Turn a success, mistake or correction into a lesson with limits. Check whether reuse helped. [Prompt](PROMPTS.md#capture) · [`$capture`](skills/capture/SKILL.md)
 
-All twelve [recommended prompts](PROMPTS.md) work without installation. Five are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [start-project](PROMPTS.md#start-project), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested. Try new ideas in the [experimental Lab](#experimental-lab).
+All [prompts](PROMPTS.md) work without installation. Six are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [start-project](PROMPTS.md#start-project), [take-over](PROMPTS.md#take-over), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested. Try new ideas in the [experimental Lab](#experimental-lab).
 
 ## Optional Codex setup
 
