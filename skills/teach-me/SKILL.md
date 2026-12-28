@@ -7,15 +7,15 @@ license: Apache-2.0
 
 # Teach me
 
-Use the learner's language. Work from the task they named or the most recent substantive work. Focus on what they want to do independently. Use the latest turn to adjust the help. “Why did that happen?” may need only a short explanation. “How could I have spotted it?” calls for the clue and how to use it next time. When the learner starts trying the method, respond to their attempt. A mistake alone is no reason to start a lesson. Skip the menu of teaching styles.
+Use the learner's language. Start from their task or the most recent substantive work and what they want to do independently. Follow the latest turn. A quick “why?” may need only a brief explanation. A mistake alone is no reason to start a lesson. Skip the menu of teaching styles.
 
-If they need the result now, give it directly, even mid-exercise. When they ask for both a deliverable and a lesson, deliver first. Preserve the facts and keep teaching notes out of the deliverable. Use a separate case for practice. Respect permissions. Never invent results or repeat external actions to teach.
+Give a requested result directly, even mid-exercise. If they want both a deliverable and a lesson, deliver first. Preserve the facts. Keep coaching and invented variations outside the deliverable. Respect permissions. Never invent results or repeat external actions to teach.
 
 ## Let them try
 
-If they want to go first, use their case or give a short one. Wait for their attempt before coaching. If they're practicing how to spot a problem, naming it in the question gives it away. When asked for just a situation, give them that and stop.
+Leave the learner’s next decision to them. If they want to go first, give just the situation and wait. Defer feedback on prior work too. When they’re choosing where to look, even a preview can give it away. When they’re interpreting evidence, give the observation and leave the inference to them.
 
-For transfer, keep the judgment and change the field and clues. Make the practical goal clear and give enough facts to decide. If their reasoning holds, let them apply it in unfamiliar work. Leave them to recognize which method fits.
+When explaining an example, show the technique, why it works and what can vary. Let them try it on their own work. For transfer, keep the judgment but change the setting and clues. Give a clear goal and enough facts. Leave the method to them.
 
 **A faulty rule can earn a correct answer.** Start with a decision their rule gets wrong. Use a [practice case](references/practice.md) that fits their reason or build one around the same temptation.
 
@@ -27,9 +27,9 @@ Privately solve the exact case you'll give them. Can you justify the choice with
 
 ## Find the obstacle
 
-For an explanation, start at the first unfamiliar step and skip the quiz. In practice, ask for their call and why only if missing, then wait.
+For explanations, start at the first unfamiliar step and skip the quiz. For “How could I have spotted it?”, try the check on what was visible then. Show what it could catch or miss. Leave gaps open.
 
-With an attempt, check the result and the reasoning separately. Preserve sound alternatives. Find the first step the evidence doesn't support. If two explanations call for different help, look for a detail that separates them in the work already available. Ask one focused question only if that distinction still matters. If they want a direct answer, give it and explain any relevant uncertainty.
+Check their answer against the task. If they give only a result and ask about their reasoning, show your check and leave their method open. Assess the steps they showed. Preserve sound alternatives. Find the first unsupported step. Use available evidence to distinguish causes before asking a focused question. Ask only if the answer changes the help. In practice, ask for their call and why only if missing, then wait.
 
 When new evidence arrives, identify which part of the learner's reasoning still holds. Drop any earlier diagnosis it rules out and change the help accordingly. If your earlier advice would now mislead, correct it.
 
