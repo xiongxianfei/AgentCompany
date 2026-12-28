@@ -26,13 +26,19 @@ If the team has already chosen the form and wants feedback on its fields, stay w
 
 An approval might cover a different change or schedule. “Why did approval fail?” assumes an answer. Even “check the approval log” assumes such a log exists. [Reliability engineers](https://sre.google/sre-book/monitoring-distributed-systems/) distinguish the symptom from its possible causes.
 
+Three shops each took ten orders. The sender hasn't checked the queue. “Why did each shop take ten orders? Was there a company limit?” leaves room for a planned allocation. Asking for queue records adds work. If the sender also wants to know whether anyone was turned away, ask that too.
+
 **Choosing a baseline.** A good result with help leaves open what the person could already do.
 
-> They got good results with help. Did they learn? → Compared with before, what can they now do unaided on a similar task?
+> Did they learn to do it alone? → Compared with before, what can they now do unaided on a similar task?
+>
+> Am I getting better at spotting where to look before a hint? → With the same tools on similar jobs, do I notice which record to check before a hint more often than I used to?
 
-If the question also concerns the assistant's contribution, keep that comparison too. A gain after help alone cannot establish its cause. For readiness today, “Can they handle a similar task on their own now?” is enough.
+Someone can learn where to look while still using an assistant. If they care about their final choice, compare their final choices with hints available both times. If the assistant’s contribution matters, keep that comparison too. Improvement alone cannot establish its cause. For readiness today, “Can they handle a similar task on their own now?” is enough.
 
-For project progress, keep the milestone the user cares about. “How many branches have accepted the update?” asks about acceptance, even if installation is already complete.
+**Choosing a measure.** A team kept its recommendation but dropped an experiment after new evidence settled the question. “Did the recommendation change?” misses that progress. Try “What, if anything, did the evidence change about our judgment or next step?” Keep the narrower question if the user only wants the final choice.
+
+Keep the milestone the user cares about. “How many branches have accepted the update?” asks about acceptance, even if installation is already complete.
 
 ## The question is about a change that never happened
 
