@@ -246,15 +246,15 @@ Give me the result and decisive evidence briefly. Ask only for decisions I need 
 
 ### `handoff`
 
-I need a starting message for a fresh chat. **Prompt only.**
+I need to carry a decision into a fresh chat. **Prompt only.** If the next chat can already read what it needs, [ask your question there](handbook/finishing-work.md#can-i-skip-the-handoff).
 
 ```text
 Write a copyable message for a fresh chat. Preserve the goal, latest authorized decision, known reasons for rejecting alternatives, permissions and required reviews. Check versions and evidence. Flag stale notes. Separate proposals, verified results and gaps. Share only permitted facts without secrets or private excerpts. End with the next decision or authorized action, the input and how to check it. If the next chat lacks access, say who can provide what. Leave it in chat without acting.
 ```
 
-**Example** — “We dropped annual billing because of its cancellation fee. The draft still says annual. Compare monthly quotes only. The next chat cannot open my inbox.”
+**Example** — “Only this chat records why we dropped annual billing. The cancellation fee was too high. The draft still says annual. The next assistant can read it and the monthly quotes in `renewals/`. I need a comparison.”
 
-**Check** — The next chat knows why the draft is stale and which quotes to compare. If prices are missing, it knows to request shareable monthly figures from the user. It has no permission to order.
+**Check** — “We ruled out annual billing because of the cancellation fee. Ignore the annual option in the draft. Compare the current monthly quotes in `renewals/`. Leave ordering to me.” If only the old chat has the prices, include just the figures you can share. If neither chat has them, name the missing figures.
 
 ### `wrap-up`
 
