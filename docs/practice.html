@@ -917,6 +917,7 @@ hr {border:0;border-top:1px solid var(--rule);margin:22px 0}
 'use strict'
 // Built-in keys are local. Imported work can only be self-checked.
 const day = 86400000
+const stamp = t => Number.isSafeInteger(t) && t > 0 && t < 8640000000000000 - 8 * day
 const areas = {
   cost: '比较实际花费', scope: '核对权限与承诺', time: '判断能否提前',
   rate: '比较比例', bound: '判断信息是否足够'
@@ -1093,7 +1094,6 @@ function comparisonGap({ topics, sides }) {
 
 
 function validState(data, cards) {
-  const stamp = t => Number.isSafeInteger(t) && t > 0 && t < 8640000000000000 - 8 * day
   const byArea = new Map()
   function valid(a, pending) {
     const fields = ['id', 'seen', 'hinted', 'picks']
@@ -1503,20 +1503,31 @@ function workCheck(area) {
   </details>`
 }
 
-// Keep the private decision in memory only, even when saving progress.
-const emptyDraft = () => ({ area: 'other', decision: '', help: '', locked: false, evidence: '', result: '', minutes: '' })
-let draft = emptyDraft(), justChecked = false
+// Only the result time goes into the history. The words and draft times stay on this page.
+const emptyDraft = () => ({ area: 'other', decision: '', help: '', beganAt: null, lockedAt: null,
+  evidence: '', result: '', minutes: '' })
+let draft = emptyDraft(), justChecked = null
 const unassisted = row => !row.help && row.result !== 'open'
+
+// Only one check can be in progress. Restoring a backup discards the draft.
+// Choose once so deleting a result never silently substitutes another comparison.
+function workComparison(row, beganAt) {
+  if (beganAt === null || !unassisted(row) || row.area === 'other') return {beganAt}
+  const prior = data.work.filter(old => old.area === row.area && unassisted(old))
+  const match = prior.findLast(old => old.at + day <= beganAt)
+  return {beganAt, match, tooSoon: prior.length > 0 && !match}
+}
 
 function workHistory() {
   if (!data.work.length) return ''
   const rows = data.work.map((r, i) => `<li>
     <div><b>${workAreas[r.area]}　·　${workLabels[r.result]}</b>
-      <small>${format(r.at)}　${r.help ? '先看过建议' : '先独立判断'}　·　${evidenceLabels[r.evidence]}${r.minutes === null ? '' : `　·　${r.minutes} 分钟`}</small></div>
+      <small>${format(r.at)} 登记　${r.help ? '先看过建议' : '先独立判断'}　·　${evidenceLabels[r.evidence]}${r.minutes === null ? '' : `　·　${r.minutes} 分钟`}</small></div>
     <button class="link danger" data-do="remove-work" data-index="${i}" aria-label="删除第 ${i+1} 次工作核对">删除</button>
   </li>`)
   return `<details id="work-log"><summary>工作核对记录（${rows.length}）</summary>
-    <p class="muted">其中 ${data.work.filter(unassisted).length} 次先独立判断，后来有证据能核对。间隔至少 24 小时，才会在新结果里显示同类对照。“其他判断”不自动配对。这些是你自己的记录，和练习成绩分开。</p>
+    <p class="muted">其中 ${data.work.filter(unassisted).length} 次先独立判断，后来有证据能核对。独立判断的补记也算在内。时间指登记结果的时刻，无法还原何时动笔、哪次是补记。核对记录与练习成绩分开。</p>
+    <p class="muted">开始写新初判时，本页已有同类独立核对结果满 24 小时，才可对照。看过建议、证据不足或选了“其他判断”都不自动配对。</p>
     <ul class="queue">${rows.reverse().join('')}</ul></details>`
 }
 
@@ -1526,17 +1537,19 @@ function workPage() {
     <p class="muted">${remember()}</p>`
   if (justChecked) {
     const r = data.work.at(-1)
-    const match = unassisted(r) && r.area !== 'other' && data.work.slice(0,-1).reverse()
-      .find(old => old.area === r.area && unassisted(old) && old.at + day <= r.at)
+    const {beganAt, match, tooSoon} = justChecked
     const message = r.result === 'open' ? '还缺哪一份原始材料？先找证据，即使 AI 也同意你的判断。'
       : r.result === 'held' ? '哪一条证据最能支持你的初判？下次遇到相似情形，先自己找这条线索。'
-        : '是哪一条证据让你改了主意？把这一步加进平时用的模板，看看能否少一次返工。'
+        : '让你改主意的证据，当时能查到吗？能的话，试着把这一步加进常用的材料。若必须等结果，哪些承诺也要等？'
     return `<article class="sheet">
       <div class="kicker">工作核对　/　${workAreas[r.area]}</div><h1>${workLabels[r.result]}</h1>
       <p>${r.help ? '判断前已看过建议，这次不作独立比较。' : ''}${message}</p>
-      ${match ? `<aside class="tip"><b>上次可对照的独立判断</b>　${format(match.at)} · ${workLabels[match.result]}
-        <p>${match.minutes !== null && r.minutes !== null ? `上次用了 ${match.minutes} 分钟，这次 ${r.minutes} 分钟。` : ''}若两件事难度相当，回想这次是否更早找到了关键证据。一次对照还不能说明趋势。</p></aside>` : ''}
-      <p class="muted">初判原文已清除。只记录类别、帮助情况、证据类型、核对结果和时间。</p>
+      ${beganAt === null ? `<p class="muted">这是补记，无法确定当时的间隔，本次不自动对照。${unassisted(r) && r.area !== 'other' ? '从登记结果起满 24 小时，可供以后对照。' : ''}</p>` : ''}
+      ${tooSoon ? `<p class="muted">${format(beganAt)} 开始写初判时，本页还没有登记满 24 小时的同类独立核对结果。写草稿和等回件的时间不计入间隔。时间显示到分，间隔按本机实际时间计算。</p>` : ''}
+      ${match ? `<aside class="tip"><b>上次可对照的独立判断</b>　${workLabels[match.result]}
+        <p>${format(match.at)} 登记上次结果，到这次动笔（${format(beganAt)}）已满 24 小时。</p>
+        <p>${match.minutes !== null && r.minutes !== null ? `上次用了 ${match.minutes} 分钟，这次 ${r.minutes} 分钟。` : ''}若两次都是你独立判断，依据和难度相近，回想这次是否更早找到了关键证据。一次对照还不能说明趋势。</p></aside>` : ''}
+      <p class="muted">${format(r.at)} 登记结果，已清除初判原文。</p>
       <div class="actions"><button class="primary" data-do="new-work">再核对一件事</button>
         <button class="link" data-view="bring">从对话出题</button></div>${footer}</article>`
   }
@@ -1545,21 +1558,24 @@ function workPage() {
       `<option value="${id}" ${draft[name] === id ? 'selected' : ''}>${text}</option>`).join('')}</select></label>`
   const request = fieldChecks[draft.area]?.[2] || '只用我提供的材料，独立给出建议，写清关键依据和还不能确定的地方。'
   return `<article class="sheet">
-    <div class="kicker">工作核对　/　${draft.locked ? '02　核对依据' : '01　留下初判'}</div>
-    ${!draft.locked ? `<h1>这件事，你会怎么决定？</h1>
+    <div class="kicker">工作核对　/　${draft.lockedAt ? '02　核对依据' : '01　留下初判'}</div>
+    ${!draft.lockedAt ? `<h1>这件事，你会怎么决定？</h1>
       <p>选一件正要交给 AI 的工作，先写下你的决定和理由。核对时再回来看，避免把后来看到的答案当成自己的初判。</p>
       <form id="work" autocomplete="off">
-        <label class="field">我的决定和理由 <small>仅在本页临时显示</small>
+        <label class="field">我的决定和理由 <small>仅留本页，间隔算到第一次动笔</small>
           <textarea name="decision" spellcheck="false" required maxlength="900" rows="3"
             placeholder="我会……最关键的依据是……">${esc(draft.decision)}</textarea></label>
         <p class="muted">不填真实姓名、原始材料或敏感信息。刷新或关闭就会清除文字，跨天请另记。</p>
         <div class="pair">
           ${select('area', '这次需要的判断', workAreas)}
-          ${select('help', '写下初判之前', {'': '请选择', no: '我先独立判断', yes: '已看过 AI 或他人建议'})}
+          ${select('help', '作初判时', {'': '请选择', no: '现在独立判断', yes: '已看过 AI 或他人建议', earlier: '补记之前的独立判断'})}
         </div>
-        <button class="primary" type="submit">固定初判，去核对 ${arrow}</button>
+        <div class="actions">
+          <button class="primary" type="submit">固定初判，去核对 ${arrow}</button>
+          <button type="button" class="link" data-do="drop-work" ${draft.beganAt === null ? 'hidden' : ''}>放弃本次初判</button>
+        </div>
       </form>` : `<h1>什么证据能核实这次判断？</h1>
-      <aside class="tip"><b>你的初判　·　${draft.help === 'yes' ? '先看过建议' : '先独立判断'}</b>
+      <aside class="tip"><b>你的初判　·　${draft.help === 'yes' ? '先看过建议' : draft.help === 'earlier' ? '补记独立判断' : '先独立判断'}</b>
         <p class="plain">${esc(draft.decision)}</p><small>初判原文不保存。刷新或关闭后会消失。</small></aside>
       <p>需要 AI 的独立意见时，另开对话，先发可分享的事实和问题。把自己的判断留在这里。</p>
       <details class="work"><summary>想核对具体依据？按需复制这段要求</summary>
@@ -1577,13 +1593,13 @@ function workPage() {
         <p id="work-open" role="status" hidden>这次会记作“暂不下结论”。</p>
         <label class="field">这次共用几分钟？ <small>可选</small>
           <input name="minutes" type="number" inputmode="numeric" min="0" max="9999" value="${esc(draft.minutes)}"></label>
-        <p class="muted">只记录类别、是否先看过建议、证据类型、结果和时间。</p>
+        <p class="muted">只记录类别、是否先看过建议、证据类型、结果、登记时间和用时。${draft.help === 'earlier' ? '本次不自动对照。历史里会显示为先独立判断，不保留补记标记。' : ''}</p>
         <div class="actions">
           <button class="primary" type="submit">记下结果，清除原文</button>
           <button type="button" class="link" data-do="drop-work">放弃这次核对</button>
         </div>
-        <p id="work-error" class="miss" role="alert"></p>
       </form>`}
+    <p id="work-error" class="miss" role="alert"></p>
     ${footer}</article>`
 }
 
@@ -1597,19 +1613,28 @@ function evidenceChoice() {
 }
 
 function submitWork(form) {
-  if (!draft.locked) {
-    if (!draft.decision.trim()) return form.elements.decision.focus()
-    draft.locked = true
+  if (!draft.decision.trim()) return form.elements.decision.focus()
+  const at = Date.now()
+  // A backward timestamp could qualify the result too early on the next check.
+  if (!stamp(at) || at < (draft.lockedAt ?? draft.beganAt)) {
+    const error = one('#work-error')
+    error.textContent = '本机时间无效或早于上一步。请校时后重试，输入只留在本页。'
+    error.scrollIntoView({block: 'nearest'})
+    return
+  }
+  if (!draft.lockedAt) {
+    draft.lockedAt = at
   } else {
     if (data.work.length >= 500) {
       one('#work-error').textContent = '工作核对记录已满。请先导出备份，再删除不需要的记录。'
       return
     }
-    data.work.push({ area: draft.area, at: Date.now(), help: draft.help === 'yes',
+    const row = { area: draft.area, at, help: draft.help === 'yes',
       evidence: draft.evidence, result: draft.evidence === 'none' ? 'open' : draft.result,
-      minutes: draft.minutes ? Number(draft.minutes) : null })
+      minutes: draft.minutes ? Number(draft.minutes) : null }
+    justChecked = workComparison(row, draft.help === 'earlier' ? null : draft.beganAt)
+    data.work.push(row)
     draft = emptyDraft()
-    justChecked = true
     save()
   }
   render()
@@ -2164,6 +2189,11 @@ async function copyPrompt(button) {
 document.addEventListener('input', event => {
   const field = event.target
   if (field.form?.id === 'work') {
+    // Keep the first nonblank input across edits, undo and switching views.
+    if (field.name === 'decision' && draft.beganAt === null && field.value.trim()) {
+      draft.beganAt = Date.now()
+      one('[data-do=drop-work]').hidden = false
+    }
     draft[field.name] = field.value
     if (field.name === 'evidence') {
       draft.result = ''
@@ -2247,14 +2277,17 @@ document.addEventListener('click', event => {
       confirmAction('删除这次工作核对？', '将移除这条记录，练习成绩不会变化。', 'delete-work', '删除')
       modal.dataset.index = index
       break
-    case 'delete-work':
-      if (Number(modal.dataset.index) === data.work.length - 1) justChecked = false
-      data.work.splice(Number(modal.dataset.index), 1)
+    case 'delete-work': {
+      const removed = Number(modal.dataset.index)
+      if (removed === data.work.length - 1) justChecked = null
+      else if (justChecked?.match === data.work[removed]) justChecked.match = null
+      data.work.splice(removed, 1)
       modal.close()
       save()
       render()
       if (one('#work-log')) one('#work-log').open = true
       break
+    }
     case 'drop-work':
       confirmAction('放弃这次核对？','清除这次初判，不记录结果。','discard-work','放弃并清除')
       break
@@ -2262,7 +2295,7 @@ document.addEventListener('click', event => {
     case 'new-work':
       modal.close()
       draft = emptyDraft()
-      justChecked = false
+      justChecked = null
       render()
       break
     case 'print': window.print(); break
@@ -2291,7 +2324,7 @@ document.addEventListener('click', event => {
     case 'restore':
       queued = false
       draft = emptyDraft()
-      justChecked = false
+      justChecked = null
       data = backup
       backup = null
       incoming = null
@@ -2308,7 +2341,7 @@ document.addEventListener('click', event => {
       if (saved === null || dropLocal()) {
         queued = false
         draft = emptyDraft()
-        justChecked = false
+        justChecked = null
         data = newState()
         backup = incoming = null
         notice('已清空本页记录。', true)

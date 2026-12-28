@@ -47,7 +47,17 @@ Try this on the next job that matters, even if you skipped the exercises. In **�
 
 For a second opinion, try a fresh conversation with just the facts you can share and the question. If you need a calculation or supporting clause, the page also has requests you can copy. They leave out your initial decision. Compare both answers with a primary source, such as an approved contract, an invoice or the actual delivery. A second opinion can repeat your mistake.
 
-Choose the kind of evidence, what it shows and optionally the minutes you spent. Without evidence the result stays open. Recording the result clears the text. The session and any backup keep just the category, prior help, evidence type, result, timestamp and optional minutes. This is your assessment. The page cannot confirm the evidence. It can show the last comparable entry at least 24 hours earlier in the same built-in category when both calls were independent and checked. **其他判断** leaves the choice of comparison to you.
+Choose the kind of evidence, what it shows and optionally the minutes you spent. Without evidence the result stays open. This is your assessment. The page cannot confirm the evidence.
+
+**What can I compare?** Suppose you recorded yesterday’s result at 16:00. If you start writing today at 09:00, waiting for a reply until 17:10 adds nothing to the interval. Start at 17:00 instead and yesterday’s result qualifies.
+
+The page uses the latest qualifying result recorded at least 24 hours before you typed the first words of this draft. Editing the draft or waiting to confirm it keeps that starting point. Discard it to start a different decision. Deleting the earlier result removes the comparison without choosing a replacement.
+
+Both decisions must be independent, checked against evidence and in the same built-in category. **其他判断** leaves the comparison to you. Check that both decisions are yours and similar enough to compare. A single pair cannot establish improvement.
+
+**Copying an earlier decision from paper?** Choose **补记之前的独立判断** if you decided unaided. The page skips the comparison this time because it cannot tell when you decided. Once checked, the result can inform a later comparison starting 24 hours after you record it.
+
+Recording the result clears the text. Work history and backups keep just the category, prior help, evidence type, result, registration time and optional minutes. They cannot recover when you started writing or distinguish a transcribed decision from one made on the page.
 
 On paper, the same check takes four lines.
 
