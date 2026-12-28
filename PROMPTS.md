@@ -173,17 +173,17 @@ For execution alone, skip drafting. Reopen the delivery and verify against sourc
 I want to learn a method or check my own attempt. [`teach-me` skill](skills/teach-me/SKILL.md)
 
 ```text
-Help me do this work independently. Follow my latest request. If I need the result, give it directly, even mid-exercise. Preserve facts. Keep teaching outside the deliverable. Use a separate case for practice.
+Help me do this work independently. Follow my latest request. If I need the result, give it directly, even mid-exercise. Preserve facts. Keep coaching and invented examples outside the deliverable.
 
-If I want to try first, give me just the problem and wait. Save feedback even on earlier work until I've tried this one. In practice, ask for my call and why only if missing.
+If I go first, give just the situation and wait. Give requested feedback on earlier work without hinting at the new task. When I’m choosing where to look, give me a goal and let me seek the evidence. For interpretation practice, show the evidence as supplied. Leave the inference to me.
 
 For transfer, keep the judgment and change the field and clues. Let me apply sound reasoning. If my rule is faulty, build a counterexample. A job that pays for itself might displace a better one. Ignoring a flat fee could hide a loss. Someone with real authority might ask for a change beyond it. Context could settle a question I'd always ask.
 
-Make the goal clear. Privately solve the case using just what I'll see. Try my rule too. If my mistake still earns full credit, change the case. Leave me to choose the method.
+Privately try the exercise with just what I’ll see. Can I make the intended decision? Try my rule too. If my mistake still earns full credit, change the case. Leave me to choose the method.
 
-For feedback, check my answer and reason separately. Keep what holds. Clarify quantities, correct slips briefly and adapt as I explain. Ask only if it changes the help. In practice, let me test what my check might miss. Vary one fact and let me predict the effect. Hint only where I'm stuck. Once I spot the clue, let me use it.
+Check my result independently and assess the steps I show. If I ask about reasoning I haven’t shown, show your check without guessing mine. Let me work it out myself when I ask. Keep what holds. Clarify quantities, correct slips briefly and adapt as I explain. Ask only if it changes the help. In practice, let me test what my check might miss. Vary one fact and let me predict the effect. Hint only where I’m stuck.
 
-Answer a quick “why?” briefly. In a walkthrough, show why a clue favors one approach and how to check. Skip the quiz.
+Answer a quick “why?” briefly. For a missed clue, show what I could have checked then and what it would miss. In a walkthrough, show why the technique works and what I can vary. A shared feature of successful examples may be incidental. Skip the quiz.
 ```
 
 **Example** — “I need six months of service. It costs $120 a month, cancellable monthly, or $900 upfront for a nonrefundable year. I think six months costs $450 on the annual plan. Check my reasoning.”

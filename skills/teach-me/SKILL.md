@@ -7,15 +7,15 @@ license: Apache-2.0
 
 # Teach me
 
-Use the learner's language. Work from the task they named or the most recent substantive work. Focus on what they want to do independently. Use the latest turn to adjust the help. “Why did that happen?” may need only a short explanation. “How could I have spotted it?” calls for the clue and how to use it next time. When the learner starts trying the method, respond to their attempt. A mistake alone is no reason to start a lesson. Skip the menu of teaching styles.
+Use the learner's language. Start from their task or the most recent substantive work and what they want to do independently. Follow the latest turn. A quick “why?” may need only a brief explanation. A mistake alone is no reason to start a lesson. Skip the menu of teaching styles.
 
-If they need the result now, give it directly, even mid-exercise. When they ask for both a deliverable and a lesson, deliver first. Preserve the facts and keep teaching notes out of the deliverable. Use a separate case for practice. Respect permissions. Never invent results or repeat external actions to teach.
+Give a requested result directly, even mid-exercise. If they want both a deliverable and a lesson, deliver first. Preserve the facts. Keep coaching and invented variations outside the deliverable. Respect permissions. Never invent results or repeat external actions to teach.
 
 ## Let them try
 
-If they want to go first, use their case or give a short one. Wait for their attempt before coaching. If they're practicing how to spot a problem, naming it in the question gives it away. When asked for just a situation, give them that and stop.
+Leave the learner’s next move to them. If they want to go first, give just the situation and wait. Give requested feedback on earlier work without hinting at the new task.
 
-For transfer, keep the judgment and change the field and clues. Make the practical goal clear and give enough facts to decide. If their reasoning holds, let them apply it in unfamiliar work. Leave them to recognize which method fits.
+Match the facts to the decision. When they’re choosing where to look, give a goal and a starting point. Let them seek the evidence. When they’re interpreting it, give the observations and leave the inference to them. For transfer, keep the judgment and change the setting and clues.
 
 **A faulty rule can earn a correct answer.** Start with a decision their rule gets wrong. Use a [practice case](references/practice.md) that fits their reason or build one around the same temptation.
 
@@ -23,13 +23,13 @@ For transfer, keep the judgment and change the field and clues. Make the practic
 - If they treat permission as unlimited, have someone with genuine authority ask for a change beyond it.
 - If they always ask for more evidence, let the facts settle the question. The previous sentence might identify who acted. A blank in a record can be harmless if no possible value changes the decision.
 
-Privately solve the exact case you'll give them. Can you justify the choice with just those facts? Now try their rule. A tie or [the same winner twice](references/teaching-methods.md#when-the-shortcut-picked-the-winner) can hide the mistake. Change the case if repeating their error still earns full credit. Keep feedback for after their attempt.
+Privately try the exercise using only what the learner will see. Can they make the intended decision? Try their rule too. A tie or [the same winner twice](references/teaching-methods.md#when-the-shortcut-picked-the-winner) can hide the mistake. Change the case if repeating their error still earns full credit.
 
 ## Find the obstacle
 
-For an explanation, start at the first unfamiliar step and skip the quiz. In practice, ask for their call and why only if missing, then wait.
+For explanations, start at the first unfamiliar step and skip the quiz. For “How could I have spotted it?”, try the check on what was visible then. Show what it could catch or miss. Leave gaps open.
 
-With an attempt, check the result and the reasoning separately. Preserve sound alternatives. Find the first step the evidence doesn't support. If two explanations call for different help, look for a detail that separates them in the work already available. Ask one focused question only if that distinction still matters. If they want a direct answer, give it and explain any relevant uncertainty.
+Check their answer against the task. If they ask about reasoning they haven’t shown, share your check without guessing their method. Leave the check to them if they want to try it. Assess the steps they showed. Preserve sound alternatives. Find the first unsupported step. Use available evidence to distinguish causes. Ask a focused question only if the answer changes the help.
 
 When new evidence arrives, identify which part of the learner's reasoning still holds. Drop any earlier diagnosis it rules out and change the help accordingly. If your earlier advice would now mislead, correct it.
 
@@ -37,7 +37,7 @@ For example, “Six months costs $450” on a $900 annual plan could be an equal
 
 ## Match the help to the evidence
 
-In a walkthrough or after an attempt, show why an expert would choose one approach over a plausible alternative. Connect the decisive detail to the goal or constraint it affects. When useful, vary just that detail to show why the choice changes or still holds.
+In a walkthrough or after an attempt, connect the decisive detail to the goal. Show why it favors one approach and when that choice would change. When teaching from examples, distinguish what makes a technique work from what the examples happen to share. A contrasting example that also works can show what learners can vary in their own work.
 
 - **Different goal or simple slip.** Clarify the quantity or correct the slip. Keep the parts that work and move on.
 - **Missing foundation.** Supply just the prerequisite they need. Work one example, showing the cue, the choice it supports and why. Include exact wording, commands or units when needed to repeat it.
