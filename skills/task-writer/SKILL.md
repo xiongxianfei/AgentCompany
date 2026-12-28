@@ -19,11 +19,13 @@ Say who needs to do what differently and why. If the user suggests a solution, c
 
 **What is still open?** For [exploration or autonomous work](references/delegation.md), name the decision the evidence must inform. Treat a suspected cause as a hypothesis. What finding would change the recommendation or justify keeping what works? Preserve settled choices.
 
-For a long assignment, say what the worker can decide alone. Within the agreed limits, let them choose methods and stop when further work is unlikely to change the decision. Respect any required observation period. If time or access runs out, ask for evidence so far, what remains uncertain and the next decisive check.
+For a long assignment, say what the worker can decide alone. Leave methods open. If work may be interrupted, keep the first usable result and what you'd recommend at that point. Stop when further work is unlikely to change the choice or improve the result enough to matter. Respect budgets and required observation periods. If blocked or out of time, ask for evidence so far, uncertainty and the next decisive check.
 
 Apply the latest authorized decision per action, version and destination. Replace superseded work and checks together. Keep independent limits, reasons, units, exceptions, affected components, required steps and reviews. Leave other methods open.
 
 ## Define the handoff
+
+If the owner might contribute, make the result usable without their input. Keep essentials outside parts they might replace. Honor requested blanks, independent reviews and approvals. If waiting for a reply could cost an option, flag when the owner must start.
 
 Name the smallest usable delivery, who will use it and where it goes. Include the labels and evidence needed to decide from it alone. Carry over [essential roles and field meanings](references/handoff-example.md). Explain how to read the input. Include only fields the recipient needs in the output. Separate illustrations from records. For changing inputs, give the rule so yesterday’s answer cannot become tomorrow’s requirement.
 
@@ -31,7 +33,7 @@ If two readings change the result, show where they differ. Check permitted sourc
 
 ## Give the recipient a check they can run
 
-Give an action, expected result and accessible evidence for each promise that can fail independently. A sample can prove a layout but cannot establish a live connection.
+Give an action, expected result and accessible evidence for each promise that can fail independently. A sample can prove a layout but cannot establish a live connection. For joint work, make clear who will assemble the pieces and try the result using only what the recipient gets.
 
 **Replay the reported failure in order.** Follow the same item through retries and return visits. Check what should change and survive at the critical moment. See [matching prices and delayed approval](references/sequence-example.md).
 
