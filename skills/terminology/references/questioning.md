@@ -28,11 +28,15 @@ An approval might cover a different change or schedule. “Why did approval fail
 
 **Choosing a baseline.** A good result with help leaves open what the person could already do.
 
-> They got good results with help. Did they learn? → Compared with before, what can they now do unaided on a similar task?
+> Did they learn to do it alone? → Compared with before, what can they now do unaided on a similar task?
+>
+> Have I improved at choosing which record to check since last month? → With the same tools available on similar jobs, am I more likely than last month to pick the right record before anyone gives me a hint?
 
-If the question also concerns the assistant's contribution, keep that comparison too. A gain after help alone cannot establish its cause. For readiness today, “Can they handle a similar task on their own now?” is enough.
+A person can improve at choosing what to investigate while still using an assistant. If the assistant’s contribution matters, keep that comparison too. Improvement alone cannot establish its cause. For readiness today, “Can they handle a similar task on their own now?” is enough.
 
-For project progress, keep the milestone the user cares about. “How many branches have accepted the update?” asks about acceptance, even if installation is already complete.
+**Choosing a measure.** A team kept its recommendation but dropped an experiment after new evidence settled the question. “Did the recommendation change?” misses that progress. Try “What, if anything, did the evidence change about our judgment or next step?” Keep the narrower question if the user only wants the final choice.
+
+Keep the milestone the user cares about. “How many branches have accepted the update?” asks about acceptance, even if installation is already complete.
 
 ## The question is about a change that never happened
 

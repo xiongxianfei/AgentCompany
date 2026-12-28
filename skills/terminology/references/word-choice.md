@@ -46,6 +46,12 @@ The shift lead wants to tell the next crew that the packing list says twelve cra
 
 If the lead wants the crew to check the truck, include that request. A status update alone gives no reason to assign them a search. If the user wants a heading for the same observation, “Crate count mismatch” can work as a description. Don't present a convenient phrase as an industry standard.
 
+## Two meanings give the same answer
+
+Last week 50 households answered one call each. The report says “50 reached.” Both counts fit. Ask “If the same households each answer once this week and one takes an extra call, what count goes in the report?” That gives 51 connected calls and 50 households.
+
+Vary one detail to see where the meanings diverge. If the report already specifies connected calls, use that count.
+
 ## Nearby terms lead to different work
 
 “Which budget could pay for this?” asks for a **funding source**. “How much would we spend on each item?” asks for a **cost breakdown**. Neither asks for permission to spend. Replacing “check” with “verify” in “Check the budget” resolves none of these differences.

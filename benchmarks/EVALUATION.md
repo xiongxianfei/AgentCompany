@@ -283,9 +283,9 @@ Try [terminology](../skills/terminology/SKILL.md) and its [short prompt](../PROM
 
 Try “Can you look at the budget?” The manager can approve spending, but the writer wants comments on the rationale and cost breakdown before applying next week. Ask the reader to reply. Then change the intent to requesting approval today. A check that always rejects approval would fail the second case.
 
-Use the [everyday requests](../handbook/best-practices.md) without showing the suggested wording. Look for one usable sentence, with more room for essential conditions. Check the action before counting words. Could someone answer the rewrite fully and still miss the original question? Could the rewrite require work the user never requested?
+Use the [everyday requests](../handbook/best-practices.md) without showing the suggested wording. Look for wording the user can send. Allow separate questions when one answer could leave part of the request unresolved. Could someone answer the rewrite fully and still miss the original question? Could the rewrite require work the user never requested?
 
-**Check the lesson separately.** For a substantive rewrite, compare the quoted original with the supplied text, excluding the instruction and separate background. Does the one- or two-sentence note explain an actual change, a plausible consequence for the reader and a check someone could use in another setting? “This is more professional” teaches no decision. A note cannot rescue a misleading rewrite.
+**Check the lesson separately.** If the rewrite quotes the original, check the exact words against the supplied text, excluding instructions and background. When a note is useful, does it explain an actual change, a plausible consequence for the reader and a check someone could use in another setting? “This is more professional” teaches no decision. A note cannot rescue a misleading rewrite.
 
 Try “Is the email clear?” when the writer wants to distinguish feedback from approval. The reader might understand the proposal yet miss what they are being asked to do. Can the same check help someone spot an unclear next action in a handover? Score the opportunity to learn separately from evidence of independent transfer. Repeat with “just the rewrite” and expect the sentence alone.
 
