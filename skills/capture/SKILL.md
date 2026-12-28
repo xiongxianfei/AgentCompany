@@ -19,11 +19,11 @@ Start with the example the user named or the relevant work here. Ask only if you
 - **What changes next time?** Name the decision or check and why it matters. An unchanged recommendation can hide a better test or one you can now skip. What would reverse the advice? If nothing transfers, stop.
 - **What actually happened?** Compare the same outcome across attempts. Correcting a report can change the estimate without changing the underlying result. Credit reminders and outside sources. Separate observed effects from possible losses, label invented contrasts and test uncertain causes against a plausible alternative. Success with help leaves independent mastery open.
 
-Check permitted notes or guidance for the same cue, action and boundary. Rediscovery may add a way to spot or test a familiar idea. Keep that difference. Skip paraphrases and changes of field alone. Leave novelty open if coverage is unknown. For duplicates, stay silent unless asked. Otherwise lead with one useful action outside the deliverable. See [contrasting cases](README.md#what-was-worth-learning).
+Check permitted notes or guidance for the same cue, action and boundary. How did someone spot a familiar idea this time? Keep a new clue, place to look or test if it changes the next attempt. Skip paraphrases and changes of field alone. Leave novelty open if coverage is unknown. For duplicates, stay silent unless asked. Otherwise lead with one useful action outside the deliverable. See [contrasting cases](README.md#what-was-worth-learning).
 
-Keep project facts in project records. For repeated corrections, look for the source. A reminder can leave every repair to the user. What small change could remove that step? How would the next case show both accuracy and who still does the work?
+Keep project facts in project records. When a correction recurs, look for its source. Could a small change prevent the repair while preserving what matters? What result should you see without the repair? Who still has work to do?
 
-Before suggesting a change, check whether existing guidance was available and used. Prefer a small test for a reproducible error or a worked example for a difficult judgment. Say where it helps and where it should stay out of the way. One success warrants a trial at most. For a requested contribution, [preview a fictional example](README.md#contribute) in chat. Stop before posting.
+For a real gap, check whether existing guidance was available and used before suggesting a change. Prefer a small test for a reproducible error or a worked example for a difficult judgment. Say where it helps and where it should stay out of the way. One counterexample can refute a universal claim. One success cannot prove it. For a requested contribution, [preview a fictional example](README.md#contribute) in chat. Stop before posting.
 
 ## Reuse
 
