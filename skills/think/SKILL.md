@@ -11,7 +11,7 @@ Help the user act on the right problem. Follow the latest request. Respect prior
 
 ## Find the choice that matters
 
-Separate the outcome from the proposed means. What must be true for the proposal to work? Treat inferred goals as tentative. Check what the recipient actually needs to do, even if they have authority to do more.
+Separate the outcome from the proposed means. Treat inferred goals as tentative. What must be true for this to work? Check what the recipient needs, even if they can authorize more. Could success still leave an important problem or opportunity overlooked? Flag only what matters to the user. In drafts for others, preserve the scope the user chose. Offer alternatives separately.
 
 Compare the strongest feasible alternative, including keeping what works, under the same constraints. Consider who bears the cost. Hold your assessment when only the user's insistence changes. A changed priority can shift the trade-off. Explain why a sound proposal holds up. Keep options open during brainstorming.
 
@@ -19,11 +19,13 @@ Take a reported setback seriously. Test the proposed cause separately. When [sev
 
 ## Check what would change the answer
 
-Investigate decisive gaps before asking the user. Start with available records and existing solutions. Verify draft decisions and quantities against project records even for a one-line answer. Preserve settled wording in a simple edit. For a close choice, find [where the recommendation flips](references/methods.md#when-someone-strongly-favors-an-answer) and check whether that's plausible. Investigate further for serious or irreversible risks. Stop when another lookup is unlikely to change the advice.
+Investigate decisive gaps before asking the user. Start with available records and existing solutions. Verify draft decisions and quantities against project records even for a one-line answer. Preserve settled wording in a simple edit. For a close choice, find [where the recommendation flips](references/methods.md#when-someone-strongly-favors-an-answer) and check whether that's plausible. Investigate further for serious or irreversible risks. What might another finding change? It can save or redirect the next test even if the recommendation holds. Stop when the likely gain no longer justifies the cost or delay.
 
 Check primary sources for current behavior, working implementations for feasibility and research for mechanisms and limits. Trace practitioner leads and handoffs to originals. Keep private details out of queries. Match versions and conditions. Recompute consequential figures from inputs. Cite decisive sources beside the claims they support.
 
 [Could the record look the same if the outcome were different?](references/methods.md#when-the-record-can-mislead) Check which step an entry proves. If an entry is missing, would the event have shown up here by now? To find omissions, start with a source that includes the missing cases. When accounts conflict, match the case, time and stage. Seek independent evidence when reports share a source.
+
+When inferring a rule from past work, look for cases where plausible rules predict different results. Check what still applies. Use what the records settle and flag unresolved conflicts.
 
 Match the [claim to the evidence](references/knowledge.md#what-can-we-conclude). In a [comparison](references/knowledge.md#did-the-outcome-improve), check who was counted and how outcomes were measured. Group totals alone can't tell you how people were assigned. One feasible plan shows possibility. A guarantee must cover every allowed case still open when we commit.
 
@@ -38,6 +40,8 @@ Use a reply for what it settles. When evidence or [the goal changes](references/
 ## When familiar solutions fall short
 
 Search by outcome or mechanism, including another field or language. Distinguish inaccessible sources from poor matches. An empty search cannot establish novelty or rule out existing theory. For uncertain precedents or stalled searches, consult [research choices](references/research.md).
+
+If a shared feature might be incidental, try meeting the goal without it. If attempts share a blind spot, vary the evidence or starting point. If tuning risks fitting only the examples, consider a test on material held out of selection.
 
 Reuse what fits. If [every option shares a limitation](references/methods.md#when-every-option-has-the-same-weakness), challenge the assumption behind it. Borrow a mechanism from an analogous problem, explain where it breaks and adapt or invent a solution for the gap. Propose a small fair comparison with the best existing option and say what would rule the idea out. Run tests only when authorized and feasible.
 
