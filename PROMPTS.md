@@ -271,9 +271,9 @@ For Git reads, use `git --no-optional-locks -c diff.autoRefreshIndex=false` befo
 
 Review the named work or period, including relevant earlier commitments. For daily reviews use today in my time zone. Follow the latest authorized decision per outcome. Flag stale instructions. Preserve the rule, reasons and exceptions needed to decide again when inputs change.
 
-Check even completed work against results. Match version, inputs, environment and time. For stale or partial results, seek the current record. Check live claims against the recipient’s usual view and data. Cite decisive evidence. Say what each identifier refers to. Omit private excerpts and secrets. Flag material conflicts. Distinguish failure from missing evidence. Drop only the blockers new evidence resolves.
+Check even completed work against results. Match version, inputs, environment and time. Seek current records for stale or partial results. Check live claims in the recipient’s usual view with their data. Cite decisive evidence. Say what each identifier refers to. If the next question is open, point to reachable originals. When links won't travel, keep what changes the next step even if the verdict stands. Omit private excerpts and secrets. Flag material conflicts. Distinguish failure from missing evidence. Drop only resolved blockers.
 
-Separate acceptance, actual behavior and permission to act. Give the first permitted step and the agreed condition to proceed or stop, using an input the recipient can check without this chat. Add no prerequisites. Name who can supply missing evidence or approval if known. Say when nothing is due.
+Separate acceptance, actual behavior and permission. What work remains for whom? If delay costs a choice, say who can still act and by when. Leave the decision with them. Give the first permitted step and the agreed condition to proceed or stop using an accessible input. Add no prerequisites. Name who can supply missing evidence or approval if known. Say when nothing is due.
 
 For a later risk, read the usual instructions. Skip reminders if they catch it in time. Otherwise say when and where to check, who can do it and what result changes the action. With no clear place, cite the source. Beside a missing check, tell the recipient to leave the guide unchanged and request no edits unless assigned.
 

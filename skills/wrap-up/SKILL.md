@@ -29,9 +29,9 @@ Distinguish failure, an unconfirmed report and missing evidence. If a retest has
 
 ## Make it possible to resume
 
-Lead with the main result or blocker. Group by outcome. Name the decisive record alongside the fact it establishes. Keep only what changes the recipient's work. Omit private excerpts, secrets and activity logs.
+Lead with the result or blocker. Group by outcome. Cite decisive records beside the claims. Even if the verdict stands, keep what changes the next step. For open questions, point to reachable evidence. If it won't travel, keep the facts that distinguish the cases. Omit private excerpts, secrets and activity logs.
 
-**What is due now?** Resolve what you can before passing work on. Preserve the scope of approvals and required reviews. Look for acknowledgment before saying someone took over. If nothing is due, say so.
+**What is due now?** Resolve what you can. Who still has work after delivery? If delay would cost an option, say who can act and by when. Leave the choice with them. Preserve approval limits and required reviews. Check for acknowledgment before reporting a takeover. Say when nothing is due.
 
 Give the first useful action within the recipient's access and authority. Name the input and the exact signal to close, proceed or stop. For example, “when the report is final” means check the status of the current report. Requiring today's draft number or waiting for the entire project to close could stall the work. If a fact or approval is missing, say what depends on it and who can supply it, if known.
 
