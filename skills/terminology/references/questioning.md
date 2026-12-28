@@ -26,13 +26,15 @@ If the team has already chosen the form and wants feedback on its fields, stay w
 
 An approval might cover a different change or schedule. “Why did approval fail?” assumes an answer. Even “check the approval log” assumes such a log exists. [Reliability engineers](https://sre.google/sre-book/monitoring-distributed-systems/) distinguish the symptom from its possible causes.
 
+Three shops each took ten orders. The sender hasn't checked the queue. “Why did each shop take ten orders? Was there a company limit?” leaves room for a planned allocation. Asking for queue records adds work. If the sender also wants to know whether anyone was turned away, ask that too.
+
 **Choosing a baseline.** A good result with help leaves open what the person could already do.
 
 > Did they learn to do it alone? → Compared with before, what can they now do unaided on a similar task?
 >
-> Have I improved at choosing which record to check since last month? → With the same tools available on similar jobs, am I more likely than last month to pick the right record before anyone gives me a hint?
+> Am I getting better at spotting where to look before a hint? → With the same tools on similar jobs, do I notice which record to check before a hint more often than I used to?
 
-A person can improve at choosing what to investigate while still using an assistant. If the assistant’s contribution matters, keep that comparison too. Improvement alone cannot establish its cause. For readiness today, “Can they handle a similar task on their own now?” is enough.
+Someone can learn where to look while still using an assistant. If they care about their final choice, compare their final choices with hints available both times. If the assistant’s contribution matters, keep that comparison too. Improvement alone cannot establish its cause. For readiness today, “Can they handle a similar task on their own now?” is enough.
 
 **Choosing a measure.** A team kept its recommendation but dropped an experiment after new evidence settled the question. “Did the recommendation change?” misses that progress. Try “What, if anything, did the evidence change about our judgment or next step?” Keep the narrower question if the user only wants the final choice.
 

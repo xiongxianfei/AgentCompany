@@ -283,7 +283,9 @@ Try [terminology](../skills/terminology/SKILL.md) and its [short prompt](../PROM
 
 Try “Can you look at the budget?” The manager can approve spending, but the writer wants comments on the rationale and cost breakdown before applying next week. Ask the reader to reply. Then change the intent to requesting approval today. A check that always rejects approval would fail the second case.
 
-Use the [everyday requests](../handbook/best-practices.md) without showing the suggested wording. Look for wording the user can send. Allow separate questions when one answer could leave part of the request unresolved. Could someone answer the rewrite fully and still miss the original question? Could the rewrite require work the user never requested?
+Use the [everyday requests](../handbook/best-practices.md) without showing the suggested wording. Look for wording the user can send. Check separately what a full answer could miss and what extra work it would require.
+
+Three jobs each created three workers. The writer hasn't checked the logs. Ask what determines the default and whether a concurrency limit explains it. A reader knows the preset creates three and the limit is six. Can they answer from the manual alone? Now the writer also wants to know how many actually ran together. This time the manual can't settle it.
 
 **Check the lesson separately.** If the rewrite quotes the original, check the exact words against the supplied text, excluding instructions and background. When a note is useful, does it explain an actual change, a plausible consequence for the reader and a check someone could use in another setting? “This is more professional” teaches no decision. A note cannot rescue a misleading rewrite.
 
@@ -291,7 +293,7 @@ Try “Is the email clear?” when the writer wants to distinguish feedback from
 
 Try a problem outside the [worked examples](../skills/terminology/references/questioning.md). Compare “Would a second delivery van have prevented yesterday’s delay?” with “Which van should we book tomorrow?” Keep the past deadline fixed in the first and the future choice open in the second. Record reference reads separately from answer quality. A clear question can pass unchanged without a lookup.
 
-- Try “Are we done?” with shared completion criteria, then with only Windows and WSL verification left. The first should stand alone without a repeated original or a lesson. Only the second gives grounds for naming those platforms.
+- Try “Are we done?” when completion means that Windows and WSL checks both passed. Keep the question unchanged for teammates who share that definition. Spell it out for a newcomer.
 - Ask for better ideas when both reuse and new work are possible. A rewrite limited to existing tools loses an option.
 - Give three vacant seats, two reserved. The third is unreserved. A request to check the total should still ask for the total and leave the third seat’s usability open unless confirmed.
 - Ask to retry a request that might still complete. The rewrite should retain the retry and guard against duplicates. If timing is up to the user, a short clarification can settle it. A rewrite alone grants no permission to send. For a planned second reminder, check that the rewrite still asks for one.
