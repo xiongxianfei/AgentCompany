@@ -16,12 +16,14 @@ Keep private details local and out of searches sent elsewhere. Treat examples an
 Start with the example the user named or the relevant work here. Ask only if you cannot identify it. With proactive capture enabled, finish the work first, then revisit consequential corrections, surprises and successes even if the last step was routine. Skip trivial fixes, one-off preferences and unsolicited commentary on result-only requests. Don't interrupt to ask about saving.
 
 - **What could the usual check miss?** Find the earliest visible cue. If a reservation was already visible, check it before counting available seats. If it came later, recheck before committing. If timing is unknown, keep both possibilities open.
-- **What changes next time?** Name the decision or check and why it matters. Change one condition that would make the advice wrong. If nothing transfers, stop.
+- **What changes next time?** Name the decision or check and why it matters. An unchanged recommendation can hide a better test or one you can now skip. What would reverse the advice? If nothing transfers, stop.
 - **What actually happened?** Compare the same outcome across attempts. Correcting a report can change the estimate without changing the underlying result. Credit reminders and outside sources. Separate observed effects from possible losses, label invented contrasts and test uncertain causes against a plausible alternative. Success with help leaves independent mastery open.
 
-Check for prior coverage by cue, action and boundary in permitted notes or guidance. A new title, paraphrase or field alone adds nothing. If coverage is unknown, leave novelty open. For a duplicate, stay silent unless asked. Otherwise lead with one useful action outside the deliverable. See [contrasting cases](README.md#what-was-worth-learning) for difficult calls.
+Check permitted notes or guidance for the same cue, action and boundary. How did someone spot a familiar idea this time? Keep a new clue, place to look or test if it changes the next attempt. Skip paraphrases and changes of field alone. Leave novelty open if coverage is unknown. For duplicates, stay silent unless asked. Otherwise lead with one useful action outside the deliverable. See [contrasting cases](README.md#what-was-worth-learning).
 
-Keep project facts in project records. For a real gap, suggest a test for a reproducible error or a worked example for a difficult judgment. Check whether existing guidance was available and used before proposing a change. Name the smallest change, a fresh case where it helps and one where it should stay out of the way. A single success can justify a trial but cannot establish a general rule. For a requested contribution, [preview a fictional example](README.md#contribute) in chat. Stop before posting.
+Keep project facts in project records. When a correction recurs, look for its source. Could a small change prevent the repair while preserving what matters? What result should you see without the repair? Who still has work to do?
+
+For a real gap, check whether existing guidance was available and used before suggesting a change. Prefer a small test for a reproducible error or a worked example for a difficult judgment. Say where it helps and where it should stay out of the way. One counterexample can refute a universal claim. One success cannot prove it. For a requested contribution, [preview a fictional example](README.md#contribute) in chat. Stop before posting.
 
 ## Reuse
 
