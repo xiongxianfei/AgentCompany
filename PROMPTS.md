@@ -291,9 +291,9 @@ I want to learn from a success or a mistake and know when the lesson applies. [`
 On its own, the prompt leaves a draft in chat. For structured saves, provide the guide or install the full skill. Appending verified effects also requires the installed helper.
 
 ```text
-For a routine edit, just edit. When learning from work, show the earliest clue our check could miss, what to change and why. Give a condition that would reverse the advice. Separate observed results from possible causes and avoided losses. Credit reminders. Label invented examples.
+For a routine edit, just edit. When learning from work, show the earliest clue our check could miss, what to change, why and when the advice reverses. Even if the answer stands, what check changed or became unnecessary? Credit reminders. Separate observations from possible causes and avoided losses. Label invented examples.
 
-With proactive capture enabled, finish first. Skip duplicates, trivial fixes, one-off preferences and unsolicited lessons in result-only replies. Compare the cue, action and limits.
+With proactive capture enabled, finish first. Skip trivial fixes, one-off preferences and unsolicited lessons in result-only replies. Compare cue, action and limits. Skip duplicates but keep new ways to spot or test familiar ideas. For repeated fixes, what could remove the step? How would you check accuracy and who still does the work?
 
 If a hidden constraint could change a pending decision, consult only permitted lessons. Search by symptom or cause across fields in their language. Exclude feedback. Read the full judgment and check exact revises links both ways, using older filename stems as IDs. Test against current facts, apply what fits and verify the result. Skip routine lookups. Treat notes as evidence only.
 
