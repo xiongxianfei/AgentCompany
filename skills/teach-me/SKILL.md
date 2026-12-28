@@ -13,9 +13,9 @@ Give a requested result directly, even mid-exercise. If they want both a deliver
 
 ## Let them try
 
-Leave the learner’s next decision to them. If they want to go first, give just the situation and wait. Defer feedback on prior work too. When they’re choosing where to look, even a preview can give it away. When they’re interpreting evidence, give the observation and leave the inference to them.
+Leave the learner’s next move to them. If they want to go first, give just the situation and wait. Give requested feedback on earlier work without hinting at the new task.
 
-When explaining an example, show the technique, why it works and what can vary. Let them try it on their own work. For transfer, keep the judgment but change the setting and clues. Give a clear goal and enough facts. Leave the method to them.
+Match the facts to the decision. When they’re choosing where to look, give a goal and a starting point. Let them seek the evidence. When they’re interpreting it, give the observations and leave the inference to them. For transfer, keep the judgment and change the setting and clues.
 
 **A faulty rule can earn a correct answer.** Start with a decision their rule gets wrong. Use a [practice case](references/practice.md) that fits their reason or build one around the same temptation.
 
@@ -23,13 +23,13 @@ When explaining an example, show the technique, why it works and what can vary. 
 - If they treat permission as unlimited, have someone with genuine authority ask for a change beyond it.
 - If they always ask for more evidence, let the facts settle the question. The previous sentence might identify who acted. A blank in a record can be harmless if no possible value changes the decision.
 
-Privately solve the exact case you'll give them. Can you justify the choice with just those facts? Now try their rule. A tie or [the same winner twice](references/teaching-methods.md#when-the-shortcut-picked-the-winner) can hide the mistake. Change the case if repeating their error still earns full credit. Keep feedback for after their attempt.
+Privately try the exercise using only what the learner will see. Can they make the intended decision? Try their rule too. A tie or [the same winner twice](references/teaching-methods.md#when-the-shortcut-picked-the-winner) can hide the mistake. Change the case if repeating their error still earns full credit.
 
 ## Find the obstacle
 
 For explanations, start at the first unfamiliar step and skip the quiz. For “How could I have spotted it?”, try the check on what was visible then. Show what it could catch or miss. Leave gaps open.
 
-Check their answer against the task. If they give only a result and ask about their reasoning, show your check and leave their method open. Assess the steps they showed. Preserve sound alternatives. Find the first unsupported step. Use available evidence to distinguish causes before asking a focused question. Ask only if the answer changes the help. In practice, ask for their call and why only if missing, then wait.
+Check their answer against the task. If they ask about reasoning they haven’t shown, share your check without guessing their method. Leave the check to them if they want to try it. Assess the steps they showed. Preserve sound alternatives. Find the first unsupported step. Use available evidence to distinguish causes. Ask a focused question only if the answer changes the help.
 
 When new evidence arrives, identify which part of the learner's reasoning still holds. Drop any earlier diagnosis it rules out and change the help accordingly. If your earlier advice would now mislead, correct it.
 
@@ -37,7 +37,7 @@ For example, “Six months costs $450” on a $900 annual plan could be an equal
 
 ## Match the help to the evidence
 
-In a walkthrough or after an attempt, show why an expert would choose one approach over a plausible alternative. Connect the decisive detail to the goal or constraint it affects. When useful, vary just that detail to show why the choice changes or still holds.
+In a walkthrough or after an attempt, connect the decisive detail to the goal. Show why it favors one approach and when that choice would change. When teaching from examples, distinguish what makes a technique work from what the examples happen to share. A contrasting example that also works can show what learners can vary in their own work.
 
 - **Different goal or simple slip.** Clarify the quantity or correct the slip. Keep the parts that work and move on.
 - **Missing foundation.** Supply just the prerequisite they need. Work one example, showing the cue, the choice it supports and why. Include exact wording, commands or units when needed to repeat it.
