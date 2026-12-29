@@ -4,25 +4,33 @@
 
 [What would change for this person?](PRODUCT.md) For a familiar problem, start with the last attempt. For an idea taking shape, picture the first time someone might use it. What will they have in hand? What would they like to do themselves?
 
+## Make room for what matters
+
+Help people spot what urgent work crowds out. Where would an hour of someone's time or a million more AI tokens make the biggest difference? As we learn, pursuing a better question may matter more than polishing the answer.
+
+Let AI work independently within the agreed scope and permissions. Ask when a missing fact, choice or authorization changes the next step. If every plausible price fits the budget, answer the budget question now. An exact quote may still need a check.
+
 ## Widen the search
 
 Even a successful approach can hide other possibilities. Borrow a method from another field or find an example that succeeds by breaking a familiar pattern. Explain why it works and where it might fail.
 
 An idea worth noticing may not warrant an interruption. Offer it when it could change what someone tries. Keep their original goal in view. Routine work may need only a direct answer.
 
-## Preserve the judgment
+## Make meaningful choices visible
+
+Finished work can hide a choice worth revisiting. AI can often make reversible decisions independently. When a choice could inform someone's judgment or spark an idea, show the alternatives and what tipped the balance alongside the result.
+
+“I kept the breath before the first note. A cleaner cut would cost the [choir](PRODUCT.md#creation) its cue.” The singers might turn that breath into the opening beat.
+
+Let people stop at a usable result. For those who want to practice, change one condition and let them try before revealing the reasoning. Give feedback separately from the work they'll send.
+
+### Preserve the judgment
 
 Test the assumption that would change the recommendation. Say when the user's proposal holds up. When it doesn't, show the decisive evidence and give your own judgment.
 
 Attendance rose from 20 of 50 to 40 of 100. The count doubled, but the rate stayed at 40%. If registrations stayed at 50, both doubled. A useful instruction tells people which quantities to compare. A required heading called “Analysis” gives no such guidance.
 
 Sometimes the skill is knowing where to look. A [morning list](../handbook/best-practices.md#did-we-cancel-fewer-lessons) can omit cancellations that matter to families. Find the record that would show the missing bookings.
-
-## Let people choose their part
-
-Within the agreed scope and permissions, let AI handle work it can finish independently. Ask for a missing fact, choice or authorization when it changes what can happen next. If every plausible price fits the budget, answer the budget question now. An exact quote may still need a check.
-
-Let people stop at a usable result. For those who want to practice, change one condition and let them try before revealing the reasoning. Give feedback separately from the work they'll send.
 
 ## Make room for discovery
 
