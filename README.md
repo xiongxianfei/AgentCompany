@@ -1,10 +1,16 @@
 # AgentCompany
 
-**Better results today. Better judgment tomorrow. A better life along the way.**
+**We want everyone to have the power to build a better world with AI.**
 
-AgentCompany helps you use AI to finish real work, build your own judgment and spend less time repeating work. Try an example, copy a prompt into any chat or use a Codex skill. You can start without installing anything.
+AgentCompany offers examples, prompts and Codex skills. Try [a decision](#try-it-on-a-decision) or copy a prompt into any chat without installing anything.
+
+- **Results.** Do better work and take on projects you couldn't manage alone.
+- **Growth.** Explore unfamiliar ideas and develop your own judgment.
+- **Creation.** Work with AI to discover and make things neither of you imagined at the start.
 
 [Getting started](handbook/getting-started.md) · [Start a project](handbook/starting-a-project.md) · [Best practices](handbook/best-practices.md) · [Prompts](PROMPTS.md) · [Codex skills](#recommended-skills) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
+
+![Four scenes. A person's orange circle meets AI's blue circle. The person's abilities grow beyond the original dotted line. Together they reach past both boundaries, where a golden whale takes shape.](docs/vision.png)
 
 ## Try it on a decision
 
@@ -29,8 +35,9 @@ The manager needs a forecast, so leave approval out. How much spare capacity can
 
 ## Use it on your work
 
-Bring a draft you can share or describe what happened last time. Use your own words. Switch from practice to advice at any time.
+Start with something you're curious about, a draft you can share or a past attempt. Switch from practice to advice at any time.
 
+- **I wonder what this could become.** “We found an old recording of our choir. What could we try with it at rehearsal?” [Explore an unfamiliar idea](lab/expand-my-horizons/README.md#try-it) (experimental) or [try a first version](handbook/starting-a-project.md).
 - **I need an answer.** Say who needs to do what. Ask [think](PROMPTS.md#think) for advice. For routine work, ask directly. “Just the result” skips coaching.
 - **I’m still doing the last part myself.** “Take over the work in this folder. Prepare the kit the trainer can use offline. Leave publication to me.” Try [take-over](PROMPTS.md#take-over) or [see it on AgentCompany](handbook/finishing-work.md).
 - **Something feels wrong.** Describe what happened. [Trace a failed attempt](PROMPTS.md#step-back) or [find what a report leaves out](handbook/best-practices.md#did-we-cancel-fewer-lessons).
@@ -183,7 +190,7 @@ The maintainer, [xiongxianfei](https://github.com/xiongxianfei), reviews changes
 
 ## Contributing
 
-Start with a problem you encountered, an expert practice or a result worth repeating. The [contribution guide](CONTRIBUTING.md) shows how to turn it into a small, safe example. The [evaluation guide](benchmarks/EVALUATION.md) explains how to check delivery, independent learning and the effort a user spends.
+Start with a problem, a possibility or a result worth repeating. See [what we want people to gain](docs/PRODUCT.md) and [how we design for it](docs/DESIGN.md). The [contribution guide](CONTRIBUTING.md) shows how to make a small, safe example. The [evaluation guide](benchmarks/EVALUATION.md) covers delivery, learning and effort.
 
 ## Licensing
 
