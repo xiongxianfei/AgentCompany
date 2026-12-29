@@ -35,8 +35,9 @@ The manager needs a forecast, so leave approval out. How much spare capacity can
 
 ## Use it on your work
 
-Bring a draft you can share or describe what happened last time. Use your own words. Switch from practice to advice at any time.
+Start with something you're curious about, a draft you can share or a past attempt. Switch from practice to advice at any time.
 
+- **I wonder what this could become.** “We found an old recording of our choir. What could we try with it at rehearsal?” [Explore an unfamiliar idea](lab/expand-my-horizons/README.md#try-it) (experimental) or [try a first version](handbook/starting-a-project.md).
 - **I need an answer.** Say who needs to do what. Ask [think](PROMPTS.md#think) for advice. For routine work, ask directly. “Just the result” skips coaching.
 - **I’m still doing the last part myself.** “Take over the work in this folder. Prepare the kit the trainer can use offline. Leave publication to me.” Try [take-over](PROMPTS.md#take-over) or [see it on AgentCompany](handbook/finishing-work.md).
 - **Something feels wrong.** Describe what happened. [Trace a failed attempt](PROMPTS.md#step-back) or [find what a report leaves out](handbook/best-practices.md#did-we-cancel-fewer-lessons).

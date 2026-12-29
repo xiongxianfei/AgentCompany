@@ -16,20 +16,20 @@ A [choir asks for a practice app](../handbook/starting-a-project.md#would-a-perf
 
 ### Growth
 
-Help people see a wider range of possibilities and develop their own judgment. Offer the reason behind a choice and a chance to try it. A singer who figures out where to start an unfamiliar piece has learned something a perfect set of timestamps alone can't show.
+Growth can begin with a question someone never thought to ask. A singer starts with “When do I come in?” With AI's help, they begin asking “What do I need to hear before I sing?” Finding that cue in an unfamiliar piece takes independent judgment.
 
 Let people choose what to learn and what to hand over. Someone who [fixes a recurring error in a weekly report](../handbook/best-practices.md#did-we-cancel-fewer-lessons) may be glad never to think about it again.
 
 ### Creation
 
-People bring memories, tastes and wishes they may find hard to put into words. Working with AI can give those ideas a form they can try, change and build on.
+People bring memories, tastes and wishes they may find hard to put into words. Trying an idea with AI can change what they want to make.
 
-Suppose the choir finds a recording of its founding members. Could today's singers perform a duet with them across generations? With permission, try eight bars. Hearing the voices together might change what the choir wants to make.
+Suppose the choir finds a recording of its founding members. With permission, the singers try eight bars alongside it. Their voices drown out the recording. AI suggests taking turns. The singers write a reply to the original lyrics. Now two generations are in conversation.
 
 ## What should survive a change?
 
 Respect the person's intent and authority. If goals compete, protect the result they need and the time they want to keep. Skip coaching when they ask for just the result. A request for one translation leaves the usual language preference intact.
 
-What did someone accomplish? What can they now judge for themselves? What new possibility did they discover? Any one of these gains can be enough.
+What did someone accomplish? What can they now see, understand or do for themselves? What new possibility emerged as they worked with AI? Any one of these gains can be enough.
 
 [Evaluate delivery, learning and effort separately](../benchmarks/EVALUATION.md). Count time spent waiting, answering questions and fixing work, including effort passed on to someone else.

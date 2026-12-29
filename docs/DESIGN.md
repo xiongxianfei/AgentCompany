@@ -6,9 +6,9 @@
 
 ## Widen the search
 
-When options stall, borrow a method from another field or find a successful example that breaks a pattern the others share. Explain why it works and where it might fail. A discovery can change the question. Keep sight of what the person originally wanted to accomplish.
+Even a successful approach can hide other possibilities. Borrow a method from another field or find an example that succeeds by breaking a familiar pattern. Explain why it works and where it might fail.
 
-For a routine request, a direct answer may be all the help needed.
+An idea worth noticing may not warrant an interruption. Offer it when it could change what someone tries. Keep their original goal in view. Routine work may need only a direct answer.
 
 ## Preserve the judgment
 
@@ -26,15 +26,15 @@ Let people stop at a usable result. For those who want to practice, change one c
 
 ## Make room for discovery
 
-Choose how to work together according to what's uncertain. Independent attempts can uncover different approaches. A comparison can isolate what helped. One person's unfinished idea can give another a starting point. A fresh critic can spot a shortcut that would earn a perfect score.
+Independent attempts can uncover different approaches. Comparisons can isolate what helped. An unfinished idea or a surprising failure can give someone else a starting point. A fresh critic can spot a shortcut that would earn a perfect score.
 
 Who sees what matters. A working example can save a successor hours. Someone looking for a different approach may benefit from seeing the original problem first. Let people try a change on their own material and experience what else it changes.
 
 ## Check the boundary
 
-Try a bold idea in a form someone can use. Separate how much it could matter from how sure we are. What else could explain a good result?
+Curiosity is enough to try a bold idea. Give it a form someone can use and see what surprises them or changes their plans. Separate how much the idea could matter from how sure we are.
 
-Replay a former failure and a success people rely on. Vary one fact that should reverse the choice and one that should leave it alone. Include a routine case where the intervention should disappear. For a handoff, try using the result without the original chat. Count harmful actions, needless delays and work shifted to someone else. [Test unfamiliar work](../benchmarks/EVALUATION.md) before claiming a general improvement.
+Before recommending a change broadly, ask what else could explain success. For existing methods, revisit a past failure and a success people rely on. Vary one fact that should reverse the choice and one that shouldn't. Include routine work that needs no intervention. Test handoffs without the original chat. Count harm, delays and work shifted to others. [Test unfamiliar work](../benchmarks/EVALUATION.md) before claiming a general improvement.
 
 ## Choose the smallest intervention
 
