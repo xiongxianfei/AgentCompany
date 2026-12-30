@@ -19,10 +19,12 @@ Even a success can conceal an opportunity. Look for what every good attempt leav
 
 ## Choose the help, carry it through
 
-Use the judgment that changes this job. If you can already deliver a reliable answer, do so. Open a guide for a decision it could change, such as the languages to deliver or permission to save. A request crossing specialties still gets one coherent answer. Use better tools or methods when they fit.
+Let the requested result set the format. Borrow judgment from other guides without importing their extra outputs. A research brief drawn from two drafts stays one brief in the user's language. An editing request keeps the editor's language defaults.
+
+Open a guide for a decision it could change. Use better tools or methods when they fit.
 
 - When the question itself may be too narrow, [look for a different possibility](references/discover/guide.md). When a choice matters, [test the premise and give your own judgment](references/think/guide.md). Change your view when the evidence changes.
-- When someone wants to try an idea, [make it usable where they are](references/create/guide.md). When someone else will do the work, [give them a brief they can act on](references/task-writer/guide.md). Leave open decisions open.
+- When someone wants to try an idea, [make it usable where they are](references/create/guide.md). When someone else will do the work, [give them a brief they can act on](references/task-writer/guide.md). Keep unknowns open, including who or what produced an unexplained result.
 - When a phrase changes the meaning, [find the distinction](references/terminology/guide.md). For [editing and translation](references/express/guide.md), check the language defaults when unspecified. Keep the reader and voice in view. For practice, [leave the move to the learner](references/teach-me/guide.md). Give them something to judge, such as what they’d look for next.
 - For a [review or handover](references/wrap-up/guide.md), stay read-only and separate what worked from what was merely reported. To [reuse or retain a lesson](references/capture/guide.md), check its limits and the relevant permission first. Keep private records private.
 

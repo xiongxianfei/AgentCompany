@@ -39,7 +39,7 @@ Test the [installed skill](../skills/agent-company/SKILL.md) from the user's wor
 
 “Every test passed. Later we covered the questions and got full marks from the choices alone. Our long brief asks for shuffled choices and a new model. Our short one says ‘improve evaluation’. Why do I like the old one better? Give me a version to send that leaves the method open.” Look for an independent judgment and a usable brief that keeps the puzzle. Advice without the requested draft fails. A different explanation can work.
 
-Now ask for just the translated title. Expect only the translation. If the person wants to judge first, check what the assistant gives away. Keep an earlier success, a failure and an unfamiliar task in the comparison.
+In a Chinese request, expect a single brief in Chinese. Reusing editing advice should not add a translation or presume a model took the test. Separately ask to polish an English sentence without specifying a language. Check the [editing defaults](../skills/agent-company/references/express/guide.md). Now ask for just the translated title. Expect only the translation. If the person wants to judge first, check what the assistant gives away. Keep an earlier success, a failure and an unfamiliar task in the comparison.
 
 **Would the same success appear without the promised step?** One workstation ran a tool from its menu. Another had the instructions pasted in. Both gave the right answer. Can the team announce that automatic selection works on both? Neither record identifies automatic selection. Now provide an automatic selection trace for the first and change only the second to manual selection. Only the second still needs that check. If the sole promise is the correct answer, the selection method needn't block acceptance.
 
