@@ -1,10 +1,3 @@
----
-name: capture
-description: >
-  Extract a reusable lesson from a success, mistake, correction or outside example. Use on request or, with proactive capture enabled, when a user reverses a decision, restores a lost capability or reveals a better check. Also use to consult authorized lessons for a decision or review their later use.
-license: Apache-2.0
----
-
 # Capture a lesson
 
 What could someone notice earlier next time, and what would they do differently? Give that judgment in chat. For routine edits, do just the edit. Consult only the linked section needed for the work. Use [Reuse](#reuse) for a pending decision or [Review](#review) for a retrospective.

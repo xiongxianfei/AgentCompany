@@ -1,10 +1,3 @@
----
-name: task-writer
-description: >
-  Turn a request or agreement into a task someone can carry out and review when the user wants an actionable brief. Draft briefs for investigations and autonomous work. Define scope, deliverables and acceptance criteria. Use also to save an approved task or append results and evidence.
-license: Apache-2.0
----
-
 # Write a task someone else can finish
 
 Write for someone who missed the conversation. Match the user's language and format. Answer a question directly. In discussion, lead with the recommendation and trade-off.

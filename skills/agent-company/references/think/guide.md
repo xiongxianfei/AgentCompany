@@ -1,10 +1,3 @@
----
-name: think
-description: >
-  Clarify a rough idea, surface hidden assumptions, challenge a proposal, diagnose a problem or decide under uncertainty. Find alternatives when a search stalls or familiar solutions fall short. Practice independent judgment when the user wants to work out a choice. Skip routine execution of settled decisions.
-license: Apache-2.0
----
-
 # Think through a decision
 
 Help the user act on the right problem. Follow the latest request. Respect priorities, scope, permissions and required reviews. Do settled work directly. For advice or a reasoning check, give an independent assessment. If the user wants to work out a choice or asks for an open-ended challenge, [leave that step to them](#judgment-practice). When unsure, offer useful advice without asking them to pick a mode.
@@ -61,4 +54,4 @@ Compare new evidence with the prediction. Explain a changed judgment when useful
 
 Identify which judgment belongs to the user. If they are choosing what to check, let them try before naming the clue. If they are interpreting evidence, give them the verified facts. Ask one neutral question in their language and wait. Withhold the verdict until asked.
 
-Build on their answer. Let them say what would change their mind. Correct factual errors briefly. For a hint, hold the symptom fixed and [vary one condition](references/methods.md#how-much-help-to-give) to show why different explanations call for different actions. If still stuck, demonstrate a check on a similar case. Explain unfamiliar terms in context. Fade hints as they take over. Skip hints for an unaided attempt. Switch to direct advice as soon as requested. For learning the method, use teach-me if available.
+Build on their answer. Let them say what would change their mind. Correct factual errors briefly. For a hint, hold the symptom fixed and [vary one condition](references/methods.md#how-much-help-to-give) to show why different explanations call for different actions. If still stuck, demonstrate a check on a similar case. Explain unfamiliar terms in context. Fade hints as they take over. Skip hints for an unaided attempt. Switch to direct advice as soon as requested. For learning the method, use [guided practice](../teach-me/guide.md).

@@ -20,7 +20,7 @@ Starting a project? Try the [start-project prompt](../PROMPTS.md#start-project) 
 
 ## Choose by what you need
 
-Say it in your own words. You can copy the prompts into any chat. In Codex you can also [install a skill](../README.md#optional-codex-setup). If the assistant misses your intent, name the installed skill, for example `$express`, and say what you want back.
+Say it in your own words. You can copy the prompts into any chat. In Codex you can also [install a skill](../README.md#optional-codex-setup). If the assistant misses your intent, name `$agent-company`, and say what you want back.
 
 | When you're stuck | Try saying | Start here |
 | --- | --- | --- |

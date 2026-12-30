@@ -18,7 +18,7 @@ If everyone knows what counts as done, “Are we done?” may be enough. These e
 | Teach me how you spotted that. | Show me the clue you used. Let me look for the same pattern in a different problem. | Practice [transfer of learning](https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/analogical-learning-in-negotiation-teams-comparing-cases-promotes-learning/) |
 | Let's remember this lesson. | Capture what tipped us off and when the same clue could mislead us. | Identify limits |
 
-**Try your own.** Could someone answer your rewrite and still miss the original question? In a handover, for instance, a colleague might understand the update yet miss who should act next. [Find the distinction that matters](../skills/terminology/references/questioning.md).
+**Try your own.** Could someone answer your rewrite and still miss the original question? In a handover, for instance, a colleague might understand the update yet miss who should act next. [Find the distinction that matters](../skills/agent-company/references/terminology/references/questioning.md).
 
 ## Did we cancel fewer lessons?
 

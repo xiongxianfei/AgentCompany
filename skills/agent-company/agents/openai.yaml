@@ -1,0 +1,4 @@
+interface:
+  display_name: "AgentCompany"
+  short_description: "Bring a rough idea or real work and get a useful result"
+  default_prompt: "Use $agent-company to help with this. Choose the approach and show me what I can use."

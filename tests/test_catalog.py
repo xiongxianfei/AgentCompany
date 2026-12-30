@@ -14,9 +14,10 @@ from textwrap import dedent
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILLS = ROOT / "skills"
+PACKAGE = ROOT / "skills/agent-company"
+GUIDES = PACKAGE / "references"
 VERIFY = ROOT / ".agents/skills/verify/SKILL.md"
-NAMES = {"capture", "terminology", "think", "task-writer", "teach-me", "wrap-up", "express"}
+NAMES = {"capture", "create", "discover", "express", "task-writer", "teach-me", "terminology", "think", "wrap-up"}
 LAB = {"expand-my-horizons"}
 PROMPT_ONLY = {"clarify", "step-back", "start-project", "take-over", "handoff", "unslop"}
 
@@ -73,8 +74,15 @@ class Catalog(unittest.TestCase):
         self.assertTrue(prompts[0], name)
         return prompts[0]
 
+    def test_one_entry_point(self):
+        self.assertEqual(list((ROOT / "skills").rglob("SKILL.md")), [PACKAGE / "SKILL.md"])
+        entry = (PACKAGE / "SKILL.md").read_text(encoding="utf8")
+        self.assertEqual(set(re.findall(r"\(references/([a-z-]+)/guide\.md\)", entry)), NAMES)
+        for name in NAMES:
+            self.assertTrue((GUIDES / name / "guide.md").read_text(encoding="utf8").strip())
+
     def test_catalog(self):
-        self.assertEqual({p.parent.name for p in SKILLS.glob("*/SKILL.md")}, NAMES)
+        self.assertEqual({p.parent.name for p in GUIDES.glob("*/guide.md")}, NAMES)
         readme = (ROOT / "README.md").read_text(encoding="utf8")
         catalog = (ROOT / "PROMPTS.md").read_text(encoding="utf8")
         menu, *sections = re.split(r"^### ", catalog, flags=re.M)
@@ -91,7 +99,7 @@ class Catalog(unittest.TestCase):
                 self.assertIn(f"[{name}]{link}", readme)
                 self.assertIn("Prompt only", section, name)
             else:
-                skill = f"(skills/{name}/SKILL.md)"
+                skill = f"(skills/agent-company/references/{name}/guide.md)"
                 self.assertIn(skill, section)
                 self.assertTrue(any(skill in row and link in row for row in readme.splitlines()),
                                 f"README must pair {name} with its own prompt")
@@ -139,7 +147,7 @@ class Catalog(unittest.TestCase):
 
     def test_skills(self):
         self.assertIn("Apache License", (ROOT / "LICENSE").read_text(encoding="utf8"))
-        for path in [VERIFY, *SKILLS.glob("*/SKILL.md"), *(ROOT / "lab").glob("*/SKILL.md")]:
+        for path in [VERIFY, PACKAGE / "SKILL.md", *(ROOT / "lab").glob("*/SKILL.md")]:
             with self.subTest(skill=path.parent.name):
                 body = path.read_text(encoding="utf8")
                 self.assertTrue(body.startswith("---\n"))
@@ -174,11 +182,11 @@ class Catalog(unittest.TestCase):
                 self.assertNotIn("example.md", sections["edit"])
                 self.assertIn("Actual exercise.", sections["edit-1"])
 
-    def test_verify_covers_recommended_skills(self):
+    def test_verify_covers_guides(self):
         guide = (ROOT / "benchmarks/EVALUATION.md").read_text(encoding="utf8")
         exercises = dict(heading_sections(guide, level=2))
 
-        # The task handoff mentions express as background. Look for both forms of the skill.
+        # The task handoff mentions express as background. Look for both forms of the guidance.
         links = re.findall(r"\[([^\]]+)\]\([^)]+/EVALUATION\.md#([^)]+)\)", VERIFY.read_text(encoding="utf8"))
         for name in NAMES:
             with self.subTest(skill=name):
@@ -187,7 +195,7 @@ class Catalog(unittest.TestCase):
                 for anchor in targets:
                     references = re.findall(r"\]\(([^)]+)\)", exercises.get(anchor, ""))
                     files = [ref.partition("#")[0] for ref in references]
-                    self.assertIn(f"../skills/{name}/SKILL.md", files, anchor)
+                    self.assertIn(f"../skills/agent-company/references/{name}/guide.md", files, anchor)
                     self.assertIn(f"../PROMPTS.md#{name}", references, anchor)
 
     def test_map_references(self):
@@ -330,18 +338,18 @@ class Catalog(unittest.TestCase):
 
         guides = [ROOT / name for name in (
             "AGENTS.md", "README.md", "CONTRIBUTING.md", "benchmarks/EVALUATION.md")]
-        for path in [VERIFY, *guides, ROOT / "benchmarks/PRACTICE.md",
+        for path in [VERIFY, ROOT / "native/AGENTS.md", *guides, ROOT / "benchmarks/PRACTICE.md",
                      ROOT / "SECURITY.md", ROOT / "docs/PRODUCT.md", ROOT / "docs/DESIGN.md",
                      ROOT / "docs/CAPABILITIES.md", ROOT / "PROMPTS.md", *(ROOT / "handbook").rglob("*.md"),
-                     *SKILLS.rglob("*.md"), *(ROOT / "lab").rglob("*.md")]:
+                     *PACKAGE.rglob("*.md"), *(ROOT / "lab").rglob("*.md")]:
             text = path.read_text(encoding="utf8")
             if path in guides and (ROOT / "dev.py").is_file() and not (ROOT / "discovery").exists():
                 text = text.partition("\n## Source checkout\n")[0]
             for invocation in re.findall(r"(?:^|`)\$([a-z][a-z0-9-]*)", text, re.M):
-                self.assertIn(invocation, NAMES | LAB, path)
+                self.assertIn(invocation, {"agent-company"} | LAB, path)
             # A skill can be copied without the rest of the catalog.
             boundary = ROOT
-            for catalog in (SKILLS, ROOT / "lab"):
+            for catalog in (ROOT / "skills", ROOT / "lab"):
                 if path.is_relative_to(catalog):
                     boundary = catalog / path.relative_to(catalog).parts[0]
                     break
@@ -363,7 +371,7 @@ class Catalog(unittest.TestCase):
                     self.assertIn(fragment, anchors(page), reason)
 
     def test_task_record_boundary(self):
-        writer = SKILLS / "task-writer"
+        writer = GUIDES / "task-writer"
         for path in (writer / "assets/task-brief.md", writer / "references/feature-example.md"):
             with self.subTest(path=path.name):
                 headings = re.findall(r"^## (.+)$", path.read_text(encoding="utf8"), re.M)
@@ -371,7 +379,7 @@ class Catalog(unittest.TestCase):
                 self.assertEqual(headings.count("Results"), 1)
 
     def test_saved_lesson_and_feedback_are_separable(self):
-        capture = ROOT / "skills/capture"
+        capture = GUIDES / "capture"
         guide = (capture / "README.md").read_text(encoding="utf8")
         example = guide.split("## Saved note\n", 1)[1].split("```markdown\n", 1)[1].split("\n```", 1)[0]
         _, header, body = example.split("---\n", 2)
@@ -393,7 +401,7 @@ class Catalog(unittest.TestCase):
             self.assertIn("Matching school days corrected a false decline.", feedback)
 
     def test_temporary_lesson_index(self):
-        entries = runpy.run_path(str(ROOT / "skills/capture/scripts/index.py"))["entries"]
+        entries = runpy.run_path(str(GUIDES / "capture/scripts/index.py"))["entries"]
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder).resolve()
             (root / "period.md").write_text(
@@ -410,7 +418,7 @@ class Catalog(unittest.TestCase):
                 list(entries(root / "missing"))
 
     def test_preview_continues_after_non_utf8_notes(self):
-        script = SKILLS / "capture/scripts/index.py"
+        script = GUIDES / "capture/scripts/index.py"
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder).resolve()
             (root / "archive.md").write_bytes("# Old register".encode("utf-16"))
@@ -428,7 +436,7 @@ class Catalog(unittest.TestCase):
             self.assertEqual(before, {p: p.read_bytes() for p in root.iterdir()})
 
     def run_index(self, root, *args):
-        result = subprocess.run([sys.executable, "-IB", SKILLS / "capture/scripts/index.py", root, *args],
+        result = subprocess.run([sys.executable, "-IB", GUIDES / "capture/scripts/index.py", root, *args],
                                 text=True, encoding="utf-8", capture_output=True)
         self.assertEqual(result.returncode, 0, result.stderr)
         return result.stdout.splitlines()
@@ -479,7 +487,7 @@ class Catalog(unittest.TestCase):
             self.assertEqual(self.run_index(root, "--page", "1", "--", "--page=2"),
                              ["options | # Try --page=2"])
             for page in ("0", "-1"):
-                result = subprocess.run([sys.executable, "-IB", SKILLS / "capture/scripts/index.py",
+                result = subprocess.run([sys.executable, "-IB", GUIDES / "capture/scripts/index.py",
                                          root, "--page", page], capture_output=True, encoding="utf-8")
                 self.assertNotEqual(result.returncode, 0)
                 self.assertIn("--page", result.stderr)
@@ -495,7 +503,7 @@ class Catalog(unittest.TestCase):
                 start = datetime.now(timezone.utc).date()
                 result = subprocess.run(
                     [sys.executable, "-IB", "scripts/append.py", note, key, outcome, detail],
-                    cwd=SKILLS / "capture", capture_output=True)
+                    cwd=GUIDES / "capture", capture_output=True)
                 end = datetime.now(timezone.utc).date()
                 if reject:
                     self.assertNotEqual(result.returncode, 0)

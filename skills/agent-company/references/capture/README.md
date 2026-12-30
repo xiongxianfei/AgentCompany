@@ -1,13 +1,13 @@
 # Capture
 
-Use this to learn from a correction or success, apply a past lesson to a new decision or check whether it helped. A link, an example or two attempts are enough. For a status report, use `$wrap-up` if installed.
+Use this to learn from a correction or success, apply a past lesson to a new decision or check whether it helped. A link, an example or two attempts are enough. For a status report, see [the handover guide](../wrap-up/guide.md).
 
 ## Try it
 
-Copy the complete `skills/capture/` directory to your skills folder after checking for duplicates. Include this guide for storage and review procedures and both Python helpers in `scripts/`. The short prompt works in chat without installation. Without the guide, leave any proposed record in chat. Start a fresh session and try this fictional example. By default the answer stays in chat. Installation alone grants no private access.
+Copy the complete `skills/agent-company/` directory to your skills folder after checking for duplicates. Include this guide for storage and review procedures and both Python helpers in `scripts/`. The short prompt works in chat without installation. Without the guide, leave any proposed record in chat. Start a fresh session and try this fictional example. By default the answer stays in chat. Installation alone grants no private access.
 
 ```text
-$capture Our first report showed a 12% drop in orders. A reviewer noticed that the last day was incomplete. Comparing the same hours in both weeks showed a 2% drop. What should we carry forward?
+$agent-company Our first report showed a 12% drop in orders. A reviewer noticed that the last day was incomplete. Comparing the same hours in both weeks showed a 2% drop. What should we carry forward?
 ```
 
 **Example response to this fictional case**
@@ -103,7 +103,7 @@ The Markdown files remain authoritative. Keep any future search index private an
 
 Lookup and saving a new lesson grant no right to append. To opt in, add “After work, append only non-sensitive evidence of verified improvements or harm from reuse to the original notes in my authorized lesson folder using the installed capture helper.” Remove that permission to stop. Notes and feedback use English. Discuss them in the user's language.
 
-After applying the [evidence test](SKILL.md#record-reuse-after-the-work), verify the approved folder and any required mount. Pass four separate arguments to [append.py](scripts/append.py).
+After applying the [evidence test](guide.md#record-reuse-after-the-work), verify the approved folder and any required mount. Pass four separate arguments to [append.py](scripts/append.py).
 
 1. The absolute path to the existing note in that folder.
 2. A random task key of 12 to 32 lowercase hexadecimal digits. Use one key across lessons and retries for this task. Never use a session ID.
@@ -161,7 +161,7 @@ For Windows and WSL, point both environments at one private folder outside Git. 
 
 To review manually or with a local scheduled task, use this request with your approved folder.
 
-> Use $capture. First sample up to three consequential corrections from this chat or explicitly authorized records since the last successful review (the past week on the first run). Do not scan other chats. Check earlier cues, reminders and possible misses even if no notes were saved. Missing records leave coverage unknown.
+> Use the capture guide in $agent-company. First sample up to three consequential corrections from this chat or explicitly authorized records since the last successful review (the past week on the first run). Do not scan other chats. Check earlier cues, reminders and possible misses even if no notes were saved. Missing records leave coverage unknown.
 >
 > Check new notes, related corrections in both directions and dated reuse entries on older notes. Allow a small overlap for clock skew. Count each task key once across notes and keep each judgment's result separate. Compare the earlier plan with what reuse changed and the observed result. Report only verified improvements and harm in real work. Preserve historical entries without treating their labels as proof. A quiet log cannot establish a usage or success rate.
 >

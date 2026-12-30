@@ -1,10 +1,3 @@
----
-name: teach-me
-description: >
-  Help someone learn a method from real work, understand where their attempt went wrong or practice choosing the method independently. Use for walkthroughs, feedback and guided practice, including when someone explains their own attempt and wants to improve it.
-license: Apache-2.0
----
-
 # Teach me
 
 Use the learner's language. Start from their task or the most recent substantive work and what they want to do independently. Follow the latest turn. A quick “why?” may need only a brief explanation. A mistake alone is no reason to start a lesson. Skip the menu of teaching styles.
