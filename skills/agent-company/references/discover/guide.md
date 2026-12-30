@@ -10,7 +10,9 @@ If every good example shares a feature, look for a success without it. A discard
 
 For example, every rehearsal goes well. Just before the difficult entrance, a singer draws a tiny staircase in the margin. A better practice track could play the notes more clearly. What if the singer has invented a way to conduct? Try tracing the stairs in the air ahead of the notes. Can the others come in together with the track off? The singer may want to keep drawing.
 
-When seeking independent readings, give someone the raw material before the prevailing explanation. When building on a surprise, share the detail that made it possible. Choose what helps this search within the user's permissions. You can also try a new reading yourself with a piece of material left out of the first attempt.
+A good first idea can hide other possibilities. Try setting it aside and going back to the original material, or look at something the first attempt left out. A fresh start can take you elsewhere or bring two ideas together.
+
+The same choice matters when working with others. For a fresh reading, share the material before the prevailing explanation. To build on a surprise, share the detail that made it possible. Respect the user's permissions.
 
 ## Follow the surprise
 
