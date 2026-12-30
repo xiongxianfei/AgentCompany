@@ -2,7 +2,8 @@
 
 Open [maps.html](maps.html) locally. The file works offline without a build. Edit its data directly. Keep [practice.html](practice.html) alongside it for the optional [independent practice](../handbook/independent-practice.md) links. Both pages also work on their own.
 
-- Edit each need once in `tree`. Each area has a name and rows of `[action, coverage, entry points, rationale, optional comparison]`. List the usual starting point first. Area details show every entry point. Only skills get matrix rows. Use `[]` for a gap. Counts and overlaps follow automatically.
+- Edit each need once in `tree`. Each area has a name and rows of `[action, coverage, entry points, rationale, optional comparison, optional direct request]`. List the usual starting point first. Area details show every entry point. Only skills get matrix rows. Use `[]` for a gap. Counts and overlaps follow automatically.
+- Edit the short Chinese request for `take-over` in its delivery row. The overview (**合稿交付**) looks it up by primary entry. The action and area views use the same text. Keep the recipient, task and permission limits inside the copied text and example facts outside it. Maintain the full prompts in the [catalog](../PROMPTS.md).
 - Update the skill’s entry in `skills` once. Keep its role, level, decisive observation, source PR, remaining limitation and next check together. The legend and matrix use that entry. The optional `lab` flag tracks release status separately.
 - Edit the overview in `stages`. List `work` and `learn` in reading order and put shared help in `support`. The travel times above `stages` feed both the overview and the growth map.
 - In `routes`, each scenario links to an exact action name in `tree` and optionally another view by title. The panel reads coverage from that action and maturity from its first linked skill, if any. When renaming either link target, update its references and try the affected cells.

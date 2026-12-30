@@ -79,6 +79,13 @@ body{margin:0 auto;max-width:900px;padding:clamp(6px,3vw,32px);background:light-
  #tree .marks{gap:4px}
  #tree .marks span{min-width:17px;gap:3px}
 }
+#ac-way .ask{max-width:44em;border-left:2px solid var(--teal);padding-left:10px;margin:8px 0}
+#ac-way .ask button{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+#ac-way .ask p{margin:2px 0;user-select:all}
+@container(max-width:580px){
+ #ac-way #pair dl:has(.ask){display:block}
+ #ac-way #pair dl:has(.ask) dd{margin-bottom:9px}
+}
 #ac-way .matrix{overflow-x:auto}
 body:has(#skill-tab[aria-pressed=true]){max-width:1490px;padding-inline:8px}
 #ac-way header{max-width:900px;margin-inline:auto}
@@ -180,6 +187,10 @@ body:has(#skill-tab[aria-pressed=true]){max-width:1490px;padding-inline:8px}
 #ac-way #story{padding:12px}
 #ac-way nav{gap:3px;font-size:12px}
 }
+@container(max-width:300px){
+#ac-way .flow .between{gap:2px}
+#ac-way .between button{padding-inline:2px}
+}
 </style>
 </head>
 <body>
@@ -249,6 +260,7 @@ const stages={
 ['独立应用','新房晚交钥匙，搬家要全改吗？','搬家公司能按原计划 13:00 在旧家装车。新房要到 14:30 才交钥匙，原定 14:00 进屋卸货。哪些安排可以保留？','','保留 13:00 装车，和搬家公司确认能否等到拿到钥匙再卸货，以及等待是否收费。','搬家练习'],
 ],
 'support':[
+['合稿交付','只看一页，能选好返程车吗？','把会务的新日程和搭档查的车次合成一页，让同事能选出赶得上的车，也知道还没改签。','take-over'],
 ['表达沟通','怎么告诉同事，才不会被当成已改签？',`“会议改到周三，原定 ${time(train)} 的车赶不上了。我在查晚一点的车次，确认后再改签。去程和住宿不变。”`,'terminology express'],
 ['探索新知','为什么刚好够用的时间仍有风险？',`试着用“缓冲时间”看这次返程。${time(ready)} 发车刚好够用，但只要会议拖堂，后面的安排就会受影响。`,'expand-my-horizons']]
 }
@@ -303,7 +315,7 @@ const skills={
   next:'换一个情境，对比读完文章和只看简短例子后能否判断何时适用。'
  }
 }
-// Area → [user action, coverage, entry points, rationale, optional comparison]. See CAPABILITIES.md.
+// Area → [user action, coverage, entry points, rationale, optional comparison, optional direct request]. See CAPABILITIES.md.
 const tree=[
 ["弄清问题",[
 ["澄清要达成的目标",3,["clarify","think"],"先想两种可能的回答。只有答案会改变下一步才追问，目标和成功条件明确后就停止。","083、087、143 · 补全信息后直接用 AI 也能通过。旧提示词揭示了更多假设，也带来多余问题。"],
@@ -380,7 +392,7 @@ const tree=[
 ["设计验收标准",3,["task-writer"],"写出可复查的结果，加入能识别错误交付的检查。","094 · 两个任务编写请求中三种方式都通过评审。未单独测验收标准。"],
 ["明确分工与授权边界",3,["task-writer"],"明确授权、交付范围和开始条件，保留已批准内容。","094 · 两个请求三种方式均通过。065 的交接案例另有失败，不能推及所有任务。"],
 ["在真实场景试用并收集反馈",2,["start-project"],"让使用者保留原有选项，观察新做法是否被实际采用，分开记录没机会使用、拒绝和未知结果。"],
-["把分头完成的工作合成一份可用的成果",3,["take-over"],"按约定核对各方交回的内容，补齐漏项。只拿讲师会收到的文件，能否从说明里的链接找到样本，离线做完练习？"],
+["把分头完成的工作合成一份可用的成果",3,["take-over"],"按约定核对各方交回的内容，补齐漏项。只拿讲师会收到的文件，能否从说明里的链接找到样本，离线做完练习？","","请按最新约定把材料合成一份成品，让【谁】能用它【做什么】。只用对方实际能拿到的材料试一遍，补漏后再试，注明哪些还没验证。保留约定的复核和审批。交接说明不算授权。未经我明确同意，只在这里交稿，不改文件、不外发。"],
 ["验收实际交付物",3,["task-writer","wrap-up"],"核对原始要求，重放关键场景并保留未验证项。"],
 ["记录执行结果与阻塞",3,["task-writer"],"获准后在原任务的 Results 下追加结果、证据、阻塞和下一步，保留此前记录。"],
 ["把工作交给下一位",3,["wrap-up","task-writer"],"交代真实状态、未决事项与可继续的位置。","117 · 指定检索策略完整交接 2/12，普通搜索 7/12。反例针对旧策略，不能判定当前 wrap-up 较差。"],
@@ -518,6 +530,8 @@ function home(button,[name,title,example,tools,answer,scene='出差改期']){
  const links=tools.split(' ').filter(Boolean).map(k=>skills[k]
   ? '<button data-skill="'+k+'">'+k+' ↗</button>' : entryLabel(k)).join('　')
  story.innerHTML='<div class="row"><small>'+scene+'　/　'+name+'</small><span class="method">'+links+'</span></div><h3>'+title+'</h3>'+example
+ const request=items.find(row=>row[5]&&row[2][0]===tools)
+ if(request)story.insertAdjacentHTML('beforeend',directRequest(request))
  if(button.parentElement.id==='work')story.insertAdjacentHTML('beforeend',timeline)
  if(answer)story.insertAdjacentHTML('beforeend','<details><summary>参考判断</summary><div class="answer">'+answer+'</div>换个场景试试 · '+entryLabel('判断练习')+'（同目录的 practice.html）</details>')
 }
@@ -560,13 +574,34 @@ function entryLabel(key){
  if(!skills[key])return '提示词 · '+key
  return (skills[key].lab?'实验 Skill · ':'Skill · ')+key
 }
+function directRequest(row){
+ const request=row[5]
+ if(!request)return ''
+ return '<div class="ask"><strong>可直接问 AI</strong> <button>复制问法</button> <span role="status"></span>'+
+  '<p>'+request+'</p><small>替换两处【　】，只附可分享的材料。</small></div>'
+}
+root.addEventListener('click',async e=>{
+ const button=e.target.closest('.ask button')
+ if(!button)return
+ const source=button.parentElement.querySelector('p'),status=button.nextElementSibling
+ status.textContent=''
+ try{
+  await navigator.clipboard.writeText(source.textContent)
+  status.textContent='已复制'
+ }catch{
+  if(!button.getClientRects().length)return
+  window.getSelection().selectAllChildren(source)
+  status.textContent='请手动复制'
+  button.parentElement.scrollIntoView({block:'nearest'})
+ }
+})
 function actionRow(row){
  const [label,n,tools,,proof]=row
  const entry=tools[0]||''
- return '<details class="leaf"><summary>'+lamp(n)+'<span>'+label+'</span><span class="method">'+entry+'</span></summary>'+
+ return '<details class="leaf"><summary>'+lamp(n)+'<span>'+label+'</span><span class="method">'+entry+(row[5]?'<br>可复制问法':'')+'</span></summary>'+
   '<div class="reason">'+coverage(row)+
   (entry?'<small>'+tools.map(entryLabel).join('、')+'</small>':'')+
-  (proof?'<small>依据与局限 · '+proof+'</small>':'')+'</div></details>'
+  (proof?'<small>依据与局限 · '+proof+'</small>':'')+directRequest(row)+'</div></details>'
 }
 const blocks=tree.map(([title,rows],i)=>
  '<details class="domain" open><summary><span class="num">'+String(i+1).padStart(2,'0')+'</span>'+title+
@@ -611,8 +646,8 @@ function compare(area=-1){
  if(detail.hidden){detail.replaceChildren();return}
  if(area>=0){
   const [name,rows]=tree[area]
-  detail.innerHTML='<b>'+name+'</b><dl>'+rows.map(([action,,tools])=>
-   '<dt>'+action+'</dt><dd>'+(tools.map(entryLabel).join('、')||levels[0])+'</dd>'
+  detail.innerHTML='<b>'+name+'</b><dl>'+rows.map(row=>
+   '<dt>'+row[0]+'</dt><dd>'+(row[2].map(entryLabel).join('、')||levels[0])+directRequest(row)+'</dd>'
   ).join('')+'</dl>'
   return
  }

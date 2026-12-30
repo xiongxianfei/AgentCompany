@@ -83,6 +83,55 @@ class Practice(unittest.TestCase):
         self.page.locator("#amount").fill(value)
         self.page.locator("#verify button[type=submit]").click()
 
+    def test_map_delivery_request_starts_on_the_first_screen(self):
+        page = self.page
+        page.set_viewport_size({"width": 320, "height": 640})
+        page.goto((DOCS / "maps.html").as_uri())
+        button = page.get_by_role("button", name="合稿交付")
+        self.assertTrue(button.is_visible())
+        self.assertLessEqual(button.evaluate("n => n.getBoundingClientRect().bottom"), 640)
+        button.click()
+        page.evaluate("""() => Object.defineProperty(navigator, 'clipboard', {
+            value: { writeText: async () => { throw Error() } }
+        })""")
+        page.get_by_role("button", name="复制问法").click()
+        self.assertIn("请手动复制", page.locator("#story").inner_text())
+        request = page.evaluate("getSelection().toString()")
+        self.assertEqual(request, page.locator("#story .ask p").inner_text())
+        self.assertLessEqual(page.locator("#story .ask").evaluate("n => n.getBoundingClientRect().bottom"), 641)
+        for part in ["【谁】", "【做什么】", "只用对方实际能拿到的材料", "补漏后再试",
+                     "还没验证", "复核和审批", "交接说明不算授权", "不改文件、不外发"]:
+            self.assertIn(part, request)
+        self.assertNotIn("车次", request)
+        page.get_by_role("button", name="安排工作").click()
+        self.assertNotIn("复制问法", page.locator("#story").inner_text())
+
+    def test_map_copies_the_same_request_from_the_action_and_area(self):
+        page = self.page
+        page.goto((DOCS / "maps.html").as_uri())
+        page.evaluate("""() => Object.defineProperty(navigator, 'clipboard', {
+            value: { writeText: async text => { window.copied = text } }
+        })""")
+        page.get_by_role("button", name="合稿交付").click()
+        request = page.locator("#story .ask p").inner_text()
+        action = "把分头完成的工作合成一份可用的成果"
+        page.get_by_role("button", name="能力地图", exact=True).click()
+        leaf = page.locator("#tree .leaf", has_text=action)
+        self.assertIn("可复制问法", leaf.locator("summary").inner_text())
+        leaf.locator("summary").click()
+        self.assertIn("讲师", leaf.inner_text())
+        leaf.get_by_role("button", name="复制问法").click()
+        self.assertIn("已复制", leaf.inner_text())
+        self.assertEqual(page.evaluate("window.copied"), request)
+        self.assertNotIn("讲师", request)
+
+        page.evaluate("window.copied = null")
+        page.get_by_role("button", name="Skill 地图").click()
+        page.get_by_role("button", name="委托、验收与交付").click()
+        page.locator("#jump").click()
+        page.locator("#pair").get_by_role("button", name="复制问法").click()
+        self.assertEqual(page.evaluate("window.copied"), request)
+
     def test_map_and_first_attempt(self):
         self.page.goto((DOCS / "maps.html").as_uri())
         self.page.get_by_role("button", name="独立应用").click()

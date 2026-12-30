@@ -31,6 +31,8 @@ The manager needs a forecast, so leave approval out. How much spare capacity can
 
 **When can you stop checking?** Suppose one seat is available and two are uncertain. At $30 per seat, sold individually, the extra cost is $150 to $210 a month. “Will $210 cover it?” Yes. “Exactly how much will we pay?” Check the reservations first.
 
+**Fixing this every month?** “Correct today’s forecast and update a copy of my usual sheet for next month. Count only seats we can reassign. Show me what happens when one more seat is released. Leave ordering to me.” Keep the pricing rule with the calculation. If seats come only in packs of ten at $300, both six and seven new seats cost $300.
+
 </details>
 
 ## Use it on your work
@@ -39,7 +41,7 @@ Start with something you're curious about, a draft you can share or a past attem
 
 - **I wonder what this could become.** “We found an old recording of our choir. What could we try with it at rehearsal?” [Explore an unfamiliar idea](lab/expand-my-horizons/README.md#try-it) (experimental) or [try a first version](handbook/starting-a-project.md).
 - **I need an answer.** Say who needs to do what. Ask [think](PROMPTS.md#think) for advice. For routine work, ask directly. “Just the result” skips coaching.
-- **I’m still doing the last part myself.** “Take over the work in this folder. Prepare the kit the trainer can use offline. Leave publication to me.” Try [take-over](PROMPTS.md#take-over) or [see it on AgentCompany](handbook/finishing-work.md).
+- **I’m still piecing everyone’s work together.** “Turn these files into a kit the trainer can use offline. Try it with just the kit. Leave sending to me.” Try [take-over](PROMPTS.md#take-over) or [check what still needs you](handbook/finishing-work.md#what-if-i-might-join-in).
 - **Something feels wrong.** Describe what happened. [Trace a failed attempt](PROMPTS.md#step-back) or [find what a report leaves out](handbook/best-practices.md#did-we-cancel-fewer-lessons).
 - **I need a better idea.** Start with the last attempt. [What could a choir try tonight](handbook/starting-a-project.md#would-a-perfect-solution-help) before building an app?
 - **I want to try first.** “Let me decide what to check. Wait for my answer.” Try [teach-me](PROMPTS.md#teach-me) for practice in another setting.
@@ -49,7 +51,7 @@ If your usual tools work, keep the check and stop there. You can [work on paper]
 
 ## Recommended skills
 
-Open the [interactive maps (Chinese)](docs/maps.html) locally to find help, compare skills and explore what to improve next. See [how to maintain the maps](docs/CAPABILITIES.md).
+Open the [interactive maps (Chinese)](docs/maps.html) locally to find help, compare skills and explore what to improve next. To combine work from several people or assistants, choose **合稿交付** on the first screen and copy the request. See [how to maintain the maps](docs/CAPABILITIES.md).
 
 Open a question for an example. Copy the prompt's text block and add your request. In Codex, [install the skills](#optional-codex-setup) you use often. The [project instructions](native/AGENTS.md#adapt-to-the-work) help Codex choose how to respond even when you omit the skill name. Automatic selection can miss.
 
