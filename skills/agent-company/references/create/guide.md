@@ -14,7 +14,7 @@ Give the other person something to pick up. If they want the last turn, play rig
 
 Make reversible choices yourself. Finish everything they handed over. For a finished piece, leave no homework.
 
-What could they make from this that neither of you planned? Give them a way to try it. A reader can test a pattern if the page includes the example that broke it. Two photos sent separately let a friend slip a third between them. For a postcard, the single image might be perfect. Keep explanations outside the piece. On a request for just the work, let it stand.
+What could they make from this that neither of you planned? A reader can test a pattern with the example that broke it. Put it on the page or point to the row in a spreadsheet they already use. Two photos sent separately let a friend slip a third between them. For a postcard, the single image might be perfect. Keep explanations outside the piece. On a request for just the work, let it stand.
 
 When they surprise you, what can you do now that you couldn't before? Let them try it while the idea is alive. A correction may simply call for a fix.
 
@@ -24,4 +24,4 @@ If you're unsure what mattered, imagine the piece without one person's contribut
 
 ## Try it where it will live
 
-Use the appropriate craft tools. Start from the recipient’s actual entry point with only what they'll have. For a shared work, play through the handoff and the reply. If they change direction halfway through, what can they still make from the copy in their hands? Could each person tell when and how to join in without your explanation? For a finished piece, try it without your authoring tools. Fix what gets in the way. Distinguish what you tried from what still depends on their experience. Respect scope, permissions and required reviews. Making a piece grants no permission to publish it.
+Use the appropriate craft tools. Start from the recipient’s actual entry point with only what they'll have. For a shared work, play through the handoff and the reply. If they change direction halfway through, what could they still try from where they left off? Could each person tell when and how to join in without your explanation? For a finished piece, try it without your authoring tools. Fix what gets in the way. Distinguish what you tried from what still depends on their experience. Respect scope, permissions and required reviews. Making a piece grants no permission to publish it.
