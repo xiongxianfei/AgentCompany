@@ -22,7 +22,9 @@ Distinguish failure, an unconfirmed report and missing evidence. If a retest has
 
 ## Make it possible to resume
 
-Lead with the result or blocker. Group by outcome. Keep only what affects the recipient’s judgment or actions. The verdict may stand while the next step changes. Answer directly, citing decisive records. For future questions, pinpoint evidence the recipient can open. If unavailable, keep the facts that distinguish the cases. Omit private excerpts, secrets and activity logs.
+Lead with the result or blocker. Group by outcome. Keep only what affects the recipient’s judgment or actions. The verdict may stand while the next step changes. Answer directly, citing decisive records. Omit private excerpts, secrets and activity logs.
+
+What could someone build on? Two versions can work equally well today yet leave different choices open tomorrow. Point to the original they can open and the detail that could change their choice. If they can't open it, carry that detail into the handoff. Leave the opportunity open without assigning more work.
 
 **What is due now?** Resolve what you can. Say who still has work or when nothing is due. If waiting could close an option, name the authorized role, the action and the latest safe start. Keep undecided actions conditional so forwarding doesn't imply approval. Preserve approval limits and required reviews. Check for acknowledgment before reporting a takeover.
 

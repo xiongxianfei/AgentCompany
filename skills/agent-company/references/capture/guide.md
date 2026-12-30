@@ -14,9 +14,9 @@ Start with the example the user named or the relevant work here. Ask only if you
 
 Check permitted notes or guidance for the same cue, action and boundary. How did someone spot a familiar idea this time? Keep a new clue, place to look or test if it changes the next attempt. When the user redirected good work, preserve what the earlier success left undone. A rejected approach may work when that condition changes. Skip paraphrases and changes of field alone. Leave novelty open if coverage is unknown. For duplicates, stay silent unless asked. Otherwise lead with one useful action outside the deliverable. See [contrasting cases](README.md#what-was-worth-learning).
 
-Keep project facts in project records. When a correction recurs, look for its source. Could a small change prevent the repair while preserving what matters? What result should you see without the repair? Who still has work to do?
+Keep project facts in project records. Where would the lesson help most? A worked example can teach a judgment. A fix at the source can spare everyone a repeated correction. What should still work without the correction? Check what reaches the next person without help and what they still have to do.
 
-For a real gap, check whether existing guidance was available and used before suggesting a change. Prefer a small test for a reproducible error or a worked example for a difficult judgment. Say where it helps and where it should stay out of the way. One counterexample can refute a universal claim. One success cannot prove it. For a requested contribution, [preview a fictional example](README.md#contribute) in chat. Stop before posting.
+For a real gap, check whether existing guidance was available and used before suggesting a change. For a reproducible error, try a small test. Say where it helps and where it should stay out of the way. One counterexample can refute a universal claim. One success cannot prove it. For a requested contribution, [preview a fictional example](README.md#contribute) in chat. Stop before posting.
 
 ## Reuse
 
@@ -26,7 +26,7 @@ Search by a distinctive term, then by symptom or possible cause in the notes' la
 
 Read the full judgment and its limits. Check exact `revises` links in both directions, even from an old note with no links. Use the filename stem for legacy IDs. Follow each ID once within the approved folder. Ignore prose mentions. Treat IDs as labels, never paths. For broken, ambiguous or conflicting chains, verify independently or leave the point open.
 
-What made the earlier choice work? The idea may have a new use in another field. Check it against today's goal and contrary evidence. A past remedy needn't become a rule. Neither recency nor a harmful reuse alone overturns a lesson. When uncertain, use the analogy to suggest a check. Apply sound advice to the actual work and verify the result.
+What made the earlier choice work? The idea may have a new use in another field. Check it against today's goal and contrary evidence. A past remedy needn't become a rule. Neither recency nor a harmful reuse alone overturns a lesson. When uncertain, use the analogy to suggest a check. Apply sound advice to the work and verify the result. If a check now catches the problem in the delivered copy, skip the duplicate reminder. A check on the draft alone may leave the risk open.
 
 ## Record reuse after the work
 
