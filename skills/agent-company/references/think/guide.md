@@ -22,7 +22,7 @@ Check primary sources for current behavior, working implementations for feasibil
 
 [Could the record look the same if the outcome were different?](references/methods.md#when-the-record-can-mislead) Check which step an entry proves. If an entry is missing, would the event have shown up here by now? To find omissions, start with a source that includes the missing cases. When accounts conflict, match the case, time and stage. Seek independent evidence when reports share a source.
 
-What made an earlier choice work? If that condition has changed, reconsider an option it ruled out. A lesson may change the test even when the decision stands. When several rules fit the past, look for a case where they disagree. Use what the records settle, flag unresolved conflicts and let new evidence change the answer.
+What could explain an earlier success? When several explanations or rules fit, look for a case where they disagree. Use what the records settle and flag unresolved conflicts. A changed condition can reopen a discarded option. A new goal can give an old idea a different use.
 
 Match the [claim to the evidence](references/knowledge.md#what-can-we-conclude). In a [comparison](references/knowledge.md#did-the-outcome-improve), check who was counted and how outcomes were measured. Group totals alone can't tell you how people were assigned. One feasible plan shows possibility. A guarantee must cover every allowed case still open when we commit.
 
