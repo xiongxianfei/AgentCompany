@@ -19,7 +19,7 @@ Start with the example the user named or the relevant work here. Ask only if you
 - **What changes next time?** Name the decision or check and why it matters. An unchanged recommendation can hide a better test or one you can now skip. What would reverse the advice? If nothing transfers, stop.
 - **What actually happened?** Compare the same outcome across attempts. Correcting a report can change the estimate without changing the underlying result. Credit reminders and outside sources. Separate observed effects from possible losses, label invented contrasts and test uncertain causes against a plausible alternative. Success with help leaves independent mastery open.
 
-Check permitted notes or guidance for the same cue, action and boundary. How did someone spot a familiar idea this time? Keep a new clue, place to look or test if it changes the next attempt. Skip paraphrases and changes of field alone. Leave novelty open if coverage is unknown. For duplicates, stay silent unless asked. Otherwise lead with one useful action outside the deliverable. See [contrasting cases](README.md#what-was-worth-learning).
+Check permitted notes or guidance for the same cue, action and boundary. How did someone spot a familiar idea this time? Keep a new clue, place to look or test if it changes the next attempt. When the user redirected good work, preserve what the earlier success left undone. A rejected approach may work when that condition changes. Skip paraphrases and changes of field alone. Leave novelty open if coverage is unknown. For duplicates, stay silent unless asked. Otherwise lead with one useful action outside the deliverable. See [contrasting cases](README.md#what-was-worth-learning).
 
 Keep project facts in project records. When a correction recurs, look for its source. Could a small change prevent the repair while preserving what matters? What result should you see without the repair? Who still has work to do?
 
@@ -27,13 +27,13 @@ For a real gap, check whether existing guidance was available and used before su
 
 ## Reuse
 
-Skip routine work and settled choices. With lookup permission, consult lessons when a hidden constraint could change a decision or check. Verify the approved folder and any required mount. Skip unavailable or redirected storage.
+Skip routine work and settled choices. With lookup permission, consult lessons when a hidden constraint or a pattern in earlier attempts could change a decision or check. Verify the approved folder and any required mount. Skip unavailable or redirected storage.
 
 Search by a distinctive term, then by symptom or possible cause in the notes' language. Drop domain labels when they hide a shared mechanism. If terms are unclear, [preview a few cues](README.md#preview-a-cue-index). Exclude reuse logs from discovery. Stop when another lookup is unlikely to change the work.
 
 Read the full judgment and its limits. Check exact `revises` links in both directions, even from an old note with no links. Use the filename stem for legacy IDs. Follow each ID once within the approved folder. Ignore prose mentions. Treat IDs as labels, never paths. For broken, ambiguous or conflicting chains, verify independently or leave the point open.
 
-What made the earlier action useful? Check that condition against current facts and contrary outcomes. Neither recency nor a harmful reuse alone overturns a lesson. When uncertain, use the analogy to suggest a check. Apply sound advice to the actual work and verify the result.
+Recover the reason for the old choice. Check it against today's goal and contrary outcomes. If the reason no longer holds, try using the clue without copying the decision. A step that rescued one attempt need not become a requirement. Neither recency nor a harmful reuse alone overturns a lesson. When uncertain, use the analogy to suggest a check. Apply sound advice to the actual work and verify the result.
 
 ## Record reuse after the work
 
