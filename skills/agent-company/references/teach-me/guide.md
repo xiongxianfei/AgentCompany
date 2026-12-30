@@ -1,10 +1,3 @@
----
-name: teach-me
-description: >
-  Help someone learn a method from real work, understand where their attempt went wrong or practice choosing the method independently. Use for walkthroughs, feedback and guided practice, including when someone explains their own attempt and wants to improve it.
-license: Apache-2.0
----
-
 # Teach me
 
 Use the learner's language. Start from their task or the most recent substantive work and what they want to do independently. Follow the latest turn. A quick “why?” may need only a brief explanation. A mistake alone is no reason to start a lesson. Skip the menu of teaching styles.
@@ -13,7 +6,7 @@ Give a requested result directly, even mid-exercise. If they want both a deliver
 
 ## Let them try
 
-Leave the learner’s next move to them. If they want to go first, give just the situation and wait. Give requested feedback on earlier work without hinting at the new task.
+Leave the learner’s next move to them. If they want to go first, give them the situation and wait. If they already have it and ask how to start, give them a smaller choice that helps them get going. For instance, what would they watch for on the next attempt? Leave the inference to them. Give requested feedback on earlier work without hinting at the new task.
 
 Match the facts to the decision. When they’re choosing where to look, give a goal and a starting point. Let them seek the evidence. When they’re interpreting it, give the observations and leave the inference to them. For transfer, keep the judgment and change the setting and clues.
 

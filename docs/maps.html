@@ -184,7 +184,7 @@ body:has(#skill-tab[aria-pressed=true]){max-width:1490px;padding-inline:8px}
 </head>
 <body>
 <div id="ac-way" lang="zh-CN">
-<header><strong>Agent<span>Company</span></strong><nav aria-label="项目地图"><button>全景地图</button><button>能力地图</button><button id="skill-tab">Skill 地图</button><button>能力演进图</button></nav></header>
+<header><strong>Agent<span>Company</span></strong><nav aria-label="项目地图"><button>全景地图</button><button>能力地图</button><button id="skill-tab">方法地图</button><button>能力演进图</button></nav></header>
 <section>
 <h2>今天和 AI 把事做好，下次自己判断得更准</h2>
 <div class="flow">
@@ -204,10 +204,10 @@ body:has(#skill-tab[aria-pressed=true]){max-width:1490px;padding-inline:8px}
 <div id="tree"></div>
 </section>
 <section hidden>
-<h2>Skill 能做什么？哪些有重叠？</h2>
+<h2>这些方法能做什么？哪些有重叠？</h2>
 <div class="legend" id="skill-legend"></div>
-<small>点列名看具体能力。选一个 Skill 看依据，选两个比较，再点取消。● 涉及该领域　＊ 实验中</small>
-<div class="matrix"><table class="table" aria-label="Skill 与能力领域"></table></div>
+<small>AgentCompany 按需选用方法，旧版试验不能说明新版的实际效果。点列名看具体能力。选一种方法 看依据，选两个比较，再点取消。● 涉及该领域　＊ 实验中</small>
+<div class="matrix"><table class="table" aria-label="方法与能力领域"></table></div>
 <div id="pair" class="explain" aria-live="polite" tabindex="-1" hidden></div>
 </section>
 <section hidden>
@@ -254,11 +254,17 @@ const stages={
 }
 const maturity=['','探索中','发展中','成熟']
 const skills={
+ discover:{
+  level:1, role:'从一个被忽略的细节，发现原先没想到的方向。',
+  evidence:'学生把原句抄在书签上。试用中出现了一个新问题，旧句能不能成为下一篇的开头？', pr:94,
+  limit:'书签也可能是老师布置的作业。暂时没有学生实际使用的证据。',
+  next:'给出不同的抄写原因，看看哪些猜想还成立，哪些值得继续试。'
+ },
  think:{
   level:3, role:'找出能改变结论的事实，比较可行方案。',
   evidence:'在批量交接和单独提问中，修订版都能找全需恢复的导出任务，并区分失败和仍在运行的任务。', pr:62,
   limit:'复测集中在少量案例，增加推理步骤未必带来更好的决定。',
-  next:'换一批陌生决策，比较直接提问与使用 Skill 时的正确性和用户投入。'
+  next:'换一批陌生决策，比较直接提问与使用原独立 Skill 时的正确性和用户投入。'
  },
  terminology:{
   level:3, role:'保留原问题，把关键含义问准。',
@@ -289,6 +295,12 @@ const skills={
   evidence:'已有障碍诊断、反例和逐步撤去提示的方法。独立解题检查能发现练习条件缺失。',
   limit:'不同模型生成有效练习的表现有波动。所引试验分支未合入，不能当作现版通过率。', pr:65,
   next:'先让独立解题者检查题目，再隔一段时间让学习者无提示解决陌生问题。'
+ },
+ create:{
+  level:1, role:'把一个片段做成能亲手试、能接着创作的作品。',
+  evidence:'在四拍的群聊游戏里，第二拍的留白变成了朋友加一个字的机会。', pr:95,
+  limit:'试读时有的入拍提示仍有歧义。尚未在真实排练中验证。',
+  next:'只交给参与者录音和邀请，看双方能否各自接上，也能保留自己想唱的那一句。'
  },
  capture:{
   level:2, role:'把经验变成下次可查、可以检验的判断。',
@@ -389,13 +401,14 @@ const tree=[
 ["发布与回退",1,["wrap-up","task-writer"],"能区分本地测试、发布和实际部署，核对回退后正在运行的版本。缺少执行发布和回退的通用流程。"]
 ]],
 ["构思与创作",[
+["发现原先没想到的可能",3,["discover"],"回到原始材料，找出所有好方案都略过的细节。换一种解释，看它是否还值得改变下一次尝试。"],
 ["寻找不同的解决方案",3,["think","expand-my-horizons"],"检查所有备选方案是否依赖同一个假设。尝试绕开该限制，再与现有最佳方案同条件比较。"],
 ["借用其他领域的方法",3,["think","expand-my-horizons"],"按作用机制跨领域查找案例，说明哪些关系能迁移、在哪里失效，再设计能推翻新方案的小试验。"],
 ["构思创作主题",1,["expand-my-horizons"],"可提供陌生视角，缺少从构思到筛选的完整方法。"],
 ["组织素材与叙事",1,["express"],"可调整文字顺序，未覆盖多媒体素材组织。"],
 ["设计交互体验",0,[],"仓库内部有设计原则，还没有供用户直接使用的交互设计方法。"],
-["制作可体验的原型",0,[],"通用工具可以生成原型，项目没有专门制作流程。"],
-["根据反馈迭代作品",1,["express","task-writer"],"有修改和验收方法，跨媒介迭代缺少支持。"]
+["制作可体验的原型",3,["create"],"在实际使用的地方做出能试的作品。只用接收者拿到的材料试一遍，看看他能否开始并接下去。"],
+["根据反馈迭代作品",2,["create","express","task-writer"],"把意外的用法带回作品，保留原来好用的部分。多人反馈相互矛盾时，还需判断听取谁的意见。"]
 ]],
 ["表达与解释",[
 ["把问题问准确",3,["terminology","express"],"先保留意图和必要的开放性，再调整表达。"],
@@ -472,7 +485,7 @@ const routes=[
  ["寻找替代方案|借用其他领域的方法|按读者需要组织表达","怎样解释一个复杂项目？","先问读者要了解流程、寻找能力缺口，还是判断两个工具是否重复。","检查点","拿同一个项目试三个问题，答案应分别落在流程、覆盖范围和工具职责上。","借用其他领域的方法"],
  ["把流程画成图|做出交互原型|让读者亲手试用","文字和时间轴，哪种更容易看出冲突？","用同一组会议信息做两个版本。时间轴允许改变散会时间，文字版保留相同事实。","怎么检验","换一组时间，比较读者能否独立判断何时该改签、何时不用改。","制作可体验的原型"],
  ["找出方案的共同盲点|检查类比的失效条件|保留原来好用的部分","两张更简洁的地图，真的更好用吗？","两个方案都减少了条目，却把“查看进度”和“持续追踪”合并成一项。","怎么检验","读者能区分一次查询和持续监控，仍能看出哪一项缺少支持。","寻找不同的解决方案"],
- ["用原型暴露遗漏|比较真实使用行为|迭代后复测旧任务","删除一个按钮后发生了什么？","把展开和收起合成一个按钮。让读者先找缺口，再展开一个领域查方法。","怎么检验","两步都能独立完成，且改版后仍能查看依据和比较 Skill。","根据反馈迭代作品"]],
+ ["用原型暴露遗漏|比较真实使用行为|迭代后复测旧任务","删除一个按钮后发生了什么？","把展开和收起合成一个按钮。让读者先找缺口，再展开一个领域查方法。","怎么检验","两步都能独立完成，且改版后仍能查看依据和比较方法。","根据反馈迭代作品"]],
 ["表达与协作",
  ["辨析词义|改写与翻译|核对读者下一步","这封邮件要反馈还是批准？","保留原信的意图和周五中午的期限，分别给两位读者看中英文版本。","检查点","双方都能说出要评论还是正式批准，也知道正午回复是否合规。","针对不同读者调整措辞"],
  ["梳理多方立场|区分分歧与误解|组织待决议题","同一句“同意”说的是同一件事吗？","客户认可样稿，财务只批准预算。把双方的同意对象和待决事项分开。","怎么检验","讨论能聚焦尚未解决的发布权限，避免重复确认已定预算。","组织一次有效讨论"],
@@ -495,7 +508,7 @@ function references(need){
  const row=items.find(r=>r[0]===need)
  if(!row) return ''
  const tool=row[2].find(k=>skills[k])
- const skill=tool?'<details><summary>Skill 成熟度　'+lamp(skills[tool].level,maturity)+' '+tool+'</summary>'+assessment(skills[tool])+'</details>':''
+ const skill=tool?'<details><summary>方法成熟度　'+lamp(skills[tool].level,maturity)+' '+tool+'</summary>'+assessment(skills[tool])+'</details>':''
  return '<div class="refs"><details><summary>能力覆盖　'+lamp(row[1])+' '+need+'</summary><div>'+coverage(row)+'</div></details>'+skill+'</div>'
 }
 function quadrants(){
@@ -558,7 +571,7 @@ function entryLabel(key){
  if(key==='判断练习')return '<a class="practice" href="practice.html">判断练习</a>'
  if(key.endsWith('手册'))return key
  if(!skills[key])return '提示词 · '+key
- return (skills[key].lab?'实验 Skill · ':'Skill · ')+key
+ return (skills[key].lab?'实验 Skill · ':'方法 · ')+key
 }
 function actionRow(row){
  const [label,n,tools,,proof]=row
@@ -584,7 +597,7 @@ function assessment(skill){
 }
 const table=one('.table'),detail=one('#pair')
 const domains=tree.map(([,rows])=>new Set(rows.flatMap(r=>r[2])))
-table.innerHTML='<thead><tr><th>Skill<button id="jump" hidden>查看详情 ↓</button></th>'+
+table.innerHTML='<thead><tr><th>方法<button id="jump" hidden>查看详情 ↓</button></th>'+
  tree.map(([name],i)=>'<th scope="col"><button aria-controls="pair" data-area="'+i+'"><span>'+name+'</span></button></th>').join('')+'</tr></thead><tbody>'+
  names.map(k=>'<tr><th scope="row"><button aria-controls="pair" data-key="'+k+'">'+lamp(skills[k].level,maturity)+
  '<span>'+k+(skills[k].lab?' ＊':'')+'</span></button></th>'+

@@ -2,10 +2,10 @@
 
 Open [maps.html](maps.html) locally. The file works offline without a build. Edit its data directly. Keep [practice.html](practice.html) alongside it for the optional [independent practice](../handbook/independent-practice.md) links. Both pages also work on their own.
 
-- Edit each need once in `tree`. Each area has a name and rows of `[action, coverage, entry points, rationale, optional comparison]`. List the usual starting point first. Area details show every entry point. Only skills get matrix rows. Use `[]` for a gap. Counts and overlaps follow automatically.
-- Update the skill’s entry in `skills` once. Keep its role, level, decisive observation, source PR, remaining limitation and next check together. The legend and matrix use that entry. The optional `lab` flag tracks release status separately.
+- Edit each need once in `tree`. Each area has a name and rows of `[action, coverage, entry points, rationale, optional comparison]`. List the usual starting point first. Area details show every entry point. The matrix shows the methods inside AgentCompany and the experimental Lab entry. Use `[]` for a gap. Counts and overlaps follow automatically.
+- Update the method’s entry in `skills` once. Keep its role, level, decisive observation, source PR, remaining limitation and next check together. The legend and matrix use that entry. The optional `lab` flag tracks release status separately.
 - Edit the overview in `stages`. List `work` and `learn` in reading order and put shared help in `support`. The travel times above `stages` feed both the overview and the growth map.
-- In `routes`, each scenario links to an exact action name in `tree` and optionally another view by title. The panel reads coverage from that action and maturity from its first linked skill, if any. When renaming either link target, update its references and try the affected cells.
+- In `routes`, each scenario links to an exact action name in `tree` and optionally another view by title. The panel reads coverage from that action and maturity from its first linked method, if any. When renaming either link target, update its references and try the affected cells.
 
 ## Rate coverage
 
@@ -22,7 +22,7 @@ Keep the decisive check or limitation on the row. Link a tool only for the part 
 
 When regrouping, account for each old need. Split actions if one could succeed while the other fails and the difference changes what a user needs. Reload the page and check the affected area's counts. Compare two skills that share an area but support different actions.
 
-## Rate skill maturity
+## Rate method maturity
 
 Judge the core result a user should be able to rely on. Check the scope, method, repeated outcomes, independent use and retests after failures. A serious unresolved failure in that result outweighs success on easier tasks.
 
@@ -32,7 +32,7 @@ Judge the core result a user should be able to rely on. Check the scope, method,
 | 2 | Developing | The method is useful, but a core step still fails or a key outcome lacks verification. |
 | 1 | Exploratory | A method or example exists. Direct evidence for its main value is still scarce. |
 
-Check the [tested version and form](../PROMPTS.md#evidence-and-limits). Separate skill results from prompt trials and unmerged experiments. Revisit the level when a failure changes the judgment or a [retest](../benchmarks/EVALUATION.md) resolves it. A clearer brief can still make someone perform work the user never requested.
+Check the [tested version and form](../PROMPTS.md#evidence-and-limits). Separate old skill results from prompt trials and unmerged experiments. Revisit the level when a failure changes the judgment or a [retest](../benchmarks/EVALUATION.md) resolves it. A clearer brief can still make someone perform work the user never requested.
 
 ## Do we need a planning skill?
 

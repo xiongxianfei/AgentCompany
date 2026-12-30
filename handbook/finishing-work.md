@@ -14,7 +14,7 @@ If a booklet lacks clearance, leave it out when the agreement allows that. If th
 
 ## How AgentCompany checked two fixes
 
-Two [Capture preview](../skills/capture/README.md#preview-a-cue-index) changes came with passing tests. Which fixes did a person running the command need?
+Two [Capture preview](../skills/agent-company/references/capture/README.md#preview-a-cue-index) changes came with passing tests. Which fixes did a person running the command need?
 
 - [#49](https://github.com/xiongxianfei/AgentCompany/pull/49) addressed an unreadable file that stopped the command before a later match. The fix returned the match and warned that the preview was incomplete.
 - [#50](https://github.com/xiongxianfei/AgentCompany/pull/50) addressed Windows line endings. The parser could miss the cue when given raw text. The command already converted the line endings while reading the file. The same lookup worked before and after the change.

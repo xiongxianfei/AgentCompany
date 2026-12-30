@@ -21,7 +21,7 @@ On these constructed cases, the second decision exposes nine of the fourteen fir
 
 ## Compare the chat requests
 
-Start from a completed job. For example, a venue may be able to cover every possible cleaning charge without knowing the exact bill. Try another unrelated job where matching totals hide swapped deliveries. In fresh chats, ask for a different fictional setting, one independent decision and one changed condition, with references separated at the end. Run that request alone, with the [teach-me prompt](../PROMPTS.md#teach-me) and naming the [skill](../skills/teach-me/SKILL.md). Separately try both requests in **从对话出题**. They ask for two changes, so allow for the extra work.
+Start from a completed job. For example, a venue may be able to cover every possible cleaning charge without knowing the exact bill. Try another unrelated job where matching totals hide swapped deliveries. In fresh chats, ask for a different fictional setting, one independent decision and one changed condition, with references separated at the end. Run that request alone, with the [teach-me prompt](../PROMPTS.md#teach-me) and using [guided practice](../skills/agent-company/references/teach-me/guide.md) in AgentCompany. Separately try both requests in **从对话出题**. They ask for two changes, so allow for the extra work.
 
 Hide provenance. Check that a new reader can decide from the question alone, that the original judgment matters, and that the references hold. Does a plausible change preserve the best action? Does another overturn it? An exercise can be useful on its own even if a whole batch rewards changing every answer. Check the page's ability to read the output separately.
 

@@ -2,7 +2,7 @@
 
 **Experimental · Skill and short prompt awaiting evaluation**
 
-Use this when you want a useful idea you might never have searched for. If you already know which method you want to practice, try `$teach-me` if installed.
+Use this when you want a useful idea you might never have searched for. If you already know which method you want to practice, ask AgentCompany for practice.
 
 ## Try it
 

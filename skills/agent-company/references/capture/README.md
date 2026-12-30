@@ -1,13 +1,13 @@
 # Capture
 
-Use this to learn from a correction or success, apply a past lesson to a new decision or check whether it helped. A link, an example or two attempts are enough. For a status report, use `$wrap-up` if installed.
+Use this to learn from a correction or success, apply a past lesson to a new decision or check whether it helped. A link, an example or two attempts are enough. For a status report, see [the handover guide](../wrap-up/guide.md).
 
 ## Try it
 
-Copy the complete `skills/capture/` directory to your skills folder after checking for duplicates. Include this guide for storage and review procedures and both Python helpers in `scripts/`. The short prompt works in chat without installation. Without the guide, leave any proposed record in chat. Start a fresh session and try this fictional example. By default the answer stays in chat. Installation alone grants no private access.
+Copy the complete `skills/agent-company/` directory to your skills folder after checking for duplicates. Include this guide for storage and review procedures and both Python helpers in `references/capture/scripts/`. The short prompt works in chat without installation. Without the guide, leave any proposed record in chat. Start a fresh session and try this fictional example. By default the answer stays in chat. Installation alone grants no private access.
 
 ```text
-$capture Our first report showed a 12% drop in orders. A reviewer noticed that the last day was incomplete. Comparing the same hours in both weeks showed a 2% drop. What should we carry forward?
+$agent-company Our first report showed a 12% drop in orders. A reviewer noticed that the last day was incomplete. Comparing the same hours in both weeks showed a 2% drop. What should we carry forward?
 ```
 
 **Example response to this fictional case**
@@ -32,10 +32,10 @@ You can authorize lookup independently of saving. For example, add “For this p
 
 ## Preview a cue index
 
-If you know what to look for, search directly. Otherwise, with lookup permission, check the approved folder and any required mount. From the installed skill folder, run the [optional helper](scripts/index.py) with Python 3.11+ and the actual absolute folder. For example, on Unix:
+If you know what to look for, search directly. Otherwise, with lookup permission, check the approved folder and any required mount. From the installed `agent-company/` folder, run the [optional helper](scripts/index.py) with Python 3.11+ and the actual absolute folder. For example, on Unix:
 
 ```sh
-python3 -IB scripts/index.py "$HOME/.agent-company/captures"
+python3 -IB references/capture/scripts/index.py "$HOME/.agent-company/captures"
 ```
 
 Each page shows up to 12 local previews in filename order. Nothing is saved. Add a phrase in quotes to search the filename stem and the full Recognition and Summary cues, ignoring case. For older notes the first line serves as the cue. Each excerpt shows up to 160 characters, moving to a match if needed. The helper skips notes it cannot decode as UTF-8 and warns once on standard error.
@@ -43,7 +43,7 @@ Each page shows up to 12 local previews in filename order. Nothing is saved. Add
 Several phrases match **any** of them. To narrow a broad search, replace it with a more specific phrase. If the same clue fits many notes, repeat the search with `--page 2` when prompted. Put options before `--` and phrases after it, especially if they start with a dash. Results can move if the folder changes. An empty preview leaves other wording, the body and any corrections unchecked. Stop when you can decide.
 
 ```sh
-python3 -IB scripts/index.py "$HOME/.agent-company/captures" --page 2 -- "same cutoff"
+python3 -IB references/capture/scripts/index.py "$HOME/.agent-company/captures" --page 2 -- "same cutoff"
 ```
 
 The assistant supplies translations and alternative explanations. For example, a question about empty buses with sold-out tickets might suggest “unused reservations” or “no-shows” in an English collection. Check whether passengers can still board before releasing seats. Ignore a superficially similar example when its condition fails. Treat previews as private data and check the full judgment and corrections.
@@ -103,20 +103,20 @@ The Markdown files remain authoritative. Keep any future search index private an
 
 Lookup and saving a new lesson grant no right to append. To opt in, add “After work, append only non-sensitive evidence of verified improvements or harm from reuse to the original notes in my authorized lesson folder using the installed capture helper.” Remove that permission to stop. Notes and feedback use English. Discuss them in the user's language.
 
-After applying the [evidence test](SKILL.md#record-reuse-after-the-work), verify the approved folder and any required mount. Pass four separate arguments to [append.py](scripts/append.py).
+After applying the [evidence test](guide.md#record-reuse-after-the-work), verify the approved folder and any required mount. Pass four separate arguments to [append.py](scripts/append.py).
 
 1. The absolute path to the existing note in that folder.
 2. A random task key of 12 to 32 lowercase hexadecimal digits. Use one key across lessons and retries for this task. Never use a session ID.
 3. `Improved` or `Harmful`.
 4. One non-sensitive English line of at most 500 characters comparing the earlier plan, change and verified effect. Omit names, paths, queries, transcripts and raw logs.
 
-Example for a fictional note in a test folder:
+Example from the installed `agent-company/` folder, assuming the fictional note already exists in an authorized test folder:
 
 ```sh
-python3 -I -B scripts/append.py "$PWD/attendance.md" a013ec209d47 "Improved" "The draft compared unequal periods. Matching elapsed days corrected the reported decline from 12% to 2%."
+python3 -IB references/capture/scripts/append.py "$HOME/example-notes/attendance.md" a013ec209d47 "Improved" "The draft compared unequal periods. Matching elapsed days corrected the reported decline from 12% to 2%."
 ```
 
-Run from the installed capture folder with Python 3.11+ only after checking scope and privacy. If the helper or share is unavailable, skip the append. Inspect for partial entries before retrying. Never bypass a lock, rewrite a note or use a fallback log. Check the text for English and privacy before passing it in. The helper accepts only `Improved` and `Harmful`. The caller must verify the effect and privacy before writing. A shared directory lock serializes cooperating writers. The helper verifies the original bytes and new entry. It cannot judge sensitivity, guarantee recovery after a crash or protect against other editors. If a lock persists, stop and inspect before any manual recovery.
+Run with Python 3.11+ only after checking scope and privacy. If the helper or share is unavailable, skip the append. Inspect for partial entries before retrying. Never bypass a lock, rewrite a note or use a fallback log. Check the text for English and privacy before passing it in. The helper accepts only `Improved` and `Harmful`. The caller must verify the effect and privacy before writing. A shared directory lock serializes cooperating writers. The helper verifies the original bytes and new entry. It cannot judge sensitivity, guarantee recovery after a crash or protect against other editors. If a lock persists, stop and inspect before any manual recovery.
 
 ## What was worth learning?
 
@@ -161,7 +161,7 @@ For Windows and WSL, point both environments at one private folder outside Git. 
 
 To review manually or with a local scheduled task, use this request with your approved folder.
 
-> Use $capture. First sample up to three consequential corrections from this chat or explicitly authorized records since the last successful review (the past week on the first run). Do not scan other chats. Check earlier cues, reminders and possible misses even if no notes were saved. Missing records leave coverage unknown.
+> Use the capture guide in $agent-company. First sample up to three consequential corrections from this chat or explicitly authorized records since the last successful review (the past week on the first run). Do not scan other chats. Check earlier cues, reminders and possible misses even if no notes were saved. Missing records leave coverage unknown.
 >
 > Check new notes, related corrections in both directions and dated reuse entries on older notes. Allow a small overlap for clock skew. Count each task key once across notes and keep each judgment's result separate. Compare the earlier plan with what reuse changed and the observed result. Report only verified improvements and harm in real work. Preserve historical entries without treating their labels as proof. A quiet log cannot establish a usage or success rate.
 >

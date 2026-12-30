@@ -64,4 +64,4 @@ Trace one decision through the overview. Use arrows for dependencies. Keep share
 
 Start a growth map with familiar work at the upper left. Move right to add a task, down to handle harder conditions, or both. A travel brief can lead to an itinerary, catching a late arrival that passes a date check, or replanning after a meeting moves.
 
-Distinguish proposals from available help. A gap alone says little about its value. [Coverage](CAPABILITIES.md#rate-coverage) describes available guidance. [Skill maturity](CAPABILITIES.md#rate-skill-maturity) describes reliability in tested settings. Neither establishes a gain over a direct request.
+Distinguish proposals from available help. A gap alone says little about its value. [Coverage](CAPABILITIES.md#rate-coverage) describes available guidance. [Method maturity](CAPABILITIES.md#rate-method-maturity) describes reliability in tested settings. Neither establishes a gain over a direct request.

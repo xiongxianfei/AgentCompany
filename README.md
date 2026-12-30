@@ -2,13 +2,13 @@
 
 **We want everyone to have the power to build a better world with AI.**
 
-AgentCompany offers examples, prompts and Codex skills. Try [a decision](#try-it-on-a-decision) or copy a prompt into any chat without installing anything.
+Bring an idea, a rough draft or a decision. [One Codex skill](skills/agent-company/SKILL.md) brings the methods together. Try [a decision](#try-it-on-a-decision) or copy a prompt into any chat without installing anything.
 
 - **Results.** Do better work and take on projects you couldn't manage alone.
 - **Growth.** Explore unfamiliar ideas and develop your own judgment.
 - **Creation.** Work with AI to discover and make things neither of you imagined at the start.
 
-[Getting started](handbook/getting-started.md) · [Start a project](handbook/starting-a-project.md) · [Best practices](handbook/best-practices.md) · [Prompts](PROMPTS.md) · [Codex skills](#recommended-skills) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
+[Getting started](handbook/getting-started.md) · [Start a project](handbook/starting-a-project.md) · [Best practices](handbook/best-practices.md) · [Prompts](PROMPTS.md) · [Codex skill](#one-skill-many-ways-to-help) · [Setup](#optional-codex-setup) · [Paper guide](handbook/daily-work.md)
 
 ![Four scenes. A person's orange circle meets AI's blue circle. The person's abilities grow beyond the original dotted line. Together they reach past both boundaries, where a golden whale takes shape.](docs/vision.png)
 
@@ -47,80 +47,74 @@ Start with something you're curious about, a draft you can share or a past attem
 
 If your usual tools work, keep the check and stop there. You can [work on paper](handbook/daily-work.md) without sharing your notes.
 
-## Recommended skills
+## One skill, many ways to help
 
-Open the [interactive maps (Chinese)](docs/maps.html) locally to find help, compare skills and explore what to improve next. See [how to maintain the maps](docs/CAPABILITIES.md).
+Ask in your own words. “The shorter draft lost something. Keep what made us curious and give me a version I can send.” AgentCompany can find what got cut and rewrite the brief in one reply. Say “I want to figure it out myself” to keep the judgment in your hands.
 
-Open a question for an example. Copy the prompt's text block and add your request. In Codex, [install the skills](#optional-codex-setup) you use often. The [project instructions](native/AGENTS.md#adapt-to-the-work) help Codex choose how to respond even when you omit the skill name. Automatic selection can miss.
+[Install AgentCompany](#optional-codex-setup) or explore the [interactive maps (Chinese)](docs/maps.html). The guides below are parts of the same skill. You can also copy any prompt on its own.
 
-For help with wording, [start with what the reader should understand or do](handbook/getting-started.md#help-with-wording). Otherwise choose by [what you need right now](handbook/getting-started.md#choose-by-what-you-need) or [see the judgment behind a clearer request](handbook/best-practices.md).
-
-- **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [`$think`](skills/think/SKILL.md)
-- **[How do I ask for what I mean?](#find-the-right-term)** See a concise rewrite and why it works, or check a term in context. [Prompt](PROMPTS.md#terminology) · [`$terminology`](skills/terminology/SKILL.md)
-- **[What would count as done?](#agree-on-a-task)** Draft a task someone else can verify. Spot a shortcut that would pass the checks but fail the user. [Prompt](PROMPTS.md#task-writer) · [`$task-writer`](skills/task-writer/SKILL.md)
-- **[How can I do this myself next time?](#learn-a-method)** Find where you're stuck. Get a walkthrough or try first. Practice spotting the decisive clue in an unfamiliar case. [Prompt](PROMPTS.md#teach-me) · [`$teach-me`](skills/teach-me/SKILL.md)
-- **[How will the reader take this?](#edit-for-the-reader)** Get an edit, translation or feedback on writing or speech. Learn how one choice changes the meaning. [Prompt](PROMPTS.md#express) · [`$express`](skills/express/SKILL.md)
-- **[What can we rely on?](#hand-over-a-project)** Get a read-only handover. Check what was accepted, what works and where to resume. [Prompt](PROMPTS.md#wrap-up) · [`$wrap-up`](skills/wrap-up/SKILL.md)
-- **[What should I remember from this?](#learn-from-a-decision)** Turn a success, mistake or correction into a lesson with limits. Check whether reuse helped. [Prompt](PROMPTS.md#capture) · [`$capture`](skills/capture/SKILL.md)
+- **What else could this become?** See a possibility your best attempts all overlooked and try it on your own material. [Prompt](PROMPTS.md#discover) · [Guide](skills/agent-company/references/discover/guide.md)
+- **[What am I missing?](#think-through-a-decision)** Clarify your goal, test a cause or get a recommendation. See what evidence could change it. [Prompt](PROMPTS.md#think) · [Guide](skills/agent-company/references/think/guide.md)
+- **[How do I ask for what I mean?](#find-the-right-term)** See a concise rewrite and why it works, or check a term in context. [Prompt](PROMPTS.md#terminology) · [Guide](skills/agent-company/references/terminology/guide.md)
+- **[What would count as done?](#agree-on-a-task)** Draft a task someone else can verify. Spot a shortcut that would pass the checks but fail the user. [Prompt](PROMPTS.md#task-writer) · [Guide](skills/agent-company/references/task-writer/guide.md)
+- **[How can I do this myself next time?](#learn-a-method)** Find where you're stuck. Get a walkthrough or try first. Practice spotting the decisive clue in an unfamiliar case. [Prompt](PROMPTS.md#teach-me) · [Guide](skills/agent-company/references/teach-me/guide.md)
+- **[How will the reader take this?](#edit-for-the-reader)** Get an edit, translation or feedback on writing or speech. Learn how one choice changes the meaning. [Prompt](PROMPTS.md#express) · [Guide](skills/agent-company/references/express/guide.md)
+- **Can I try it now?** Turn a fragment into a working piece and keep the part you want to make yourself. [Prompt](PROMPTS.md#create) · [Guide](skills/agent-company/references/create/guide.md)
+- **[What can we rely on?](#hand-over-a-project)** Get a read-only handover. Check what was accepted, what works and where to resume. [Prompt](PROMPTS.md#wrap-up) · [Guide](skills/agent-company/references/wrap-up/guide.md)
+- **[What should I remember from this?](#learn-from-a-decision)** Turn a success, mistake or correction into a lesson with limits. Check whether reuse helped. [Prompt](PROMPTS.md#capture) · [Guide](skills/agent-company/references/capture/guide.md)
 
 All [prompts](PROMPTS.md) work without installation. Six are prompt only — [clarify](PROMPTS.md#clarify), [step-back](PROMPTS.md#step-back), [start-project](PROMPTS.md#start-project), [take-over](PROMPTS.md#take-over), [handoff](PROMPTS.md#handoff) and [unslop](PROMPTS.md#unslop). See [evidence and limits](PROMPTS.md#evidence-and-limits) for what has been tested. Try new ideas in the [experimental Lab](#experimental-lab).
 
 ## Optional Codex setup
 
-**Install all seven in a fresh user directory.** From a clean AgentCompany checkout beside `PROMPTS.md`, run this in a Linux shell (including WSL or a Codex Cloud task). Check that the checkout contains the revision you want.
+**Install one folder.** Copy [`skills/agent-company/`](skills/agent-company/) with its references to `~/.agents/skills/` (Windows `%USERPROFILE%\.agents\skills\`) or to one project's `.agents/skills/`. Check both locations and `~/.codex/skills/` first. Preserve personal variants. For a fresh install from a checkout in Linux or WSL:
 
 ```sh
-mkdir -p "$HOME/.agents/skills" && cp -Rn skills/. "$HOME/.agents/skills/"
+mkdir -p "$HOME/.agents/skills" &&
+  test ! -e "$HOME/.agents/skills/agent-company" &&
+  cp -R skills/agent-company "$HOME/.agents/skills/"
 ```
 
-This copies the seven complete folders in [skills/](skills/). It skips existing files, so use a fresh destination for a consistent version. The [Lab](lab/) stays separate. This repository tracks its own [verify](.agents/skills/verify/SKILL.md) skill and ignores other local installs under `.agents/skills/` and settings under `.codex/`.
+**Ask normally.** Add [Adapt to the work](native/AGENTS.md#adapt-to-the-work) to your active [AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md) to help Codex choose when to use AgentCompany. Keep your own rules. Check for an overriding `AGENTS.override.md`. The root AGENTS.md here is for maintainers. The other sections in the native example are optional. Installation grants no record access.
 
-**Codex Cloud.** Each task has its own [workspace](https://learn.chatgpt.com/docs/environments/cloud-environments). A successful copy does not guarantee that the skill picker will list the skills. If a name is missing, ask directly, for example, “Read `~/.agents/skills/think/SKILL.md` and use it to evaluate my plan.” With a current checkout, you can also use `skills/think/SKILL.md` directly without installing anything.
+**Check a fresh conversation.** Try “The short brief lost something. Compare these drafts and give me one I can send.” Give it both drafts. Check the brief and the actual skill read separately. Codex [can miss implicit requests](https://learn.chatgpt.com/docs/build-skills). Try `$agent-company` explicitly or ask it to read the installed `SKILL.md`. Check that [the brief guide](skills/agent-company/references/task-writer/guide.md) and its examples also arrived. If the list looks stale, restart before copying again. Cloud, WSL and Windows each have their own workspace or home.
 
-**Install one skill or check an existing copy**
+**Coming from separate skills?** Back up earlier copies and instructions outside skill directories. Retire only the copies you mean to replace. Update saved calls and automations to say what you want in words, optionally prefixed with `$agent-company`. Keep private records and permissions unchanged.
 
-1. **Look first.** In your usual project, type `$` or run `/skills` in Codex CLI. Even a new project can see your personal skills. If the version you want is there, skip to step 4.
-2. **Choose one location.** For one project, use its `.agents/skills/` directory. For personal use, choose `%USERPROFILE%\.agents\skills` on Windows or `~/.agents/skills/` in WSL. Each environment has its own home.
-3. **Copy one complete folder.** On GitHub, choose [Code → Download ZIP](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives) and extract it. Beside `PROMPTS.md`, open [skills](skills/) or the [Lab](lab/). Copy one folder, such as [think](skills/think/), to your chosen location. Keep customized copies intact.
-4. **Check the copy you will use.** Open a fresh session in the project. If the update is missing, [restart Codex](https://learn.chatgpt.com/docs/build-skills#create-a-skill) before copying again. Check the location and files. For example, `think` can appear with just `SKILL.md` even if the [worked examples](skills/think/references/methods.md) in `think/references/` are missing. Try a familiar [example](#examples).
+For a clean, cone-mode Git sparse checkout tracking a branch that now contains the single skill, run these commands from its root. Save the first two outputs for rollback. Adding the new path before pulling keeps the old paths selected for earlier versions.
 
-**Seeing the same name twice?** [Check both locations](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills). Look in `.agents/skills` and `.codex/skills` in your home directory and in `.agents/skills` from the current directory up to the repository root. To [disable just one copy](https://learn.chatgpt.com/docs/build-skills#enable-or-disable-local-codex-skills), use its absolute `SKILL.md` path. A rule using the name affects both.
+```sh
+git rev-parse HEAD
+git sparse-checkout list
+git sparse-checkout add --skip-checks skills/agent-company
+git pull --ff-only
+```
 
-**Using the [Codex skill installer](https://learn.chatgpt.com/docs/build-skills) instead?** Give it the GitHub URL for one skill folder at the revision you want. Check where it installed the skill before retrying. A batch can stop at a duplicate after installing earlier entries.
-
-**When the choice matters, name the skill.** For example, type `$express` before your editing request. Codex can select a skill automatically. Starting with [CLI 0.176.0](https://learn.chatgpt.com/docs/build-skills), the model’s initial list shows names and locations by default. A description visible in the picker may be absent from that list.
-
-For continuing projects, merge missing instructions from [`native/AGENTS.md`](native/AGENTS.md) into your [active project instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md) without weakening local restrictions. The [root `AGENTS.md`](AGENTS.md) is for maintaining AgentCompany. Check for `AGENTS.override.md` first. Even an empty one can hide `AGENTS.md` in the same project directory.
-
-If your CLI supports `codex debug prompt-input`, run it from your usual working directory. Keep the output private. Check that your own rules and the added guidance appear. Visibility alone cannot guarantee compliance.
-
-**Moving from Project Kickoff?** Use the [start-project prompt](PROMPTS.md#start-project) without installing anything. Try the [pickup example](handbook/starting-a-project.md#what-happened-last-time). Before updating a checkout linked to your skill directory, back up the actual `project-kickoff` folder outside that checkout and all skill directories. Keep a custom copy or point its link at the backup. To retire it, move the copy or remove just the link. To roll back, restore the folder or relink to the backup and check in a new session.
-
-**Upgrading** — Replace saved calls to `editor` with `$express`. `think` now includes Search and Innovation. Replace calls to `search-and-innovation`, `thought-partner`, `think-with-me` and `challenge-me` with `$think`. Move unmodified copies you intend to replace or retire to a backup outside all skill directories. Record their original locations. Keep personal variants in place. Check that a fresh session lists each selected skill once. To roll back, set the new copies aside, restore the originals and check again.
+Check for one entry and its guides in a fresh session. To revisit the prior installation, run `git switch --detach <saved-commit>` with the saved ID and restore matching instructions. For a manual install, restore the backed-up folders instead.
 
 ## Examples
 
-Use the named skill if installed. Otherwise copy its prompt from the [catalog](PROMPTS.md) and add the request without the skill name.
+Ask directly or adapt a [standalone prompt](PROMPTS.md).
 
 ### Think through a decision
 
-Try `$think Help me clarify what this budget email should achieve.` Or copy the [clarify prompt](PROMPTS.md#clarify). Even if the reader can approve spending, you might want only a cost estimate. Check what the email should ask them to do. See [how a conversation changes the plan](skills/think/references/methods.md#when-the-goal-changes). A clear request goes straight to the work.
+Try `Help me clarify what this budget email should achieve.` Or copy the [clarify prompt](PROMPTS.md#clarify). Even if the reader can approve spending, you might want only a cost estimate. Check what the email should ask them to do. See [how a conversation changes the plan](skills/agent-company/references/think/references/methods.md#when-the-goal-changes). A clear request goes straight to the work.
 
-Try `$think We agreed twice to change our pickup address, but the courier still shows the old one. Should I submit it again?` Find out [what happened to the original request](skills/think/references/methods.md#before-trying-again) before risking a duplicate.
+Try `We agreed twice to change our pickup address, but the courier still shows the old one. Should I submit it again?` Find out [what happened to the original request](skills/agent-company/references/think/references/methods.md#before-trying-again) before risking a duplicate.
 
-Try `$think We need to match supplier records offline. What can we reuse?` If the project already settles the question, it answers directly. Otherwise it looks for suitable methods, checks their limits and suggests a small test for any new idea.
+Try `We need to match supplier records offline. What can we reuse?` If the project already settles the question, it answers directly. Otherwise it looks for suitable methods, checks their limits and suggests a small test for any new idea.
 
-Try `$think Customers keep calling us about late orders. Should we add staff?` Check when the orders first appeared on the call list. A missing order and an order waiting for a caller need [different fixes](skills/think/references/methods.md#when-two-causes-fit-the-same-symptom).
+Try `Customers keep calling us about late orders. Should we add staff?` Check when the orders first appeared on the call list. A missing order and an order waiting for a caller need [different fixes](skills/agent-company/references/think/references/methods.md#when-two-causes-fit-the-same-symptom).
 
-Try “The change merged and works on Windows. Can we close the rollout?” If WSL was also promised, [check what the evidence covers](skills/think/references/knowledge.md#what-can-we-conclude) before declaring success.
+Try “The change merged and works on Windows. Can we close the rollout?” If WSL was also promised, [check what the evidence covers](skills/agent-company/references/think/references/knowledge.md#what-can-we-conclude) before declaring success.
 
-Use [decision lessons](skills/think/references/knowledge.md), [research choices](skills/think/references/research.md) and [worked methods](skills/think/references/methods.md) when a decision turns on a hidden constraint, an uncertain precedent or competing causes. A useful check changes the plan or explains why it holds. For a [research handoff](skills/think/references/research.md#research-handoff), ask which records support a recommendation and what could change it. Existing notes can be enough.
+Use [decision lessons](skills/agent-company/references/think/references/knowledge.md), [research choices](skills/agent-company/references/think/references/research.md) and [worked methods](skills/agent-company/references/think/references/methods.md) when a decision turns on a hidden constraint, an uncertain precedent or competing causes. A useful check changes the plan or explains why it holds. For a [research handoff](skills/agent-company/references/think/references/research.md#research-handoff), ask which records support a recommendation and what could change it. Existing notes can be enough.
 
-If you start weighing the options yourself, `think` leaves room for your call. Compare [choosing a check with interpreting the evidence](skills/think/references/methods.md#how-much-help-to-give). Ask for a critique or recommendation to get it directly. Check that new information changes the plan, figures or wording when it should.
+If you start weighing the options yourself, AgentCompany leaves room for your call. Compare [choosing a check with interpreting the evidence](skills/agent-company/references/think/references/methods.md#how-much-help-to-give). Ask for a critique or recommendation to get it directly. Check that new information changes the plan, figures or wording when it should.
 
 ### Find the right term
 
-Try `$terminology Refine “Are we done?” Only the Windows and WSL release checks remain.`
+Try `Refine “Are we done?” Only the Windows and WSL release checks remain.`
 
 > **Original** — Are we done?
 >
@@ -130,55 +124,55 @@ Try `$terminology Refine “Are we done?” Only the Windows and WSL release che
 
 Ask for “just the rewrite” to skip the comparison and note. Clear wording can stand unchanged. A term question gets a direct answer. If “remember my work” could mean resuming a task or reusing a lesson, expect a brief question first.
 
-See [how to choose a better question](skills/terminology/references/questioning.md) when a proposed fix hides the goal or a check covers only part of the claim. The short prompt works on its own.
+See [how to choose a better question](skills/agent-company/references/terminology/references/questioning.md) when a proposed fix hides the goal or a check covers only part of the claim. The short prompt works on its own.
 
 ### Agree on a task
 
-[Delegating an investigation?](skills/task-writer/references/delegation.md) For substantial work, [separate the decision, evidence, deliverables, checks and authority](skills/task-writer/assets/task-brief.md) so the owner can review the terms and the worker can choose how to proceed. “Maybe we need a planning tool” leaves room to discover that a change to an existing calendar is enough.
+[Delegating an investigation?](skills/agent-company/references/task-writer/references/delegation.md) For substantial work, [separate the decision, evidence, deliverables, checks and authority](skills/agent-company/references/task-writer/assets/task-brief.md) so the owner can review the terms and the worker can choose how to proceed. “Maybe we need a planning tool” leaves room to discover that a change to an existing calendar is enough.
 
-Try `$task-writer Turn our discussion into a task for review.` A [dinner plan](skills/task-writer/references/everyday-example.md) can fit in a paragraph. For a [monthly export](skills/task-writer/references/feature-example.md), a file can have the right row count and still omit a transaction. Check each expected entry exactly once.
+Try `Turn our discussion into a task for review.` A [dinner plan](skills/agent-company/references/task-writer/references/everyday-example.md) can fit in a paragraph. For a [monthly export](skills/agent-company/references/task-writer/references/feature-example.md), a file can have the right row count and still omit a transaction. Check each expected entry exactly once.
 
-Try “The customer approved the poster. We changed the design and the same approval email arrived again. Draft a check for the print clerk.” If approval covers only the design the customer saw, [when the second copy arrives](skills/task-writer/references/sequence-example.md) matters. A check that simulates both emails before the edit could miss a late approval applied to the wrong design.
+Try “The customer approved the poster. We changed the design and the same approval email arrived again. Draft a check for the print clerk.” If approval covers only the design the customer saw, [when the second copy arrives](skills/agent-company/references/task-writer/references/sequence-example.md) matters. A check that simulates both emails before the edit could miss a late approval applied to the wrong design.
 
-You can supply and approve a task in one message. Give the description its own paragraph. When writing is permitted, approval should save that exact text in the [task file](skills/task-writer/assets/task-brief.md), even if the work must wait. To start work too, say so outside the description in the same message or later. Check the file you named for the original text and, after an attempt, the outcome or blocker under Results. Append corrections. For changed scope or acceptance criteria, approve a new task referencing the original.
+You can supply and approve a task in one message. Give the description its own paragraph. When writing is permitted, approval should save that exact text in the [task file](skills/agent-company/references/task-writer/assets/task-brief.md), even if the work must wait. To start work too, say so outside the description in the same message or later. Check the file you named for the original text and, after an attempt, the outcome or blocker under Results. Append corrections. For changed scope or acceptance criteria, approve a new task referencing the original.
 
 For feedback alone, quote the whole message you plan to send. If you want a saved revision, name the draft file. Check that only the draft changed. Read the message without the draft label. Can the recipient tell what to save, where to save it and when to start? For sensitive work, [limit tool access](SECURITY.md#what-we-protect) to the intended folder. Use read-only access for feedback alone.
 
 ### Learn a method
 
-Try `$teach-me I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. Try [changing just the start time](skills/teach-me/references/teaching-methods.md#when-to-step-back) to see when a shorter task delays the finish.
+Try `I added the hours for every task. Can you check my estimate?` The sum may be right for total labor while overstating elapsed time. Ask for a walkthrough to see why, or say “Let me try first” to practice. Try [changing just the start time](skills/agent-company/references/teach-me/references/teaching-methods.md#when-to-step-back) to see when a shorter task delays the finish.
 
-Try `$teach-me I checked the page count before sending a guide. Let me test my own check.` Can you think of a printout that would fool it? [Compare your idea with a worked example](skills/teach-me/references/teaching-methods.md#how-far-does-the-check-reach).
+Try `I checked the page count before sending a guide. Let me test my own check.` Can you think of a printout that would fool it? [Compare your idea with a worked example](skills/agent-company/references/teach-me/references/teaching-methods.md#how-far-does-the-check-reach).
 
-Try `$teach-me We saved money by picking the lowest hourly rate. I think the lowest rate always wins. Give me one buying decision in another field. No hints.` After you decide, [see how the size of an order can change the answer](skills/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). For more examples, [choose a case by the learner’s reasoning](skills/teach-me/references/practice.md).
+Try `We saved money by picking the lowest hourly rate. I think the lowest rate always wins. Give me one buying decision in another field. No hints.` After you decide, [see how the size of an order can change the answer](skills/agent-company/references/teach-me/references/teaching-methods.md#when-the-shortcut-picked-the-winner). For more examples, [choose a case by the learner’s reasoning](skills/agent-company/references/teach-me/references/practice.md).
 
 ### Edit for the reader
 
-Try `$express Rewrite this email for a busy colleague. Explain one change. The estimate is ready. Could you review it before Friday?` If the edit opens with “Could you review the estimate before Friday?”, the note can explain why naming the estimate lets the request stand alone. When “it” would be unclear, name the item or give the context first. Ask for proofreading to keep the structure.
+Try `Rewrite this email for a busy colleague. Explain one change. The estimate is ready. Could you review it before Friday?` If the edit opens with “Could you review the estimate before Friday?”, the note can explain why naming the estimate lets the request stand alone. When “it” would be unclear, name the item or give the context first. Ask for proofreading to keep the structure.
 
-If a decision depends on what caused a result, [compare two rewrites](skills/express/references/examples.md#when-a-decision-depends-on-the-cause). The reader should see any important limitation even if they never read the learning note. Use the [language guide](skills/express/references/knowledge.md) for subtle wording choices. Routine proofreading skips both. Copy the entire `express` folder when installing.
+If a decision depends on what caused a result, [compare two rewrites](skills/agent-company/references/express/references/examples.md#when-a-decision-depends-on-the-cause). The reader should see any important limitation even if they never read the learning note. Use the [language guide](skills/agent-company/references/express/references/knowledge.md) for subtle wording choices. Routine proofreading skips both. Copy the entire `express` folder when installing.
 
-By default you get a polished original and a translation. If an edit can help you make a similar choice again, you also get a short note. It names a [field and concept](skills/express/references/knowledge.md#choose-a-field-and-a-concept) when that helps you recognize or look up the pattern. For example, **Semantics · Scope** explains how moving *only* can change who may approve a refund.
+By default you get a polished original and a translation. If an edit can help you make a similar choice again, you also get a short note. It names a [field and concept](skills/agent-company/references/express/references/knowledge.md#choose-a-field-and-a-concept) when that helps you recognize or look up the pattern. For example, **Semantics · Scope** explains how moving *only* can change who may approve a refund.
 
-An English draft with English instructions gives you English and Chinese. Ask for “just the revised English text” for a single copyable version without notes. See [how language requests interact](skills/express/references/examples.md#when-language-requests-overlap) when the draft, instructions and translation use different languages.
+An English draft with English instructions gives you English and Chinese. Ask for “just the revised English text” for a single copyable version without notes. See [how language requests interact](skills/agent-company/references/express/references/examples.md#when-language-requests-overlap) when the draft, instructions and translation use different languages.
 
 English edits can teach a pattern you can look up. For example, `enjoy to read` → `enjoy reading` illustrates a **verb pattern**. When a verb follows *enjoy*, use its *-ing* form.
 
 ### Hand over a project
 
-Try `$wrap-up Review my day` to see what changed and what you can learn from it.
+Try `Review my day` to see what changed and what you can learn from it.
 
-Try `$wrap-up What can the next shift rely on?` A signed receipt may close a delivery milestone while a playback check still shows missing audio. The next person needs to know which issue to pursue and what evidence would settle it. If a risk matters only on the next shift, check whether the usual instructions would catch it in time. Use the [handoff prompt](PROMPTS.md#handoff) when you want a starting message for another chat.
+Try `What can the next shift rely on?` A signed receipt may close a delivery milestone while a playback check still shows missing audio. The next person needs to know which issue to pursue and what evidence would settle it. If a risk matters only on the next shift, check whether the usual instructions would catch it in time. Use the [handoff prompt](PROMPTS.md#handoff) when you want a starting message for another chat.
 
 ### Learn from a decision
 
-Use the [standalone prompt](PROMPTS.md#capture) to extract a lesson in chat. For private records, install the full skill with its guide and helpers. Try `$capture What could our usual check miss, what should change and how would we know it helped?` To try [proactive capture](skills/capture/README.md#optional-proactive-capture), install the skill, include the optional [project instruction](native/AGENTS.md#optional-proactive-capture) and opt in. Suggestions stay in chat unless you authorize saving [structured Markdown notes](skills/capture/README.md#saved-note). Corrections link to earlier judgments without changing them.
+Use the [standalone prompt](PROMPTS.md#capture) to extract a lesson in chat. For private records, install the full skill with its guide and helpers. Try `What could our usual check miss, what should change and how would we know it helped?` To try [proactive capture](skills/agent-company/references/capture/README.md#optional-proactive-capture), install the skill, include the optional [project instruction](native/AGENTS.md#optional-proactive-capture) and opt in. Suggestions stay in chat unless you authorize saving [structured Markdown notes](skills/agent-company/references/capture/README.md#saved-note). Corrections link to earlier judgments without changing them.
 
-Separately authorize [lookup across fields](skills/capture/README.md#reuse-a-lesson) with an optional [temporary cue index](skills/capture/README.md#preview-a-cue-index) or [append-only evidence of verified improvements or harm](skills/capture/README.md#record-reuse). A [weekly review](skills/capture/README.md#weekly-review) checks for missed lessons and actual effects. It only reports unless you opt into saving one [judgment from reflection](skills/capture/README.md#saving-a-judgment-from-reflection). Study 112 tested an earlier skill. The long-term effect on decisions is still unknown.
+Separately authorize [lookup across fields](skills/agent-company/references/capture/README.md#reuse-a-lesson) with an optional [temporary cue index](skills/agent-company/references/capture/README.md#preview-a-cue-index) or [append-only evidence of verified improvements or harm](skills/agent-company/references/capture/README.md#record-reuse). A [weekly review](skills/agent-company/references/capture/README.md#weekly-review) checks for missed lessons and actual effects. It only reports unless you opt into saving one [judgment from reflection](skills/agent-company/references/capture/README.md#saving-a-judgment-from-reflection). Study 112 tested an earlier skill. The long-term effect on decisions is still unknown.
 
 ## Experimental Lab
 
-The Lab preserves ideas you can try, the reasoning behind them and what happened when we tested them. Try a prompt directly or install its skill separately. The recommended skills work without the Lab.
+The Lab preserves ideas you can try, the reasoning behind them and what happened when we tested them. Try a prompt directly or install its skill separately. AgentCompany works without the Lab.
 
 **[Expand My Horizons](lab/expand-my-horizons/README.md)** · [Short prompt](lab/expand-my-horizons/README.md#try-it) · [Installable skill](lab/expand-my-horizons/SKILL.md)
 
@@ -194,6 +188,6 @@ Start with a problem, a possibility or a result worth repeating. See [what we wa
 
 ## Licensing
 
-The handbook, recommended skills, Lab skills and short prompts are licensed under [Apache-2.0](LICENSE). When redistributing a single skill, include the root license and mark any files you modified.
+The handbook, AgentCompany skill, Lab skills and short prompts are licensed under [Apache-2.0](LICENSE). When redistributing a single skill, include the root license and mark any files you modified.
 
 This edition includes work by xiongxianfei originally published in [Skillsmith](https://github.com/xiongxianfei/skillsmith/tree/ae71fc8cbb0680db3289d2341b7b8ebf05803971).
