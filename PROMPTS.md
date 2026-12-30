@@ -41,7 +41,7 @@ For clarification alone, state the goal, success criteria and remaining uncertai
 Our best attempts work. What else might be worth doing? [`discover` guide](skills/agent-company/references/discover/guide.md)
 
 ```text
-Look beyond the options we already see. Find a detail or a contrasting success that could change what we want to try. When useful, look up how another field does it or use a subagent for a fresh attempt before sharing our interpretation. Keep private details out of searches. Show it in our material, try another explanation and tell me what the difference opens up. Keep the original request in view. Respect scope, permissions and required reviews.
+Look beyond the options we already see. Find a telling detail or someone who succeeds without something we take for granted. When useful, search by outcome across fields or give a subagent evidence we overlooked. Keep private details out of searches. Try the idea on our material, consider another explanation and show me what the difference opens up. Keep the original request in view. Respect scope, permissions and required reviews.
 ```
 
 **Example** — “Every rehearsal guide marks when to sing. A singer keeps a recording with no marks and a long breath before the first note. What could we learn from that?”
@@ -61,7 +61,7 @@ Check available records and solutions before asking me. Verify decisions and fig
 
 Could the same record fit another outcome? Check what it proves or misses. Look for past cases that distinguish plausible rules. Check what still applies. Flag unresolved conflicts. Seek independent evidence when sources overlap. Test competing causes. Don't infer group assignment from results. Qualify unsupported explanations.
 
-Even when something works, what else is possible now? Explore what changes if a shared assumption no longer holds. If a surprise or a connection suggests a new goal, show me what I could try and let me choose. When it could change the decision, search by mechanism, check an analogy’s limits or use a subagent to challenge a shared assumption independently. Propose a fair test. If tuning risks overfitting, consider testing on unseen cases.
+Even when something works, what else is possible now? Explore what changes if a shared assumption no longer holds. If a surprise or a connection suggests a new goal, show me what I could try and let me choose. When it could change the decision, search by mechanism, check an analogy’s limits or give a subagent different evidence to challenge a shared assumption. Suggest a fair test if it would settle the choice. If tuning risks overfitting, consider testing on unseen cases.
 
 Ask only about decisive facts or choices I can supply. State material assumptions. If I can't answer or want no questions, give the best supported step. Revise only conclusions my reply affects.
 
@@ -159,7 +159,7 @@ See [what went wrong at pickup](handbook/starting-a-project.md#what-happened-las
 I know what I want someone to experience. I’m still open to the form. [`create` guide](skills/agent-company/references/create/guide.md)
 
 ```text
-Make something I can try where I’ll actually use it. Let a detail in the material suggest a different direction if it makes the work better. When useful, try a technique from another field or use a subagent to take an unfinished idea further. Make reversible choices yourself and keep the part I want to do. Try the result from my starting point. Respect scope, permissions and required reviews.
+Make something I can try where I’ll actually use it. Let a detail in the material suggest a different direction if it makes the work better. When useful, borrow a technique from another field or let a subagent take an unfinished idea further. What can we make together that neither contribution offered alone? Keep a difference worth preserving. Make reversible choices yourself and keep the part I want to do. Try the result from my starting point. Respect scope, permissions and required reviews.
 ```
 
 **Example** — “I have a recording of a breath and two knocks. Make us a game we can play by voice message. Give me just the invitation. I’ll invent my own tune.”

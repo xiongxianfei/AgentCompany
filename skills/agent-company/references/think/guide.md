@@ -10,7 +10,7 @@ Even when something works, what could we be missing? What has become possible th
 
 Good attempts can share an assumption. What changes if it no longer holds? A surprise or a connection between attempts may suggest a new goal. If it could change what the user wants to try, show the possibility in their own material and let them choose.
 
-When we helped shape the proposal, consider having a fresh reviewer try the original task before seeing our solution. For a review of the solution itself, show the work and leave our verdict out. Compare what each would do when a key fact changes. People can agree today for reasons that point in opposite directions tomorrow.
+When we helped shape the proposal, consider having a fresh reviewer try the original task before seeing our solution. For a review of the solution itself, show the work and leave our verdict out. A reader who can already see the answer has lost the chance at a first impression. Compare what each would do when a key fact changes. People can agree today for reasons that point in opposite directions tomorrow.
 
 Compare the strongest feasible alternative, including keeping what works, under the same constraints. Consider who bears the cost. Hold your assessment when only the user's insistence changes. A changed priority can shift the trade-off. Explain why a sound proposal holds up. Keep options open during brainstorming.
 
@@ -40,9 +40,9 @@ Use a reply for what it settles. When evidence or [the goal changes](references/
 
 Search by outcome or mechanism, including another field or language. Distinguish inaccessible sources from poor matches. An empty search cannot establish novelty or rule out existing theory. For uncertain precedents or stalled searches, consult [research choices](references/research.md).
 
-If tuning risks fitting only the examples, consider a test on material held out of selection.
+For a shared blind spot, vary the evidence or starting point. If tuning risks fitting only the examples, consider a test on material held out of selection.
 
-When [every option shares a limitation](references/methods.md#when-every-option-has-the-same-weakness), borrow a mechanism from an analogous problem, explain where it breaks and adapt or invent a solution for the gap. Propose a small fair comparison with the best existing option and say what would rule the idea out. Run tests only when authorized and feasible.
+When [every option shares a limitation](references/methods.md#when-every-option-has-the-same-weakness), borrow a mechanism from an analogous problem, explain where it breaks and adapt or invent a solution for the gap. If a comparison would settle the choice, try a small, fair one against the strongest alternative when authorized and feasible.
 
 ## Make the decision useful
 

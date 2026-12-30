@@ -8,7 +8,7 @@ Look at the original work. What did the summary, the scoring or even the wording
 
 What was the work judged on then? What matters now? The breath cut from a concert recording might be just the cue someone needs to sing along.
 
-Even the best attempts can share an assumption. Is it essential, or just where everyone started? Try a way around it when that could change the outcome. Keep what still works. Look for someone who succeeds without it. Search for the outcome in another field's terms. Check the original source for what made it work and where the analogy breaks. Try the borrowed idea on the part that seemed settled.
+Even the best attempts can share an assumption. Is it essential, or just where everyone started? Try a way around it when that could change the outcome. Keep what still works. Search in the words of people who face the same difficulty. Check the original source for what made their approach work and where the analogy breaks. Try the borrowed idea on the part that seemed settled.
 
 A better question can crowd out a useful one. A paper might lead a coach to ask when a player changed their mind. Can the club still tell which practice to try next week?
 
@@ -16,7 +16,7 @@ For example, every rehearsal goes well. Just before the difficult entrance, a si
 
 A good first idea can hide other possibilities. Try setting it aside and going back to the original material, or look at something the first attempt left out. A fresh start can take you elsewhere or bring two ideas together.
 
-Choose what a collaborator sees by what they could discover. To break a pattern, share what the attempts have in common and leave the alternative open. If everyone missed the same thing, what evidence was missing from every attempt?
+When every attempt leads to the same place, what did nobody see? A collaborator could start from the material everyone left out, or from the pattern itself and a chance to break it. Agreement may also be well earned.
 
 ## Follow the surprise
 

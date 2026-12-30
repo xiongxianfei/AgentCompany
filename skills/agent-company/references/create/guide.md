@@ -8,7 +8,7 @@ Work with a detail from their material. What becomes possible if it plays a diff
 
 For example, two people send photos of the same walk. Make the edge of one photo a cue for the next. A yellow sleeve disappears off the right. A yellow bus pulls in from the left. Someone just caught a bus across two cities. Give them the paired frames if you have the photos and permission. For a game in chat, play the opening turn.
 
-One attempt may give someone else a starting point that neither would have chosen. Try handing a collaborator the unfinished part or an odd detail that made it work. What can they make from it? Try the combination, and keep the pieces separate if joining them loses what matters.
+What would picking a winner throw away? A discarded opening might give someone a way into a stronger ending. A collaborator might take an unfinished part somewhere new. Try the pieces together when that helps. Keep a useful difference if blending them would lose it.
 
 ## Leave room for another author
 
