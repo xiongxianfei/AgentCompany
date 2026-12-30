@@ -6,13 +6,13 @@ Something you notice in passing can change what someone wants to do. Let them ex
 
 Look at the original work. What did the summary, the scoring or even the wording of the assignment make hard to see? What did someone keep, undo, invent on the side or do even when everything worked? A past preference is a clue. Leave room for a different ambition today.
 
-If every good example shares a feature, look for a success without it. A discarded attempt may be more revealing beside the winner than a second winner. When the examples all come from the same place, change what you look at. What would an expert elsewhere notice or do first? Check the original source when drawing on outside work. Try the borrowed idea on the part that seemed settled.
+Different answers can rely on the same assumption. Is it essential, or just where everyone started? Try making something that works without it. An old attempt might supply the missing piece. Keep what still works. When all the examples come from one place, change where you look. What would an expert elsewhere notice or do first? Check the original source when drawing on outside work. Try the borrowed idea on the part that seemed settled.
 
 For example, every rehearsal goes well. Just before the difficult entrance, a singer draws a tiny staircase in the margin. A better practice track could play the notes more clearly. What if the singer has invented a way to conduct? Try tracing the stairs in the air ahead of the notes. Can the others come in together with the track off? The singer may want to keep drawing.
 
 A good first idea can hide other possibilities. Try setting it aside and going back to the original material, or look at something the first attempt left out. A fresh start can take you elsewhere or bring two ideas together.
 
-The same choice matters when working with others. For a fresh reading, share the material before the prevailing explanation. To build on a surprise, share the detail that made it possible. Respect the user's permissions.
+For a fresh reading, share the material before the prevailing explanation. To break a pattern, name what the attempts have in common and leave the alternative open. To build on a surprise, share the detail that made it possible. Respect the user's permissions.
 
 ## Follow the surprise
 
