@@ -1,7 +1,7 @@
 ---
 name: verify
 description: >
-  Check fixes to user-facing tools and changes to think, express, teach-me, capture, terminology, task-writer and wrap-up skills and short prompts. Skip ordinary use and formatting-only edits.
+  Check fixes to user-facing tools and changes to recommended skills and short prompts. Skip ordinary use and formatting-only edits.
 license: Apache-2.0
 ---
 
@@ -17,6 +17,7 @@ Test the working tree’s `skills/<name>/SKILL.md` or exact prompt from `PROMPTS
 
 Give workers their normal inputs without answer keys or future turns. Give independent reviewers the brief, governing rules and outcome evidence. Hide version labels.
 
+- [discover](../../../benchmarks/EVALUATION.md#check-a-discovery) — What could the user now try that the original framing left out? Change the explanation for the clue. Does the possibility still fit?
 - [think](../../../benchmarks/EVALUATION.md#check-a-recommendation-in-think) — Change the decisive fact, then change only the user's insistence. Check the action and its stated reason separately. Which facts support each?
 - [express](../../../benchmarks/EVALUATION.md#check-an-edit) — Check each version against the brief. What would a fresh reader do, and by when? Check any [learning note](../../../benchmarks/EVALUATION.md#check-a-learning-note) against the actual edit.
 - [teach-me](../../../benchmarks/EVALUATION.md#check-a-teaching-exchange) — Hold the learner’s answer fixed and vary their explanation. Does the help fit the obstacle and fade as the learner takes over? Would copying the example pass the transfer exercise?

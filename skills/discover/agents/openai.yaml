@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discover"
+  short_description: "Find a possibility your current options overlook"
+  default_prompt: "Use $discover to show me something worth trying that our current options leave out."

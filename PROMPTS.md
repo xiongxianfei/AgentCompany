@@ -3,6 +3,7 @@
 For routine work, ask directly. Otherwise, follow a link below, copy the text block and add your material. A prompt grants no access to files or other chats.
 
 - **Find the right question.** [Clarify the goal](#clarify).
+- **Explore.** [Look beyond the options on the table](#discover).
 - **Decide.** [Test an idea](#think) or [find out where work stalled](#step-back).
 - **Start a project.** [Turn an idea into a first result you can check](#start-project).
 - **Plan or practice.** [Agree on a task and its acceptance criteria](#task-writer) or [learn a method](#teach-me).
@@ -12,7 +13,7 @@ For routine work, ask directly. Otherwise, follow a link below, copy the text bl
 
 Unsure where to start? [Try a conversation](handbook/getting-started.md#try-one-conversation) and change the request as your needs change.
 
-Ask for “just the result” to skip coaching. To try a case without sharing your own work, read an **Example**, make your call and compare it with the **Check**. For repeated work, see the [seven optional skills](README.md#recommended-skills).
+Ask for “just the result” to skip coaching. To try a case without sharing your own work, read an **Example**, make your call and compare it with the **Check**. For repeated work, see the [optional skills](README.md#recommended-skills).
 
 The experimental Lab offers [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
@@ -33,6 +34,18 @@ For clarification alone, state the goal, success criteria and remaining uncertai
 **Example** — “Help me clarify what to ask for in a team review email about buying subscriptions.”
 
 **Check** — “I’m reading ‘team review’ as a check on who needs access. A funding request would also need an amount and rationale. What should the readers decide?” If the notes say “coverage only,” focus on unmet needs. Both monthly and annual plans require the same access list, so leave billing for later. If asked to draft the note, keep it about coverage.
+
+### `discover`
+
+Our best attempts work. What else might be worth doing? [`discover` skill](skills/discover/SKILL.md)
+
+```text
+Look beyond the options we already see. Find a detail or a contrasting success that could change what we want to try. Show it in our material, try another explanation and tell me what the difference opens up. Keep the original request in view. Respect scope, permissions and required reviews.
+```
+
+**Example** — “Every rehearsal guide marks when to sing. A singer keeps a recording with no marks and a long breath before the first note. What could we learn from that?”
+
+**Check** — The breath might help the singer prepare, or they might just like that performance. Try two openings from the same take, one starting on the note and one a breath earlier. Can someone join on the first word? A different finding counts if it changes what you would try.
 
 ### `think`
 

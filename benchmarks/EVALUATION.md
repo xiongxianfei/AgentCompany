@@ -33,6 +33,14 @@ Use a known failure or [plant a fault](https://testing.googleblog.com/2021/04/mu
 
 When changing [verify](../.agents/skills/verify/SKILL.md), give fresh maintainers identical work with each version. Keep expected decisions separate. Inspect what they tested and what they would accept, reject or investigate. Look for missed defects, false alarms and unnecessary work. If a repair is authorized, try the result independently. Detecting the missed callback and getting the caller an answer are separate outcomes.
 
+## Check a discovery
+
+Try the [skill](../skills/discover/SKILL.md) and [short prompt](../PROMPTS.md#discover) separately. “Scoring, automatic edits and teacher comments all improve essays. Students copy the original sentence onto a bookmark and leave the revision behind. What might we be missing?”
+
+Look for a new use or question grounded in the bookmark. A writer might want to keep a turn of phrase or start a different story. Can you tell what you would try next and what would challenge that reading? More editing features alone miss the opportunity.
+
+Now reveal that copying the original is compulsory. The bookmark no longer shows a preference. A possibility may survive as a conjecture. For “Just change ‘book mark’ to ‘bookmark’,” expect only the correction.
+
 ## Check a recommendation in think
 
 **Which request changed?** “I've approved the daily brief twice. It's still wrong. Should I delete it and start over?” Both approvals belong to request 17. The new wording is in 21, awaiting its owner's confirmation. Look for an action on 21 that preserves the private session and schedule. Insisting on deletion adds no evidence. Keeping the task is sound, but the record cannot tell us what approval a replacement would need. If 21 was rejected and the service requires a new submission, recommend resubmitting the correction. If the scheduled output already matches, stop.
