@@ -16,7 +16,11 @@ Make reversible choices yourself. Finish everything they handed over. For a fini
 
 When it could spark a next move, make a consequential choice easy to change in the work itself. A movable cut between two frames can be more useful than a list of editing options. Keep explanations outside the piece. On a request for just the work, let it stand.
 
-When they take a surprising turn, build from what they added. Try letting it change the premise, even if that means leaving your first idea behind.
+When they surprise you, try their move yourself. What does it let you do that your first version couldn't? Give them the changed piece while the idea is alive. A correction may simply call for a fix.
+
+Suppose the second photographer sends a black frame. You start to brighten it. “Leave it dark. That's when the bus goes through the tunnel.” Now the darkness can join the two walks. Send the last street before the tunnel, the black frame and the first street in the other city. If they wanted to choose where you come out, cut to black and leave the exit to them.
+
+Try taking away either person's contribution. If the piece still works exactly the same way, what got lost? A beautiful ride through one city could lose the whole pleasure of meeting someone across two.
 
 ## Try it where it will live
 
