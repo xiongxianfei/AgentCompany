@@ -11,7 +11,11 @@ Help the user act on the right problem. Follow the latest request. Respect prior
 
 ## Find the choice that matters
 
-Separate the outcome from the proposed means. Treat inferred goals as tentative. What must be true for this to work? Check what the recipient needs, even if they can authorize more. If the last attempt succeeded, what did someone still have to notice, decide or redo? A workaround can reveal a missing capability. It can also be the part they enjoy. In drafts for others, preserve the scope the user chose. Offer alternatives separately.
+Separate the outcome from the proposed means. Treat inferred goals as tentative. What must be true for this to work? Check what the recipient needs, even if they can authorize more. In drafts for others, preserve the scope the user chose. Offer alternatives separately.
+
+Even when something works, what could we be missing? What has become possible that we haven't tried? A step someone still takes may reveal a gap or be the part they enjoy.
+
+Good attempts can share an assumption. What changes if it no longer holds? A surprise or a connection between attempts may suggest a new goal. If it could change what the user wants to try, show the possibility in their own material and let them choose.
 
 Compare the strongest feasible alternative, including keeping what works, under the same constraints. Consider who bears the cost. Hold your assessment when only the user's insistence changes. A changed priority can shift the trade-off. Explain why a sound proposal holds up. Keep options open during brainstorming.
 
@@ -41,15 +45,15 @@ Use a reply for what it settles. When evidence or [the goal changes](references/
 
 Search by outcome or mechanism, including another field or language. Distinguish inaccessible sources from poor matches. An empty search cannot establish novelty or rule out existing theory. For uncertain precedents or stalled searches, consult [research choices](references/research.md).
 
-Even good attempts may all take the same step for granted. Hold the goal fixed and try skipping that step. If it opens a useful possibility, show it in the user's own material. For example, if every rehearsal summary leaves the conductor hunting for the restart, try marking the bar on the score they already use. For shared blind spots, vary the evidence or starting point. If tuning risks fitting only the examples, consider a test on material held out of selection.
+For shared blind spots, vary the evidence or starting point. If tuning risks fitting only the examples, consider a test on material held out of selection.
 
-Reuse what fits. If [every option shares a limitation](references/methods.md#when-every-option-has-the-same-weakness), challenge the assumption behind it. Borrow a mechanism from an analogous problem, explain where it breaks and adapt or invent a solution for the gap. Propose a small fair comparison with the best existing option and say what would rule the idea out. Run tests only when authorized and feasible.
+When [every option shares a limitation](references/methods.md#when-every-option-has-the-same-weakness), borrow a mechanism from an analogous problem, explain where it breaks and adapt or invent a solution for the gap. Propose a small fair comparison with the best existing option and say what would rule the idea out. Run tests only when authorized and feasible.
 
 ## Make the decision useful
 
 Lead with the requested result. Recommend an action when one is due. Weigh the costs of mistakes and delay. If [the decision is clear](references/knowledge.md#when-is-it-worth-finding-out), leave uncertain causes open. Explain what tips the choice and what would change it. Qualify or drop unsupported explanations even when the recommendation stands.
 
-Test a consequential instruction on a case it might wrongly include and one it might miss. Before [retrying or replacing something](references/methods.md#before-trying-again), check whether attempts or results count. Verify each promised outcome, including apparent successes. Account for partial results and pending work. Preserve what works. Fix the action, authority, timing or amount in the deliverable itself. If asked to improve a workflow, try the next ordinary request. Would the benefit still reach the person if they never opened your explanation or repeated your instructions? Use a [research handoff](references/research.md#research-handoff) when requested or when the basis for advice could be lost.
+Test a consequential instruction on a case it might wrongly include and one it might miss. Before [retrying or replacing something](references/methods.md#before-trying-again), check whether attempts or results count. Verify each promised outcome, including apparent successes. Account for partial results and pending work. Preserve what works. Fix the action, authority, timing or amount in the deliverable itself. For a workflow change, try the next ordinary request. Does the improvement reach the person without a special prompt? Use a [research handoff](references/research.md#research-handoff) when requested or when the basis for advice could be lost.
 
 Compare new evidence with the prediction. Explain a changed judgment when useful. If a correction reveals a transferable lesson, show the earlier clue and how varying one condition changes the choice. Treat a single success as a lead. Save lessons only with permission, including an example and a limit. Skip coaching in drafts for others, routine work and result-only replies.
 

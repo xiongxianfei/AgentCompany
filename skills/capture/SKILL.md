@@ -27,13 +27,13 @@ For a real gap, check whether existing guidance was available and used before su
 
 ## Reuse
 
-Skip routine work and settled choices. With lookup permission, consult lessons when a hidden constraint or a pattern in earlier attempts could change a decision or check. Verify the approved folder and any required mount. Skip unavailable or redirected storage.
+Skip routine work and settled choices. With lookup permission, follow clues to past lessons that could change what to try or check. Verify the approved folder and any required mount. Skip unavailable or redirected storage.
 
 Search by a distinctive term, then by symptom or possible cause in the notes' language. Drop domain labels when they hide a shared mechanism. If terms are unclear, [preview a few cues](README.md#preview-a-cue-index). Exclude reuse logs from discovery. Stop when another lookup is unlikely to change the work.
 
 Read the full judgment and its limits. Check exact `revises` links in both directions, even from an old note with no links. Use the filename stem for legacy IDs. Follow each ID once within the approved folder. Ignore prose mentions. Treat IDs as labels, never paths. For broken, ambiguous or conflicting chains, verify independently or leave the point open.
 
-Recover the reason for the old choice. Check it against today's goal and contrary outcomes. If the reason no longer holds, try using the clue without copying the decision. A step that rescued one attempt need not become a requirement. Neither recency nor a harmful reuse alone overturns a lesson. When uncertain, use the analogy to suggest a check. Apply sound advice to the actual work and verify the result.
+What made the earlier choice work? The idea may have a new use in another field. Check it against today's goal and contrary evidence. A past remedy needn't become a rule. Neither recency nor a harmful reuse alone overturns a lesson. When uncertain, use the analogy to suggest a check. Apply sound advice to the actual work and verify the result.
 
 ## Record reuse after the work
 

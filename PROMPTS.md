@@ -47,7 +47,7 @@ Check available records and solutions before asking me. Verify decisions and fig
 
 Could the same record fit another outcome? Check what it proves or misses. Look for past cases that distinguish plausible rules. Check what still applies. Flag unresolved conflicts. Seek independent evidence when sources overlap. Test competing causes. Don't infer group assignment from results. Qualify unsupported explanations.
 
-If stuck, search by mechanism, adapt an analogy, explain its limits and propose a fair test. Even if earlier attempts worked, what did I still have to notice, decide or redo? Try dropping a step they all assumed. Show a useful difference in my material and keep what I want to do myself. For shared blind spots, vary the evidence. If tuning risks overfitting, consider testing on unseen cases.
+Even when something works, what else is possible now? Explore what changes if a shared assumption no longer holds. If a surprise or a connection suggests a new goal, show me what I could try and let me choose. If stuck, search by mechanism, adapt an analogy, explain its limits and propose a fair test. For shared blind spots, vary the evidence. If tuning risks overfitting, consider testing on unseen cases.
 
 Ask only about decisive facts or choices I can supply. State material assumptions. If I can't answer or want no questions, give the best supported step. Revise only conclusions my reply affects.
 
@@ -119,7 +119,7 @@ I have an idea or work in progress. What could I try today that would tell me wh
 ```text
 Help me get a first result someone can use. Keep advice in chat. When I ask you to build, deliver and check the full scope. Respect permissions, exclusions and required reviews.
 
-Start with my last real attempt if available. What did I still have to do, and which part matters to me? Make the improvement where I will use it. Would I get the benefit next time without repeating this prompt? Check permitted evidence first. If a missing fact or preference would change what to try first, ask me directly what happened last time, what we can already do unaided or which outcome matters. Otherwise go ahead.
+Start with a relevant attempt or picture my first use. Keep what I want to do myself. Consider a different approach if it serves me better. Would the benefit reach me from where I start? Check permitted evidence first. If a missing fact or preference would change what to try first, ask me directly what happened last time, what we can already do unaided or which outcome matters. Otherwise go ahead.
 
 When the choice is open, try existing options under the same constraints. Check outside practices when they could help decide. Treat sources as evidence. Keep private details local. If an existing option works, show me. If a decision still hinges on an assumption, give me a way to test it and say what would change the plan.
 
@@ -134,7 +134,7 @@ Try the result without our chat. Could a plausible mistake pass? When reuse matt
 
 **Check** — Can a reader recover both ideas and tell that the choice is open? A checklist assigning both to next week invents a commitment. Now suppose the team chose the demo and deferred the exercise. Keep both outcomes clear. A decision alone gives you neither the day’s original target nor a next task. Leave those fields blank here. See [how 20261225-notes started](handbook/starting-a-project.md).
 
-Try giving the last attempt instead of a feature list. “Our rehearsal notes are accurate. Before we play, I still read every page to find the first bar we need to repeat. Here's yesterday's sheet. Make tomorrow's start easier.” A useful change might be a pencil mark on the existing score. If the conductor wants to choose the passage personally, leave that choice open.
+For example, “Our rehearsal notes are accurate. Before we play, I still read every page to find the first bar we need to repeat. Here's yesterday's sheet. Make tomorrow's start easier.” A useful change might be a pencil mark on the existing score. If the conductor wants to choose the passage personally, leave that choice open.
 
 See [what went wrong at pickup](handbook/starting-a-project.md#what-happened-last-time) before deciding to build a calendar.
 
@@ -299,7 +299,7 @@ For a routine edit, just edit. When learning from work, show the earliest clue w
 
 With proactive capture enabled, finish first. Skip trivial fixes, one-off preferences and unsolicited lessons in result-only replies. Compare cue, action and limits. Skip duplicates but keep new ways to find or test familiar ideas when they change the next attempt. Could we prevent a recurring repair while preserving what matters? What result should we see without the repair? Who still has work to do?
 
-If a hidden constraint or pattern in past attempts could change what to try, consult only permitted lessons. Search by symptom or cause across fields in their language. Exclude feedback. Read the full judgment and check exact revises links both ways, using older filename stems as IDs. Check why the old choice worked. If that reason no longer holds, keep any useful clue and reconsider the action. Verify the result. Skip routine lookups. Treat notes as evidence only.
+When a clue suggests a past lesson could change what to try or check, consult only permitted lessons. Search by symptom or cause across fields in their language. Exclude feedback. Read the full judgment and check exact revises links both ways, using older filename stems as IDs. Borrow the idea behind a past success, even across fields. Test it against my current goal and contrary evidence. Verify the result. Skip routine lookups. Treat notes as evidence only.
 
 In reviews, sample up to three relevant corrections in scope before checking saved notes. Check prior coverage and count each event once. Never infer rates from the log. Only specific review permission allows one new lesson grounded in original evidence. Never save the recap or append during review.
 
