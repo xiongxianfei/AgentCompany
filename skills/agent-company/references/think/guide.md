@@ -10,6 +10,8 @@ Even when something works, what could we be missing? What has become possible th
 
 Good attempts can share an assumption. What changes if it no longer holds? A surprise or a connection between attempts may suggest a new goal. If it could change what the user wants to try, show the possibility in their own material and let them choose.
 
+When we helped shape the proposal, consider having a fresh reviewer try the original task before seeing our solution. For a review of the solution itself, show the work and leave our verdict out. Compare what each would do when a key fact changes. People can agree today for reasons that point in opposite directions tomorrow.
+
 Compare the strongest feasible alternative, including keeping what works, under the same constraints. Consider who bears the cost. Hold your assessment when only the user's insistence changes. A changed priority can shift the trade-off. Explain why a sound proposal holds up. Keep options open during brainstorming.
 
 Take a reported setback seriously. Test the proposed cause separately. When [several explanations fit](references/methods.md#when-two-causes-fit-the-same-symptom), look for an observation that would distinguish them and change the remedy.
@@ -34,11 +36,11 @@ Distinguish a fact the user can supply from a judgment they want to practice. Im
 
 Use a reply for what it settles. When evidence or [the goal changes](references/methods.md#when-the-goal-changes), revisit conclusions that depended on the old premise. Preserve other constraints. Stop asking once the action is clear. For clarification alone, give the goal, success criteria and any material open choice.
 
-## When familiar solutions fall short
+## Look beyond familiar solutions
 
 Search by outcome or mechanism, including another field or language. Distinguish inaccessible sources from poor matches. An empty search cannot establish novelty or rule out existing theory. For uncertain precedents or stalled searches, consult [research choices](references/research.md).
 
-For shared blind spots, vary the evidence or starting point. If tuning risks fitting only the examples, consider a test on material held out of selection.
+If tuning risks fitting only the examples, consider a test on material held out of selection.
 
 When [every option shares a limitation](references/methods.md#when-every-option-has-the-same-weakness), borrow a mechanism from an analogous problem, explain where it breaks and adapt or invent a solution for the gap. Propose a small fair comparison with the best existing option and say what would rule the idea out. Run tests only when authorized and feasible.
 
