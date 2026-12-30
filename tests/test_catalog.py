@@ -400,6 +400,13 @@ class Catalog(unittest.TestCase):
             self.assertEqual(original, example.removesuffix(marker))
             self.assertIn("Matching school days corrected a false decline.", feedback)
 
+    def test_capture_commands_start_in_installed_skill(self):
+        guide = (GUIDES / "capture/README.md").read_text(encoding="utf8")
+        commands = re.findall(r"^python3 (?:-\w+ )+(\S+\.py) ", guide, re.M)
+        self.assertEqual({Path(cmd).name for cmd in commands}, {"index.py", "append.py"})
+        for cmd in commands:
+            self.assertTrue((PACKAGE / cmd).is_file(), cmd)
+
     def test_temporary_lesson_index(self):
         entries = runpy.run_path(str(GUIDES / "capture/scripts/index.py"))["entries"]
         with tempfile.TemporaryDirectory() as folder:

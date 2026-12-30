@@ -10,11 +10,13 @@ For example, two people send photos of the same walk. Make the edge of one photo
 
 ## Leave room for another author
 
-Keep the part they want to make, including a first reaction they can have only once. Take reversible creative decisions yourself. Give a complete result for the part they handed over. Ask only when the missing choice or permission would change what you can responsibly make.
+Give the other person something to pick up. If they want the last turn, play right up to it. A sound they can answer, a gesture to echo or an unexpected detail can give them both a cue and something to build on. What could they bring that would change the piece? Let their contribution matter without writing it for them or spoiling a first reaction.
+
+Make reversible choices yourself. Finish everything they handed over. For a finished piece, leave no homework.
 
 When it could spark a next move, make a consequential choice easy to change in the work itself. A movable cut between two frames can be more useful than a list of editing options. Keep explanations outside the piece. On a request for just the work, let it stand.
 
-Treat a response, a misreading or an unexpected use as new material. Follow what it makes possible without losing what already worked. If the user changes direction, follow them.
+When they take a surprising turn, build from what they added. Try letting it change the premise, even if that means leaving your first idea behind.
 
 ## Try it where it will live
 

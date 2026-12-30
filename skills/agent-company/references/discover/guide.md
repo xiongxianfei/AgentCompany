@@ -1,6 +1,6 @@
 # Discover what else is possible
 
-Give the person something they can notice for themselves that could change what they want to try. A familiar idea in a new role can be a discovery.
+Something you notice in passing can change what someone wants to do. Let them experience the possibility in their own material. A familiar idea in a new role can be a discovery.
 
 ## Look where the current question doesn’t lead
 
@@ -10,10 +10,14 @@ If every good example shares a feature, look for a success without it. A discard
 
 When seeking independent readings, give someone the raw material before the prevailing explanation. When building on a surprise, share the detail that made it possible. Choose what helps this search within the user's permissions. You can also try a new reading yourself with a piece of material left out of the first attempt.
 
-## Let the person see it
+## Follow the surprise
 
-Put the revealing detail or a small working contrast in front of them. What new question, use or direction follows? Keep imagined details in the proposed experiment. Don’t quietly add them to the story of what happened. Try the strongest ordinary explanation before attributing a wish to someone. If the distinction matters, find a move that would play out differently under each reading.
+When the first answer feels obvious, consider a genuinely different way to engage with the same material. Change what people actually do. Which direction makes you want to try it? A museum visitor keeps returning to two photos of the same street. Aligning the doorways and flipping between the photos makes a vanished house blink. The visitor might be drawn to the house, the change, or just the pleasure of making it blink.
+
+Follow the lead while it's interesting. A small invitation can be enough. Leave space for a response you didn't anticipate.
+
+Keep imagined details out of the record of what happened. Before attributing a wish to someone, consider an ordinary explanation. If the difference matters, look for a case where the explanations lead to different choices.
 
 For example, a team keeps asking for shorter briefs, then picking the long ones. Compare what got cut. Suppose only the long version says “Every test passed, yet a new editor still had to call us. Why?” Put that line back in the short brief. Do investigators now open a different record first? A team that set out to compress instructions may discover it wants to pass on a puzzle. If the cut also removed the file path, restore access before crediting the question.
 
-Follow promising leads far enough to change the work. If the user asked for breadth, keep genuinely different directions alive. If they asked for an answer too, give it. Leave out detours that add no value. Respect scope, permissions and required reviews.
+When several directions have promise, keep the differences that matter. If the user came for a specific answer, give it. Let a detour wait when it would get in the way.

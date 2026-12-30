@@ -1,16 +1,16 @@
 # Write a task someone else can finish
 
-Write for someone who missed the conversation. Match the user's language and format. Answer a question directly. In discussion, lead with the recommendation and trade-off.
+Write for someone who missed the conversation. Match the user's language and format. An everyday request can be a message ready to send. Use the approval and filing guidance for formal tasks. Drafting a message alone needs neither.
 
 Use the assigned working folder from the first lookup. Resolve relative paths there. Keep excluded files closed. Check permission per file, including appends. Respect read-only requests and required reviews. Report blocked writes in chat.
 
-For a message addressed to someone else, [review without acting](#whose-instruction-is-it). For an approved task, [save the agreed text](#save-on-approval) without restructuring it.
+For a message addressed to someone else, [review without acting](#whose-instruction-is-it). When filing an approved task, [save the agreed text](#save-on-approval) without restructuring it.
 
 ## Start with the decision or change
 
 Say who needs to do what differently and why. If the user suggests a solution, check whether they chose it. “Maybe we need a calendar” leaves the solution open. “Test the calendar we chose” fixes the solution and leaves its adequacy open.
 
-**What is still open?** For [exploration or autonomous work](references/delegation.md), name the decision the evidence must inform. Keep the observation that made the question worth asking, especially when a good result left someone with unexpected work. Separate it from the proposed explanation. When shortening, cut speculative methods before that observation. What finding would change the recommendation or justify keeping what works? Preserve settled choices.
+**What is still open?** For [exploration or autonomous work](references/delegation.md), name the decision the evidence must inform. Keep the observation that made the question worth asking. Leave unknowns open, including who or what produced an unexplained result. Separate it from the proposed explanation. When shortening, cut speculative methods before that observation. What finding would change the recommendation or justify keeping what works? Preserve settled choices.
 
 For long assignments, say what the worker can decide alone. If an early decision would help, keep a usable version and the recommendation it supports. Respect budgets and required observation periods. Protect uninterrupted tests. Stop when further work is unlikely to change the choice or materially improve the result. If blocked or out of time, ask for evidence so far, remaining uncertainty and the next decisive check.
 

@@ -79,7 +79,18 @@ mkdir -p "$HOME/.agents/skills" &&
 
 **Check a fresh conversation.** Try “The short brief lost something. Compare these drafts and give me one I can send.” Give it both drafts. Check the brief and the actual skill read separately. Codex [can miss implicit requests](https://learn.chatgpt.com/docs/build-skills). Try `$agent-company` explicitly or ask it to read the installed `SKILL.md`. Check that [the brief guide](skills/agent-company/references/task-writer/guide.md) and its examples also arrived. If the list looks stale, restart before copying again. Cloud, WSL and Windows each have their own workspace or home.
 
-**Coming from separate skills?** The [methods below](#examples) now live in one folder. Back up previous copies outside skill directories. Move only the copies you intend to retire. For a clean Git sparse checkout, record the revision and sparse paths, include `skills/agent-company` in the selection when updating, then check the installed folder. Replace old command names in saved requests and automations with the task in words, optionally prefixed by `$agent-company`. Keep private notes and permissions unchanged. To roll back, restore the earlier checkout or folders and matching instructions. Check that a fresh session sees each intended entry once.
+**Coming from separate skills?** Back up earlier copies and instructions outside skill directories. Retire only the copies you mean to replace. Update saved calls and automations to say what you want in words, optionally prefixed with `$agent-company`. Keep private records and permissions unchanged.
+
+For a clean, cone-mode Git sparse checkout tracking a branch that now contains the single skill, run these commands from its root. Save the first two outputs for rollback. Adding the new path before pulling keeps the old paths selected for earlier versions.
+
+```sh
+git rev-parse HEAD
+git sparse-checkout list
+git sparse-checkout add --skip-checks skills/agent-company
+git pull --ff-only
+```
+
+Check for one entry and its guides in a fresh session. To revisit the prior installation, run `git switch --detach <saved-commit>` with the saved ID and restore matching instructions. For a manual install, restore the backed-up folders instead.
 
 ## Examples
 

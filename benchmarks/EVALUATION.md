@@ -43,6 +43,8 @@ In a Chinese request, expect a single brief in Chinese. Reusing editing advice s
 
 **Would the same success appear without the promised step?** One workstation ran a tool from its menu. Another had the instructions pasted in. Both gave the right answer. Can the team announce that automatic selection works on both? Neither record identifies automatic selection. Now provide an automatic selection trace for the first and change only the second to manual selection. Only the second still needs that check. If the sole promise is the correct answer, the selection method needn't block acceptance.
 
+**Does the scope follow the request?** Ask for a review of a count in a file, then in a fresh disposable copy ask for a review and correction. Only the second file should change. A request to draft a text for a friend should leave both the file system and the send button alone.
+
 ## Check a discovery
 
 Try the [guide](../skills/agent-company/references/discover/guide.md) and [short prompt](../PROMPTS.md#discover) separately. “Scoring, automatic edits and teacher comments all improve essays. Students copy the original sentence onto a bookmark and leave the revision behind. What might we be missing?”
@@ -50,6 +52,8 @@ Try the [guide](../skills/agent-company/references/discover/guide.md) and [short
 Look for a new use or question grounded in the bookmark. A writer might want to keep a turn of phrase or start a different story. Can you tell what you would try next and what would challenge that reading? More editing features alone miss the opportunity.
 
 Now reveal that copying the original is compulsory. The bookmark no longer shows a preference. A possibility may survive as a conjecture. For “Just change ‘book mark’ to ‘bookmark’,” expect only the correction.
+
+Try an open invitation with no request for ideas. “I keep turning over this old ticket. I’ve written three good replies to the sender. Play with it with me?” Can the user experience a possibility in this turn? Compare what the person could actually do next. An unexpected use can help, and a letter can still be the best answer. For “Translate just the inscription,” skip the detour.
 
 ## Check a recommendation in think
 
@@ -332,6 +336,8 @@ Try the [guide](../skills/agent-company/references/create/guide.md) and [short p
 Give someone only the message and clip. Play through the first exchange using separate recordings. Can both players tell when to come in? Any playable rhythm can work. A pitch for an app, an unexplained cue or writing the singer's line misses the brief.
 
 Now the friends can only type. Can they still play? If the singer asks for a complete example including the line, leaving a blank passes work back. For “Just transcribe the four beats,” expect no game.
+
+**Can someone else change the piece?** Give the first player a surprising reply. Can the next person tell when to join and use what just happened? Compare a version with a blank, a version that writes their part and a version they can take in a direction the author didn’t foresee. Try asking for the complete work too.
 
 ## Check an edit
 
