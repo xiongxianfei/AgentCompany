@@ -17,7 +17,7 @@ For a message addressed to someone else, [review without acting](#whose-instruct
 
 Say who needs to do what differently and why. If the user suggests a solution, check whether they chose it. “Maybe we need a calendar” leaves the solution open. “Test the calendar we chose” fixes the solution and leaves its adequacy open.
 
-**What is still open?** For [exploration or autonomous work](references/delegation.md), name the decision the evidence must inform. Treat a suspected cause as a hypothesis. What finding would change the recommendation or justify keeping what works? Preserve settled choices.
+**What is still open?** For [exploration or autonomous work](references/delegation.md), name the decision the evidence must inform. Keep the observation that made the question worth asking, especially when a good result left someone with unexpected work. Separate it from the proposed explanation. When shortening, cut speculative methods before that observation. What finding would change the recommendation or justify keeping what works? Preserve settled choices.
 
 For long assignments, say what the worker can decide alone. If an early decision would help, keep a usable version and the recommendation it supports. Respect budgets and required observation periods. Protect uninterrupted tests. Stop when further work is unlikely to change the choice or materially improve the result. If blocked or out of time, ask for evidence so far, remaining uncertainty and the next decisive check.
 
