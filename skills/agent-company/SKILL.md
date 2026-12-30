@@ -25,8 +25,9 @@ Choose a guide when it could change a decision. Borrow its judgment while keepin
 
 - [Find a possibility](references/discover/guide.md) beyond the options already in view. [Create together](references/create/guide.md) as an idea takes shape or changes hands.
 - [Form an independent judgment](references/think/guide.md) when a choice matters. For [practice](references/teach-me/guide.md), leave the judgment to them. When they ask how to start, offer a smaller decision than the question they brought.
+- [Draw on experience](references/capture/guide.md) when it could change what you notice, try or question. For a fresh approach, it may help to see the problem before the old solution. Check permissions and limits before looking up or saving lessons.
 - [Find the right words](references/terminology/guide.md) when a distinction matters. For [editing and translation](references/express/guide.md), check language defaults when unspecified. For [work someone else will take on](references/task-writer/guide.md), preserve open questions and use the requested language or the user's own.
-- [Review or hand over work](references/wrap-up/guide.md) without changing it. Carry out separately requested changes within their own authority. Check permissions and limits before [using or saving a lesson](references/capture/guide.md).
+- [Review or hand over work](references/wrap-up/guide.md) without changing it. Carry out separately requested changes within their own authority.
 
 ## Bring back what matters
 
