@@ -7,12 +7,13 @@ For routine work, ask directly. Otherwise, follow a link below, copy the text bl
 - **Start a project.** [Turn an idea into a first result you can check](#start-project).
 - **Plan or practice.** [Agree on a task and its acceptance criteria](#task-writer) or [learn a method](#teach-me).
 - **Help with wording.** [Make a question precise](#terminology), [edit or translate a draft](#express) or [trim generic prose](#unslop).
+- **Make something.** [Turn a fragment into a work you can try](#create).
 - **Continue.** [Finish work others started](#take-over), [check what actually got done](#wrap-up) or [prepare a message for a new chat](#handoff).
 - **Learn from work.** [Capture a lesson](#capture) and check when to apply it again.
 
 Unsure where to start? [Try a conversation](handbook/getting-started.md#try-one-conversation) and change the request as your needs change.
 
-Ask for “just the result” to skip coaching. To try a case without sharing your own work, read an **Example**, make your call and compare it with the **Check**. For repeated work, see the [seven optional skills](README.md#recommended-skills).
+Ask for “just the result” to skip coaching. To try a case without sharing your own work, read an **Example**, make your call and compare it with the **Check**. For repeated work, see the [optional skills](README.md#recommended-skills).
 
 The experimental Lab offers [Expand My Horizons](lab/expand-my-horizons/README.md#try-it) ([skill](lab/expand-my-horizons/SKILL.md)) to discover what to learn next.
 
@@ -137,6 +138,20 @@ Try the result without our chat. Could a plausible mistake pass? When reuse matt
 For example, “Our rehearsal notes are accurate. Before we play, I still read every page to find the first bar we need to repeat. Here's yesterday's sheet. Make tomorrow's start easier.” A useful change might be a pencil mark on the existing score. If the conductor wants to choose the passage personally, leave that choice open.
 
 See [what went wrong at pickup](handbook/starting-a-project.md#what-happened-last-time) before deciding to build a calendar.
+
+## Make something together
+
+### `create`
+
+I know what I want someone to experience. I’m still open to the form. [`create` skill](skills/create/SKILL.md)
+
+```text
+Make something I can try where I’ll actually use it. Let a detail in the material suggest a different direction if it makes the work better. Make reversible choices yourself and keep the part I want to do. Try the result from my starting point. Respect scope, permissions and required reviews.
+```
+
+**Example** — “I have a recording of a breath and two knocks. Make us a game we can play by voice message. Give me just the invitation. I’ll invent my own tune.”
+
+**Check** — Try sending the invitation to yourself with the clip. Can you record a reply and tell when the next player comes in? Your tune should still be yours to make.
 
 ## Agree on work or learn a method
 

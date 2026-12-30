@@ -16,7 +16,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 VERIFY = ROOT / ".agents/skills/verify/SKILL.md"
-NAMES = {"capture", "terminology", "think", "task-writer", "teach-me", "wrap-up", "express"}
+NAMES = set(re.findall(r"\(skills/([a-z-]+)/SKILL\.md\)", (ROOT / "README.md").read_text(encoding="utf8")))
 LAB = {"expand-my-horizons"}
 PROMPT_ONLY = {"clarify", "step-back", "start-project", "take-over", "handoff", "unslop"}
 

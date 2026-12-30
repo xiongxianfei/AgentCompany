@@ -1,7 +1,7 @@
 ---
 name: verify
 description: >
-  Check fixes to user-facing tools and changes to think, express, teach-me, capture, terminology, task-writer and wrap-up skills and short prompts. Skip ordinary use and formatting-only edits.
+  Check fixes to user-facing tools and changes to recommended skills and short prompts. Skip ordinary use and formatting-only edits.
 license: Apache-2.0
 ---
 
@@ -23,6 +23,7 @@ Give workers their normal inputs without answer keys or future turns. Give indep
 - [capture](../../../benchmarks/EVALUATION.md#check-a-captured-lesson) — Check what the original event supports. Compare work with and without the lesson in a new domain and on a near miss. Separate retrieval, changed action and verified benefit.
 - [terminology](../../../benchmarks/EVALUATION.md#check-a-terminology-rewrite) — Give a fresh reader only the rewrite. Could they answer it fully yet miss the goal? Does it add work or rule out a valid option?
 - [task-writer](../../../benchmarks/EVALUATION.md#check-a-task-handoff) — Have a fresh recipient carry out the brief with only its named inputs. Check the result for errors a matching total could hide.
+- [create](../../../benchmarks/EVALUATION.md#check-a-creation) — Try the piece with only what its recipient gets. Can they use it and still make the contribution they wanted?
 - [wrap-up](../../../benchmarks/EVALUATION.md#check-a-wrap-up) — Have a fresh successor resume from the handoff. Check what they would close, do next or leave for approval.
 
 ## Challenge the check

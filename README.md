@@ -60,6 +60,7 @@ For help with wording, [start with what the reader should understand or do](hand
 - **[What would count as done?](#agree-on-a-task)** Draft a task someone else can verify. Spot a shortcut that would pass the checks but fail the user. [Prompt](PROMPTS.md#task-writer) · [`$task-writer`](skills/task-writer/SKILL.md)
 - **[How can I do this myself next time?](#learn-a-method)** Find where you're stuck. Get a walkthrough or try first. Practice spotting the decisive clue in an unfamiliar case. [Prompt](PROMPTS.md#teach-me) · [`$teach-me`](skills/teach-me/SKILL.md)
 - **[How will the reader take this?](#edit-for-the-reader)** Get an edit, translation or feedback on writing or speech. Learn how one choice changes the meaning. [Prompt](PROMPTS.md#express) · [`$express`](skills/express/SKILL.md)
+- **Can I try it now?** Turn a fragment into a working piece and keep the part you want to make yourself. [Prompt](PROMPTS.md#create) · [`$create`](skills/create/SKILL.md)
 - **[What can we rely on?](#hand-over-a-project)** Get a read-only handover. Check what was accepted, what works and where to resume. [Prompt](PROMPTS.md#wrap-up) · [`$wrap-up`](skills/wrap-up/SKILL.md)
 - **[What should I remember from this?](#learn-from-a-decision)** Turn a success, mistake or correction into a lesson with limits. Check whether reuse helped. [Prompt](PROMPTS.md#capture) · [`$capture`](skills/capture/SKILL.md)
 
@@ -67,13 +68,13 @@ All [prompts](PROMPTS.md) work without installation. Six are prompt only — [cl
 
 ## Optional Codex setup
 
-**Install all seven in a fresh user directory.** From a clean AgentCompany checkout beside `PROMPTS.md`, run this in a Linux shell (including WSL or a Codex Cloud task). Check that the checkout contains the revision you want.
+**Install all recommended skills in a fresh user directory.** From a clean AgentCompany checkout beside `PROMPTS.md`, run this in a Linux shell (including WSL or a Codex Cloud task). Check that the checkout contains the revision you want.
 
 ```sh
 mkdir -p "$HOME/.agents/skills" && cp -Rn skills/. "$HOME/.agents/skills/"
 ```
 
-This copies the seven complete folders in [skills/](skills/). It skips existing files, so use a fresh destination for a consistent version. The [Lab](lab/) stays separate. This repository tracks its own [verify](.agents/skills/verify/SKILL.md) skill and ignores other local installs under `.agents/skills/` and settings under `.codex/`.
+This copies the complete folders in [skills/](skills/). It skips existing files, so use a fresh destination for a consistent version. The [Lab](lab/) stays separate. This repository tracks its own [verify](.agents/skills/verify/SKILL.md) skill and ignores other local installs under `.agents/skills/` and settings under `.codex/`.
 
 **Codex Cloud.** Each task has its own [workspace](https://learn.chatgpt.com/docs/environments/cloud-environments). A successful copy does not guarantee that the skill picker will list the skills. If a name is missing, ask directly, for example, “Read `~/.agents/skills/think/SKILL.md` and use it to evaluate my plan.” With a current checkout, you can also use `skills/think/SKILL.md` directly without installing anything.
 

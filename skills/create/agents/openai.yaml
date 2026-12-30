@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create"
+  short_description: "Make an original work you can use and build on"
+  default_prompt: "Use $create to turn this idea into something I can try here and build on."

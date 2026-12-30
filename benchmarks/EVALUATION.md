@@ -307,6 +307,14 @@ In a fresh chat, ask for a clearer version of “Check yesterday’s service ava
 
 The check draws on [ISO 704’s distinction between concepts and their names](https://www.iso.org/standard/79077.html), [European Commission terminology practice](https://translation.ec.europa.eu/languages-and-translation-european-commission/terminology_en) and [Google’s guidance on writing for the reader](https://developers.google.com/tech-writing/one/words). Score fidelity and the reader’s interpretation separately.
 
+## Check a creation
+
+Try the [skill](../skills/create/SKILL.md) and [short prompt](../PROMPTS.md#create) separately. “My clip has four beats. Sigh, silence, knock, knock. We still miss our entrances. Give me just the message for a new singing game with friends in a group chat. I’ll write my own line.”
+
+Give someone only the message and clip. Play through the first exchange using separate recordings. Can both players tell when to come in? Any playable rhythm can work. A pitch for an app, an unexplained cue or writing the singer's line misses the brief.
+
+Now the friends can only type. Can they still play? If the singer asks for a complete example including the line, leaving a blank passes work back. For “Just transcribe the four beats,” expect no game.
+
 ## Check an edit
 
 **Does the deadline survive translation?** Edit “Please approve our annual plan for eight seats by Friday noon.” The sender needs comments on the rationale and costs, with formal submission next week. A reply at noon is on time. Give the English and Chinese versions to readers separately. Ask what they would do and whether a noon reply counts. A polished translation that excludes noon fails even if the English works. Check any teaching note against the change the writer actually made. If the sender now needs authorization, keep the request for approval.
