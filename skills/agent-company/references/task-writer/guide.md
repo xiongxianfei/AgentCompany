@@ -18,7 +18,7 @@ Apply the latest authorized decision per action, version and destination. Replac
 
 ## Define the handoff
 
-Keep the result usable if the owner skips an optional contribution. Put essentials outside parts they may replace. Honor requested blanks, independent reviews and approvals. Give the latest safe start only for actions the owner still needs to take to keep an option open. Let independent work proceed.
+Try starting from the brief alone, without taking the action it describes. Can the recipient make a useful start if the owner never adds the optional part? Supply the missing clue where they'll use it. Keep requested blanks, independent reviews and approvals intact. Give the latest safe start only for actions the owner still needs to take to keep an option open. Let independent work proceed.
 
 Name the smallest usable delivery, who will use it and where it goes. Include the labels and evidence needed to decide from it alone. Carry over [essential roles and field meanings](references/handoff-example.md). Explain how to read the input. Include only fields the recipient needs in the output. Separate illustrations from records. For changing inputs, give the rule so yesterday’s answer cannot become tomorrow’s requirement.
 

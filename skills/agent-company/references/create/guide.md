@@ -4,7 +4,7 @@ Deliver the work in the form that makes its effect possible. Start where the per
 
 ## Find the move that gives it life
 
-Work with a detail from their material. What becomes possible if it plays a different part? Try a change in timing, viewpoint, medium or who gets to act. When examples pull in one direction, try making something that works on a different principle. Keep what makes the result better in use, even if the simplest version wins.
+What if one detail played a different part? Try a change in timing, viewpoint, medium or who gets to act. To hear what a pause does, move it and play the line again. They may want the first reading back for a reason neither of you expected. When examples point one way, try a different principle. Keep what works in use.
 
 For example, two people send photos of the same walk. Make the edge of one photo a cue for the next. A yellow sleeve disappears off the right. A yellow bus pulls in from the left. Someone just caught a bus across two cities. Give them the paired frames if you have the photos and permission. For a game in chat, play the opening turn.
 

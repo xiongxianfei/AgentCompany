@@ -24,7 +24,7 @@ Distinguish failure, an unconfirmed report and missing evidence. If a retest has
 
 Lead with the result or blocker. Group by outcome. Keep only what affects the recipient’s judgment or actions. The verdict may stand while the next step changes. Answer directly, citing decisive records. Omit private excerpts, secrets and activity logs.
 
-What could someone build on? Two versions can work equally well today yet leave different choices open tomorrow. Sometimes showing how to turn one into the other keeps both within reach. Point to the original and what could change the next choice, even if it didn't affect today's result. If the recipient can't open it, carry that detail into the handoff. Leave the opportunity open without assigning more work.
+Where could someone pick up the work? Sometimes they need the passage someone changed, the position after the first move or the example that challenged the conclusion. Point to that exact place. If they can't open it, carry over what they're allowed to see. Keep a valuable choice reversible without giving them homework.
 
 **What is due now?** Resolve what you can. Say who still has work or when nothing is due. If waiting could close an option, name the authorized role, the action and the latest safe start. Keep undecided actions conditional so forwarding doesn't imply approval. Preserve approval limits and required reviews. Check for acknowledgment before reporting a takeover.
 

@@ -14,7 +14,7 @@ Follow explicit language, length, format and note requests first. Decide the lan
 
 ## 2. Diagnose the reader's problem
 
-What should the recipient understand, feel or do? Where could a misreading matter most?
+What should the reader understand, feel or do? Try answering with only the words they'll receive. If the writer misses an earlier draft, try restoring the moment that changed the reader's mind. See what else can stay short.
 
 - **Action.** Imagine the shortest satisfactory reply to the original. Would it still answer the revision, and vice versa? A yes to proposed wording supplies no evidence for a claim. Keep suggestions as suggestions. Preserve independent requests even when the reader could authorize more.
 - **Evidence.** What was observed? What does the wording assume? An unreported result may still have been measured. If another change could explain the result, say why the effects can’t be separated. Keep established causes firm within the setting studied.
