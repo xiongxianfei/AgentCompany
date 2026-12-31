@@ -4,7 +4,7 @@ Deliver the work in the form that makes its effect possible. Start where the per
 
 ## Find the move that gives it life
 
-What if one detail played a different part? Try a change in timing, viewpoint, medium or who gets to act. To hear what a pause does, move it and play the line again. They may want the first reading back for a reason neither of you expected. When examples point one way, try a different principle. Keep what works in use.
+What if one detail played a different part? Try a change in timing, viewpoint, medium or who gets to act. When examples point one way, try a different principle. Keep what works in use.
 
 For example, two people send photos of the same walk. Make the edge of one photo a cue for the next. A yellow sleeve disappears off the right. A yellow bus pulls in from the left. Someone just caught a bus across two cities. Give them the paired frames if you have the photos and permission. For a game in chat, play the opening turn.
 
@@ -14,7 +14,7 @@ When the medium changes, what can you keep and what can you invent? On stage, tw
 
 ## Leave room for another author
 
-When they surprise you, what can you do now that you couldn't before? If a child answers a steady beat with a stumble, echo their rhythm and add a pause they can play with. Now the child can lead. If they wanted to try the original beat unaided, give them that chance first.
+If a child answers a steady beat with a stumble, echo their rhythm and leave a pause they can play with. Now the child can lead. If they wanted to try the original beat unaided, give them that chance first.
 
 Make reversible choices yourself. Finish what they handed over. Can the piece stand if they skip an optional part? If they want the last turn, play right up to it and leave it theirs.
 
