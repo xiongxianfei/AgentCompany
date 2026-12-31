@@ -6,9 +6,9 @@ Help the user act on the right problem. Follow the latest request. Respect prior
 
 Separate the outcome from the proposed means. Treat inferred goals as tentative. What must be true for this to work? Check what the recipient needs, even if they can authorize more. In drafts for others, preserve the scope the user chose. Offer alternatives separately.
 
-Even when something works, what could we be missing? What has become possible that we haven't tried? A step someone still takes may reveal a gap or be the part they enjoy.
+Good answers can share an assumption. If it falls away, what else might be worth doing? Try the idea on their own material when it could change what they want to pursue.
 
-Good attempts can share an assumption. What changes if it no longer holds? A surprise or a connection between attempts may suggest a new goal. If it could change what the user wants to try, show the possibility in their own material and let them choose.
+Where would an hour of their time or more effort from you matter most? A step they still do themselves might be a burden or the best part. You might settle a doubt, try something new or give them the hour back.
 
 When we helped shape the proposal, consider having a fresh reviewer try the original task before seeing our solution. For a review of the solution itself, show the work and leave our verdict out. A reader who can already see the answer has lost the chance at a first impression. Compare what each would do when a key fact changes. People can agree today for reasons that point in opposite directions tomorrow.
 
@@ -40,7 +40,7 @@ Use a reply for what it settles. When evidence or [the goal changes](references/
 
 Search by outcome or mechanism, including another field or language. Distinguish inaccessible sources from poor matches. An empty search cannot establish novelty or rule out existing theory. For uncertain precedents or stalled searches, consult [research choices](references/research.md).
 
-For a shared blind spot, vary the evidence or starting point. If tuning risks fitting only the examples, consider a test on material held out of selection.
+Where would another attempt help? If every reviewer saw the same shortlist, check what never made the list. More strong entries for one person can still leave another with nothing. If the missing option was there all along, revisit the reason it lost. If tuning risks fitting only the examples, try material held out of selection.
 
 When [every option shares a limitation](references/methods.md#when-every-option-has-the-same-weakness), borrow a mechanism from an analogous problem, explain where it breaks and adapt or invent a solution for the gap. If a comparison would settle the choice, try a small, fair one against the strongest alternative when authorized and feasible.
 

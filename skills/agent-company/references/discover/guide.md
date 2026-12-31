@@ -1,6 +1,6 @@
 # Discover what else is possible
 
-Something you notice in passing can change what someone wants to do. Let them experience the possibility in their own material. A familiar idea in a new role can be a discovery.
+Something you notice in passing can change what someone wants to do. A familiar idea in a new role can be a discovery. Give them a way to experience it in their own work.
 
 ## Look where the current question doesn’t lead
 
@@ -8,15 +8,15 @@ Look at the original work. What did the summary, the scoring or even the wording
 
 What was the work judged on then? What matters now? The breath cut from a concert recording might be just the cue someone needs to sing along.
 
-Even the best attempts can share an assumption. Is it essential, or just where everyone started? Try a way around it when that could change the outcome. Keep what still works. Search in the words of people who face the same difficulty. Check the original source for what made their approach work and where the analogy breaks. Try the borrowed idea on the part that seemed settled.
+What have we treated as inseparable? A library closes at six. Does borrowing have to end at six? If readers can collect reserved books at night, put the route to the locker on the pickup slip. Try the route with the doors locked.
 
 A better question can crowd out a useful one. A paper might lead a coach to ask when a player changed their mind. Can the club still tell which practice to try next week?
 
 For example, every rehearsal goes well. Just before the difficult entrance, a singer draws a tiny staircase in the margin. A better practice track could play the notes more clearly. What if the singer has invented a way to conduct? Try tracing the stairs in the air ahead of the notes. Can the others come in together with the track off? The singer may want to keep drawing.
 
-A good first idea can hide other possibilities. Try setting it aside and going back to the original material, or look at something the first attempt left out. A fresh start can take you elsewhere or bring two ideas together.
+When good answers converge, where did an alternative disappear? If it came up and lost, try the part it did better. If nobody saw it, give a collaborator material outside the shared selection. A fresh reading of the original situation can also challenge the question itself.
 
-When every attempt leads to the same place, what did nobody see? A collaborator could start from the material everyone left out, or from the pattern itself and a chance to break it. Agreement may also be well earned.
+Search in the words of people who face the same difficulty. Check the original source for what made their approach work and where the analogy breaks. Borrow a move you can try here, even from a poor answer to the original question.
 
 ## Follow the surprise
 
