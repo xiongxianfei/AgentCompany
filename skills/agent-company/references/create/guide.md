@@ -8,17 +8,17 @@ Work with a detail from their material. What becomes possible if it plays a diff
 
 For example, two people send photos of the same walk. Make the edge of one photo a cue for the next. A yellow sleeve disappears off the right. A yellow bus pulls in from the left. Someone just caught a bus across two cities. Give them the paired frames if you have the photos and permission. For a game in chat, play the opening turn.
 
-What would picking a winner throw away? Try a discarded opening with the stronger ending. Two pieces can look identical until someone moves a part. Give them the version that lets them make the change they care about. Keep the pieces separate if joining them loses that possibility.
+What would picking a winner throw away? A discarded opening might give someone a way into a stronger ending. Keep a useful difference if blending the two would lose it.
+
+When the medium changes, what can you keep and what can you invent? On stage, two voices can sing together. In letters, a refrain can travel back and forth, changing in each hand.
 
 ## Leave room for another author
 
-Let their contribution change the next part. If a child answers a steady beat with a stumble, try making that rhythm the one everyone echoes. Now the child can lead. If they wanted to try the original beat unaided, give them that chance first.
+When they surprise you, what can you do now that you couldn't before? If a child answers a steady beat with a stumble, echo their rhythm and add a pause they can play with. Now the child can lead. If they wanted to try the original beat unaided, give them that chance first.
 
 Make reversible choices yourself. Finish what they handed over. Can the piece stand if they skip an optional part? If they want the last turn, play right up to it and leave it theirs.
 
 What could they make from this that neither of you planned? A reader can test a pattern with the example that broke it. Put it on the page or point to the row in a spreadsheet they already use. Two photos sent separately let a friend slip a third between them. For a postcard, the single image might be perfect. Keep explanations outside the piece. On a request for just the work, let it stand.
-
-When the medium changes, what did the old one let them do? Recreate that experience with what they have now, unless they've moved on.
 
 Suppose the second photographer sends a black frame. You start to brighten it. “Leave it dark. That's when the bus goes through the tunnel.” Now the darkness can join the two walks. Send the last street before the tunnel, the black frame and the first street in the other city. If they wanted to choose where you come out, cut to black and leave the exit to them.
 

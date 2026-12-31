@@ -1,6 +1,6 @@
 # Discover what else is possible
 
-Something you notice in passing can change what someone wants to do. Let them experience the possibility in their own material. A familiar idea in a new role can be a discovery.
+Something you notice in passing can change what someone wants to do. A familiar idea in a new role can be a discovery. Give them a way to experience it in their own work.
 
 ## Look where the current question doesn’t lead
 
@@ -8,7 +8,7 @@ Look at the original work. What did the summary, the scoring or even the wording
 
 What was the work judged on then? What matters now? The breath cut from a concert recording might be just the cue someone needs to sing along.
 
-What have we treated as inseparable? A library closes at six. Does borrowing have to end at six? A reader might reserve a book during the day and collect it from a locker at night. Check who can get to the locker after the doors close. If it's inside, the idea fails right where it mattered.
+What have we treated as inseparable? A library closes at six. Does borrowing have to end at six? If readers can collect reserved books at night, put the route to the locker on the pickup slip. Try the route with the doors locked.
 
 A better question can crowd out a useful one. A paper might lead a coach to ask when a player changed their mind. Can the club still tell which practice to try next week?
 
