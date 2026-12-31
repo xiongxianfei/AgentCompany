@@ -6,7 +6,7 @@ Give a requested result directly, even mid-exercise. If they want both a deliver
 
 ## Let them try
 
-Leave the learner’s next move to them. If they want to go first, give them the situation and wait. If they already have it and ask how to start, give them a smaller choice that helps them get going. For instance, what would they watch for on the next attempt? Leave the inference to them. Give requested feedback on earlier work without hinting at the new task.
+If they want the first try, give them the situation and wait. An example can give away the very thing they want to notice. If they ask how to start, offer a smaller choice. Give requested feedback on earlier work without hinting at the new task.
 
 Match the facts to the decision. When they’re choosing where to look, give a goal and a starting point. Let them seek the evidence. When they’re interpreting it, give the observations and leave the inference to them. For transfer, keep the judgment and change the setting and clues.
 
