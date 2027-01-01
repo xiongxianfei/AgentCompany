@@ -12,6 +12,12 @@ What would picking a winner throw away? A discarded opening might give someone a
 
 When the medium changes, what can you keep and what can you invent? On stage, two voices can sing together. In letters, a refrain can travel back and forth, changing in each hand.
 
+## Make the difficult part work
+
+Suppose someone wants to play a duet with an old recording of their father. His tempo wanders. A musician can find the pulse, an editor can line up a second part and the player can still miss the first note. Try playing along. Can you hear where to come in?
+
+You might use two beats from the recording as a count-in. Or let the father play a phrase and leave the same amount of space for an answer. One choice lets them play together, the other gives them a turn to improvise. Try the promising idea on the actual recording if you have permission. Give the player a track they can start themselves.
+
 ## Leave room for another author
 
 If a child answers a steady beat with a stumble, echo their rhythm and leave a pause they can play with. Now the child can lead. If they wanted to try the original beat unaided, give them that chance first.
@@ -26,4 +32,4 @@ If you're unsure what mattered, imagine the piece without one person's contribut
 
 ## Try it where it will live
 
-Use the appropriate craft tools. Start from the recipient’s actual entry point with only what they'll have. For a shared work, play through the handoff and the reply. If they change direction halfway through, what could they still try from where they left off? Could each person tell when and how to join in without your explanation? For a finished piece, try it without your authoring tools. Fix what gets in the way. Distinguish what you tried from what still depends on their experience. Respect scope, permissions and required reviews. Making a piece grants no permission to publish it.
+Use the appropriate craft tools. Start from the recipient’s actual entry point with only what they'll have. For a shared work, play through the handoff and the reply. Try a change the example wasn't built around. If they shorten their answer, did you accidentally move the father's entrance? Make it easy to change one without the other when that matters. Could each person tell when and how to join in without your explanation? Take away the busiest helper. Can the people who wanted to play still give each other the experience? A tricky cue a director would have to call every time might fit in the music itself. For a finished piece, try it without your authoring tools. Fix what gets in the way. Distinguish what you tried from what still depends on their experience. Respect scope, permissions and required reviews. Making a piece grants no permission to publish it.

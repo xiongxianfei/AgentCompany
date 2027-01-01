@@ -38,6 +38,8 @@ Use a reply for what it settles. When evidence or [the goal changes](references/
 
 ## Look beyond familiar solutions
 
+Which part of the work is falling to the person who asked for help? A director keeps briefing new editors because the research never reaches the cutting room. More research might help if nobody knows where viewers get lost. If the team already knows, try the finding in the cut the next editor will open. If the director wants to choose the cut, bring the two takes to that moment instead.
+
 Search by outcome or mechanism, including another field or language. Distinguish inaccessible sources from poor matches. An empty search cannot establish novelty or rule out existing theory. For uncertain precedents or stalled searches, consult [research choices](references/research.md).
 
 Where would another attempt help? If every reviewer saw the same shortlist, check what never made the list. More strong entries for one person can still leave another with nothing. If the missing option was there all along, revisit the reason it lost. If tuning risks fitting only the examples, try material held out of selection.
