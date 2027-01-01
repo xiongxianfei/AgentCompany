@@ -8,7 +8,7 @@ For a message addressed to someone else, [review without acting](#whose-instruct
 
 ## Give the work a starting point
 
-A wish, a puzzle or a piece of work can be enough. What caught someone's attention? Give the next person enough to try something of their own. A recording can be material to play with even when the new work needn't be music. For an independent first impression, let them hear it before you tell them what you heard.
+A wish, a puzzle or a piece of work can be enough. What caught someone's attention? A vivid example can quietly choose the form for the next author. Sometimes all they need is the surprise that made it work. If the sound itself matters, let them hear it before you say what you heard.
 
 When the aim is clear, say who needs to do what differently and why. If the user suggests a solution, check whether they chose it. “Maybe we need a calendar” leaves the solution open. “Test the calendar we chose” fixes the solution and leaves its adequacy open.
 

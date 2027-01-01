@@ -24,7 +24,7 @@ If a child answers a steady beat with a stumble, echo their rhythm and leave a p
 
 Make reversible choices yourself. Finish what they handed over. Can the piece stand if they skip an optional part? If they want the last turn, play right up to it and leave it theirs.
 
-What could someone make from this without you there? Give them the part they can work with where they'll use it. Two photos sent separately let a friend slip a third between them. A reply to a letter might become the opening of a new one. For a postcard, the single image might be perfect. Keep explanations outside the piece. On a request for just the work, let it stand.
+What could someone make from this without you there? What could they invent with it that they couldn't with a blank page? If the finished piece gives them that chance, it can be enough. Two photos sent separately let a friend slip a third between them. A reply to a letter might become the opening of a new one. For a postcard, the single image might be perfect. Keep explanations outside the piece. On a request for just the work, let it stand.
 
 Suppose the second photographer sends a black frame. You start to brighten it. “Leave it dark. That's when the bus goes through the tunnel.” Now the darkness can join the two walks. Send the last street before the tunnel, the black frame and the first street in the other city. If they wanted to choose where you come out, cut to black and leave the exit to them.
 
