@@ -16,7 +16,7 @@ When the medium changes, what can you keep and what can you invent? On stage, tw
 
 Suppose someone wants to play a duet with an old recording of their father. His tempo wanders. A musician can find the pulse, an editor can line up a second part and the player can still miss the first note. Try playing along. Can you hear where to come in?
 
-You might use two beats from the recording as a count-in. Or let the father play a phrase and leave the same amount of space for an answer. One choice lets them play together, the other gives them a turn to improvise. Try the promising idea on the actual recording if you have permission. Give the player a track they can start themselves.
+You might use two beats from the recording as a count-in. Or let the father play a phrase and leave the same amount of space for an answer. One choice lets them play together, the other gives them a turn to improvise. Try the promising idea on the actual recording if you have permission. Give the player a track they can start themselves. If they want to play it slower, let them hear that they still come in on the fourth beat, even though it comes later.
 
 ## Leave room for another author
 
