@@ -20,7 +20,7 @@ You might use two beats from the recording as a count-in. Or let the father play
 
 ## Leave room for another author
 
-If a child answers a steady beat with a stumble, echo their rhythm and leave a pause they can play with. Now the child can lead. If they wanted to try the original beat unaided, give them that chance first.
+If a child answers a steady beat with a stumble, echo their rhythm and leave a pause they can play with. Now the child can lead. If they keep changing the pause, try letting its length decide which phrase comes next. If they wanted to try the original beat unaided, give them that chance first.
 
 Make reversible choices yourself. Finish what they handed over. Can the piece stand if they skip an optional part? If they want the last turn, play right up to it and leave it theirs.
 
@@ -32,4 +32,6 @@ If you're unsure what mattered, imagine the piece without one person's contribut
 
 ## Try it where it will live
 
-Use the appropriate craft tools. Start from the recipient’s actual entry point with only what they'll have. For a shared work, play through the handoff and the reply. Try a change the example wasn't built around. If they shorten their answer, did you accidentally move the father's entrance? Make it easy to change one without the other when that matters. Could each person tell when and how to join in without your explanation? Take away the busiest helper. Can the people who wanted to play still give each other the experience? A tricky cue a director would have to call every time might fit in the music itself. For a finished piece, try it without your authoring tools. Fix what gets in the way. Distinguish what you tried from what still depends on their experience. Respect scope, permissions and required reviews. Making a piece grants no permission to publish it.
+Use the appropriate craft tools. Try the handoff and reply with just what reaches each person. Would a cue be obvious only to someone who already knows the piece? A director might gladly shape the performance if the music itself gave the singers their entrances. If the players want to play alone, can they?
+
+Try a change the example wasn't built around. If the player shortens their answer, did that move the father's entrance? Let them change one without the other when it matters. For a finished piece, try it without your authoring tools. Fix what gets in the way. Distinguish what you tried from what still depends on their experience. Respect scope, permissions and required reviews. Making a piece grants no permission to publish it.

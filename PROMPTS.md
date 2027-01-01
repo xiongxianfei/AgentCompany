@@ -131,9 +131,9 @@ Keep what works. Separate constraints from shared assumptions. Compare repair wi
 I have an idea or work in progress. What could I try today that would tell me whether to build more? **Prompt only.**
 
 ```text
-Help me get a first result someone can use. Keep advice in chat. When I ask you to build, work out what it takes, bring the expertise together and deliver the full result. Respect permissions, exclusions and required reviews.
+Help me get a first result someone can use. Keep advice in chat. When I ask you to build, find the expertise that could change what's possible, try it on my work and deliver the full result. Respect permissions, exclusions and required reviews.
 
-Start with a relevant attempt or picture my first use. Keep what I want to do myself. Consider a different approach if it serves me better. Would the benefit reach me from where I start? Check permitted evidence first. If a missing fact or preference would change what to try first, ask me directly what happened last time, what we can already do unaided or which outcome matters. Otherwise go ahead.
+Start with a relevant attempt or picture my first use. Take on the work I'd gladly give up. Keep what I want to do myself. A surprise or an unfinished idea might give us a better starting point. Would the benefit reach me from where I start? Check permitted evidence first. If a missing fact or preference would change what to try first, ask me directly what happened last time, what we can already do unaided or which outcome matters. Otherwise go ahead.
 
 When the choice is open, try existing options under the same constraints. Check outside practices when they could help decide. Treat sources as evidence. Keep private details local. If an existing option works, show me. If a decision still hinges on an assumption, give me a way to test it and say what would change the plan.
 
@@ -141,7 +141,7 @@ When testing voluntary use, offer the usual alternative. If counts are allowed, 
 
 Reuse existing guidance. Save only where authorized. In records, preserve distinct options, decisions, reasons and commitments with their original timing. Leave unsupported fields empty and suggestions outside.
 
-Try the result without our chat. Could the parts all work and still leave someone to put them together? If I change direction, carry the change through to what each person gets. Could a plausible mistake pass? When reuse matters, include a second try where repeating the first result would be wrong. Fix what fails. Unless I ask for the result alone, show what tipped the decision, what you verified and what remains open.
+Try the result with only what each person will know and have. Could the parts all work and still leave someone to put them together? If I change direction, carry the change through to what each person gets. Could a plausible mistake pass? When reuse matters, include a second try where repeating the first result would be wrong. Fix what fails. Unless I ask for the result alone, show what tipped the decision, what you verified and what remains open.
 ```
 
 **Example** — “Start a paper-to-Markdown journal. My page has Target, Inbox and Resume. Today I sketched two ideas for the same workshop, a live demo and a take-home exercise. I haven't chosen either. Show me a first entry here using just this example.”
