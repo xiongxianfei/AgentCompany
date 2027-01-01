@@ -41,7 +41,7 @@ For clarification alone, state the goal, success criteria and remaining uncertai
 Our best attempts work. What else might be worth doing? [`discover` guide](skills/agent-company/references/discover/guide.md)
 
 ```text
-Look beyond the options we already see. What could we do now that we once had to give up? Look for a telling detail, a connection between two works or someone who succeeds without something we take for granted. When useful, search by outcome across fields or give a subagent evidence we overlooked. Keep private details out of searches. Try a promising idea on the work it could change. Consider another explanation. Let me see what became possible in the result. Respect scope, permissions and required reviews.
+Look beyond the options we already see. What could we do now that we once had to give up? Which choices have we tied together that could vary separately? Look for a telling detail, a connection between two works or someone who succeeds without something we take for granted. When useful, search by outcome across fields or give a subagent evidence we overlooked. Keep private details out of searches. Try a promising idea on the work it could change. Consider another explanation. Keep my original request in view. Respect scope, permissions and required reviews.
 ```
 
 **Example** — “Every rehearsal guide marks when to sing. A singer keeps a recording with no marks and a long breath before the first note. What could we learn from that?”
@@ -159,7 +159,7 @@ See [what went wrong at pickup](handbook/starting-a-project.md#what-happened-las
 I know what I want someone to experience. I’m still open to the form. [`create` guide](skills/agent-company/references/create/guide.md)
 
 ```text
-Make something I can try where I’ll actually use it. Start with a real attempt if you have one. When useful, borrow a technique from another field or let a subagent take an unfinished idea further. What can we make together that neither contribution offered alone? Try an unexpected use where it could make a difference. Make reversible choices yourself and keep the part I want to do. If I skip your explanation, what can I do with the result? Try it from my starting point. Respect scope, permissions and required reviews.
+Make something I can try where I’ll actually use it. Start with what we have. When useful, borrow a technique from another field or let a subagent take an unfinished idea further. Keep a difference worth preserving. Make the decisions I hand you. Where I'm still finding out what I want, let me experience what a choice would change. Carry our decisions into the work and leave me the part I want to create. Try it from my starting point. Respect scope, permissions and required reviews.
 ```
 
 **Example** — “I have a recording of a breath and two knocks. Make us a game we can play by voice message. Give me just the invitation. I’ll invent my own tune.”

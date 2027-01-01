@@ -12,7 +12,7 @@ Why did we give up on something we wanted? Check what actually stopped us. A new
 
 Sometimes the discovery lies between two works. A sound editor discards a noise that resembles a knock. A storyteller leaves someone waiting at a door. Play the noise in the silence. Who's answering whom now?
 
-What have we treated as inseparable? A library closes at six. Does borrowing have to end at six? If readers can collect reserved books at night, put the route to the locker on the pickup slip. Try the route with the doors locked.
+Even in your favorite idea, what choices have you tied together? Try changing one while keeping the other. A library closes at six. Does borrowing have to end at six? If readers can collect reserved books at night, put the route to the locker on the pickup slip. Try the route with the doors locked.
 
 A better question can crowd out a useful one. A paper might lead a coach to ask when a player changed their mind. Can the club still tell which practice to try next week?
 
@@ -20,7 +20,7 @@ For example, every rehearsal goes well. Just before the difficult entrance, a si
 
 When good answers converge, where did an alternative disappear? If it came up and lost, try the part it did better. If nobody saw it, give a collaborator material outside the shared selection. A fresh reading of the original situation can also challenge the question itself.
 
-What travels beyond the example? Two friends agree to meet at “the usual place” and mark different doors on a map. Give someone just the move behind it. Keep the words fixed and let each person act on what they understood. Try that with the handoff you're writing. Would both readers do what the author intended? Staying with the original scene can also uncover a deeper difference.
+What travels beyond the example? Two friends agree to meet at “the usual place” and mark different doors on a map. A collaborator could borrow just the move. Give two readers the same handoff and see where each starts. Staying with the original scene can also uncover a deeper difference.
 
 What would more of the same effort never buy us? Look for someone who has already done the hard part for a different purpose. A naturalist wants visitors to experience a year in the woods on a ten-minute walk. A sound editor might compress the seasons into a recording. A gardener might know where the same species is budding in the shade and going to seed in the sun. Try a route where walking a little farther takes you forward in time. Check what is actually there today. If the seasons overlap, visitors might get to choose which way time runs.
 

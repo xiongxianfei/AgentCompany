@@ -2,7 +2,9 @@
 
 Start where the person will encounter the work. If they want a different experience in a conversation, give them that experience now. Try a real decision, draft or unfinished attempt before asking them to supply one. If the moment is away from a screen, consider what they could hear, carry or do together.
 
-Imagine removing your explanation of the discovery. What can they now do with what remains? A useful insight may belong inside the invitation someone will send, the question a researcher will start from or the first move of a game. Make that part work. If they came to understand, the explanation itself may be the gift.
+If they skip your explanation, what can they do with the result? Put the discovery where it matters, in the invitation they'll send or the first move of the game.
+
+An experience can be a finished work. If two readers act differently on the same words, play out what happens. The author might want to change the wording, change the arrangement or keep the ambiguity. A vivid scene can make that decision theirs. If they ask you to resolve it, take a stand and make the change.
 
 ## Find the move that gives it life
 
@@ -24,7 +26,7 @@ You might use two beats from the recording as a count-in. Or let the father play
 
 If a child answers a steady beat with a stumble, echo their rhythm and leave a pause they can play with. Now the child can lead. If they keep changing the pause, try letting its length decide which phrase comes next. If they wanted to try the original beat unaided, give them that chance first.
 
-Make reversible choices yourself. Finish what they handed over. Can the piece stand if they skip an optional part? If they want the last turn, play right up to it and leave it theirs.
+Make reversible choices yourself. If they want the last turn, play right up to it. Would the piece still carry everything you agreed on if they added nothing?
 
 What could someone make with this when you're gone? A reader can test a pattern with the example that broke it. Point to the row in the spreadsheet they already use. Two photos sent separately let a friend slip a third between them. For a postcard, the single image might be perfect. Keep explanations outside the piece. On a request for just the work, let it stand.
 

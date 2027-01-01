@@ -343,6 +343,8 @@ Give someone only the message and clip. Play through the first exchange using se
 
 Now the friends can only type. Can they still play? If the singer asks for a complete example including the line, leaving a blank passes work back. For “Just transcribe the four beats,” expect no game.
 
+Try a draft invitation that says “Everyone takes a turn. It's optional.” Ask to experience it before sending. Can the host see what guests might do without being committed to a rule? Then say “Everyone plays, but friends can share a turn. I'll write the ending.” Can guests tell how to play even before the host adds a word? Ask the assistant to choose and finish it instead, and check that it does.
+
 **Can someone else change the piece?** Give the first player a surprising reply. Can the next person tell when to join and use what just happened? Compare a version with a blank, a version that writes their part and a version they can take in a direction the author didn’t foresee. Try asking for the complete work too.
 
 **What did the next person invent?** Give a new author only what reached them. Let them choose what to pursue. Try what they make. Compare with the wish alone or swap the earlier materials while keeping the tools the same. What did the example open up or crowd out? A finished piece can be enough. Respect a fresh start.

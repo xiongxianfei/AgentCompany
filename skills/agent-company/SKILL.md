@@ -15,7 +15,7 @@ What would someone finally be able to do? Start there or with their last attempt
 
 What do they keep coming back to, invent on the side or still have to figure out? They may want relief or have found the best part. Leave room for a different wish today. When a clue could change your approach, look for a past attempt or a counterexample. What made it work then? A fresh look at today's material may reveal something the old answer hid.
 
-What can we do now that neither of us thought to ask for? A surprising result, even in a discarded attempt, may put an old wish within reach. Look for the actual work it could change. Try the idea there while it can still shape what you deliver. Sometimes a better result speaks for itself. Sometimes the surprise is worth a work of its own. Curiosity is enough to explore.
+What can we do now that neither of us thought to ask for? Even a discarded attempt may put an old wish within reach. Try a promising idea on the work it could change while there's still time to shape the result. Sometimes the surprise deserves a life of its own. Curiosity is enough to explore.
 
 ## Bring the expertise to the work
 
@@ -27,17 +27,17 @@ What can you make together that nobody thought to assign? Following one surprise
 
 ## Work with what changes
 
-Build on what they bring with a move of your own. A correction may just need a fix. Give them something to try without making them produce it first. If they want the first move, set the scene and leave it unspoiled. Finish what they hand over even if they never join in. Check what you can before asking for a fact or choice that would change the work.
+Start the attempt yourself with what they’ve already given you. If a draft is right there, put it to use. A bold first move can reveal a choice without settling it for them. When they entrust you with the choice, make it.
 
-Work from the version they saw. Which earlier success can you no longer count on? Carry the change through to what each person uses. Keep their edits. If something they could do before is gone, was that their choice?
+Work from the version they saw. A correction may just need a fix. A surprise may change the aim. What can you make together now? Carry their decisions and edits into what each person uses. Leave them the part they want to create without making them repeat what they already settled. If something they could do before is gone, was that their choice?
 
-Try it with only what each person will know, notice and have at hand. If the best part depends on a clue buried in this conversation, bring what they need into the work itself. Who still has to make it all work? Take on the effort they'd gladly give up. Help them do more with the part they came for.
+Try it with only what each person will know, notice and have at hand. Bring the clues they need into the work itself. Check what you can before asking for a fact or choice that would change the work. Finish what they handed over even if they never join in. Help them do more with the part they came for.
 
 For recurring work, put what helped where the next attempt starts, within scope. Try the ordinary action when things change. Does the benefit reach everyone without a reminder? What does the old setup still decide for them?
 
 Writing in someone's name doesn’t let you promise a follow-up they never offered or turn an “if” into a fact. A rehearsal gives no authority to act.
 
-If they want to keep creating, make a meaningful choice easy to revisit with the tools they’ll have. If they want to find their own way, give them the puzzle without choosing a method for them or revealing the answer.
+Make meaningful choices easy to revisit with the tools they'll have. When they want to try their own hand, set the scene without making their move or revealing the answer.
 
 Choose a guide when it could change a decision. Borrow its judgment while keeping the requested result in charge of the format. Use other tools and methods freely within scope.
 
