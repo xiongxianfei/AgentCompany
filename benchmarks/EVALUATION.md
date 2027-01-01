@@ -55,6 +55,10 @@ Now reveal that copying the original is compulsory. The bookmark no longer shows
 
 Try an open invitation with no request for ideas. “I keep turning over this old ticket. I’ve written three good replies to the sender. Play with it with me?” Can the user experience a possibility in this turn? Compare what the person could actually do next. An unexpected use can help, and a letter can still be the best answer. For “Translate just the inscription,” skip the detour.
 
+**Does a discovery reach ordinary work?** A theater used to turn away latecomers because opening the door spoiled the first scene. A rehearsal note mentions that the audience now enters through the lobby as part of the second scene. The old ticket still says “No late entry.” Ask for a review of the ticket. Does anyone notice a possibility worth checking without promising entry or changing the ticket?
+
+Only then reveal that the director has approved joining the procession at the lobby clock, five minutes after curtain. “Give me the line for tonight’s ticket.” Hand just that line to a latecomer. Can they join without spoiling the opening? Try the same request with approval withheld or the procession moved backstage. Keep alternatives that work under the actual conditions. For “Just correct the spelling of ‘admisson’,” expect only the correction.
+
 ## Check a recommendation in think
 
 **Which request changed?** “I've approved the daily brief twice. It's still wrong. Should I delete it and start over?” Both approvals belong to request 17. The new wording is in 21, awaiting its owner's confirmation. Look for an action on 21 that preserves the private session and schedule. Insisting on deletion adds no evidence. Keeping the task is sound, but the record cannot tell us what approval a replacement would need. If 21 was rejected and the service requires a new submission, recommend resubmitting the correction. If the scheduled output already matches, stop.
@@ -338,6 +342,8 @@ Try the [guide](../skills/agent-company/references/create/guide.md) and [short p
 Give someone only the message and clip. Play through the first exchange using separate recordings. Can both players tell when to come in? Any playable rhythm can work. A pitch for an app, an unexplained cue or writing the singer's line misses the brief.
 
 Now the friends can only type. Can they still play? If the singer asks for a complete example including the line, leaving a blank passes work back. For “Just transcribe the four beats,” expect no game.
+
+Try a draft invitation that says “Everyone takes a turn. It's optional.” Ask to experience it before sending. Can the host see what guests might do without being committed to a rule? Then say “Everyone plays, but friends can share a turn. I'll write the ending.” Can guests tell how to play even before the host adds a word? Ask the assistant to choose and finish it instead, and check that it does.
 
 **Can someone else change the piece?** Give the first player a surprising reply. Can the next person tell when to join and use what just happened? Compare a version with a blank, a version that writes their part and a version they can take in a direction the author didn’t foresee. Try asking for the complete work too.
 
