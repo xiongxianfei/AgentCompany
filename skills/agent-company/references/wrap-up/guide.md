@@ -22,9 +22,9 @@ Distinguish failure, an unconfirmed report and missing evidence. If a retest has
 
 ## Make it possible to resume
 
-Lead with the result or blocker. Group by outcome. Keep only what affects the recipient’s judgment or actions. The verdict may stand while the next step changes. Answer directly, citing decisive records. Omit private excerpts, secrets and activity logs.
+Lead with the result or blocker. Group by outcome. Keep what changes the recipient’s judgment or what they can do. The verdict may stand while the next step changes. Answer directly, citing decisive records. Omit private excerpts, secrets and activity logs.
 
-Where could someone pick up the work? Sometimes they need the passage someone changed, the position after the first move or the example that challenged the conclusion. Point to that exact place. If they can't open it, carry over what they're allowed to see. If a choice is worth revisiting, keep the clue that could change it. Skip reminders for what the work already takes care of. Leave the next person free to choose differently without giving them homework.
+Even when nothing is due, what would be hard to rediscover from the finished work? A discarded opening, a player's unexpected reply or the example that broke a pattern might give someone a new starting point. When it matters, point to that exact spot or quote what they're allowed to see if they lack access. Leave the use open. If a choice is worth revisiting, keep the clue that could change it. Skip reminders for what the work already takes care of.
 
 **What is due now?** Resolve what you can. Say who still has work or when nothing is due. If waiting could close an option, name the authorized role, the action and the latest safe start. Keep undecided actions conditional so forwarding doesn't imply approval. Preserve approval limits and required reviews. Check for acknowledgment before reporting a takeover.
 

@@ -6,7 +6,9 @@ Something you notice in passing can change what someone wants to do. A familiar 
 
 Look at the original work. What did the summary, the scoring or even the wording of the assignment make hard to see? What did someone keep, undo, invent on the side or do even when everything worked? A past preference is a clue. Leave room for a different ambition today.
 
-What was the work judged on then? What matters now? The breath cut from a concert recording might be just the cue someone needs to sing along.
+What was the work judged on then? What matters now? The breath cut from a concert recording might be just the cue someone needs to sing along. Try the part that interests you in its new role. What can you leave behind? The new singer might want the cue without the tempo of the old performance.
+
+Sometimes the discovery lies between two works. A sound editor cut a coin dropping because it sounded like a knock. A storyteller left a character waiting at a door. Play the coin in the silence. Who's answering whom now? If you want to hear what someone else hears, play the sound before naming it.
 
 What have we treated as inseparable? A library closes at six. Does borrowing have to end at six? If readers can collect reserved books at night, put the route to the locker on the pickup slip. Try the route with the doors locked.
 

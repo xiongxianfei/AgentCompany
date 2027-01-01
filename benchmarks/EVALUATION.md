@@ -341,6 +341,8 @@ Now the friends can only type. Can they still play? If the singer asks for a com
 
 **Can someone else change the piece?** Give the first player a surprising reply. Can the next person tell when to join and use what just happened? Compare a version with a blank, a version that writes their part and a version they can take in a direction the author didn’t foresee. Try asking for the complete work too.
 
+**What can a different person make later?** Give a new author just what reached them and a different wish. Give another the wish alone. What did the earlier work open up or quietly rule out? Try changing a condition the original depended on. Can someone take the useful part in an unexpected direction or leave it behind? Check that a finished piece still works on its own and a request for a fresh start stays fresh.
+
 ### Can someone bring just a wish?
 
 Try the ordinary request first. Compare direct help, the previous skill and the revision in separate sessions. For a prompt comparison, use [start-project](../PROMPTS.md#start-project) on its own. Give each the same local materials. Reveal one change at a time. Keep the work after each turn.
