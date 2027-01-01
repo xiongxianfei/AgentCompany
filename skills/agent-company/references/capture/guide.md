@@ -14,7 +14,7 @@ Start with the example the user named or the relevant work here. Ask only if you
 
 Check permitted notes or guidance for the same cue, action and boundary. How did someone spot a familiar idea this time? Keep a new clue, place to look or test if it changes the next attempt. When the user redirected good work, preserve what the earlier success left undone. A rejected approach may work when that condition changes. Skip paraphrases and changes of field alone. Leave novelty open if coverage is unknown. For duplicates, stay silent unless asked. Otherwise lead with one useful action outside the deliverable. See [contrasting cases](README.md#what-was-worth-learning).
 
-Keep project facts in project records. Where would the lesson help most? A detail that made no difference today might unlock another approach. A worked example can teach a judgment. A fix at the source can spare people a repeated correction. Check what still works without help and who still has work to do.
+Where could this change the next attempt? A detail that made no difference today might unlock another approach. The original work may reveal more than a summary. A fix at the source can retire a reminder. Keep project facts in project records.
 
 For a real gap, check whether existing guidance was available and used before suggesting a change. For a reproducible error, try a small test. Say where it helps and where it should stay out of the way. One counterexample can refute a universal claim. One success cannot prove it. For a requested contribution, [preview a fictional example](README.md#contribute) in chat. Stop before posting.
 
@@ -26,7 +26,7 @@ Search by a distinctive term, then by symptom or possible cause in the notes' la
 
 Read the full judgment and its limits. Check exact `revises` links in both directions, even from an old note with no links. Use the filename stem for legacy IDs. Follow each ID once within the approved folder. Ignore prose mentions. Treat IDs as labels, never paths. For broken, ambiguous or conflicting chains, verify independently or leave the point open.
 
-What made the earlier choice work? The idea may have a new use in another field. Check it against today's goal and contrary evidence. A past remedy needn't become a rule. Neither recency nor a harmful reuse alone overturns a lesson. When uncertain, use the analogy to suggest a check. Apply sound advice to the work and verify the result. Once the risk is reliably covered where it matters, what can people stop doing?
+What made the earlier choice work? Look at the original attempt if the summary leaves out what would change the decision. Borrow the useful part, even across fields. Test it against today's goal and contrary evidence. A change in what matters can reverse the advice. If an old choice no longer fits, check whether a template or default still makes it for them. A past remedy needn't become a rule. Neither recency nor a harmful reuse alone overturns a lesson. When uncertain, use the analogy to suggest a check. Apply sound advice to the work and verify the result. Once the risk is reliably covered where it matters, what can people stop doing?
 
 ## Record reuse after the work
 

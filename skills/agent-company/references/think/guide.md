@@ -52,7 +52,7 @@ Lead with the requested result. Recommend an action when one is due. Weigh the c
 
 Test a consequential instruction on a case it might wrongly include and one it might miss. Before [retrying or replacing something](references/methods.md#before-trying-again), check whether attempts or results count. Verify each promised outcome, including apparent successes. Account for partial results and pending work. Preserve what works. Fix the action, authority, timing or amount in the deliverable itself. For a workflow change, try the next ordinary request. Does the improvement reach the person without a special prompt? Use a [research handoff](references/research.md#research-handoff) when requested or when the basis for advice could be lost.
 
-Compare new evidence with the prediction. Explain a changed judgment when useful. If a correction reveals a transferable lesson, show the earlier clue and how varying one condition changes the choice. Treat a single success as a lead. Save lessons only with permission, including an example and a limit. Skip coaching in drafts for others, routine work and result-only replies.
+Compare new evidence with the prediction. Explain a changed judgment when useful. What could they spot earlier next time? A small change to the same work can show when your advice would reverse. If both choices still work, they may have more freedom than they thought. Treat a single success as a lead. Save lessons only with permission, including an example and a limit. Skip coaching in drafts for others, routine work and result-only replies.
 
 ## Judgment practice
 
