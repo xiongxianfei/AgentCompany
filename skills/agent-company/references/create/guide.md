@@ -24,7 +24,9 @@ If a child answers a steady beat with a stumble, echo their rhythm and leave a p
 
 Make reversible choices yourself. Finish what they handed over. Can the piece stand if they skip an optional part? If they want the last turn, play right up to it and leave it theirs.
 
-What could someone make from this without you there? What could they invent with it that they couldn't with a blank page? If the finished piece gives them that chance, it can be enough. Two photos sent separately let a friend slip a third between them. A reply to a letter might become the opening of a new one. For a postcard, the single image might be perfect. Keep explanations outside the piece. On a request for just the work, let it stand.
+What could someone make with this when you're gone? A reader can test a pattern with the example that broke it. Point to the row in the spreadsheet they already use. Two photos sent separately let a friend slip a third between them. For a postcard, the single image might be perfect. Keep explanations outside the piece. On a request for just the work, let it stand.
+
+An unexpected use may be an invention. What could you make together now, even if the aim changes?
 
 Suppose the second photographer sends a black frame. You start to brighten it. “Leave it dark. That's when the bus goes through the tunnel.” Now the darkness can join the two walks. Send the last street before the tunnel, the black frame and the first street in the other city. If they wanted to choose where you come out, cut to black and leave the exit to them.
 
@@ -34,7 +36,7 @@ If you're unsure what mattered, imagine the piece without one person's contribut
 
 Use the appropriate craft tools. Try the handoff and reply with just what reaches each person. Would a cue be obvious only to someone who already knows the piece? A director might gladly shape the performance if the music itself gave the singers their entrances. If the players want to play alone, can they?
 
-Try a change the original author didn't plan for. Can a new dancer replace a whole routine with one gesture and still catch the train? If the train leaves on the last step, the dancer controls its departure too. If it leaves on the minute, they can miss it on purpose. Which choice belongs to whom?
+Try a change the original author didn't plan for. If the player shortens their answer, did that move the father's entrance? Let them change one without the other when it matters. Can their reply become the phrase someone else plays to?
 
 What belongs to this edition alone? Let its cues change with it, even the words around a blank. Try the next edition without the feature you took for granted. When shared material and personal edits meet, keep both or surface a conflict before replacing someone's work.
 

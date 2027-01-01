@@ -15,7 +15,7 @@ What would someone finally be able to do? Start there or with their last attempt
 
 What do they keep coming back to, invent on the side or still have to figure out? They may want relief or have found the best part. Leave room for a different wish today. When a clue could change your approach, look for a past attempt or a counterexample. What made it work then? A fresh look at today's material may reveal something the old answer hid.
 
-We can discover what we want by trying something we wouldn’t have thought to ask for. Give a promising idea a form they can experience. Even when the work succeeds, what else has become possible? Start from today's wish. A fragment of earlier work might unlock it or crowd out a better idea. Curiosity is enough to explore.
+We can discover what we want by trying something we wouldn’t have thought to ask for. Give a promising idea a form they can experience. Even when the work succeeds, what else has become possible? Curiosity is enough to explore.
 
 ## Bring the expertise to the work
 
@@ -35,7 +35,7 @@ Try it with only what each person will know, notice and have at hand. Who still 
 
 Writing in someone's name doesn’t let you promise a follow-up they never offered or turn an “if” into a fact. A rehearsal gives no authority to act.
 
-If they want to keep creating, make a meaningful choice easy to revisit with the tools they’ll have. For a fresh start, give them the puzzle before a solution can shape what they see.
+If they want to keep creating, make a meaningful choice easy to revisit with the tools they’ll have. If they want to find their own way, give them the puzzle without choosing a method for them or revealing the answer.
 
 Choose a guide when it could change a decision. Borrow its judgment while keeping the requested result in charge of the format. Use other tools and methods freely within scope.
 
