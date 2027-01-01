@@ -16,6 +16,8 @@ For example, every rehearsal goes well. Just before the difficult entrance, a si
 
 When good answers converge, where did an alternative disappear? If it came up and lost, try the part it did better. If nobody saw it, give a collaborator material outside the shared selection. A fresh reading of the original situation can also challenge the question itself.
 
+What would more of the same effort never buy us? Look for someone who has already done the hard part for a different purpose. A naturalist wants visitors to experience a year in the woods on a ten-minute walk. A sound editor might compress the seasons into a recording. A gardener might know where the same species is budding in the shade and going to seed in the sun. Try a route where walking a little farther takes you forward in time. Check what is actually there today. If the seasons overlap, visitors might get to choose which way time runs.
+
 Search in the words of people who face the same difficulty. Check the original source for what made their approach work and where the analogy breaks. Borrow a move you can try here, even from a poor answer to the original question.
 
 ## Follow the surprise

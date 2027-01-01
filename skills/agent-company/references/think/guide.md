@@ -38,6 +38,8 @@ Use a reply for what it settles. When evidence or [the goal changes](references/
 
 ## Look beyond familiar solutions
 
+What would a practitioner check before improving the obvious measure? Viewers pause a mystery at the same scene. Are they lost or trying to solve it? Try the change where they watch. If an earlier clue helps, put it in the cut the next editor opens so the director can stop explaining the fix. If choosing when to reveal it is the part the director loves, bring both cuts.
+
 Search by outcome or mechanism, including another field or language. Distinguish inaccessible sources from poor matches. An empty search cannot establish novelty or rule out existing theory. For uncertain precedents or stalled searches, consult [research choices](references/research.md).
 
 Where would another attempt help? If every reviewer saw the same shortlist, check what never made the list. More strong entries for one person can still leave another with nothing. If the missing option was there all along, revisit the reason it lost. If tuning risks fitting only the examples, try material held out of selection.

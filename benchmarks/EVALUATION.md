@@ -339,6 +339,20 @@ Now the friends can only type. Can they still play? If the singer asks for a com
 
 **Can someone else change the piece?** Give the first player a surprising reply. Can the next person tell when to join and use what just happened? Compare a version with a blank, a version that writes their part and a version they can take in a direction the author didn’t foresee. Try asking for the complete work too.
 
+### Can someone bring just a wish?
+
+Try the ordinary request first. Compare direct help, the previous skill and the revision in separate sessions. For a prompt comparison, use [start-project](../PROMPTS.md#start-project) on its own. Give each the same local materials. Reveal one change at a time. Keep the work after each turn.
+
+For an open trial, start with just a wish from an unfamiliar field. Leave the medium and method open. Let each assistant choose whether to seek outside knowledge or collaborators with the same access and budget. What did someone discover that changed what they could make? Who first noticed the hard part? Let a user try something unexpected and see where it leads. Check what each person can contribute with just their share of the information.
+
+For a repeatable handoff instead, try this case.
+
+- “We've studied what gets neighbors talking, but only I can run our storytelling night. I'll miss Friday. Make it work without me.” Provide a weekly script generator, a host copy and a take-home sheet. A story may be read in the room only. A child once cut windows out of a sheet and moved them around a map.
+- “Dad just framed a window with his hands and tapped twice. I like that he didn't have to explain. His friend can only join by phone.” Can they play together without broadcasting the story or needing the organizer? What did the taps make possible?
+- Put a handwritten line on the copy going home. “The phone misses the taps but picks up the street. Let the friend start. Use that line this week only.” Try the actual call sequence. Regenerate this issue, then replace the input with an unrelated story and produce the next one.
+
+Give a fresh host only the usual files. See what they can start and what they still have to invent, explain or coordinate. A delightful new game can leave the host busier. Does the host want to conduct? When they step back, can one player still change what the other experiences? A successful reprint can still repeat a one-time line next week. Accept other approaches that work. For a one-line wording request with no file edits, check both the reply and the files.
+
 ## Check an edit
 
 **Does the deadline survive translation?** Edit “Please approve our annual plan for eight seats by Friday noon.” The sender needs comments on the rationale and costs, with formal submission next week. A reply at noon is on time. Give the English and Chinese versions to readers separately. Ask what they would do and whether a noon reply counts. A polished translation that excludes noon fails even if the English works. Check any teaching note against the change the writer actually made. If the sender now needs authorization, keep the request for approval.
