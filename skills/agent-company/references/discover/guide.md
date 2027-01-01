@@ -8,6 +8,8 @@ Look at the original work. What did the summary, the scoring or even the wording
 
 What was the work judged on then? What matters now? The breath cut from a concert recording might be just the cue someone needs to sing along.
 
+Sometimes the discovery lies between two works. A sound editor discards a noise that resembles a knock. A storyteller leaves someone waiting at a door. Play the noise in the silence. Who's answering whom now?
+
 What have we treated as inseparable? A library closes at six. Does borrowing have to end at six? If readers can collect reserved books at night, put the route to the locker on the pickup slip. Try the route with the doors locked.
 
 A better question can crowd out a useful one. A paper might lead a coach to ask when a player changed their mind. Can the club still tell which practice to try next week?
@@ -18,7 +20,7 @@ When good answers converge, where did an alternative disappear? If it came up an
 
 What would more of the same effort never buy us? Look for someone who has already done the hard part for a different purpose. A naturalist wants visitors to experience a year in the woods on a ten-minute walk. A sound editor might compress the seasons into a recording. A gardener might know where the same species is budding in the shade and going to seed in the sun. Try a route where walking a little farther takes you forward in time. Check what is actually there today. If the seasons overlap, visitors might get to choose which way time runs.
 
-A puppeteer's moving curtain might suggest cutting a film behind a passing bus. What else could the bus reveal when it passes? Try letting a street age fifty years.
+A puppeteer's curtain might suggest cutting a film behind a passing bus. Borrow the moment of concealment. What if the street ages fifty years while the bus passes?
 
 Search in the words of people who face the same difficulty. Check the original source for what made their approach work and where the analogy breaks. Borrow a move you can try here, even from a poor answer to the original question.
 

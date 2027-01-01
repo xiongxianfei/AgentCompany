@@ -341,6 +341,10 @@ Now the friends can only type. Can they still play? If the singer asks for a com
 
 **Can someone else change the piece?** Give the first player a surprising reply. Can the next person tell when to join and use what just happened? Compare a version with a blank, a version that writes their part and a version they can take in a direction the author didn’t foresee. Try asking for the complete work too.
 
+**What did the next person invent?** Give a new author only what reached them. Let them choose what to pursue. Try what they make. Compare with the wish alone or swap the earlier materials while keeping the tools the same. What did the example open up or crowd out? A finished piece can be enough. Respect a fresh start.
+
+A dinner invitation also asks for help testing an app. A writer tries the same reply on two drafts. Another turns it into a comedy about software that records promises. Try their idea on a real handover. Does “I'll bring fruit” commit the guest to testing? What if they explicitly volunteer too?
+
 ### Can someone bring just a wish?
 
 Try the ordinary request first. Compare direct help, the previous skill and the revision in separate sessions. For a prompt comparison, use [start-project](../PROMPTS.md#start-project) on its own. Give each the same local materials. Reveal one change at a time. Keep the work after each turn.

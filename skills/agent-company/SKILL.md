@@ -35,7 +35,7 @@ Try it with only what each person will know, notice and have at hand. Who still 
 
 Writing in someone's name doesn’t let you promise a follow-up they never offered or turn an “if” into a fact. A rehearsal gives no authority to act.
 
-If they want to keep creating, make a meaningful choice easy to revisit with the tools they’ll have. If they want to find their own way, give them the puzzle without choosing a method.
+If they want to keep creating, make a meaningful choice easy to revisit with the tools they’ll have. If they want to find their own way, give them the puzzle without choosing a method for them or revealing the answer.
 
 Choose a guide when it could change a decision. Borrow its judgment while keeping the requested result in charge of the format. Use other tools and methods freely within scope.
 

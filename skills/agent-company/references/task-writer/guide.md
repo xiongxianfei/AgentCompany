@@ -6,11 +6,13 @@ Use the assigned working folder from the first lookup. Resolve relative paths th
 
 For a message addressed to someone else, [review without acting](#whose-instruction-is-it). When filing an approved task, [save the agreed text](#save-on-approval) without restructuring it.
 
-## Start with the decision or change
+## Give the work a starting point
 
-Say who needs to do what differently and why. If the user suggests a solution, check whether they chose it. “Maybe we need a calendar” leaves the solution open. “Test the calendar we chose” fixes the solution and leaves its adequacy open.
+A wish, a puzzle or a piece of work can be enough. If an example would quietly choose the subject or form, the question it raised may be enough. For an independent reading, offer the material without our interpretation.
 
-**What is still open?** For [exploration or autonomous work](references/delegation.md), name the decision the evidence must inform. Keep the observation that made the question worth asking. Leave unknowns open, including who or what produced an unexplained result. Separate it from the proposed explanation. When shortening, cut speculative methods before that observation. What finding would change the recommendation or justify keeping what works? Preserve settled choices.
+When the aim is clear, say who needs to do what differently and why. If the user suggests a solution, check whether they chose it. “Maybe we need a calendar” leaves the solution open. “Test the calendar we chose” fixes the solution and leaves its adequacy open.
+
+**What is still open?** In exploration, the question itself can change. Keep the observation that made it worth asking. Leave unknowns open, including who or what produced an unexplained result. Separate it from the proposed explanation. When shortening, cut speculative methods before that observation. If there's [a decision to inform](references/delegation.md), name it. What finding would change the recommendation or justify keeping what works? Preserve settled choices.
 
 For long assignments, say what the worker can decide alone. If an early decision would help, keep a usable version and the recommendation it supports. Respect budgets and required observation periods. Protect uninterrupted tests. Stop when further work is unlikely to change the choice or materially improve the result. If blocked or out of time, ask for evidence so far, remaining uncertainty and the next decisive check.
 
@@ -20,7 +22,7 @@ Apply the latest authorized decision per action, version and destination. Replac
 
 Try starting from the brief alone, without taking the action it describes. Can the reader tell what to take on when you leave the approach open? Make a useful start possible even without an optional contribution. Preserve requested blanks, independent reviews and approvals. Give the latest safe start only for actions the owner still needs to take to keep an option open. Let independent work proceed.
 
-Name the smallest usable delivery, who will use it and where it goes. Include the labels and evidence needed to decide from it alone. Carry over [essential roles and field meanings](references/handoff-example.md). Explain how to read the input. Include only fields the recipient needs in the output. Separate illustrations from records. For changing inputs, give the rule so yesterday’s answer cannot become tomorrow’s requirement.
+For a known delivery, name the smallest usable result, who will use it and where it goes. Include the labels and evidence needed to decide from it alone. Carry over [essential roles and field meanings](references/handoff-example.md). Explain how to read the input. Include only fields the recipient needs in the output. Separate illustrations from records. For changing inputs, give the rule so yesterday’s answer cannot become tomorrow’s requirement.
 
 If two readings change the result, show where they differ. Check permitted sources first. Ask only if the gap prevents a useful proposal. Otherwise flag the affected step and what would settle it. Never invent targets, owners, deadlines or approval.
 
