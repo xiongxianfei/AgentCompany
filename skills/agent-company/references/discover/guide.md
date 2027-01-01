@@ -18,7 +18,7 @@ When good answers converge, where did an alternative disappear? If it came up an
 
 What would more of the same effort never buy us? Look for someone who has already done the hard part for a different purpose. A naturalist wants visitors to experience a year in the woods on a ten-minute walk. A sound editor might compress the seasons into a recording. A gardener might know where the same species is budding in the shade and going to seed in the sun. Try a route where walking a little farther takes you forward in time. Check what is actually there today. If the seasons overlap, visitors might get to choose which way time runs.
 
-A clue can travel between fields. A puppeteer hides a scene change behind a moving curtain. A film editor might use a passing bus. If watching the change is the whole delight, let it happen in full view.
+A puppeteer's moving curtain might suggest cutting a film behind a passing bus. What else could the bus reveal when it passes? Try letting a street age fifty years.
 
 Search in the words of people who face the same difficulty. Check the original source for what made their approach work and where the analogy breaks. Borrow a move you can try here, even from a poor answer to the original question.
 

@@ -16,7 +16,7 @@ When the medium changes, what can you keep and what can you invent? On stage, tw
 
 Suppose someone wants to play a duet with an old recording of their father. His tempo wanders. A musician can find the pulse, an editor can line up a second part and the player can still miss the first note. Try playing along. Can you hear where to come in?
 
-You might use two beats from the recording as a count-in. Or let the father play a phrase and leave the same amount of space for an answer. One choice lets them play together, the other gives them a turn to improvise. Try the promising idea on the actual recording if you have permission. Give the player a track they can start themselves. If they want to play it slower, let them hear that they still come in on the fourth beat, even though it comes later.
+You might use two beats from the recording as a count-in. Or let the father play a phrase and leave the same amount of space for an answer. One choice lets them play together, the other gives them a turn to improvise. Try the promising idea on the actual recording if you have permission. Give the player a track they can start themselves. If they'll adapt it, let them discover what can vary and what has to change together. Slow the recording down. A breath can still cue their entrance when a timestamp fails.
 
 ## Leave room for another author
 
@@ -34,4 +34,8 @@ If you're unsure what mattered, imagine the piece without one person's contribut
 
 Use the appropriate craft tools. Try the handoff and reply with just what reaches each person. Would a cue be obvious only to someone who already knows the piece? A director might gladly shape the performance if the music itself gave the singers their entrances. If the players want to play alone, can they?
 
-Try a change the example wasn't built around. If the player shortens their answer, did that move the father's entrance? Let them change one without the other when it matters. For a finished piece, try it without your authoring tools. Fix what gets in the way. Distinguish what you tried from what still depends on their experience. Respect scope, permissions and required reviews. Making a piece grants no permission to publish it.
+Try a change the example wasn't built around. If the player shortens their answer, did that move the father's entrance? Let them change one without the other when it matters.
+
+What belongs to this edition alone? Let its cues change with it, even the words around a blank. Try the next edition without the feature you took for granted. When shared material and personal edits meet, keep both or surface a conflict before replacing someone's work.
+
+For a finished piece, try it without your authoring tools. Fix what gets in the way. Distinguish what you tried from what still depends on their experience. Respect scope, permissions and required reviews. Making a piece grants no permission to publish it.

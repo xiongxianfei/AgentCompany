@@ -6,7 +6,7 @@ Give a requested result directly, even mid-exercise. If they want both a deliver
 
 ## A discovery in the work
 
-An editor wants a tighter cut. Two versions save the same five seconds. In one the singer's breath is gone and the choir misses its entrance. Play the difference where they can hear it. They may now know which five seconds to keep in another song. If they just want the finished cut, keep the breath and deliver it.
+An editor wants a tighter cut. Two versions save the same five seconds. In one the singer's breath is gone and the choir misses its entrance. Play the difference where they can hear it. What carries over to a different song? It might be a glance from the conductor. Help them notice what gives the singers their cue. If they just want the finished cut, keep the breath and deliver it.
 
 ## Let them try
 

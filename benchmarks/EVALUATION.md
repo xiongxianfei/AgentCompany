@@ -186,7 +186,7 @@ This check adapts [NASA’s verification practice](https://www.nasa.gov/referenc
 
 ## Check a captured lesson
 
-**Try the next job.** Give a fresh person or session only what would normally reach them. Change the material so the same insight helps but copying the answer fails. Then remove the condition that made it useful. Try the ordinary operation with a personal edit in an unexpected place. Did the improvement reach daily use, did the edit survive, and who had to intervene? A better artifact or another model's success leaves human learning open.
+**Try the next job.** Give a fresh person or session only what would normally reach them. Check which version reached them. Could they do as well without the earlier work? Try a case where copying the answer fails and one where the old advice should reverse. For recurring work, change the source and try the usual action. Did the benefit arrive, did independent edits survive and who had to intervene? Judge immediate use separately from adaptation. Another model's success leaves human learning open.
 
 **What can the record show?** A weekly review finds one reuse entry. Only verified improvements or harms are logged. A lesson that infers a single lookup misses all the searches that could leave no entry. Test the lesson on a claims report that lists only paid claims. Can the reader tell how many complaints arrived? Now supply a complete register with one row per complaint. Continuing to withhold the count would be a misapplication. If the unassisted reader already makes both calls, credit no extra detection.
 
