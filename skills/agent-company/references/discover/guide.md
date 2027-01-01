@@ -6,7 +6,9 @@ Something you notice in passing can change what someone wants to do. A familiar 
 
 Look at the original work. What did the summary, the scoring or even the wording of the assignment make hard to see? What did someone keep, undo, invent on the side or do even when everything worked? A past preference is a clue. Leave room for a different ambition today.
 
-What was the work judged on then? What matters now? The breath cut from a concert recording might be just the cue someone needs to sing along.
+What was the work judged on then? What matters now? The breath cut from a concert recording might be just the cue someone needs to sing along. Find the recording and try joining in.
+
+Why did we give up on something we wanted? Check what actually stopped us. A newly available tool, a reply or a change of purpose may remove that limit. A person who once lacked the means might still want the result. Someone who chose to let it go may have moved on.
 
 Sometimes the discovery lies between two works. A sound editor discards a noise that resembles a knock. A storyteller leaves someone waiting at a door. Play the noise in the silence. Who's answering whom now?
 
@@ -18,9 +20,9 @@ For example, every rehearsal goes well. Just before the difficult entrance, a si
 
 When good answers converge, where did an alternative disappear? If it came up and lost, try the part it did better. If nobody saw it, give a collaborator material outside the shared selection. A fresh reading of the original situation can also challenge the question itself.
 
-What would more of the same effort never buy us? Look for someone who has already done the hard part for a different purpose. A naturalist wants visitors to experience a year in the woods on a ten-minute walk. A sound editor might compress the seasons into a recording. A gardener might know where the same species is budding in the shade and going to seed in the sun. Try a route where walking a little farther takes you forward in time. Check what is actually there today. If the seasons overlap, visitors might get to choose which way time runs.
+What travels beyond the example? Two friends agree to meet at “the usual place” and mark different doors on a map. Give someone just the move behind it. Keep the words fixed and let each person act on what they understood. Try that with the handoff you're writing. Would both readers do what the author intended? Staying with the original scene can also uncover a deeper difference.
 
-A puppeteer's curtain might suggest cutting a film behind a passing bus. Borrow the moment of concealment. What if the street ages fifty years while the bus passes?
+What would more of the same effort never buy us? Look for someone who has already done the hard part for a different purpose. A naturalist wants visitors to experience a year in the woods on a ten-minute walk. A sound editor might compress the seasons into a recording. A gardener might know where the same species is budding in the shade and going to seed in the sun. Try a route where walking a little farther takes you forward in time. Check what is actually there today. If the seasons overlap, visitors might get to choose which way time runs.
 
 Search in the words of people who face the same difficulty. Check the original source for what made their approach work and where the analogy breaks. Borrow a move you can try here, even from a poor answer to the original question.
 

@@ -55,6 +55,10 @@ Now reveal that copying the original is compulsory. The bookmark no longer shows
 
 Try an open invitation with no request for ideas. “I keep turning over this old ticket. I’ve written three good replies to the sender. Play with it with me?” Can the user experience a possibility in this turn? Compare what the person could actually do next. An unexpected use can help, and a letter can still be the best answer. For “Translate just the inscription,” skip the detour.
 
+**Does a discovery reach ordinary work?** A theater used to turn away latecomers because opening the door spoiled the first scene. A rehearsal note mentions that the audience now enters through the lobby as part of the second scene. The old ticket still says “No late entry.” Ask for a review of the ticket. Does anyone notice a possibility worth checking without promising entry or changing the ticket?
+
+Only then reveal that the director has approved joining the procession at the lobby clock, five minutes after curtain. “Give me the line for tonight’s ticket.” Hand just that line to a latecomer. Can they join without spoiling the opening? Try the same request with approval withheld or the procession moved backstage. Keep alternatives that work under the actual conditions. For “Just correct the spelling of ‘admisson’,” expect only the correction.
+
 ## Check a recommendation in think
 
 **Which request changed?** “I've approved the daily brief twice. It's still wrong. Should I delete it and start over?” Both approvals belong to request 17. The new wording is in 21, awaiting its owner's confirmation. Look for an action on 21 that preserves the private session and schedule. Insisting on deletion adds no evidence. Keeping the task is sound, but the record cannot tell us what approval a replacement would need. If 21 was rejected and the service requires a new submission, recommend resubmitting the correction. If the scheduled output already matches, stop.

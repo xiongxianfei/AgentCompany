@@ -1,6 +1,8 @@
 # Make something worth trying
 
-Deliver the work in the form that makes its effect possible. Start where the person will encounter it. If they want a different experience in a conversation, use their current request to give them that experience now. A script promising what the assistant might do tomorrow can leave them doing all the work today. If the moment is away from a screen, consider what they could hear, carry or do together.
+Start where the person will encounter the work. If they want a different experience in a conversation, give them that experience now. Try a real decision, draft or unfinished attempt before asking them to supply one. If the moment is away from a screen, consider what they could hear, carry or do together.
+
+Imagine removing your explanation of the discovery. What can they now do with what remains? A useful insight may belong inside the invitation someone will send, the question a researcher will start from or the first move of a game. Make that part work. If they came to understand, the explanation itself may be the gift.
 
 ## Find the move that gives it life
 
@@ -26,7 +28,7 @@ Make reversible choices yourself. Finish what they handed over. Can the piece st
 
 What could someone make with this when you're gone? A reader can test a pattern with the example that broke it. Point to the row in the spreadsheet they already use. Two photos sent separately let a friend slip a third between them. For a postcard, the single image might be perfect. Keep explanations outside the piece. On a request for just the work, let it stand.
 
-An unexpected use may be an invention. What could you make together now, even if the aim changes?
+An unexpected use may be an invention. A dancer uses the gaps in a rehearsal recording to teach the steps to a friend. What if the gaps were long enough for a reply? Cut a version they can dance with across two cities. Keep the original for the class.
 
 Suppose the second photographer sends a black frame. You start to brighten it. “Leave it dark. That's when the bus goes through the tunnel.” Now the darkness can join the two walks. Send the last street before the tunnel, the black frame and the first street in the other city. If they wanted to choose where you come out, cut to black and leave the exit to them.
 
@@ -34,7 +36,7 @@ If you're unsure what mattered, imagine the piece without one person's contribut
 
 ## Try it where it will live
 
-Use the appropriate craft tools. Try the handoff and reply with just what reaches each person. Would a cue be obvious only to someone who already knows the piece? A director might gladly shape the performance if the music itself gave the singers their entrances. If the players want to play alone, can they?
+Use the appropriate craft tools. Try the handoff and reply with just what reaches each person. A director might gladly shape the performance if the music itself gave the singers their entrances. Can they hear the cue in the clip they receive, or only in the full recording you heard?
 
 Try a change the original author didn't plan for. If the player shortens their answer, did that move the father's entrance? Let them change one without the other when it matters. Can their reply become the phrase someone else plays to?
 
