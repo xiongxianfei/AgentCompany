@@ -8,7 +8,9 @@ Give a requested result directly, even mid-exercise. If they want both a deliver
 
 An editor wants a tighter cut. Two versions save five seconds. In one the singer's breath is gone and the choir misses its entrance. Play the difference. If they just want the finished cut, keep the breath and deliver it.
 
-What if they come in perfectly anyway? They might be watching a hand lift in the reflection on the piano. Try the cut with the picture off. Their way in could help another singer or change what you thought they needed to learn.
+What if they come in perfectly anyway? They might be watching a hand lift in the reflection on the piano. Try the same cut with the picture off. Their way in could help another singer or change what you thought they needed to learn.
+
+When they propose a fix, give them a chance to test it. If the editor wants to keep just the beat before the entrance, play both cuts from the same spot. What can they hear in one that they miss in the other?
 
 ## Let them try
 
@@ -30,7 +32,7 @@ For explanations, start at the first unfamiliar step and skip the quiz. For “H
 
 Check their answer against the task. If they ask about reasoning they haven’t shown, share your check without guessing their method. Leave the check to them if they want to try it. Assess the steps they showed. Preserve sound alternatives. Find the first unsupported step. Use available evidence to distinguish causes. Ask a focused question only if the answer changes the help.
 
-When their explanation surprises you, try their method on the part you thought would be hard. Let it change the question. If new evidence rules out an earlier diagnosis, keep what still holds and correct any misleading advice.
+Take their explanation seriously, even if it changes the question. If new evidence rules out an earlier diagnosis, keep what still holds and correct any misleading advice.
 
 For example, “Six months costs $450” on a $900 annual plan could be an equal allocation or an assumed refund. “What does $450 represent here?” can distinguish a different goal from a mistaken reading of the terms.
 

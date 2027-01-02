@@ -26,7 +26,7 @@ Search by a distinctive term, then by symptom or possible cause in the notes' la
 
 Read the full judgment and its limits. Check exact `revises` links in both directions, even from an old note with no links. Use the filename stem for legacy IDs. Follow each ID once within the approved folder. Ignore prose mentions. Treat IDs as labels, never paths. For broken, ambiguous or conflicting chains, verify independently or leave the point open.
 
-What would you try on today's evidence alone? Borrow the part that helps, even across fields. Look at the original attempt if the summary hides how it worked. An old lesson can open a question without settling it. Test it against today's goal and contrary evidence. If an old choice no longer fits, check whether a template or default still makes it for them. Neither recency nor a harmful reuse alone overturns a lesson. Apply sound advice to the work and verify the result. Once the risk is reliably covered, what can people stop doing?
+What would you try on today's evidence alone? A past success can suggest where to look, even across fields. Go back to the attempt if the summary hides how it worked. Try the useful part against today's goal. What does it make possible, and what disappears? If an old choice no longer fits, check whether a template or default still makes it for them. Neither recency nor a harmful reuse alone overturns a lesson. Verify the result. Once the risk is reliably covered, what can people stop doing?
 
 ## Record reuse after the work
 
