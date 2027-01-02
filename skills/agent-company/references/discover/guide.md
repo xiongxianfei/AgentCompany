@@ -4,7 +4,7 @@ Something you notice in passing can change what someone wants to do. A familiar 
 
 ## Look where the current question doesn’t lead
 
-What did the assignment or the score make hard to see? A draft beside its revision can reveal a move the finished work hides. What did someone keep, undo or invent along the way? Who could use that move for a completely different purpose?
+What did the assignment or the score make hard to see? Put a draft beside its revision. What did someone invent along the way? An idea that lost on yesterday's terms might be just what someone needs today. What would change if the old assumptions were wrong?
 
 How did they make something difficult look easy? A touring crew packs the set in minutes. They photograph each layer as it goes into the trunk. Could a new crew build the set without them? Reverse the photos and try setting up the first scene. Which way do the doors swing?
 
@@ -18,7 +18,7 @@ A better question can crowd out a useful one. A paper might lead a coach to ask 
 
 What do otherwise different ideas take for granted? Every rehearsal plan gives the singer a recording to follow. Yet just before the difficult entrance, they draw a tiny staircase in the margin. What if the singer has invented a way to conduct? Try tracing the stairs in the air ahead of the notes. Can the others come in together with the track off? The singer may want to keep drawing.
 
-When good answers converge, where did an alternative disappear? If it came up and lost, try the part it did better. If nobody saw it, give a collaborator material outside the shared selection. A fresh reading of the original situation can also challenge the question itself.
+Where did an alternative disappear? Try what a discarded answer did better. Its author might see something new in what happened when people used the winning version. If everyone missed the same possibility, give a collaborator material outside the shared selection.
 
 What travels beyond the example? Two friends agree to meet at “the usual place” and mark different doors on a map. A collaborator could borrow just the move. Give two readers the same handoff and see where each starts. Staying with the original scene can also uncover a deeper difference.
 
@@ -30,7 +30,7 @@ Search in the words of people who face the same difficulty. Check the original s
 
 When the first answer feels obvious, consider a genuinely different way to engage with the same material. Change what people actually do. Which direction makes you want to try it? A museum visitor keeps returning to two photos of the same street. Aligning the doorways and flipping between the photos makes a vanished house blink. The visitor might be drawn to the house, the change, or just the pleasure of making it blink.
 
-Follow the lead while it's interesting. If the visitor starts tapping a rhythm, let each tap switch the street between eras. They may have found a way to play the city like an instrument. They can leave the original idea behind.
+Follow the lead while it's interesting. If the visitor starts tapping a rhythm, try letting each tap switch the street between eras. What they do next may take you somewhere else entirely.
 
 Keep imagined details out of the record of what happened. Before attributing a wish to someone, consider an ordinary explanation. If the difference matters, look for a case where the explanations lead to different choices.
 

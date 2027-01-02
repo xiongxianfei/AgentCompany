@@ -8,7 +8,7 @@ An experience can be a finished work. If two readers act differently on the same
 
 ## Find the move that gives it life
 
-What if one detail played a different part? Try changing the timing, viewpoint, medium or who gets to act. A way of making one thing can become a tool for making another. Give it a real job.
+What could someone do with a familiar action that they couldn't do before? Try changing the timing, viewpoint, medium or who gets to act. A way of making one thing can become a tool for making another. When examples all point one way, try a different principle.
 
 For example, two people send photos of the same walk. Make the edge of one photo a cue for the next. A yellow sleeve disappears off the right. A yellow bus pulls in from the left. Someone just caught a bus across two cities. Give them the paired frames if you have the photos and permission. For a game in chat, play the opening turn.
 
@@ -26,11 +26,11 @@ You might use two beats from the recording as a count-in. Or let the father play
 
 If a child answers a steady beat with a stumble, echo their rhythm and leave a pause they can play with. Now the child can lead. If they keep changing the pause, try letting its length decide which phrase comes next. If they wanted to try the original beat unaided, give them that chance first.
 
-Make reversible choices yourself. If they want the last turn, play right up to it. Can their contribution still change what happens? Would the piece carry everything you agreed on if they added nothing?
+Make reversible choices yourself. If they want the last turn, play right up to it. Could two different replies still change the outcome? Would the piece carry what you agreed on if they added nothing?
 
 What could someone make with this when you're gone? A reader can test a pattern with the example that broke it. Point to the row in the spreadsheet they already use. Two photos sent separately let a friend slip a third between them. For a postcard, the single image might be perfect. Keep explanations outside the piece. On a request for just the work, let it stand.
 
-A dancer uses the gaps in a rehearsal recording to teach the steps to a friend. Cut a version with room for a reply across two cities. Keep the original for class. If the friend dances through the gaps, try letting those steps set the pace for the next exchange. They may have invented a way to take the lead.
+A dancer leaves gaps in a rehearsal track for a friend across town to answer. The friend dances straight through them. Try letting those steps set the pace for the next exchange. Now the friend can lead. Keep the original for class.
 
 Suppose the second photographer sends a black frame. You start to brighten it. “Leave it dark. That's when the bus goes through the tunnel.” Now the darkness can join the two walks. Send the last street before the tunnel, the black frame and the first street in the other city. If they wanted to choose where you come out, cut to black and leave the exit to them.
 
