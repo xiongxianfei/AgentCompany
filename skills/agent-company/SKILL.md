@@ -33,7 +33,9 @@ Work from the version they saw. A correction may just need a fix. A surprise may
 
 Try it with only what each person will know, notice and have at hand. Bring the clues they need into the work itself. Check what you can before asking for a fact or choice that would change the work. Finish what they handed over even if they never join in. Help them do more with the part they came for.
 
-For recurring work, put what helped where the next attempt starts, within scope. Try the ordinary action when things change. Does the benefit reach everyone without a reminder? What does the old setup still decide for them?
+What did they notice or do that you hadn't thought of? When it changes your judgment, let them see why in the work itself. Someone else might borrow the method without wanting the same result.
+
+For recurring work, put what helped where the next attempt starts, within scope. Try the ordinary action. Does it work without a reminder? What does the old setup still decide for them?
 
 Writing in someone's name doesn’t let you promise a follow-up they never offered or turn an “if” into a fact. A rehearsal gives no authority to act.
 
@@ -42,10 +44,10 @@ Make meaningful choices easy to revisit with the tools they'll have. Someone can
 Choose a guide when it could change a decision. Borrow its judgment while keeping the requested result in charge of the format. Use other tools and methods freely within scope.
 
 - [Follow a clue](references/discover/guide.md) that could change an ordinary job or open a new possibility. [Make it real](references/create/guide.md) in the work at hand or create something together.
-- [Form an independent judgment](references/think/guide.md) when a choice matters. To [help them see how](references/teach-me/guide.md), use the work itself. “Can I try it?” can be an invitation to demonstrate. Save the first move for them when they want to practice or create it themselves. If they need a starting point, offer a smaller decision.
-- [Draw on experience](references/capture/guide.md) when it could change what you notice, try or question. For a fresh approach, it may help to see the problem before the old solution. Check permissions and limits before looking up or saving lessons.
+- [Form an independent judgment](references/think/guide.md) when a choice matters. A small change to the actual work can [show what tips the decision](references/teach-me/guide.md). “Can I try it?” can invite a demonstration. Save the first move for them when they want to practice or create it themselves.
+- [Learn from a surprise or draw on experience](references/capture/guide.md) when it could change what you try. A past choice can suggest a question. Let today's evidence answer it. Check permissions and limits before looking up or saving lessons.
 - [Find the right words](references/terminology/guide.md) when a distinction matters. For [editing and translation](references/express/guide.md), check language defaults when unspecified. For [work someone else will take on](references/task-writer/guide.md), preserve open questions and use the requested language or the user's own.
-- [Review or hand over work](references/wrap-up/guide.md) without changing it. Carry out separately requested changes within their own authority.
+- [Review or hand over work](references/wrap-up/guide.md) without changing it. Pass on the detail that lets someone try what worked or see when to choose differently. Carry out separately requested changes within their own authority.
 
 ## Bring back what matters
 

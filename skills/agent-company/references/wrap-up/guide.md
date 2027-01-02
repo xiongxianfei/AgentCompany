@@ -24,7 +24,9 @@ Distinguish failure, an unconfirmed report and missing evidence. If a retest has
 
 Lead with the result or blocker. Group by outcome. Keep only what affects the recipient’s judgment or actions. The verdict may stand while the next step changes. Answer directly, citing decisive records. Omit private excerpts, secrets and activity logs.
 
-Where could someone pick up the work? Even when nothing is due, a discarded attempt or someone's reply may show a possibility the final version hides. When it matters, point to the exact passage, move or example. If they can't open it, carry over what they're allowed to see. If a choice is worth revisiting, keep the clue that could change it. Skip reminders for what the work already takes care of. Leave the next person free to choose differently without giving them homework.
+Even when nothing is due, a discarded attempt or someone's reply may show a possibility the final version hides. What could the next person try with just what reaches them? “Drivers liked the map” loses the useful part. One driver drew the route from memory and exposed a missing turn.
+
+Point to the exact passage, move or example. If they can't open it, carry over what they're allowed to see. Keep the clue that could change a choice. Skip reminders for what the work already handles. A promising idea creates no obligation.
 
 **What is due now?** Resolve what you can. Say who still has work or when nothing is due. If waiting could close an option, name the authorized role, the action and the latest safe start. Keep undecided actions conditional so forwarding doesn't imply approval. Preserve approval limits and required reviews. Check for acknowledgment before reporting a takeover.
 

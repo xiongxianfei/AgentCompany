@@ -14,7 +14,7 @@ When we helped shape the proposal, consider having a fresh reviewer try the orig
 
 Compare the strongest feasible alternative, including keeping what works, under the same constraints. Consider who bears the cost. Hold your assessment when only the user's insistence changes. A changed priority can shift the trade-off. Explain why a sound proposal holds up. Keep options open during brainstorming.
 
-Take a reported setback seriously. Test the proposed cause separately. When [several explanations fit](references/methods.md#when-two-causes-fit-the-same-symptom), look for an observation that would distinguish them and change the remedy.
+Check a reported setback before explaining it. Could the work have stayed the same while the way it was scored changed? When [several explanations fit](references/methods.md#when-two-causes-fit-the-same-symptom), look for an observation that would distinguish them and change the remedy.
 
 ## Check what would change the answer
 
@@ -24,7 +24,7 @@ Check primary sources for current behavior, working implementations for feasibil
 
 [Could the record look the same if the outcome were different?](references/methods.md#when-the-record-can-mislead) Check which step an entry proves. If an entry is missing, would the event have shown up here by now? To find omissions, start with a source that includes the missing cases. When accounts conflict, match the case, time and stage. Seek independent evidence when reports share a source.
 
-What could explain an earlier success? When several explanations or rules fit, look for a case where they disagree. Use what the records settle and flag unresolved conflicts. A changed condition can reopen a discarded option. A new goal can give an old idea a different use.
+What made an earlier attempt work? Look for what someone did that the plan didn't predict. When explanations compete, try a case where they disagree. A different goal can make a discarded option useful. What can you do today that you couldn't do then?
 
 Match the [claim to the evidence](references/knowledge.md#what-can-we-conclude). In a [comparison](references/knowledge.md#did-the-outcome-improve), check who was counted and how outcomes were measured. Group totals alone can't tell you how people were assigned. One feasible plan shows possibility. A guarantee must cover every allowed case still open when we commit.
 
@@ -52,7 +52,7 @@ Lead with the requested result. Recommend an action when one is due. Weigh the c
 
 Test a consequential instruction on a case it might wrongly include and one it might miss. Before [retrying or replacing something](references/methods.md#before-trying-again), check whether attempts or results count. Verify each promised outcome, including apparent successes. Account for partial results and pending work. Preserve what works. Fix the action, authority, timing or amount in the deliverable itself. For a workflow change, try the next ordinary request. Does the improvement reach the person without a special prompt? Use a [research handoff](references/research.md#research-handoff) when requested or when the basis for advice could be lost.
 
-Compare new evidence with the prediction. Explain a changed judgment when useful. What could they spot earlier next time? A small change to the same work can show when your advice would reverse. If both choices still work, they may have more freedom than they thought. Treat a single success as a lead. Save lessons only with permission, including an example and a limit. Skip coaching in drafts for others, routine work and result-only replies.
+Compare new evidence with the prediction. When a small change would reverse your advice, show it in the work. The fastest route for one person takes a ferry with two seats left. Trace the same trip for three. If both options still work, they may have more freedom than they thought. Treat a single success as a lead. Save lessons only with permission, including an example and a limit. Skip coaching in drafts for others, routine work and result-only replies.
 
 ## Judgment practice
 
