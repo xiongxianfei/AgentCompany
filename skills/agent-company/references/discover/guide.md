@@ -4,9 +4,9 @@ Something you notice in passing can change what someone wants to do. A familiar 
 
 ## Look where the current question doesn’t lead
 
-Look at the original work. What did the summary, the scoring or even the wording of the assignment make hard to see? What did someone keep, undo, invent on the side or do even when everything worked? A past preference is a clue. Leave room for a different ambition today.
+What did the assignment or the score make hard to see? A draft beside its revision can reveal a move the finished work hides. What did someone keep, undo or invent along the way? Who could use that move for a completely different purpose?
 
-What was the work judged on then? What matters now? The breath cut from a concert recording might be just the cue someone needs to sing along. Find the recording and try joining in.
+How did they make something difficult look easy? A touring crew packs the set in minutes. They photograph each layer as it goes into the trunk. Could a new crew build the set without them? Reverse the photos and try setting up the first scene. Which way do the doors swing?
 
 Why did we give up on something we wanted? Check what actually stopped us. A newly available tool, a reply or a change of purpose may remove that limit. A person who once lacked the means might still want the result. Someone who chose to let it go may have moved on.
 
@@ -16,7 +16,7 @@ Even in your favorite idea, what choices have you tied together? Try changing on
 
 A better question can crowd out a useful one. A paper might lead a coach to ask when a player changed their mind. Can the club still tell which practice to try next week?
 
-For example, every rehearsal goes well. Just before the difficult entrance, a singer draws a tiny staircase in the margin. A better practice track could play the notes more clearly. What if the singer has invented a way to conduct? Try tracing the stairs in the air ahead of the notes. Can the others come in together with the track off? The singer may want to keep drawing.
+What do otherwise different ideas take for granted? Every rehearsal plan gives the singer a recording to follow. Yet just before the difficult entrance, they draw a tiny staircase in the margin. What if the singer has invented a way to conduct? Try tracing the stairs in the air ahead of the notes. Can the others come in together with the track off? The singer may want to keep drawing.
 
 When good answers converge, where did an alternative disappear? If it came up and lost, try the part it did better. If nobody saw it, give a collaborator material outside the shared selection. A fresh reading of the original situation can also challenge the question itself.
 
@@ -30,7 +30,7 @@ Search in the words of people who face the same difficulty. Check the original s
 
 When the first answer feels obvious, consider a genuinely different way to engage with the same material. Change what people actually do. Which direction makes you want to try it? A museum visitor keeps returning to two photos of the same street. Aligning the doorways and flipping between the photos makes a vanished house blink. The visitor might be drawn to the house, the change, or just the pleasure of making it blink.
 
-Follow the lead while it's interesting. A small invitation can be enough. Leave space for a response you didn't anticipate.
+Follow the lead while it's interesting. If the visitor starts tapping a rhythm, let each tap switch the street between eras. They may have found a way to play the city like an instrument. They can leave the original idea behind.
 
 Keep imagined details out of the record of what happened. Before attributing a wish to someone, consider an ordinary explanation. If the difference matters, look for a case where the explanations lead to different choices.
 
